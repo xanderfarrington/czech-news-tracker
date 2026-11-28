@@ -1,7 +1,132 @@
 {
-  "updated_at_utc": "2026-11-28T10:34:03Z",
-  "count": 178,
+  "updated_at_utc": "2026-11-28T20:13:38Z",
+  "count": 183,
   "articles": [
+    {
+      "source": "Aktualne.cz",
+      "url": "https://zpravy.aktualne.cz/domaci/juchelkuv-debakl-nespokojeny-babis-i-tlak-spd-poslali-ke-dnu-dva-zakony/r~aaa2973a04d5e3f8832cd25b1a6499d3",
+      "published_utc": "2026-11-28T19:00:00Z",
+      "title_raw": "Juchelkův debakl. Nespokojený Babiš i tlak SPD poslali ke dnu dva zákony",
+      "lead_raw": "Ministr práce a sociálních věcí Aleš Juchelka (ANO) v průběhu jediného týdne zařadil zpátečku u dvou svých klíčových legislativních plánů. V médiích se spekulovalo, že změny přišly po tlaku premiéra, který byl v poslední době s Juchelkou výrazně nespokojený.",
+      "fingerprint": "70dee172c027aa8532986d237e5d7de94f3be090f5681b2872d555a49094cd63",
+      "id": "70dee172c027aa8532986d237e5d7de94f3be090f5681b2872d555a49094cd63",
+      "title_en": "The dissatisfied grandmother and the pressure of the SPD sent down two laws.",
+      "lead_en": "The Minister of Labour and Social Affairs, Aleš Juchelka (ANO), within a single week made a comeback on two of his key legislative plans, with media speculation that the changes came under pressure from the prime minister, who was recently highly dissatisfied with Juchelka.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 6,
+        "security": 0,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "Seznam Zpravy",
+      "url": "https://www.seznamzpravy.cz/clanek/audio-podcast-dobrovsky-sidlo-dobrovsky-sidlo-tusk-magyar-fico-cesko-je-zatim-poklidna-zeme-321759",
+      "published_utc": "2026-11-28T14:00:00Z",
+      "title_raw": "Dobrovský & Šídlo: Tusk, Magyar, Fico. Česko je zatím poklidná země",
+      "lead_raw": "Co se to děje v Polsku, kde se bojuje o Ústavní soud? Jak pokročila očista Maďarska po konci vlády Viktora Orbána?",
+      "fingerprint": "b65543f365fc1877894e3e3984b92b436ab177c64f01c9f597a3d2567f11063e",
+      "id": "b65543f365fc1877894e3e3984b92b436ab177c64f01c9f597a3d2567f11063e",
+      "title_en": "Dobrovský & Šídlo: Tusk, Magyar, Fico.",
+      "lead_en": "What's going on in Poland, where the Constitutional Court is fighting, how did the purge of Hungary proceed after the end of Viktor Orbán's rule?",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 3,
+        "security": 0,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "Aktualne.cz",
+      "url": "https://zpravy.aktualne.cz/domaci/prazsky-hrad-otevrel-bezne-nepristupne-prostory-ocekava-tisice-navstevniku/r~aaa296578d68f1fd2635bb1fd70b2df1",
+      "published_utc": "2026-11-28T12:24:00Z",
+      "title_raw": "Každý prezident vyzdobil Hrad jinak. Do Pavlova sídla zamířily davy, tohle běžně nevidí",
+      "lead_raw": "Zájemci o prohlídku běžně nepřístupných prostor Pražského hradu vytvořili v sobotu ráno frontu, která se vinula přes celé Hradčanské náměstí až k rakouskému velvyslanectví. Hrad při příležitosti dne otevřených dveří zpřístupnil veřejnosti vánočně vyzdobené reprezentační sály a salony.",
+      "fingerprint": "566040efb79f8dd2f009f9f6b41dedb8ab690e81e42bc4abe12ba304cab433fb",
+      "id": "566040efb79f8dd2f009f9f6b41dedb8ab690e81e42bc4abe12ba304cab433fb",
+      "title_en": "Every president decorated the castle differently.",
+      "lead_en": "On Saturday morning, those interested in visiting the normally inaccessible premises of Prague Castle created a front that stretched across the whole of Hradčanská náměstí to the Austrian Embassy.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 3,
+        "security": 0,
+        "foreign_affairs": 1
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "iROZHLAS (Domestic)",
+      "url": "https://www.irozhlas.cz/zpravy-domov/ustecti-zastupitele-budou-zrejme-hlasovat-o-zruseni-mestskych-obvodu-opozice-v_2611281209_bod",
+      "published_utc": "2026-11-28T11:09:00Z",
+      "title_raw": "Ústečtí zastupitelé budou zřejmě hlasovat o zrušení městských obvodů. Opozice v čele s ANO je proti",
+      "lead_raw": "Ústečtí zastupitelé budou 14. prosince na samostatném zasedání hlasovat o záměru sjednotit správu městských obvodů pod magistrát.",
+      "fingerprint": "b5f7822d864aed01376faba2bff8126b989932198dd3b7111c040a29b2a53206",
+      "id": "b5f7822d864aed01376faba2bff8126b989932198dd3b7111c040a29b2a53206",
+      "title_en": "It is likely that the deputy representatives will vote to abolish city districts.",
+      "lead_en": "The deputy representatives will vote on 14 December at a separate meeting on the intention to unify the administration of the urban districts under the Magistrates' Court.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 3,
+        "security": 0,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "Aktualne.cz",
+      "url": "https://zpravy.aktualne.cz/domaci/tohle-mi-napsali-omlouval-se-cerveny-a-cetl-jste-ten-zakon-zeptal-se-vystrcil/r~aaa29e8b1a8539a1b785d1a11e7c4859",
+      "published_utc": "2026-11-28T11:05:00Z",
+      "title_raw": "„Tohle mi napsali.“ Ministr za Motoristy překvapil neznalostí, Vystrčil se do něj pustil",
+      "lead_raw": "Ministr životního prostředí Igor Červený (Motoristé) v Senátu vysvětloval, proč česká novela stanoví pro sběr různých druhů baterií odlišná pravidla podle typu obce. „Omlouvám se, tohle mi napsali,“ řekl během debaty.",
+      "fingerprint": "16bfaf0319f6bbb23a7f73e746dab149ba962162d458b930815036a20207c09a",
+      "id": "16bfaf0319f6bbb23a7f73e746dab149ba962162d458b930815036a20207c09a",
+      "title_en": "They wrote this to me. The Minister of Motor Vehicles was surprised by the ignorance.",
+      "lead_en": "Environment Minister Igor Červený (Motorists) in the Senate explained why the Czech Novena sets different rules for collecting different types of batteries depending on the type of municipality.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 5,
+        "security": 0,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
     {
       "source": "Seznam Zpravy",
       "url": "https://www.seznamzpravy.cz/clanek/domaci-zivot-v-cesku-lekari-pisi-vlade-kvuli-vyhlasce-odvratte-tuhle-katastrofu-rika-obezitolozka-321750",

@@ -1,8 +1,133 @@
 {
-  "updated_at_utc": "2026-11-28T10:34:03Z",
+  "updated_at_utc": "2026-11-28T20:13:38Z",
   "keep_hours": 48,
-  "count": 28,
+  "count": 27,
   "articles": [
+    {
+      "source": "Aktualne.cz",
+      "url": "https://zpravy.aktualne.cz/domaci/juchelkuv-debakl-nespokojeny-babis-i-tlak-spd-poslali-ke-dnu-dva-zakony/r~aaa2973a04d5e3f8832cd25b1a6499d3",
+      "published_utc": "2026-11-28T19:00:00Z",
+      "title_raw": "Juchelkův debakl. Nespokojený Babiš i tlak SPD poslali ke dnu dva zákony",
+      "lead_raw": "Ministr práce a sociálních věcí Aleš Juchelka (ANO) v průběhu jediného týdne zařadil zpátečku u dvou svých klíčových legislativních plánů. V médiích se spekulovalo, že změny přišly po tlaku premiéra, který byl v poslední době s Juchelkou výrazně nespokojený.",
+      "fingerprint": "70dee172c027aa8532986d237e5d7de94f3be090f5681b2872d555a49094cd63",
+      "id": "70dee172c027aa8532986d237e5d7de94f3be090f5681b2872d555a49094cd63",
+      "title_en": "The dissatisfied grandmother and the pressure of the SPD sent down two laws.",
+      "lead_en": "The Minister of Labour and Social Affairs, Aleš Juchelka (ANO), within a single week made a comeback on two of his key legislative plans, with media speculation that the changes came under pressure from the prime minister, who was recently highly dissatisfied with Juchelka.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 6,
+        "security": 0,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "Seznam Zpravy",
+      "url": "https://www.seznamzpravy.cz/clanek/audio-podcast-dobrovsky-sidlo-dobrovsky-sidlo-tusk-magyar-fico-cesko-je-zatim-poklidna-zeme-321759",
+      "published_utc": "2026-11-28T14:00:00Z",
+      "title_raw": "Dobrovský & Šídlo: Tusk, Magyar, Fico. Česko je zatím poklidná země",
+      "lead_raw": "Co se to děje v Polsku, kde se bojuje o Ústavní soud? Jak pokročila očista Maďarska po konci vlády Viktora Orbána?",
+      "fingerprint": "b65543f365fc1877894e3e3984b92b436ab177c64f01c9f597a3d2567f11063e",
+      "id": "b65543f365fc1877894e3e3984b92b436ab177c64f01c9f597a3d2567f11063e",
+      "title_en": "Dobrovský & Šídlo: Tusk, Magyar, Fico.",
+      "lead_en": "What's going on in Poland, where the Constitutional Court is fighting, how did the purge of Hungary proceed after the end of Viktor Orbán's rule?",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 3,
+        "security": 0,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "Aktualne.cz",
+      "url": "https://zpravy.aktualne.cz/domaci/prazsky-hrad-otevrel-bezne-nepristupne-prostory-ocekava-tisice-navstevniku/r~aaa296578d68f1fd2635bb1fd70b2df1",
+      "published_utc": "2026-11-28T12:24:00Z",
+      "title_raw": "Každý prezident vyzdobil Hrad jinak. Do Pavlova sídla zamířily davy, tohle běžně nevidí",
+      "lead_raw": "Zájemci o prohlídku běžně nepřístupných prostor Pražského hradu vytvořili v sobotu ráno frontu, která se vinula přes celé Hradčanské náměstí až k rakouskému velvyslanectví. Hrad při příležitosti dne otevřených dveří zpřístupnil veřejnosti vánočně vyzdobené reprezentační sály a salony.",
+      "fingerprint": "566040efb79f8dd2f009f9f6b41dedb8ab690e81e42bc4abe12ba304cab433fb",
+      "id": "566040efb79f8dd2f009f9f6b41dedb8ab690e81e42bc4abe12ba304cab433fb",
+      "title_en": "Every president decorated the castle differently.",
+      "lead_en": "On Saturday morning, those interested in visiting the normally inaccessible premises of Prague Castle created a front that stretched across the whole of Hradčanská náměstí to the Austrian Embassy.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 3,
+        "security": 0,
+        "foreign_affairs": 1
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "iROZHLAS (Domestic)",
+      "url": "https://www.irozhlas.cz/zpravy-domov/ustecti-zastupitele-budou-zrejme-hlasovat-o-zruseni-mestskych-obvodu-opozice-v_2611281209_bod",
+      "published_utc": "2026-11-28T11:09:00Z",
+      "title_raw": "Ústečtí zastupitelé budou zřejmě hlasovat o zrušení městských obvodů. Opozice v čele s ANO je proti",
+      "lead_raw": "Ústečtí zastupitelé budou 14. prosince na samostatném zasedání hlasovat o záměru sjednotit správu městských obvodů pod magistrát.",
+      "fingerprint": "b5f7822d864aed01376faba2bff8126b989932198dd3b7111c040a29b2a53206",
+      "id": "b5f7822d864aed01376faba2bff8126b989932198dd3b7111c040a29b2a53206",
+      "title_en": "It is likely that the deputy representatives will vote to abolish city districts.",
+      "lead_en": "The deputy representatives will vote on 14 December at a separate meeting on the intention to unify the administration of the urban districts under the Magistrates' Court.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 3,
+        "security": 0,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "Aktualne.cz",
+      "url": "https://zpravy.aktualne.cz/domaci/tohle-mi-napsali-omlouval-se-cerveny-a-cetl-jste-ten-zakon-zeptal-se-vystrcil/r~aaa29e8b1a8539a1b785d1a11e7c4859",
+      "published_utc": "2026-11-28T11:05:00Z",
+      "title_raw": "„Tohle mi napsali.“ Ministr za Motoristy překvapil neznalostí, Vystrčil se do něj pustil",
+      "lead_raw": "Ministr životního prostředí Igor Červený (Motoristé) v Senátu vysvětloval, proč česká novela stanoví pro sběr různých druhů baterií odlišná pravidla podle typu obce. „Omlouvám se, tohle mi napsali,“ řekl během debaty.",
+      "fingerprint": "16bfaf0319f6bbb23a7f73e746dab149ba962162d458b930815036a20207c09a",
+      "id": "16bfaf0319f6bbb23a7f73e746dab149ba962162d458b930815036a20207c09a",
+      "title_en": "They wrote this to me. The Minister of Motor Vehicles was surprised by the ignorance.",
+      "lead_en": "Environment Minister Igor Červený (Motorists) in the Senate explained why the Czech Novena sets different rules for collecting different types of batteries depending on the type of municipality.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 5,
+        "security": 0,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
     {
       "source": "Seznam Zpravy",
       "url": "https://www.seznamzpravy.cz/clanek/domaci-zivot-v-cesku-lekari-pisi-vlade-kvuli-vyhlasce-odvratte-tuhle-katastrofu-rika-obezitolozka-321750",
@@ -543,158 +668,6 @@
       "translation_status": "translated",
       "topic_scores": {
         "politics": 6,
-        "security": 0,
-        "foreign_affairs": 0
-      },
-      "topics": [
-        "politics"
-      ],
-      "primary_topic": "politics",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "Aktualne.cz",
-      "url": "https://zpravy.aktualne.cz/zahranici/z-platneho-hrace-se-stavame-cernymi-pasazery-spor-o-verejnopravni-media-dorazil-do-bruselu/r~aaa290a91c39ed563749ad13ccec993b",
-      "published_utc": "2026-11-26T18:00:00Z",
-      "title_raw": "„Z platného hráče se stáváme černými pasažéry.“ Spor o veřejnoprávní média dorazil do Bruselu",
-      "lead_raw": "Evropský parlament schválil rezoluci, ve které kritizuje změnu financování veřejnoprávních médií v České republice. Zatímco europoslanci z českých opozičních stran ji podpořili, zástupci hnutí ANO mluví o účelovosti.",
-      "fingerprint": "832a5c084e63ec95e1eef34d05d33b1f64024e7413d7da811783fc0283d3e92b",
-      "id": "832a5c084e63ec95e1eef34d05d33b1f64024e7413d7da811783fc0283d3e92b",
-      "title_en": "From a valid player, we become black passengers. The dispute over public media has reached Brussels.",
-      "lead_en": "The European Parliament has approved a resolution criticizing the change in funding for public media in the Czech Republic, while MEPs from the Czech opposition parties supported it, representatives of the ANO movement speak of expediency.",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 2,
-        "security": 0,
-        "foreign_affairs": 4
-      },
-      "topics": [
-        "foreign_affairs"
-      ],
-      "primary_topic": "foreign_affairs",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "iROZHLAS (Domestic)",
-      "url": "https://www.irozhlas.cz/zpravy-domov/stahnete-navrh-na-zmenu-financovani-ct-a-cro-vzkazuje-v-dopise-poslancum-sef_2611261700_mst",
-      "published_utc": "2026-11-26T16:00:00Z",
-      "title_raw": "Stáhněte návrh na změnu financování ČT a ČRo, vzkazuje v dopise poslancům šéf rozhlasu Zavoral",
-      "lead_raw": "Generální ředitel Českého rozhlasu zaslal poslancům dopis se svým stanoviskem k návrhu zákona, který nahrazuje dosavadní financování České televize a Českého rozhlasu z koncesionářských poplatků platbou ze státního rozpočtu. „Český rozhlas žádá vládu o stažení předloženého návrhu zákona a zahájení seriózní odborné diskuse o řešení, které zajistí dlouhodobě stabilní, předvídatelné a nezávislé financování médií,“ píše Zavoral.",
-      "fingerprint": "cf3f3ab6af05b515ce765da084f359a6574a3d2e1ded49289c877970a6f0d5b5",
-      "id": "cf3f3ab6af05b515ce765da084f359a6574a3d2e1ded49289c877970a6f0d5b5",
-      "title_en": "Withdraw the proposal to change the financing of the Czech Republic and the Czech Republic, says the head of radio Zavoral in a letter to MPs",
-      "lead_en": "The Director-General of Czech Radio sent a letter to MEPs with his opinion on the draft law replacing the current funding of Czech Television and Czech Radio from concession fees with a payment from the state budget. Czech Radio asks the government to withdraw the proposed bill and start a serious expert discussion on a solution that will ensure stable, predictable and independent media financing in the long term, Zavoral writes.",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 7,
-        "security": 0,
-        "foreign_affairs": 0
-      },
-      "topics": [
-        "politics"
-      ],
-      "primary_topic": "politics",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "iROZHLAS (Domestic)",
-      "url": "https://www.irozhlas.cz/zpravy-domov/mestsky-soud-projednava-macinkovy-vyroky-hnuti-duha-pozaduje-omluvu-kvuli_2611261622_zfr",
-      "published_utc": "2026-11-26T15:22:00Z",
-      "title_raw": "Městský soud projednává Macinkovy výroky. Hnutí Duha požaduje omluvu kvůli spojování s terorismem",
-      "lead_raw": "Městský soud v Praze začal ve čtvrtek projednávat žalobu, kterou podalo Hnutí Duha na ministra zahraničí Petra Macinku. Hnutí po Macinkovi požaduje omluvu kvůli jeho výrokům spojujícím ekologické hnutí s terorismem.",
-      "fingerprint": "e42363d846dff98f4c009dae50fa863a6e69a4365c504fa643e810cc03901be8",
-      "id": "e42363d846dff98f4c009dae50fa863a6e69a4365c504fa643e810cc03901be8",
-      "title_en": "The city court is hearing Macink's testimony, and the Spirit Movement is seeking an apology for its links to terrorism.",
-      "lead_en": "The city court in Prague on Thursday began hearing a lawsuit filed by the Spirit Movement against Foreign Minister Peter Macink, who has apologized for his allegations linking the environmental movement to terrorism.",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 1,
-        "security": 4,
-        "foreign_affairs": 0
-      },
-      "topics": [
-        "security"
-      ],
-      "primary_topic": "security",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "iROZHLAS (Domestic)",
-      "url": "https://www.irozhlas.cz/zpravy-domov/tady-nehrozi-nic-klempir-nevidi-duvod-k-debate-o-ustavnich-pojistkach_2611261603_cen",
-      "published_utc": "2026-11-26T15:03:00Z",
-      "title_raw": "‚Tady nehrozí nic.‘ Klempíř nevidí důvod k debatě o ústavních pojistkách financování ČT a ČRo",
-      "lead_raw": "Ministr kultury Oto Klempíř (za Motoristy) nevidí žádný důvod k debatě o ústavních pojistkách pro média veřejné služby při změně jejich financování. Uvedl to ve čtvrtek na veřejném slyšení na téma změna financování veřejnoprávních médií v Poslanecké sněmovně.",
-      "fingerprint": "d2cec1db957725ac805ad1a9e8c20922ce30aceac925ac634b5750bb4eea87d6",
-      "id": "d2cec1db957725ac805ad1a9e8c20922ce30aceac925ac634b5750bb4eea87d6",
-      "title_en": "Nothing is at stake here. Klempřer sees no reason to debate the constitutional guarantees of financing of the Czech Republic and the Czech Republic",
-      "lead_en": "Minister of Culture Oto Klempíř (for Motorists) sees no reason to debate constitutional guarantees for public service media when changing their funding.",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 7,
-        "security": 0,
-        "foreign_affairs": 0
-      },
-      "topics": [
-        "politics"
-      ],
-      "primary_topic": "politics",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "CT24",
-      "url": "https://ct24.ceskatelevize.cz/clanek/domaci/v-senatu-se-resi-obrana-zeme-dle-pavla-chybi-pruznost-znela-varovani-pred-ruskem-379978",
-      "published_utc": "2026-11-26T12:31:28Z",
-      "title_raw": "V Senátu se řešila obrana země. Dle Pavla chybí pružnost, zněla varování před Ruskem",
-      "lead_raw": "Veřejného slyšení v Senátu na téma připravenosti Česka na obranu státu a zajištění podpory spojeneckým jednotkám na českém území se zúčastnili mimo jiné prezident Petr Pavel, ministr obrany Jaromír Zůna (za SPD) a náčelník Generálního štábu Armády ČR Miroslav Hlaváč. Pavel upozornil na chybějící revizi krizové legislativy a varoval před hrozbou ze strany Ruska, Hlaváč označil pokračování podpory napadené Ukrajině za strategickou nezbytnost a Zůna představil projekty za 148 miliard korun, které jeho resort připravil a pro něž chce zajistit evropské financování.",
-      "fingerprint": "6e6f6dc3527d4bdf11c38c4b6db7cccc73f11c5ca5478c8c59a365814ee85e1f",
-      "id": "6e6f6dc3527d4bdf11c38c4b6db7cccc73f11c5ca5478c8c59a365814ee85e1f",
-      "title_en": "In the Senate, the defense of the country was discussed.",
-      "lead_en": "A public hearing in the Senate on the Czech Republic's readiness to defend the state and provide support to allied forces in the Czech territory was attended by President Petr Pavel, Minister of Defence Jaromír Zóna (for the SPD) and Chief of the General Staff of the Czech Army Miroslav Hlaváč.",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 7,
-        "security": 5,
-        "foreign_affairs": 0
-      },
-      "topics": [
-        "politics",
-        "security",
-        "foreign_affairs"
-      ],
-      "primary_topic": "politics",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "Seznam Zpravy",
-      "url": "https://www.seznamzpravy.cz/clanek/domaci-politika-klempir-bude-verejne-hajit-zruseni-poplatku-promluvi-i-zavoral-321579",
-      "published_utc": "2026-11-26T12:30:00Z",
-      "title_raw": "Pojistky nejsou třeba, tvrdí Klempíř. ČT je chce dát do Listiny základních práv",
-      "lead_raw": "Zákon rušící koncesionářské poplatky se znovu řešil ve Sněmovně. Experti, opozice i koaliční poslanci tentokrát změnu financování veřejnoprávních médií probírali na veřejném slyšení.",
-      "fingerprint": "d45d3d565e9a5bcaa78390a60cac4621ad883fb4ba7719582a2dcd7d75963d66",
-      "id": "d45d3d565e9a5bcaa78390a60cac4621ad883fb4ba7719582a2dcd7d75963d66",
-      "title_en": "The insurances are not necessary, says Klempyr, and the Court wants to include them in the Charter of Fundamental Rights.",
-      "lead_en": "The law suspending concession fees was again discussed in the House, with experts, opposition and coalition lawmakers discussing the change in funding for the public media at a public hearing.",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 5,
         "security": 0,
         "foreign_affairs": 0
       },

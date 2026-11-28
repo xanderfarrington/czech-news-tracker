@@ -1,7 +1,7 @@
 {
-  "updated_at_utc": "2026-11-28T10:34:03Z",
+  "updated_at_utc": "2026-11-28T20:13:38Z",
   "topic": "foreign_affairs",
-  "count": 5,
+  "count": 3,
   "articles": [
     {
       "source": "Seznam Zpravy",
@@ -74,58 +74,6 @@
         "foreign_affairs"
       ],
       "primary_topic": "foreign_affairs",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "Aktualne.cz",
-      "url": "https://zpravy.aktualne.cz/zahranici/z-platneho-hrace-se-stavame-cernymi-pasazery-spor-o-verejnopravni-media-dorazil-do-bruselu/r~aaa290a91c39ed563749ad13ccec993b",
-      "published_utc": "2026-11-26T18:00:00Z",
-      "title_raw": "„Z platného hráče se stáváme černými pasažéry.“ Spor o veřejnoprávní média dorazil do Bruselu",
-      "lead_raw": "Evropský parlament schválil rezoluci, ve které kritizuje změnu financování veřejnoprávních médií v České republice. Zatímco europoslanci z českých opozičních stran ji podpořili, zástupci hnutí ANO mluví o účelovosti.",
-      "fingerprint": "832a5c084e63ec95e1eef34d05d33b1f64024e7413d7da811783fc0283d3e92b",
-      "id": "832a5c084e63ec95e1eef34d05d33b1f64024e7413d7da811783fc0283d3e92b",
-      "title_en": "From a valid player, we become black passengers. The dispute over public media has reached Brussels.",
-      "lead_en": "The European Parliament has approved a resolution criticizing the change in funding for public media in the Czech Republic, while MEPs from the Czech opposition parties supported it, representatives of the ANO movement speak of expediency.",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 2,
-        "security": 0,
-        "foreign_affairs": 4
-      },
-      "topics": [
-        "foreign_affairs"
-      ],
-      "primary_topic": "foreign_affairs",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "CT24",
-      "url": "https://ct24.ceskatelevize.cz/clanek/domaci/v-senatu-se-resi-obrana-zeme-dle-pavla-chybi-pruznost-znela-varovani-pred-ruskem-379978",
-      "published_utc": "2026-11-26T12:31:28Z",
-      "title_raw": "V Senátu se řešila obrana země. Dle Pavla chybí pružnost, zněla varování před Ruskem",
-      "lead_raw": "Veřejného slyšení v Senátu na téma připravenosti Česka na obranu státu a zajištění podpory spojeneckým jednotkám na českém území se zúčastnili mimo jiné prezident Petr Pavel, ministr obrany Jaromír Zůna (za SPD) a náčelník Generálního štábu Armády ČR Miroslav Hlaváč. Pavel upozornil na chybějící revizi krizové legislativy a varoval před hrozbou ze strany Ruska, Hlaváč označil pokračování podpory napadené Ukrajině za strategickou nezbytnost a Zůna představil projekty za 148 miliard korun, které jeho resort připravil a pro něž chce zajistit evropské financování.",
-      "fingerprint": "6e6f6dc3527d4bdf11c38c4b6db7cccc73f11c5ca5478c8c59a365814ee85e1f",
-      "id": "6e6f6dc3527d4bdf11c38c4b6db7cccc73f11c5ca5478c8c59a365814ee85e1f",
-      "title_en": "In the Senate, the defense of the country was discussed.",
-      "lead_en": "A public hearing in the Senate on the Czech Republic's readiness to defend the state and provide support to allied forces in the Czech territory was attended by President Petr Pavel, Minister of Defence Jaromír Zóna (for the SPD) and Chief of the General Staff of the Czech Army Miroslav Hlaváč.",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 7,
-        "security": 5,
-        "foreign_affairs": 0
-      },
-      "topics": [
-        "politics",
-        "security",
-        "foreign_affairs"
-      ],
-      "primary_topic": "politics",
       "czech_related": true,
       "classification_version": "v3",
       "translation_provider": "nllb200",
