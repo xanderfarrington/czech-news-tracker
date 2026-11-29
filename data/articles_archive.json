@@ -1,7 +1,208 @@
 {
-  "updated_at_utc": "2026-11-29T10:32:28Z",
-  "count": 185,
+  "updated_at_utc": "2026-11-29T20:39:23Z",
+  "count": 193,
   "articles": [
+    {
+      "source": "Seznam Zpravy",
+      "url": "https://www.seznamzpravy.cz/clanek/zahranicni-izrael-chce-poprve-uplatnit-zakon-zadajici-trest-smrti-pro-odsouzene-palestince-321795",
+      "published_utc": "2026-11-29T17:52:26Z",
+      "title_raw": "Izrael chce poprvé uplatnit zákon žádající trest smrti pro odsouzené Palestince",
+      "lead_raw": "Dodatek zákona umožňuje odsoudit Palestince, který je obviněn ze zabití židovského osadníka, k trestu smrti oběšením. Izraelský parlament dodatek schválil letos v březnu.",
+      "fingerprint": "a0b6dd2fe6c5a30ac55ca9772af9af03ac91d10fc13bc7c1ebac8616f5471389",
+      "id": "a0b6dd2fe6c5a30ac55ca9772af9af03ac91d10fc13bc7c1ebac8616f5471389",
+      "title_en": "Israel wants for the first time to enforce a law requiring the death penalty for convicted Palestinians",
+      "lead_en": "An amendment to the law allows a Palestinian accused of killing a Jewish settler to be sentenced to death by hanging.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 5,
+        "security": 0,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "Aktualne.cz",
+      "url": "https://zpravy.aktualne.cz/domaci/pavlova-kritika-zuny-nadzvedla-macinku-je-to-skandalni-vzkazal-prezidentovi/r~aaa29b57569fb7a55f1e88f05ea9ee95",
+      "published_utc": "2026-11-29T16:12:00Z",
+      "title_raw": "Pavlova kritika Zůny nadzvedla Macinku. Je to skandální, vzkázal prezidentovi",
+      "lead_raw": "Slova prezidenta Petra Pavla, že vnímá působení Jaromíra Zůny (za SPD) v čele ministerstva obrany v poslední době jako destruktivní a škodící České republice, nadzvedla ministra zahraničí Petra Macinku (Motoristé). Ten označil výrok hlavy státu za „nepatřičný a skandální“.",
+      "fingerprint": "3495977f01604ae75bf4e262a6334913bb5388fa34d55b6022e9f9f2c5babbcf",
+      "id": "3495977f01604ae75bf4e262a6334913bb5388fa34d55b6022e9f9f2c5babbcf",
+      "title_en": "Paul's criticism of the Zone has upset Macinko.",
+      "lead_en": "President Petr Pavl's statement that he perceives Jaromír Zóna (for the SPD) at the head of the Ministry of Defence recently as destructive and harmful to the Czech Republic was made by Minister of Foreign Affairs Petr Macink (Motorists).",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 6,
+        "security": 1,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "Seznam Zpravy",
+      "url": "https://www.seznamzpravy.cz/clanek/ekonomika-finance-jurecka-rypl-do-babise-sektorova-dan-se-jeho-byznysu-zahadne-vyhne-321783",
+      "published_utc": "2026-11-29T12:08:44Z",
+      "title_raw": "Jurečka rýpl do Babiše: Sektorová daň se jeho byznysu „záhadně“ vyhne",
+      "lead_raw": "Sektorové zdanění chce vláda představit ještě před Vánoci. Ministryně financí Alena Schillerová má podle svých slov na přípravu návrhu předběžnou dohodu s premiérem Andrejem Babišem.",
+      "fingerprint": "617e2f4a80cf66919e3c1cf2152d6fab84dbaf1693cec8b61fd1004cff2b0dd6",
+      "id": "617e2f4a80cf66919e3c1cf2152d6fab84dbaf1693cec8b61fd1004cff2b0dd6",
+      "title_en": "Jurečka ripped into Babis: Sector tax is mysteriously avoiding his business",
+      "lead_en": "Finance Minister Alena Schiller has said she has a preliminary agreement with Prime Minister Andrey Babis to prepare the draft.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 3,
+        "security": 0,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "Seznam Zpravy",
+      "url": "https://www.seznamzpravy.cz/clanek/domaci-politika-skodi-ceske-republice-prezident-pavel-se-oprel-do-ministra-obrany-321788",
+      "published_utc": "2026-11-29T11:57:19Z",
+      "title_raw": "Škodí České republice. Prezident se opřel do ministra obrany. Politici reagují",
+      "lead_raw": "Působení ministra obrany Jaromíra Zůny v poslední době prezident České republiky vnímá jako destruktivní. Šéf SPD to vnímá jako pochvalu.",
+      "fingerprint": "32dc9ea8b82a12b1e9ac28bf521180f450d2ecff76412fafe10bdfdec7da85c4",
+      "id": "32dc9ea8b82a12b1e9ac28bf521180f450d2ecff76412fafe10bdfdec7da85c4",
+      "title_en": "The president's relying on the defense minister.",
+      "lead_en": "The actions of the Minister of Defence Jaromir Zónny have recently been perceived by the President of the Czech Republic as destructive.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 8,
+        "security": 4,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics",
+        "security"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "Aktualne.cz",
+      "url": "https://zpravy.aktualne.cz/domaci/skodi-ceske-republice-rekl-prezident-pavel-o-pusobeni-zuny/r~aaa2923d655e5da25839527137509870",
+      "published_utc": "2026-11-29T11:50:00Z",
+      "title_raw": "Pavel se opřel do ministra Zůny. Škodí České republice, řekl. Okamura to vidí jako pochvalu SPD",
+      "lead_raw": "Prezident Petr Pavel vnímá působení Jaromíra Zůny (za SPD) v čele ministerstva obrany v poslední době jako destruktivní a škodící České republice. Uvedl to v Nedělní debatě České televize.",
+      "fingerprint": "8fe68e0bccc98806441008ec5ab2734ce1a9acf5450b3c1ce9316068cfd66cb7",
+      "id": "8fe68e0bccc98806441008ec5ab2734ce1a9acf5450b3c1ce9316068cfd66cb7",
+      "title_en": "Paul relied on the Minister of the Zone, he said, harming the Czech Republic, and Okamura sees this as a compliment to the SPD",
+      "lead_en": "President Petr Pavel sees Jaromir Zůny (for the SPD) at the head of the Ministry of Defence recently as destructive and harmful to the Czech Republic.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 5,
+        "security": 1,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "iROZHLAS (Domestic)",
+      "url": "https://www.irozhlas.cz/volby/holesov-na-kromerizsku-ma-sedm-tydnu-po-volbach-starostu-stal-se-jim-rudolf_2611291247_vaa",
+      "published_utc": "2026-11-29T11:47:00Z",
+      "title_raw": "Holešov na Kroměřížsku má sedm týdnů po volbách starostu. Stal se jím Rudolf Seifert",
+      "lead_raw": "Holešov na Kroměřížsku má jako poslední větší město ve Zlínském kraji nového starostu. Stal se jím Rudolf Seifert z Koalice pro Holešov.",
+      "fingerprint": "706c8bbc06523efb4cc4abc09728ee146cd3a4162ec2be631523367bc15cede7",
+      "id": "706c8bbc06523efb4cc4abc09728ee146cd3a4162ec2be631523367bc15cede7",
+      "title_en": "In Chromeryzhsk, Holesov is seven weeks after the election of the mayor, Rudolf Seifert.",
+      "lead_en": "The last major city in the Zlín region is the town of Holešov, which has a new mayor, Rudolf Seifert of the Holešov Coalition.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 4,
+        "security": 0,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "CT24",
+      "url": "https://ct24.ceskatelevize.cz/clanek/domaci/pusobeni-zuny-v-cele-obrany-je-destruktivni-a-skodi-cesku-rekl-pavel-380052",
+      "published_utc": "2026-11-29T11:34:47Z",
+      "title_raw": "Zůna v čele obrany dle Pavla škodí Česku. Okamura kritiku označil za pochvalu práce SPD",
+      "lead_raw": "Prezident Petr Pavel vnímá působení Jaromíra Zůny (za SPD) v čele ministerstva obrany v poslední době jako destruktivní a škodící České republice. Uvedl to v Nedělní debatě.",
+      "fingerprint": "e13abf2babacb199df359d8842021c2678efbc15475afe4524bedee39f69bc35",
+      "id": "e13abf2babacb199df359d8842021c2678efbc15475afe4524bedee39f69bc35",
+      "title_en": "The zone at the head of the defense, according to Pavel, is hurting the Czech Republic.",
+      "lead_en": "President Petr Pavel sees Jaromir Zůny (for the SPD) at the head of the Ministry of Defence recently as destructive and harmful to the Czech Republic.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 2,
+        "security": 4,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "security"
+      ],
+      "primary_topic": "security",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "CT24",
+      "url": "https://ct24.ceskatelevize.cz/clanek/domaci/prezident-pavel-je-hostem-nedelni-debaty-380048",
+      "published_utc": "2026-11-29T10:30:59Z",
+      "title_raw": "Modely nového financování veřejnoprávních médií vláda představí v lednu, řekl Šťastný",
+      "lead_raw": "Nedělní debata se věnovala především financování veřejnoprávních médiích. Podle ministra pro sport Borise Šťastného (Motoristé) vláda představí modely nového financování médií veřejné služby v lednu.",
+      "fingerprint": "7ff6ca0d9e410a8ca9f118f4c92d98ea04713b68f4529dbb810d5613e6c5ec21",
+      "id": "7ff6ca0d9e410a8ca9f118f4c92d98ea04713b68f4529dbb810d5613e6c5ec21",
+      "title_en": "New models of public-law media financing the government will introduce in January, said Happy",
+      "lead_en": "Sunday's debate focused primarily on the financing of public-law media, and according to Sports Minister Boris Srecenny (Motorists), the government will introduce new models of public-service media financing in January.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 5,
+        "security": 0,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
     {
       "source": "Aktualne.cz",
       "url": "https://zpravy.aktualne.cz/domaci/misto-investic-dotovani-jizdenek-pro-duchodce-podobne-dojmy-ministr-dopravy-odmita/r~aaa291404313e0d5ee7fe6cab0ecd290",
