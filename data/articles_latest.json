@@ -1,8 +1,317 @@
 {
-  "updated_at_utc": "2026-11-30T03:30:49Z",
+  "updated_at_utc": "2026-11-30T15:36:50Z",
   "keep_hours": 48,
-  "count": 19,
+  "count": 23,
   "articles": [
+    {
+      "source": "iROZHLAS (Domestic)",
+      "url": "https://www.irozhlas.cz/zpravy-domov/poradcem-pro-narodni-bezpecnost-se-stal-jakub-landovsky-podle-babise-ma-za-sebou_2611301501_ntu",
+      "published_utc": "2026-11-30T14:01:00Z",
+      "title_raw": "Poradcem pro národní bezpečnost se stal Jakub Landovský. Podle Babiše má za sebou bohatou kariéru",
+      "lead_raw": "Poradcem pro národní bezpečnost jmenovala v pondělí vláda vrchního ředitele sekce obranné politiky a strategie ministerstva obrany Jakuba Landovského. Novinářům to po zasedání řekl premiér Andrej Babiš (ANO).",
+      "fingerprint": "ac705f36c19d71a71a2819d162beb9570c597f7bfa5a31a461cf8efcc6d9f56f",
+      "id": "ac705f36c19d71a71a2819d162beb9570c597f7bfa5a31a461cf8efcc6d9f56f",
+      "title_en": "Jacob Landovsky has become a national security adviser.",
+      "lead_en": "The Prime Minister Andrej Babiš (ANO) told reporters after the meeting that the government had appointed the top director of the Defence Policy and Strategy Section of the Ministry of Defence, Jakub Landovsky, as national security adviser on Monday.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 3,
+        "security": 5,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "security",
+        "politics"
+      ],
+      "primary_topic": "security",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "Seznam Zpravy",
+      "url": "https://www.seznamzpravy.cz/clanek/domaci-politika-poradcem-pro-narodni-bezpecnost-jmenovala-vlada-jakuba-landovskeho-321855",
+      "published_utc": "2026-11-30T13:35:46Z",
+      "title_raw": "Poradcem pro národní bezpečnost jmenovala vláda Jakuba Landovského",
+      "lead_raw": "Vláda má nového poradce pro národní bezpečnost, stane se jím Jakub Landovský. Funkci do srpna vykonával diplomat Hynek Kmoníček, který v ní skončil po tom, co se stal velvyslancem Česka při OSN.",
+      "fingerprint": "c504c546612d445d6b94c8cecf7c6587077bcef2b503d9503464e52a218c90f3",
+      "id": "c504c546612d445d6b94c8cecf7c6587077bcef2b503d9503464e52a218c90f3",
+      "title_en": "National Security Advisor appointed by the Government of Jacob Landovsky",
+      "lead_en": "The government has a new national security adviser, Jakub Landovský, who until August was the diplomat Hynek Kmoníček, who left after becoming Czech ambassador to the United Nations.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 4,
+        "security": 4,
+        "foreign_affairs": 3
+      },
+      "topics": [
+        "politics",
+        "security",
+        "foreign_affairs"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "Aktualne.cz",
+      "url": "https://zpravy.aktualne.cz/domaci/vlada-schvalila-nakup-techniky-proti-dronum-za-140-milionu-korun/r~aaa2922b716779eccb5488d6cc700e0e",
+      "published_utc": "2026-11-30T13:27:00Z",
+      "title_raw": "Vláda schválila nákup techniky proti dronům za 140 milionů korun",
+      "lead_raw": "Vláda v pondělí schválila nákup technologií na ochranu proti dronům pro policii za 140 milionů korun. Na tiskové konferenci po jednání kabinetu to řekl ministr vnitra Lubomír Metnar (ANO).",
+      "fingerprint": "6a85529393a24e9df448244e16d1fa75d896a7fd0d2cdc17871831faed38a10d",
+      "id": "6a85529393a24e9df448244e16d1fa75d896a7fd0d2cdc17871831faed38a10d",
+      "title_en": "The government has approved the purchase of drone technology for 140 million crowns",
+      "lead_en": "The government on Monday approved the purchase of drone protection technology for the police for 140 million crowns, Interior Minister Lubomír Metnar (ANO) said at a press conference after the cabinet meeting.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 6,
+        "security": 4,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics",
+        "security"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "Aktualne.cz",
+      "url": "https://zpravy.aktualne.cz/domaci/vlada-jmenovala-jakuba-landovskeho-poradcem-pro-narodni-bezpecnost/r~aaa2928755525f9122114e34edf8f032",
+      "published_utc": "2026-11-30T13:13:00Z",
+      "title_raw": "Vláda jmenovala Jakuba Landovského poradcem pro národní bezpečnost",
+      "lead_raw": "Poradcem pro národní bezpečnost jmenovala v pondělí vláda vrchního ředitele sekce obranné politiky a strategie ministerstva obrany Jakuba Landovského. Novinářům to po zasedání řekl premiér Andrej Babiš (ANO)",
+      "fingerprint": "624fee593155c31f95a4cc612d6db17059a4c16a65080d58e335deea454431ec",
+      "id": "624fee593155c31f95a4cc612d6db17059a4c16a65080d58e335deea454431ec",
+      "title_en": "The government has appointed Jacob Landovsky as national security adviser.",
+      "lead_en": "The Prime Minister Andrej Babiš (ANO) told reporters after the meeting that the government had appointed the top director of the Defence Policy and Strategy Section of the Ministry of Defence, Jakub Landovsky, as national security adviser on Monday.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 6,
+        "security": 5,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics",
+        "security"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "Seznam Zpravy",
+      "url": "https://www.seznamzpravy.cz/clanek/domaci-zivot-v-cesku-vetsina-ceske-armady-je-nebojeschopna-varoval-prezident-pavel-321850",
+      "published_utc": "2026-11-30T13:05:31Z",
+      "title_raw": "Většina české armády je nebojeschopná, varoval prezident Pavel",
+      "lead_raw": "Prezident uvedl, že na stav armády i nereálnost nové armádní koncepce do roku 2040 opakovaně upozorňoval při jednáních vlády a Bezpečnostní rady státu.",
+      "fingerprint": "74275bb01488889e1b6ca44baaa3e64f5e020c6afd65f7ffbca6e8dc6fb7bea3",
+      "id": "74275bb01488889e1b6ca44baaa3e64f5e020c6afd65f7ffbca6e8dc6fb7bea3",
+      "title_en": "Most of the Czech army is invincible, warned President Pavel",
+      "lead_en": "The President stated that he had repeatedly stressed the state of the military and the unreality of the new military concept by 2040 during the government and the State Security Council meetings.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 5,
+        "security": 6,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "security",
+        "politics"
+      ],
+      "primary_topic": "security",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "Seznam Zpravy",
+      "url": "https://www.seznamzpravy.cz/clanek/domaci-politika-tohle-mi-napsali-politika-jako-virtualni-mse-v-podani-ministra-cerveneho-321811",
+      "published_utc": "2026-11-30T13:00:00Z",
+      "title_raw": "„Tohle mi napsali!“ Politika jako virtuální mše v podání ministra Červeného",
+      "lead_raw": "Igor Červený je takovou chytrou horákyní české politiky: Zatímco ta byla oblečená i neoblečená, on je zároveň ministrem i neministrem.",
+      "fingerprint": "79a947df6ac027b268c67207d83b7adfb0d4405dc97e0abd243f1e6ecdb7f0dc",
+      "id": "79a947df6ac027b268c67207d83b7adfb0d4405dc97e0abd243f1e6ecdb7f0dc",
+      "title_en": "\"They wrote this to me!\" \"Politics as a virtual mass in the submission of Minister Red\"",
+      "lead_en": "Igor Červený is such a clever hothead of Czech politics: while she was dressed and unclothed, he is both a minister and a non-minister.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 4,
+        "security": 0,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "CT24",
+      "url": "https://ct24.ceskatelevize.cz/clanek/domaci/landovsky-bude-novym-poradcem-pro-narodni-bezpecnost-pise-denik-n-380077",
+      "published_utc": "2026-11-30T12:31:28Z",
+      "title_raw": "Landovský bude novým poradcem pro národní bezpečnost, oznámil Babiš",
+      "lead_raw": "Poradcem pro národní bezpečnost jmenovala v pondělí vláda šéfa sekce obranné politiky a strategie ministerstva obrany Jakuba Landovského, oznámil premiér Andrej Babiš (ANO). Landovský, který je i vládním zmocněncem pro plnění závazků vůči NATO, má podle Babiše za sebou bohatou kariéru a značné pracovní zkušenosti.",
+      "fingerprint": "b8429e1fd1f761b033c6b8c4263a85a50e5c7e30f5ab3702f846a399a9df6a7f",
+      "id": "b8429e1fd1f761b033c6b8c4263a85a50e5c7e30f5ab3702f846a399a9df6a7f",
+      "title_en": "Landovsky will be the new national security adviser, Babiš announced.",
+      "lead_en": "Prime Minister Andrej Babiš (ANO) announced the appointment on Monday of the Head of the Department of Defence Policy and Strategy of the Ministry of Defence, Jakub Landovsky.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 3,
+        "security": 5,
+        "foreign_affairs": 1
+      },
+      "topics": [
+        "security",
+        "politics"
+      ],
+      "primary_topic": "security",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "Seznam Zpravy",
+      "url": "https://www.seznamzpravy.cz/clanek/domaci-kauzy-sef-gibs-mel-sedm-let-vedlejsak-ale-vlade-to-nerekl-delal-pro-ceske-drahy-321618",
+      "published_utc": "2026-11-30T12:25:03Z",
+      "title_raw": "Šéf GIBS měl sedm let vedlejšák, ale vládě to neřekl. Dělal pro České dráhy",
+      "lead_raw": "Ředitel GIBS Vít Hendrych si až do října přivydělával ve státních Českých drahách. Zda svou vedlejší činnost řádně oznámil, případně k ní získal potřebný souhlas, není jisté.",
+      "fingerprint": "9a953a1a472445a99309d6c707bfede6b64645ba6d2b7131a878e1d533a52d49",
+      "id": "9a953a1a472445a99309d6c707bfede6b64645ba6d2b7131a878e1d533a52d49",
+      "title_en": "The head of GIBS had a seven-year sidekick, but he didn't tell the government.",
+      "lead_en": "The director of GIBS, Vít Hendrych, was profiting from the Czech State Treasury until October.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 3,
+        "security": 0,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "Seznam Zpravy",
+      "url": "https://www.seznamzpravy.cz/clanek/domaci-politika-obavali-jsme-se-aby-hlavac-na-ukrajine-neresil-vojaky-nebo-zbrane-rekl-fiala-321839",
+      "published_utc": "2026-11-30T11:23:46Z",
+      "title_raw": "Hlaváč podle Babiše na Ukrajinu pojede, výměnu Pavla a Zůny odmítl komentovat",
+      "lead_raw": "Podle předsedy vlády Andreje Babiše náčelník generálního štábu Miroslav Hlaváč pojede na Ukrajinu. Cestu do napadané země Hlaváčovi v minulém týdnu podle médií zakázal ministr obrany Zůna, což kritizoval prezident Pavel.",
+      "fingerprint": "df28a6f335714a1409afc3c48a96faca439ce60819ef47dc6ac8f21376a85928",
+      "id": "df28a6f335714a1409afc3c48a96faca439ce60819ef47dc6ac8f21376a85928",
+      "title_en": "Grandma says the boss is going to Ukraine, refused to comment on the exchange of Paul and Zona",
+      "lead_en": "According to Prime Minister Andrey Babiš, Chief of the General Staff Miroslav Glaváč will go to Ukraine.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 3,
+        "security": 1,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics",
+        "foreign_affairs"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "CT24",
+      "url": "https://ct24.ceskatelevize.cz/clanek/domaci/zuna-ma-duveru-spd-uvedli-lidri-strany-po-kritice-prezidenta-380072",
+      "published_utc": "2026-11-30T09:47:53Z",
+      "title_raw": "Hlaváč na Ukrajinu pojede, řekl Babiš. Pavlovu kritiku Zůny odmítl komentovat",
+      "lead_raw": "Náčelník generálního štábu Miroslav Hlaváč na Ukrajinu pojede, uvedl po jednání vlády premiér Andrej Babiš (ANO). Reagoval tak na kritiku prezidenta Petra Pavla vůči ministrovi obrany Jaromíru Zůnovi (za SPD).",
+      "fingerprint": "70d2984c6c44196b80c9f073c90d854f00956af57331792c2dcd3aacb105faa1",
+      "id": "70d2984c6c44196b80c9f073c90d854f00956af57331792c2dcd3aacb105faa1",
+      "title_en": "The headman is going to Ukraine, Babis said, refusing to comment on Pavlov's criticism of Zona",
+      "lead_en": "Head of the General Staff Miroslav Hlaváč will go to Ukraine, Prime Minister Andrej Babiš (ANO) said after the meeting of the government.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 4,
+        "security": 1,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics",
+        "foreign_affairs"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "iROZHLAS (Domestic)",
+      "url": "https://www.irozhlas.cz/zpravy-domov/ceska-letiste-budou-mit-obrannou-technologii-proti-dronum-metnar-podepsal_2611301000_hrk",
+      "published_utc": "2026-11-30T09:00:00Z",
+      "title_raw": "Česká letiště budou mít obrannou technologii proti dronům, Metnar podepsal zakázku. Proběhla v utajení",
+      "lead_raw": "Česká republika bude mít na letištích obranný systém proti dronům. Zakázku na dodávku technologie organizoval zvláštní policejní útvar, kvůli ochraně bezpečnostních zájmů státu se uskutečnila v utajení.",
+      "fingerprint": "b0aefe61eb2b647f25d6adef9f5c854ca603bdb4e78a18d50b7ed02ead96fc1d",
+      "id": "b0aefe61eb2b647f25d6adef9f5c854ca603bdb4e78a18d50b7ed02ead96fc1d",
+      "title_en": "The Czech airports will have drone defense technology, Metnar signed a contract.",
+      "lead_en": "The Czech Republic will have a drone defense system at its airports.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 0,
+        "security": 10,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "security"
+      ],
+      "primary_topic": "security",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "iROZHLAS (Domestic)",
+      "url": "https://www.irozhlas.cz/zpravy-domov/spor-o-fond-vltavske-filharmonie-muze-ovlivnit-dalsi-fondy-mestsky-soud-zamitl_2611300915_zfr",
+      "published_utc": "2026-11-30T08:15:00Z",
+      "title_raw": "Spor o fond Vltavské filharmonie může ovlivnit další fondy. Městský soud zamítl žalobu ministerstva",
+      "lead_raw": "Města a kraje zřejmě můžou dál zakládat vlastní nadační fondy, třeba na podporu sportu, kultury nebo sociálně slabších lidí. Vyplývá to z prvního, zatím nepravomocného rozhodnutí ve sporu ministerstva financí s Nadačním fondem Vltavské filharmonie v Praze.",
+      "fingerprint": "915f00aa3d9a6e15d4c09b9b5a687f1b91e2cd6de97fda99a35db343df24c014",
+      "id": "915f00aa3d9a6e15d4c09b9b5a687f1b91e2cd6de97fda99a35db343df24c014",
+      "title_en": "The dispute over the Vltava Philharmonic Fund may affect other funds.",
+      "lead_en": "Cities and counties are likely to continue to set up their own foundation funds, for example to support sports, culture or socially disadvantaged people.This follows from the first, as yet invalid decision in a dispute between the Ministry of Finance and the Vltava Philharmonic Foundation in Prague.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 4,
+        "security": 0,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
     {
       "source": "Seznam Zpravy",
       "url": "https://www.seznamzpravy.cz/clanek/zahranicni-izrael-chce-poprve-uplatnit-zakon-zadajici-trest-smrti-pro-odsouzene-palestince-321795",
@@ -274,207 +583,6 @@
         "politics"
       ],
       "primary_topic": "politics",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "Seznam Zpravy",
-      "url": "https://www.seznamzpravy.cz/clanek/audio-podcast-dobrovsky-sidlo-dobrovsky-sidlo-tusk-magyar-fico-cesko-je-zatim-poklidna-zeme-321759",
-      "published_utc": "2026-11-28T14:00:00Z",
-      "title_raw": "Dobrovský & Šídlo: Tusk, Magyar, Fico. Česko je zatím poklidná země",
-      "lead_raw": "Co se to děje v Polsku, kde se bojuje o Ústavní soud? Jak pokročila očista Maďarska po konci vlády Viktora Orbána?",
-      "fingerprint": "b65543f365fc1877894e3e3984b92b436ab177c64f01c9f597a3d2567f11063e",
-      "id": "b65543f365fc1877894e3e3984b92b436ab177c64f01c9f597a3d2567f11063e",
-      "title_en": "Dobrovský & Šídlo: Tusk, Magyar, Fico.",
-      "lead_en": "What's going on in Poland, where the Constitutional Court is fighting, how did the purge of Hungary proceed after the end of Viktor Orbán's rule?",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 3,
-        "security": 0,
-        "foreign_affairs": 0
-      },
-      "topics": [
-        "politics"
-      ],
-      "primary_topic": "politics",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "Aktualne.cz",
-      "url": "https://zpravy.aktualne.cz/domaci/prazsky-hrad-otevrel-bezne-nepristupne-prostory-ocekava-tisice-navstevniku/r~aaa296578d68f1fd2635bb1fd70b2df1",
-      "published_utc": "2026-11-28T12:24:00Z",
-      "title_raw": "Každý prezident vyzdobil Hrad jinak. Do Pavlova sídla zamířily davy, tohle běžně nevidí",
-      "lead_raw": "Zájemci o prohlídku běžně nepřístupných prostor Pražského hradu vytvořili v sobotu ráno frontu, která se vinula přes celé Hradčanské náměstí až k rakouskému velvyslanectví. Hrad při příležitosti dne otevřených dveří zpřístupnil veřejnosti vánočně vyzdobené reprezentační sály a salony.",
-      "fingerprint": "566040efb79f8dd2f009f9f6b41dedb8ab690e81e42bc4abe12ba304cab433fb",
-      "id": "566040efb79f8dd2f009f9f6b41dedb8ab690e81e42bc4abe12ba304cab433fb",
-      "title_en": "Every president decorated the castle differently.",
-      "lead_en": "On Saturday morning, those interested in visiting the normally inaccessible premises of Prague Castle created a front that stretched across the whole of Hradčanská náměstí to the Austrian Embassy.",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 3,
-        "security": 0,
-        "foreign_affairs": 1
-      },
-      "topics": [
-        "politics"
-      ],
-      "primary_topic": "politics",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "iROZHLAS (Domestic)",
-      "url": "https://www.irozhlas.cz/zpravy-domov/ustecti-zastupitele-budou-zrejme-hlasovat-o-zruseni-mestskych-obvodu-opozice-v_2611281209_bod",
-      "published_utc": "2026-11-28T11:09:00Z",
-      "title_raw": "Ústečtí zastupitelé budou zřejmě hlasovat o zrušení městských obvodů. Opozice v čele s ANO je proti",
-      "lead_raw": "Ústečtí zastupitelé budou 14. prosince na samostatném zasedání hlasovat o záměru sjednotit správu městských obvodů pod magistrát.",
-      "fingerprint": "b5f7822d864aed01376faba2bff8126b989932198dd3b7111c040a29b2a53206",
-      "id": "b5f7822d864aed01376faba2bff8126b989932198dd3b7111c040a29b2a53206",
-      "title_en": "It is likely that the deputy representatives will vote to abolish city districts.",
-      "lead_en": "The deputy representatives will vote on 14 December at a separate meeting on the intention to unify the administration of the urban districts under the Magistrates' Court.",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 3,
-        "security": 0,
-        "foreign_affairs": 0
-      },
-      "topics": [
-        "politics"
-      ],
-      "primary_topic": "politics",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "Aktualne.cz",
-      "url": "https://zpravy.aktualne.cz/domaci/tohle-mi-napsali-omlouval-se-cerveny-a-cetl-jste-ten-zakon-zeptal-se-vystrcil/r~aaa29e8b1a8539a1b785d1a11e7c4859",
-      "published_utc": "2026-11-28T11:05:00Z",
-      "title_raw": "„Tohle mi napsali.“ Ministr za Motoristy překvapil neznalostí, Vystrčil se do něj pustil",
-      "lead_raw": "Ministr životního prostředí Igor Červený (Motoristé) v Senátu vysvětloval, proč česká novela stanoví pro sběr různých druhů baterií odlišná pravidla podle typu obce. „Omlouvám se, tohle mi napsali,“ řekl během debaty.",
-      "fingerprint": "16bfaf0319f6bbb23a7f73e746dab149ba962162d458b930815036a20207c09a",
-      "id": "16bfaf0319f6bbb23a7f73e746dab149ba962162d458b930815036a20207c09a",
-      "title_en": "They wrote this to me. The Minister of Motor Vehicles was surprised by the ignorance.",
-      "lead_en": "Environment Minister Igor Červený (Motorists) in the Senate explained why the Czech Novena sets different rules for collecting different types of batteries depending on the type of municipality.",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 5,
-        "security": 0,
-        "foreign_affairs": 0
-      },
-      "topics": [
-        "politics"
-      ],
-      "primary_topic": "politics",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "Seznam Zpravy",
-      "url": "https://www.seznamzpravy.cz/clanek/domaci-zivot-v-cesku-lekari-pisi-vlade-kvuli-vyhlasce-odvratte-tuhle-katastrofu-rika-obezitolozka-321750",
-      "published_utc": "2026-11-28T09:26:45Z",
-      "title_raw": "Lékaři píší vládě kvůli vyhlášce. „Odvraťte tuhle katastrofu,“ říká obezitoložka",
-      "lead_raw": "Česká lékařská společnost J. E.",
-      "fingerprint": "9a72e224a64ce503a29b6f7a41ffb05afc9686058ea32c405af67d789ce85e44",
-      "id": "9a72e224a64ce503a29b6f7a41ffb05afc9686058ea32c405af67d789ce85e44",
-      "title_en": "Doctors are writing to the government for a decree.",
-      "lead_en": "Czech medical company J. E.",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 3,
-        "security": 0,
-        "foreign_affairs": 0
-      },
-      "topics": [
-        "politics"
-      ],
-      "primary_topic": "politics",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "Seznam Zpravy",
-      "url": "https://www.seznamzpravy.cz/clanek/domaci-zivot-v-cesku-ministerstvo-obrany-na-ceske-municni-iniciative-se-nyni-podili-devet-zemi-321745",
-      "published_utc": "2026-11-28T07:13:33Z",
-      "title_raw": "Ministerstvo obrany: Na české muniční iniciativě se nyní podílí devět zemí",
-      "lead_raw": "Na muniční iniciativě v současné době spolupracuje devět zemí, o polovinu méně, než loni. I přesto se podle ministerstva obrany podařilo zajistit podobné finance jako v minulých letech.",
-      "fingerprint": "7eb3ca108c390076e5fa5d329f26674f5965907b6a651360a8c683629f5108fd",
-      "id": "7eb3ca108c390076e5fa5d329f26674f5965907b6a651360a8c683629f5108fd",
-      "title_en": "Ministry of Defence: Nine countries are now participating in the Czech Munitions Initiative",
-      "lead_en": "Nine countries are currently cooperating on the ammunition initiative, half less than last year.",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 4,
-        "security": 11,
-        "foreign_affairs": 0
-      },
-      "topics": [
-        "security",
-        "politics"
-      ],
-      "primary_topic": "security",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "Aktualne.cz",
-      "url": "https://zpravy.aktualne.cz/domaci/do-ceske-municni-iniciativy-prispiva-devet-zemi-objem-penez-je-podobny-jako-loni/r~aaa29a1fad4481ad4bf81e02d2407e68",
-      "published_utc": "2026-11-28T07:10:00Z",
-      "title_raw": "Do české muniční iniciativy přispívá devět zemí. Objem peněz je podobný jako loni",
-      "lead_raw": "Na české muniční iniciativě, jejímž cílem je zajistit dodávky munice pro Ukrajinu bránící se ruské agresi, se nyní podílí devět zemí. Objem peněz na iniciativu byl letos srovnatelný s předchozími roky.",
-      "fingerprint": "8e280dd1734380770c3f6415be2d63605744ab3a31d1bb63e9c29a00b132646b",
-      "id": "8e280dd1734380770c3f6415be2d63605744ab3a31d1bb63e9c29a00b132646b",
-      "title_en": "Nine countries are contributing to the Czech ammunition initiative.",
-      "lead_en": "The Czech Munitions Initiative, which aims to secure ammunition supplies to Ukraine against Russian aggression, now involves nine countries.",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 0,
-        "security": 4,
-        "foreign_affairs": 0
-      },
-      "topics": [
-        "security"
-      ],
-      "primary_topic": "security",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "Seznam Zpravy",
-      "url": "https://www.seznamzpravy.cz/clanek/domaci-zivot-v-cesku-byli-na-vojne-armada-je-ale-ted-povolat-nemuze-velitelstvi-to-chce-zmenit-321398",
-      "published_utc": "2026-11-28T06:00:00Z",
-      "title_raw": "Byli na vojně, armáda je ale teď povolat nemůže. Velitelství to chce změnit",
-      "lead_raw": "Na velkou krizi armáda sama nestačí, musela by povolat vojáky v záloze. To ale v míru nemůže udělat, ačkoliv je to podle odborníků na obranu nezbytné pro odstrašení Ruska.",
-      "fingerprint": "6afa3c65289d83f49fc85149627dc12c7392bb06bf5d2608e759ff008928af44",
-      "id": "6afa3c65289d83f49fc85149627dc12c7392bb06bf5d2608e759ff008928af44",
-      "title_en": "They were in the army, but the army can't call them now.",
-      "lead_en": "In a major crisis, the military alone is not enough, it would have to call in troops in the reserves, but it cannot do so in peace, although defense experts say it's necessary to deter Russia.",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 0,
-        "security": 6,
-        "foreign_affairs": 0
-      },
-      "topics": [
-        "security"
-      ],
-      "primary_topic": "security",
       "czech_related": true,
       "classification_version": "v3",
       "translation_provider": "nllb200",

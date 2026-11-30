@@ -1,8 +1,190 @@
 {
-  "updated_at_utc": "2026-11-30T03:30:49Z",
+  "updated_at_utc": "2026-11-30T15:36:50Z",
   "topic": "security",
-  "count": 5,
+  "count": 9,
   "articles": [
+    {
+      "source": "iROZHLAS (Domestic)",
+      "url": "https://www.irozhlas.cz/zpravy-domov/poradcem-pro-narodni-bezpecnost-se-stal-jakub-landovsky-podle-babise-ma-za-sebou_2611301501_ntu",
+      "published_utc": "2026-11-30T14:01:00Z",
+      "title_raw": "Poradcem pro národní bezpečnost se stal Jakub Landovský. Podle Babiše má za sebou bohatou kariéru",
+      "lead_raw": "Poradcem pro národní bezpečnost jmenovala v pondělí vláda vrchního ředitele sekce obranné politiky a strategie ministerstva obrany Jakuba Landovského. Novinářům to po zasedání řekl premiér Andrej Babiš (ANO).",
+      "fingerprint": "ac705f36c19d71a71a2819d162beb9570c597f7bfa5a31a461cf8efcc6d9f56f",
+      "id": "ac705f36c19d71a71a2819d162beb9570c597f7bfa5a31a461cf8efcc6d9f56f",
+      "title_en": "Jacob Landovsky has become a national security adviser.",
+      "lead_en": "The Prime Minister Andrej Babiš (ANO) told reporters after the meeting that the government had appointed the top director of the Defence Policy and Strategy Section of the Ministry of Defence, Jakub Landovsky, as national security adviser on Monday.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 3,
+        "security": 5,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "security",
+        "politics"
+      ],
+      "primary_topic": "security",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "Seznam Zpravy",
+      "url": "https://www.seznamzpravy.cz/clanek/domaci-politika-poradcem-pro-narodni-bezpecnost-jmenovala-vlada-jakuba-landovskeho-321855",
+      "published_utc": "2026-11-30T13:35:46Z",
+      "title_raw": "Poradcem pro národní bezpečnost jmenovala vláda Jakuba Landovského",
+      "lead_raw": "Vláda má nového poradce pro národní bezpečnost, stane se jím Jakub Landovský. Funkci do srpna vykonával diplomat Hynek Kmoníček, který v ní skončil po tom, co se stal velvyslancem Česka při OSN.",
+      "fingerprint": "c504c546612d445d6b94c8cecf7c6587077bcef2b503d9503464e52a218c90f3",
+      "id": "c504c546612d445d6b94c8cecf7c6587077bcef2b503d9503464e52a218c90f3",
+      "title_en": "National Security Advisor appointed by the Government of Jacob Landovsky",
+      "lead_en": "The government has a new national security adviser, Jakub Landovský, who until August was the diplomat Hynek Kmoníček, who left after becoming Czech ambassador to the United Nations.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 4,
+        "security": 4,
+        "foreign_affairs": 3
+      },
+      "topics": [
+        "politics",
+        "security",
+        "foreign_affairs"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "Aktualne.cz",
+      "url": "https://zpravy.aktualne.cz/domaci/vlada-schvalila-nakup-techniky-proti-dronum-za-140-milionu-korun/r~aaa2922b716779eccb5488d6cc700e0e",
+      "published_utc": "2026-11-30T13:27:00Z",
+      "title_raw": "Vláda schválila nákup techniky proti dronům za 140 milionů korun",
+      "lead_raw": "Vláda v pondělí schválila nákup technologií na ochranu proti dronům pro policii za 140 milionů korun. Na tiskové konferenci po jednání kabinetu to řekl ministr vnitra Lubomír Metnar (ANO).",
+      "fingerprint": "6a85529393a24e9df448244e16d1fa75d896a7fd0d2cdc17871831faed38a10d",
+      "id": "6a85529393a24e9df448244e16d1fa75d896a7fd0d2cdc17871831faed38a10d",
+      "title_en": "The government has approved the purchase of drone technology for 140 million crowns",
+      "lead_en": "The government on Monday approved the purchase of drone protection technology for the police for 140 million crowns, Interior Minister Lubomír Metnar (ANO) said at a press conference after the cabinet meeting.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 6,
+        "security": 4,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics",
+        "security"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "Aktualne.cz",
+      "url": "https://zpravy.aktualne.cz/domaci/vlada-jmenovala-jakuba-landovskeho-poradcem-pro-narodni-bezpecnost/r~aaa2928755525f9122114e34edf8f032",
+      "published_utc": "2026-11-30T13:13:00Z",
+      "title_raw": "Vláda jmenovala Jakuba Landovského poradcem pro národní bezpečnost",
+      "lead_raw": "Poradcem pro národní bezpečnost jmenovala v pondělí vláda vrchního ředitele sekce obranné politiky a strategie ministerstva obrany Jakuba Landovského. Novinářům to po zasedání řekl premiér Andrej Babiš (ANO)",
+      "fingerprint": "624fee593155c31f95a4cc612d6db17059a4c16a65080d58e335deea454431ec",
+      "id": "624fee593155c31f95a4cc612d6db17059a4c16a65080d58e335deea454431ec",
+      "title_en": "The government has appointed Jacob Landovsky as national security adviser.",
+      "lead_en": "The Prime Minister Andrej Babiš (ANO) told reporters after the meeting that the government had appointed the top director of the Defence Policy and Strategy Section of the Ministry of Defence, Jakub Landovsky, as national security adviser on Monday.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 6,
+        "security": 5,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics",
+        "security"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "Seznam Zpravy",
+      "url": "https://www.seznamzpravy.cz/clanek/domaci-zivot-v-cesku-vetsina-ceske-armady-je-nebojeschopna-varoval-prezident-pavel-321850",
+      "published_utc": "2026-11-30T13:05:31Z",
+      "title_raw": "Většina české armády je nebojeschopná, varoval prezident Pavel",
+      "lead_raw": "Prezident uvedl, že na stav armády i nereálnost nové armádní koncepce do roku 2040 opakovaně upozorňoval při jednáních vlády a Bezpečnostní rady státu.",
+      "fingerprint": "74275bb01488889e1b6ca44baaa3e64f5e020c6afd65f7ffbca6e8dc6fb7bea3",
+      "id": "74275bb01488889e1b6ca44baaa3e64f5e020c6afd65f7ffbca6e8dc6fb7bea3",
+      "title_en": "Most of the Czech army is invincible, warned President Pavel",
+      "lead_en": "The President stated that he had repeatedly stressed the state of the military and the unreality of the new military concept by 2040 during the government and the State Security Council meetings.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 5,
+        "security": 6,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "security",
+        "politics"
+      ],
+      "primary_topic": "security",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "CT24",
+      "url": "https://ct24.ceskatelevize.cz/clanek/domaci/landovsky-bude-novym-poradcem-pro-narodni-bezpecnost-pise-denik-n-380077",
+      "published_utc": "2026-11-30T12:31:28Z",
+      "title_raw": "Landovský bude novým poradcem pro národní bezpečnost, oznámil Babiš",
+      "lead_raw": "Poradcem pro národní bezpečnost jmenovala v pondělí vláda šéfa sekce obranné politiky a strategie ministerstva obrany Jakuba Landovského, oznámil premiér Andrej Babiš (ANO). Landovský, který je i vládním zmocněncem pro plnění závazků vůči NATO, má podle Babiše za sebou bohatou kariéru a značné pracovní zkušenosti.",
+      "fingerprint": "b8429e1fd1f761b033c6b8c4263a85a50e5c7e30f5ab3702f846a399a9df6a7f",
+      "id": "b8429e1fd1f761b033c6b8c4263a85a50e5c7e30f5ab3702f846a399a9df6a7f",
+      "title_en": "Landovsky will be the new national security adviser, Babiš announced.",
+      "lead_en": "Prime Minister Andrej Babiš (ANO) announced the appointment on Monday of the Head of the Department of Defence Policy and Strategy of the Ministry of Defence, Jakub Landovsky.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 3,
+        "security": 5,
+        "foreign_affairs": 1
+      },
+      "topics": [
+        "security",
+        "politics"
+      ],
+      "primary_topic": "security",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "iROZHLAS (Domestic)",
+      "url": "https://www.irozhlas.cz/zpravy-domov/ceska-letiste-budou-mit-obrannou-technologii-proti-dronum-metnar-podepsal_2611301000_hrk",
+      "published_utc": "2026-11-30T09:00:00Z",
+      "title_raw": "Česká letiště budou mít obrannou technologii proti dronům, Metnar podepsal zakázku. Proběhla v utajení",
+      "lead_raw": "Česká republika bude mít na letištích obranný systém proti dronům. Zakázku na dodávku technologie organizoval zvláštní policejní útvar, kvůli ochraně bezpečnostních zájmů státu se uskutečnila v utajení.",
+      "fingerprint": "b0aefe61eb2b647f25d6adef9f5c854ca603bdb4e78a18d50b7ed02ead96fc1d",
+      "id": "b0aefe61eb2b647f25d6adef9f5c854ca603bdb4e78a18d50b7ed02ead96fc1d",
+      "title_en": "The Czech airports will have drone defense technology, Metnar signed a contract.",
+      "lead_en": "The Czech Republic will have a drone defense system at its airports.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 0,
+        "security": 10,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "security"
+      ],
+      "primary_topic": "security",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
     {
       "source": "Seznam Zpravy",
       "url": "https://www.seznamzpravy.cz/clanek/domaci-politika-skodi-ceske-republice-prezident-pavel-se-oprel-do-ministra-obrany-321788",
@@ -43,82 +225,6 @@
       "topic_scores": {
         "politics": 2,
         "security": 4,
-        "foreign_affairs": 0
-      },
-      "topics": [
-        "security"
-      ],
-      "primary_topic": "security",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "Seznam Zpravy",
-      "url": "https://www.seznamzpravy.cz/clanek/domaci-zivot-v-cesku-ministerstvo-obrany-na-ceske-municni-iniciative-se-nyni-podili-devet-zemi-321745",
-      "published_utc": "2026-11-28T07:13:33Z",
-      "title_raw": "Ministerstvo obrany: Na české muniční iniciativě se nyní podílí devět zemí",
-      "lead_raw": "Na muniční iniciativě v současné době spolupracuje devět zemí, o polovinu méně, než loni. I přesto se podle ministerstva obrany podařilo zajistit podobné finance jako v minulých letech.",
-      "fingerprint": "7eb3ca108c390076e5fa5d329f26674f5965907b6a651360a8c683629f5108fd",
-      "id": "7eb3ca108c390076e5fa5d329f26674f5965907b6a651360a8c683629f5108fd",
-      "title_en": "Ministry of Defence: Nine countries are now participating in the Czech Munitions Initiative",
-      "lead_en": "Nine countries are currently cooperating on the ammunition initiative, half less than last year.",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 4,
-        "security": 11,
-        "foreign_affairs": 0
-      },
-      "topics": [
-        "security",
-        "politics"
-      ],
-      "primary_topic": "security",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "Aktualne.cz",
-      "url": "https://zpravy.aktualne.cz/domaci/do-ceske-municni-iniciativy-prispiva-devet-zemi-objem-penez-je-podobny-jako-loni/r~aaa29a1fad4481ad4bf81e02d2407e68",
-      "published_utc": "2026-11-28T07:10:00Z",
-      "title_raw": "Do české muniční iniciativy přispívá devět zemí. Objem peněz je podobný jako loni",
-      "lead_raw": "Na české muniční iniciativě, jejímž cílem je zajistit dodávky munice pro Ukrajinu bránící se ruské agresi, se nyní podílí devět zemí. Objem peněz na iniciativu byl letos srovnatelný s předchozími roky.",
-      "fingerprint": "8e280dd1734380770c3f6415be2d63605744ab3a31d1bb63e9c29a00b132646b",
-      "id": "8e280dd1734380770c3f6415be2d63605744ab3a31d1bb63e9c29a00b132646b",
-      "title_en": "Nine countries are contributing to the Czech ammunition initiative.",
-      "lead_en": "The Czech Munitions Initiative, which aims to secure ammunition supplies to Ukraine against Russian aggression, now involves nine countries.",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 0,
-        "security": 4,
-        "foreign_affairs": 0
-      },
-      "topics": [
-        "security"
-      ],
-      "primary_topic": "security",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "Seznam Zpravy",
-      "url": "https://www.seznamzpravy.cz/clanek/domaci-zivot-v-cesku-byli-na-vojne-armada-je-ale-ted-povolat-nemuze-velitelstvi-to-chce-zmenit-321398",
-      "published_utc": "2026-11-28T06:00:00Z",
-      "title_raw": "Byli na vojně, armáda je ale teď povolat nemůže. Velitelství to chce změnit",
-      "lead_raw": "Na velkou krizi armáda sama nestačí, musela by povolat vojáky v záloze. To ale v míru nemůže udělat, ačkoliv je to podle odborníků na obranu nezbytné pro odstrašení Ruska.",
-      "fingerprint": "6afa3c65289d83f49fc85149627dc12c7392bb06bf5d2608e759ff008928af44",
-      "id": "6afa3c65289d83f49fc85149627dc12c7392bb06bf5d2608e759ff008928af44",
-      "title_en": "They were in the army, but the army can't call them now.",
-      "lead_en": "In a major crisis, the military alone is not enough, it would have to call in troops in the reserves, but it cannot do so in peace, although defense experts say it's necessary to deter Russia.",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 0,
-        "security": 6,
         "foreign_affairs": 0
       },
       "topics": [
