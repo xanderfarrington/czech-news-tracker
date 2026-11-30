@@ -1,7 +1,7 @@
 {
-  "updated_at_utc": "2026-11-29T20:39:23Z",
+  "updated_at_utc": "2026-11-30T03:30:49Z",
   "topic": "politics",
-  "count": 17,
+  "count": 16,
   "articles": [
     {
       "source": "Seznam Zpravy",
@@ -400,31 +400,6 @@
         "politics"
       ],
       "primary_topic": "security",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "iROZHLAS (Domestic)",
-      "url": "https://www.irozhlas.cz/zpravy-domov/jourova-rezoluce-naznacuje-ze-v-cesku-dochazi-k-orbanizaci-a-vypinaji-se_2611280010_jor",
-      "published_utc": "2026-11-27T23:10:00Z",
-      "title_raw": "Jourová: Rezoluce naznačuje, že v Česku dochází k orbánizaci a vypínají se demokratické pojistky",
-      "lead_raw": "Evropský parlament v rezoluci odsoudil způsob, jakým koaliční poslanci v Česku v prvním čtení schválili návrh zákona o změně financování veřejnoprávních médií. „Vyznívá podobně jako některé rezoluce proti Maďarsku,“ říká pro Radiožurnál bývalá eurokomisařka Věra Jourová.",
-      "fingerprint": "d4a2bf6fe633359ff1973eb334c7fc43f2681435a76cea063fea62a7e48307c2",
-      "id": "d4a2bf6fe633359ff1973eb334c7fc43f2681435a76cea063fea62a7e48307c2",
-      "title_en": "Jourová: The resolution indicates that the Czech Republic is being orphanised and democratic assurances are being shut down",
-      "lead_en": "In its resolution, the European Parliament condemned the way in which the Czech Coalition MPs approved the draft law amending public media funding at first reading. \"It sounds similar to some resolutions against Hungary\", said Věra Jourová, a former European Commissioner, to RadioJournal.",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 4,
-        "security": 0,
-        "foreign_affairs": 1
-      },
-      "topics": [
-        "politics"
-      ],
-      "primary_topic": "politics",
       "czech_related": true,
       "classification_version": "v3",
       "translation_provider": "nllb200",
