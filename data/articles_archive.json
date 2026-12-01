@@ -1,7 +1,308 @@
 {
-  "updated_at_utc": "2026-11-30T15:36:50Z",
-  "count": 205,
+  "updated_at_utc": "2026-12-01T06:59:10Z",
+  "count": 217,
   "articles": [
+    {
+      "source": "Seznam Zpravy",
+      "url": "https://www.seznamzpravy.cz/clanek/domaci-politika-babis-chce-zunu-odstavit-okamura-ho-drzi-ministerstvo-ale-ovlada-nekdo-jiny-321842",
+      "published_utc": "2026-12-01T05:20:00Z",
+      "title_raw": "Babiš chce Zůnu odstavit, Okamura ho drží. Ministerstvo ale ovládá někdo jiný",
+      "lead_raw": "S výkonem ministra obrany Jaromíra Zůny (za SPD) je nespokojený nejen prezident, ale už delší dobu i premiér Andrej Babiš. S úvahami o jeho výměně ale naráží u předsedy SPD Tomia Okamury.",
+      "fingerprint": "5c0e3662c70ce60df1d189dbe9a2d850c4afde362f1194e4ad47079364b3be74",
+      "id": "5c0e3662c70ce60df1d189dbe9a2d850c4afde362f1194e4ad47079364b3be74",
+      "title_en": "Grandma wants to remove Zuna, Okamura holds him, but the Ministry is controlled by someone else.",
+      "lead_en": "Not only the President, but also Prime Minister Andrej Babiš has long been unhappy with the performance of Defense Minister Jaromir Zoni (for the SPD).",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 6,
+        "security": 1,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "Aktualne.cz",
+      "url": "https://magazin.aktualne.cz/kultura/film/pytle-papiroveho-snehu-a-metraky-jablek-od-premiery-andela-pane-2-je-to-uz-10-let/r~aaa29401b9867ac2ea4555f708212661",
+      "published_utc": "2026-12-01T05:00:00Z",
+      "title_raw": "Pytle papírového sněhu a metráky jablek. Od premiéry Anděla Páně 2 je to už 10 let",
+      "lead_raw": "Před deseti lety, 1. prosince 2016, vstoupilo do českých kin pokračování pohádky Anděl Páně.",
+      "fingerprint": "c3a261970809cda493e65d6ae7ddb0a2b8559b3ad50f90f5e465fa8ea04bc479",
+      "id": "c3a261970809cda493e65d6ae7ddb0a2b8559b3ad50f90f5e465fa8ea04bc479",
+      "title_en": "It's been 10 years since Angel of the Lord 2 premiered.",
+      "lead_en": "Ten years ago, on December 1, 2016, a sequel to Angel of the Lord entered the Czech cinemas.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 3,
+        "security": 0,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "Aktualne.cz",
+      "url": "https://zpravy.aktualne.cz/ekonomika/auto/historie-automobilu/stihacka-rozmrazovala-koleje-auta-se-nemohla-hnout-z-mista-snehove-kalamity-za-socialismu/r~aaa29feeb367f693f9a093ee4653aeca",
+      "published_utc": "2026-12-01T04:45:00Z",
+      "title_raw": "Stíhačka rozmrazovala koleje, auta se nemohla hnout z místa. Sněhové kalamity za socialismu",
+      "lead_raw": "Československo pod sněhem. Za socialismu se hned několikrát museli chodci i řidiči potýkat s mimořádnými zimními povětrnostními podmínkami.",
+      "fingerprint": "caa8708286bcb4bea06f90e25d219422e20e0a2dee8e56829177b096cc98bae5",
+      "id": "caa8708286bcb4bea06f90e25d219422e20e0a2dee8e56829177b096cc98bae5",
+      "title_en": "The tracks were frozen, the cars were unable to move, the snow calamities of socialism.",
+      "lead_en": "Under socialism, pedestrians and drivers often had to deal with extreme winter weather conditions.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 0,
+        "security": 3,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "security"
+      ],
+      "primary_topic": "security",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "iROZHLAS (Domestic)",
+      "url": "https://www.irozhlas.cz/zpravy-domov/zadna-dohoda-nevydrzi-snemovnu-ceka-dalsi-dejstvi-valky-koalice-s-opozici-zlomem_2612010500_jgr",
+      "published_utc": "2026-12-01T04:00:00Z",
+      "title_raw": "‚Žádná dohoda nevydrží.‘ Sněmovnu čeká další dějství války koalice s opozicí, zlomem bylo ‚4.36‘",
+      "lead_raw": "Jestliže si předchozí vláda (dnešní opozice) v minulém volebním období stěžovala na zablokovanou Sněmovnu a historické obstrukce, v tomto období se děje to samé, jen s prohozením rolí. A tak ti, kteří dříve lámali rekordy v délce projevů, nyní vládnou a plánují další změnu jednacího řádu.",
+      "fingerprint": "233ad40ec11bf9d8b13724a29e4add45a59412b7e4f85a70d9cefc20fae12161",
+      "id": "233ad40ec11bf9d8b13724a29e4add45a59412b7e4f85a70d9cefc20fae12161",
+      "title_en": "No deal will hold. The House is waiting for another event of a coalition war with the opposition.",
+      "lead_en": "If the previous government (the current opposition) complained about a blocked House and historical obstructions in the last election period, the same thing is happening this time, just with rollovers.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 13,
+        "security": 0,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "iROZHLAS (Domestic)",
+      "url": "https://www.irozhlas.cz/zpravy-domov/politolog-kopecek-restart-ods-posun-doprava-strane-nepomuze-resenim-je-obnoveni_2612010010_dci",
+      "published_utc": "2026-11-30T23:10:00Z",
+      "title_raw": "Politolog Kopeček: Restart ODS? Posun doprava straně nepomůže, řešením je obnovení koalice",
+      "lead_raw": "Ani nový předseda Občanské demokratické strany Martin Kupka zatím nezvládá stranu zvednout ze dna. „Stávající podpora kolem deseti procent je na dolní hranici standardu ODS.",
+      "fingerprint": "379ecb2bfbb5db61603e8bb29426c9510b6bdfe4cc7e18901d5e045365186dcf",
+      "id": "379ecb2bfbb5db61603e8bb29426c9510b6bdfe4cc7e18901d5e045365186dcf",
+      "title_en": "Political scientist Kopeček: Restarting the SDGs?",
+      "lead_en": "Even the new chairman of the Civic Democratic Party, Martin Kupka, is not yet able to lift the party from the bottom.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 3,
+        "security": 0,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "iROZHLAS (World)",
+      "url": "https://www.irozhlas.cz/zpravy-svet/evropska-pujcka-kyjevu-dostalova-vydiraji-nas-krutilek-muze-se-splacet-z-ruskych_2611302330_ntu",
+      "published_utc": "2026-11-30T22:30:00Z",
+      "title_raw": "Evropská půjčka Kyjevu? Dostálová: Vydírají nás. Krutílek: Může se to splácet z ruských reparací",
+      "lead_raw": "Česko zůstává po summitu EU jednou ze tří zemí, které odmítají propojit půjčku Ukrajině s víceletým unijním rozpočtem. Premiér Andrej Babiš (ANO) zároveň usiluje o to, aby se nekrátily peníze na politiku soudržnosti, které směřují i do Česka.",
+      "fingerprint": "15034a8b15b98502ffc370f548236705435ff14af7e7a9e5a7cfa3bc532548f3",
+      "id": "15034a8b15b98502ffc370f548236705435ff14af7e7a9e5a7cfa3bc532548f3",
+      "title_en": "European loan to Kiev? DST: They're blackmailing us.",
+      "lead_en": "Following the EU summit, the Czech Republic remains one of three countries to refuse to link a loan to Ukraine to the EU's multiannual budget, while Prime Minister Andrej Babiš (ANO) is also working to ensure that money is not stolen from the Cohesion Policy, which is also heading to the Czech Republic.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 2,
+        "security": 0,
+        "foreign_affairs": 1
+      },
+      "topics": [
+        "foreign_affairs"
+      ],
+      "primary_topic": "foreign_affairs",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "iROZHLAS (Domestic)",
+      "url": "https://www.irozhlas.cz/zpravy-domov/vetsina-ceske-armady-je-nebojeschopna-uvedl-pavel-podle-nej-plni-zavazky-zhruba_2611302223_ntu",
+      "published_utc": "2026-11-30T21:23:00Z",
+      "title_raw": "Většina české armády je nebojeschopná, uvedl Pavel. Podle něj plní závazky zhruba ze 30 procent",
+      "lead_raw": "Většina české armády je v současnosti nebojeschopná, své spojenecké závazky plní zhruba z 30 procent. Česko by mělo nahromaděný dluh v obraně odstraňovat výrazně rychleji, než plánuje ministerstvo obrany.",
+      "fingerprint": "6cd798ebd72d90093c6ff5692e2024e9c8463ff834eb2de1679cc9c0e77efc5e",
+      "id": "6cd798ebd72d90093c6ff5692e2024e9c8463ff834eb2de1679cc9c0e77efc5e",
+      "title_en": "Most of the Czech army is incapable, Pavel said.",
+      "lead_en": "Most of the Czech army is currently incapable, fulfilling its ally commitments by about 30 percent.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 1,
+        "security": 6,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "security"
+      ],
+      "primary_topic": "security",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "Seznam Zpravy",
+      "url": "https://www.seznamzpravy.cz/clanek/domaci-politika-cesko-poslalo-prihlasku-do-druheho-kola-programu-safe-s-projekty-za-565-miliard-korun-321896",
+      "published_utc": "2026-11-30T20:53:56Z",
+      "title_raw": "Česko poslalo přihlášku do druhého kola programu SAFE s projekty za 56,5 miliardy korun",
+      "lead_raw": "Ministerstvo obrany odeslalo přihlášku do druhého kola programu SAFE, který umožňuje čerpat půjčky na pořízení armádního vybavení. Peníze by mohly financovat protivzdušnou obranu, munici, policejní drony či bojová vozidla CV-90.",
+      "fingerprint": "1f330e3f9e9b26d4d1d7cfc083cab9acabb090793d443a7267a5a6439b857114",
+      "id": "1f330e3f9e9b26d4d1d7cfc083cab9acabb090793d443a7267a5a6439b857114",
+      "title_en": "The Czech Republic has submitted an application for the second round of the SAFE programme with projects worth CZK 56.5 billion",
+      "lead_en": "The Ministry of Defence has submitted an application for the second round of the SAFE programme, which allows loans to purchase military equipment, which could finance air defense, ammunition, police drones or CV-90 combat vehicles.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 1,
+        "security": 6,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "security"
+      ],
+      "primary_topic": "security",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "CT24",
+      "url": "https://ct24.ceskatelevize.cz/clanek/domaci/cesko-se-hlasi-do-druheho-kola-vojenskeho-programu-safe-s-projekty-za-565-miliardy-korun-380093",
+      "published_utc": "2026-11-30T20:27:51Z",
+      "title_raw": "Česko se hlásí do druhého kola vojenského programu SAFE s projekty za 56,5 miliardy korun",
+      "lead_raw": "Ministerstvo obrany poslalo v pondělí do Bruselu nezávaznou přihlášku do druhého kola evropských obranných půjček SAFE s projekty za víc než 2,32 miliardy eur (zhruba 56,5 miliardy korun). Oznámilo to na svém webu.",
+      "fingerprint": "ce4061862585bfb7744eee55cf5bf186e93bfd8a6a430010f95cf270c5984c3a",
+      "id": "ce4061862585bfb7744eee55cf5bf186e93bfd8a6a430010f95cf270c5984c3a",
+      "title_en": "The Czech Republic is entering the second round of the SAFE military programme with projects worth CZK 56.5 billion",
+      "lead_en": "The Ministry of Defence sent a non-binding application to Brussels on Monday for the second round of SAFE European defence loans with projects worth more than EUR 2.32 billion (about CZK 56.5 billion), it announced on its website.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 1,
+        "security": 5,
+        "foreign_affairs": 1
+      },
+      "topics": [
+        "security"
+      ],
+      "primary_topic": "security",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "Aktualne.cz",
+      "url": "https://zpravy.aktualne.cz/domaci/neomlouvam-se-za-to-ze-se-mi-libi-zeny-poslanec-ano-vysvetluje-vecer-se-stripterkami/r~aaa29975e64df8d634a9010951f00097",
+      "published_utc": "2026-11-30T19:08:00Z",
+      "title_raw": "„Neomlouvám se za to, že se mi líbí ženy.“ Poslanec ANO vysvětluje večer se striptérkami",
+      "lead_raw": "Proč se poslanec ANO Denis Doksanský ocitl v pražském nočním klubu s go-go tanečnicemi? Bývalý pastor v rozhovoru pro Aktuálně.cz tvrdí, že podnik navštívil poprvé v životě a původně šel pouze po náročném dni s přáteli na skleničku.",
+      "fingerprint": "591792eab7d479c77e873a02fb9f7d738102bd13c6a14136fdd5e84474e50999",
+      "id": "591792eab7d479c77e873a02fb9f7d738102bd13c6a14136fdd5e84474e50999",
+      "title_en": "I'm not sorry I like women. MP ANO explains the night with the strippers",
+      "lead_en": "A former pastor in an interview with Aktuálně.cz claims that he visited the business for the first time in his life and originally only went out for a drink with friends after a difficult day.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 4,
+        "security": 0,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "CT24",
+      "url": "https://ct24.ceskatelevize.cz/clanek/domaci/vyssi-duchody-ve-skluzu-novela-jde-do-snemovny-hrozi-i-mimoradna-schuze-380090",
+      "published_utc": "2026-11-30T19:03:07Z",
+      "title_raw": "Vyšší důchody ve skluzu. Novela jde do sněmovny, hrozí i mimořádná schůze",
+      "lead_raw": "Vláda spěchá s prosazením důchodové novely. Počítá s výplatou mimořádné dvoutisícové dávky každému penzistovi a taky s lednovým zvýšením důchodů u seniorů nad 80 let.",
+      "fingerprint": "7a4683b475c1b852572ba840993724aa9976d13f422c4fc3a89a9acdffadc118",
+      "id": "7a4683b475c1b852572ba840993724aa9976d13f422c4fc3a89a9acdffadc118",
+      "title_en": "Higher pensions in the slide, new arrival in the chamber, emergency meetings threatened.",
+      "lead_en": "The government is in a hurry to roll out the retirement news, expecting an extraordinary $2,000 in benefits for every pensioner and a January increase in pensions for seniors over the age of 80.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 4,
+        "security": 0,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "iROZHLAS (Domestic)",
+      "url": "https://www.irozhlas.cz/zpravy-domov/foltyn-politici-maji-hajit-zajmy-ceska-pujcka-ukrajine-je-nejlevnejsi-zpusob-jak_2611301727_dci",
+      "published_utc": "2026-11-30T16:27:00Z",
+      "title_raw": "Foltýn: Politici mají hájit zájmy Česka. Půjčka Ukrajině je nejlevnější způsob, jak zastavit Rusko",
+      "lead_raw": "Prezident Petr Pavel zkritizoval ministra obrany Jaromíra Zůnu (za SPD) a jeho působení označil za destruktivní. Naopak SPD, které ministra do vlády nominovalo, považuje kritiku za pochvalu.",
+      "fingerprint": "58d67064a220ad88e4f5567297d0c1d9cf334d635723b513ddd97290e13d4229",
+      "id": "58d67064a220ad88e4f5567297d0c1d9cf334d635723b513ddd97290e13d4229",
+      "title_en": "Foltyn: Politicians are supposed to defend the interests of the Czech Republic.",
+      "lead_en": "President Petr Pavel criticized defence minister Jaromir Zonu (for the SPD) and called his actions destructive.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 3,
+        "security": 1,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics",
+        "foreign_affairs"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
     {
       "source": "iROZHLAS (Domestic)",
       "url": "https://www.irozhlas.cz/zpravy-domov/poradcem-pro-narodni-bezpecnost-se-stal-jakub-landovsky-podle-babise-ma-za-sebou_2611301501_ntu",

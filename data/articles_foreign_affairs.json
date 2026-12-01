@@ -1,8 +1,59 @@
 {
-  "updated_at_utc": "2026-11-30T15:36:50Z",
+  "updated_at_utc": "2026-12-01T06:59:10Z",
   "topic": "foreign_affairs",
-  "count": 3,
+  "count": 5,
   "articles": [
+    {
+      "source": "iROZHLAS (World)",
+      "url": "https://www.irozhlas.cz/zpravy-svet/evropska-pujcka-kyjevu-dostalova-vydiraji-nas-krutilek-muze-se-splacet-z-ruskych_2611302330_ntu",
+      "published_utc": "2026-11-30T22:30:00Z",
+      "title_raw": "Evropská půjčka Kyjevu? Dostálová: Vydírají nás. Krutílek: Může se to splácet z ruských reparací",
+      "lead_raw": "Česko zůstává po summitu EU jednou ze tří zemí, které odmítají propojit půjčku Ukrajině s víceletým unijním rozpočtem. Premiér Andrej Babiš (ANO) zároveň usiluje o to, aby se nekrátily peníze na politiku soudržnosti, které směřují i do Česka.",
+      "fingerprint": "15034a8b15b98502ffc370f548236705435ff14af7e7a9e5a7cfa3bc532548f3",
+      "id": "15034a8b15b98502ffc370f548236705435ff14af7e7a9e5a7cfa3bc532548f3",
+      "title_en": "European loan to Kiev? DST: They're blackmailing us.",
+      "lead_en": "Following the EU summit, the Czech Republic remains one of three countries to refuse to link a loan to Ukraine to the EU's multiannual budget, while Prime Minister Andrej Babiš (ANO) is also working to ensure that money is not stolen from the Cohesion Policy, which is also heading to the Czech Republic.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 2,
+        "security": 0,
+        "foreign_affairs": 1
+      },
+      "topics": [
+        "foreign_affairs"
+      ],
+      "primary_topic": "foreign_affairs",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "iROZHLAS (Domestic)",
+      "url": "https://www.irozhlas.cz/zpravy-domov/foltyn-politici-maji-hajit-zajmy-ceska-pujcka-ukrajine-je-nejlevnejsi-zpusob-jak_2611301727_dci",
+      "published_utc": "2026-11-30T16:27:00Z",
+      "title_raw": "Foltýn: Politici mají hájit zájmy Česka. Půjčka Ukrajině je nejlevnější způsob, jak zastavit Rusko",
+      "lead_raw": "Prezident Petr Pavel zkritizoval ministra obrany Jaromíra Zůnu (za SPD) a jeho působení označil za destruktivní. Naopak SPD, které ministra do vlády nominovalo, považuje kritiku za pochvalu.",
+      "fingerprint": "58d67064a220ad88e4f5567297d0c1d9cf334d635723b513ddd97290e13d4229",
+      "id": "58d67064a220ad88e4f5567297d0c1d9cf334d635723b513ddd97290e13d4229",
+      "title_en": "Foltyn: Politicians are supposed to defend the interests of the Czech Republic.",
+      "lead_en": "President Petr Pavel criticized defence minister Jaromir Zonu (for the SPD) and called his actions destructive.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 3,
+        "security": 1,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics",
+        "foreign_affairs"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
     {
       "source": "Seznam Zpravy",
       "url": "https://www.seznamzpravy.cz/clanek/domaci-politika-poradcem-pro-narodni-bezpecnost-jmenovala-vlada-jakuba-landovskeho-321855",

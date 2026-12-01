@@ -1,8 +1,108 @@
 {
-  "updated_at_utc": "2026-11-30T15:36:50Z",
+  "updated_at_utc": "2026-12-01T06:59:10Z",
   "topic": "security",
-  "count": 9,
+  "count": 13,
   "articles": [
+    {
+      "source": "Aktualne.cz",
+      "url": "https://zpravy.aktualne.cz/ekonomika/auto/historie-automobilu/stihacka-rozmrazovala-koleje-auta-se-nemohla-hnout-z-mista-snehove-kalamity-za-socialismu/r~aaa29feeb367f693f9a093ee4653aeca",
+      "published_utc": "2026-12-01T04:45:00Z",
+      "title_raw": "Stíhačka rozmrazovala koleje, auta se nemohla hnout z místa. Sněhové kalamity za socialismu",
+      "lead_raw": "Československo pod sněhem. Za socialismu se hned několikrát museli chodci i řidiči potýkat s mimořádnými zimními povětrnostními podmínkami.",
+      "fingerprint": "caa8708286bcb4bea06f90e25d219422e20e0a2dee8e56829177b096cc98bae5",
+      "id": "caa8708286bcb4bea06f90e25d219422e20e0a2dee8e56829177b096cc98bae5",
+      "title_en": "The tracks were frozen, the cars were unable to move, the snow calamities of socialism.",
+      "lead_en": "Under socialism, pedestrians and drivers often had to deal with extreme winter weather conditions.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 0,
+        "security": 3,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "security"
+      ],
+      "primary_topic": "security",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "iROZHLAS (Domestic)",
+      "url": "https://www.irozhlas.cz/zpravy-domov/vetsina-ceske-armady-je-nebojeschopna-uvedl-pavel-podle-nej-plni-zavazky-zhruba_2611302223_ntu",
+      "published_utc": "2026-11-30T21:23:00Z",
+      "title_raw": "Většina české armády je nebojeschopná, uvedl Pavel. Podle něj plní závazky zhruba ze 30 procent",
+      "lead_raw": "Většina české armády je v současnosti nebojeschopná, své spojenecké závazky plní zhruba z 30 procent. Česko by mělo nahromaděný dluh v obraně odstraňovat výrazně rychleji, než plánuje ministerstvo obrany.",
+      "fingerprint": "6cd798ebd72d90093c6ff5692e2024e9c8463ff834eb2de1679cc9c0e77efc5e",
+      "id": "6cd798ebd72d90093c6ff5692e2024e9c8463ff834eb2de1679cc9c0e77efc5e",
+      "title_en": "Most of the Czech army is incapable, Pavel said.",
+      "lead_en": "Most of the Czech army is currently incapable, fulfilling its ally commitments by about 30 percent.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 1,
+        "security": 6,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "security"
+      ],
+      "primary_topic": "security",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "Seznam Zpravy",
+      "url": "https://www.seznamzpravy.cz/clanek/domaci-politika-cesko-poslalo-prihlasku-do-druheho-kola-programu-safe-s-projekty-za-565-miliard-korun-321896",
+      "published_utc": "2026-11-30T20:53:56Z",
+      "title_raw": "Česko poslalo přihlášku do druhého kola programu SAFE s projekty za 56,5 miliardy korun",
+      "lead_raw": "Ministerstvo obrany odeslalo přihlášku do druhého kola programu SAFE, který umožňuje čerpat půjčky na pořízení armádního vybavení. Peníze by mohly financovat protivzdušnou obranu, munici, policejní drony či bojová vozidla CV-90.",
+      "fingerprint": "1f330e3f9e9b26d4d1d7cfc083cab9acabb090793d443a7267a5a6439b857114",
+      "id": "1f330e3f9e9b26d4d1d7cfc083cab9acabb090793d443a7267a5a6439b857114",
+      "title_en": "The Czech Republic has submitted an application for the second round of the SAFE programme with projects worth CZK 56.5 billion",
+      "lead_en": "The Ministry of Defence has submitted an application for the second round of the SAFE programme, which allows loans to purchase military equipment, which could finance air defense, ammunition, police drones or CV-90 combat vehicles.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 1,
+        "security": 6,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "security"
+      ],
+      "primary_topic": "security",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "CT24",
+      "url": "https://ct24.ceskatelevize.cz/clanek/domaci/cesko-se-hlasi-do-druheho-kola-vojenskeho-programu-safe-s-projekty-za-565-miliardy-korun-380093",
+      "published_utc": "2026-11-30T20:27:51Z",
+      "title_raw": "Česko se hlásí do druhého kola vojenského programu SAFE s projekty za 56,5 miliardy korun",
+      "lead_raw": "Ministerstvo obrany poslalo v pondělí do Bruselu nezávaznou přihlášku do druhého kola evropských obranných půjček SAFE s projekty za víc než 2,32 miliardy eur (zhruba 56,5 miliardy korun). Oznámilo to na svém webu.",
+      "fingerprint": "ce4061862585bfb7744eee55cf5bf186e93bfd8a6a430010f95cf270c5984c3a",
+      "id": "ce4061862585bfb7744eee55cf5bf186e93bfd8a6a430010f95cf270c5984c3a",
+      "title_en": "The Czech Republic is entering the second round of the SAFE military programme with projects worth CZK 56.5 billion",
+      "lead_en": "The Ministry of Defence sent a non-binding application to Brussels on Monday for the second round of SAFE European defence loans with projects worth more than EUR 2.32 billion (about CZK 56.5 billion), it announced on its website.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 1,
+        "security": 5,
+        "foreign_affairs": 1
+      },
+      "topics": [
+        "security"
+      ],
+      "primary_topic": "security",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
     {
       "source": "iROZHLAS (Domestic)",
       "url": "https://www.irozhlas.cz/zpravy-domov/poradcem-pro-narodni-bezpecnost-se-stal-jakub-landovsky-podle-babise-ma-za-sebou_2611301501_ntu",

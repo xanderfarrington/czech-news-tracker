@@ -1,8 +1,184 @@
 {
-  "updated_at_utc": "2026-11-30T15:36:50Z",
+  "updated_at_utc": "2026-12-01T06:59:10Z",
   "topic": "politics",
-  "count": 21,
+  "count": 27,
   "articles": [
+    {
+      "source": "Seznam Zpravy",
+      "url": "https://www.seznamzpravy.cz/clanek/domaci-politika-babis-chce-zunu-odstavit-okamura-ho-drzi-ministerstvo-ale-ovlada-nekdo-jiny-321842",
+      "published_utc": "2026-12-01T05:20:00Z",
+      "title_raw": "Babiš chce Zůnu odstavit, Okamura ho drží. Ministerstvo ale ovládá někdo jiný",
+      "lead_raw": "S výkonem ministra obrany Jaromíra Zůny (za SPD) je nespokojený nejen prezident, ale už delší dobu i premiér Andrej Babiš. S úvahami o jeho výměně ale naráží u předsedy SPD Tomia Okamury.",
+      "fingerprint": "5c0e3662c70ce60df1d189dbe9a2d850c4afde362f1194e4ad47079364b3be74",
+      "id": "5c0e3662c70ce60df1d189dbe9a2d850c4afde362f1194e4ad47079364b3be74",
+      "title_en": "Grandma wants to remove Zuna, Okamura holds him, but the Ministry is controlled by someone else.",
+      "lead_en": "Not only the President, but also Prime Minister Andrej Babiš has long been unhappy with the performance of Defense Minister Jaromir Zoni (for the SPD).",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 6,
+        "security": 1,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "Aktualne.cz",
+      "url": "https://magazin.aktualne.cz/kultura/film/pytle-papiroveho-snehu-a-metraky-jablek-od-premiery-andela-pane-2-je-to-uz-10-let/r~aaa29401b9867ac2ea4555f708212661",
+      "published_utc": "2026-12-01T05:00:00Z",
+      "title_raw": "Pytle papírového sněhu a metráky jablek. Od premiéry Anděla Páně 2 je to už 10 let",
+      "lead_raw": "Před deseti lety, 1. prosince 2016, vstoupilo do českých kin pokračování pohádky Anděl Páně.",
+      "fingerprint": "c3a261970809cda493e65d6ae7ddb0a2b8559b3ad50f90f5e465fa8ea04bc479",
+      "id": "c3a261970809cda493e65d6ae7ddb0a2b8559b3ad50f90f5e465fa8ea04bc479",
+      "title_en": "It's been 10 years since Angel of the Lord 2 premiered.",
+      "lead_en": "Ten years ago, on December 1, 2016, a sequel to Angel of the Lord entered the Czech cinemas.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 3,
+        "security": 0,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "iROZHLAS (Domestic)",
+      "url": "https://www.irozhlas.cz/zpravy-domov/zadna-dohoda-nevydrzi-snemovnu-ceka-dalsi-dejstvi-valky-koalice-s-opozici-zlomem_2612010500_jgr",
+      "published_utc": "2026-12-01T04:00:00Z",
+      "title_raw": "‚Žádná dohoda nevydrží.‘ Sněmovnu čeká další dějství války koalice s opozicí, zlomem bylo ‚4.36‘",
+      "lead_raw": "Jestliže si předchozí vláda (dnešní opozice) v minulém volebním období stěžovala na zablokovanou Sněmovnu a historické obstrukce, v tomto období se děje to samé, jen s prohozením rolí. A tak ti, kteří dříve lámali rekordy v délce projevů, nyní vládnou a plánují další změnu jednacího řádu.",
+      "fingerprint": "233ad40ec11bf9d8b13724a29e4add45a59412b7e4f85a70d9cefc20fae12161",
+      "id": "233ad40ec11bf9d8b13724a29e4add45a59412b7e4f85a70d9cefc20fae12161",
+      "title_en": "No deal will hold. The House is waiting for another event of a coalition war with the opposition.",
+      "lead_en": "If the previous government (the current opposition) complained about a blocked House and historical obstructions in the last election period, the same thing is happening this time, just with rollovers.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 13,
+        "security": 0,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "iROZHLAS (Domestic)",
+      "url": "https://www.irozhlas.cz/zpravy-domov/politolog-kopecek-restart-ods-posun-doprava-strane-nepomuze-resenim-je-obnoveni_2612010010_dci",
+      "published_utc": "2026-11-30T23:10:00Z",
+      "title_raw": "Politolog Kopeček: Restart ODS? Posun doprava straně nepomůže, řešením je obnovení koalice",
+      "lead_raw": "Ani nový předseda Občanské demokratické strany Martin Kupka zatím nezvládá stranu zvednout ze dna. „Stávající podpora kolem deseti procent je na dolní hranici standardu ODS.",
+      "fingerprint": "379ecb2bfbb5db61603e8bb29426c9510b6bdfe4cc7e18901d5e045365186dcf",
+      "id": "379ecb2bfbb5db61603e8bb29426c9510b6bdfe4cc7e18901d5e045365186dcf",
+      "title_en": "Political scientist Kopeček: Restarting the SDGs?",
+      "lead_en": "Even the new chairman of the Civic Democratic Party, Martin Kupka, is not yet able to lift the party from the bottom.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 3,
+        "security": 0,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "Aktualne.cz",
+      "url": "https://zpravy.aktualne.cz/domaci/neomlouvam-se-za-to-ze-se-mi-libi-zeny-poslanec-ano-vysvetluje-vecer-se-stripterkami/r~aaa29975e64df8d634a9010951f00097",
+      "published_utc": "2026-11-30T19:08:00Z",
+      "title_raw": "„Neomlouvám se za to, že se mi líbí ženy.“ Poslanec ANO vysvětluje večer se striptérkami",
+      "lead_raw": "Proč se poslanec ANO Denis Doksanský ocitl v pražském nočním klubu s go-go tanečnicemi? Bývalý pastor v rozhovoru pro Aktuálně.cz tvrdí, že podnik navštívil poprvé v životě a původně šel pouze po náročném dni s přáteli na skleničku.",
+      "fingerprint": "591792eab7d479c77e873a02fb9f7d738102bd13c6a14136fdd5e84474e50999",
+      "id": "591792eab7d479c77e873a02fb9f7d738102bd13c6a14136fdd5e84474e50999",
+      "title_en": "I'm not sorry I like women. MP ANO explains the night with the strippers",
+      "lead_en": "A former pastor in an interview with Aktuálně.cz claims that he visited the business for the first time in his life and originally only went out for a drink with friends after a difficult day.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 4,
+        "security": 0,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "CT24",
+      "url": "https://ct24.ceskatelevize.cz/clanek/domaci/vyssi-duchody-ve-skluzu-novela-jde-do-snemovny-hrozi-i-mimoradna-schuze-380090",
+      "published_utc": "2026-11-30T19:03:07Z",
+      "title_raw": "Vyšší důchody ve skluzu. Novela jde do sněmovny, hrozí i mimořádná schůze",
+      "lead_raw": "Vláda spěchá s prosazením důchodové novely. Počítá s výplatou mimořádné dvoutisícové dávky každému penzistovi a taky s lednovým zvýšením důchodů u seniorů nad 80 let.",
+      "fingerprint": "7a4683b475c1b852572ba840993724aa9976d13f422c4fc3a89a9acdffadc118",
+      "id": "7a4683b475c1b852572ba840993724aa9976d13f422c4fc3a89a9acdffadc118",
+      "title_en": "Higher pensions in the slide, new arrival in the chamber, emergency meetings threatened.",
+      "lead_en": "The government is in a hurry to roll out the retirement news, expecting an extraordinary $2,000 in benefits for every pensioner and a January increase in pensions for seniors over the age of 80.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 4,
+        "security": 0,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "iROZHLAS (Domestic)",
+      "url": "https://www.irozhlas.cz/zpravy-domov/foltyn-politici-maji-hajit-zajmy-ceska-pujcka-ukrajine-je-nejlevnejsi-zpusob-jak_2611301727_dci",
+      "published_utc": "2026-11-30T16:27:00Z",
+      "title_raw": "Foltýn: Politici mají hájit zájmy Česka. Půjčka Ukrajině je nejlevnější způsob, jak zastavit Rusko",
+      "lead_raw": "Prezident Petr Pavel zkritizoval ministra obrany Jaromíra Zůnu (za SPD) a jeho působení označil za destruktivní. Naopak SPD, které ministra do vlády nominovalo, považuje kritiku za pochvalu.",
+      "fingerprint": "58d67064a220ad88e4f5567297d0c1d9cf334d635723b513ddd97290e13d4229",
+      "id": "58d67064a220ad88e4f5567297d0c1d9cf334d635723b513ddd97290e13d4229",
+      "title_en": "Foltyn: Politicians are supposed to defend the interests of the Czech Republic.",
+      "lead_en": "President Petr Pavel criticized defence minister Jaromir Zonu (for the SPD) and called his actions destructive.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 3,
+        "security": 1,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics",
+        "foreign_affairs"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
     {
       "source": "iROZHLAS (Domestic)",
       "url": "https://www.irozhlas.cz/zpravy-domov/poradcem-pro-narodni-bezpecnost-se-stal-jakub-landovsky-podle-babise-ma-za-sebou_2611301501_ntu",
@@ -501,31 +677,6 @@
       "translation_status": "translated",
       "topic_scores": {
         "politics": 3,
-        "security": 0,
-        "foreign_affairs": 0
-      },
-      "topics": [
-        "politics"
-      ],
-      "primary_topic": "politics",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "Aktualne.cz",
-      "url": "https://zpravy.aktualne.cz/domaci/juchelkuv-debakl-nespokojeny-babis-i-tlak-spd-poslali-ke-dnu-dva-zakony/r~aaa2973a04d5e3f8832cd25b1a6499d3",
-      "published_utc": "2026-11-28T19:00:00Z",
-      "title_raw": "Juchelkův debakl. Nespokojený Babiš i tlak SPD poslali ke dnu dva zákony",
-      "lead_raw": "Ministr práce a sociálních věcí Aleš Juchelka (ANO) v průběhu jediného týdne zařadil zpátečku u dvou svých klíčových legislativních plánů. V médiích se spekulovalo, že změny přišly po tlaku premiéra, který byl v poslední době s Juchelkou výrazně nespokojený.",
-      "fingerprint": "70dee172c027aa8532986d237e5d7de94f3be090f5681b2872d555a49094cd63",
-      "id": "70dee172c027aa8532986d237e5d7de94f3be090f5681b2872d555a49094cd63",
-      "title_en": "The dissatisfied grandmother and the pressure of the SPD sent down two laws.",
-      "lead_en": "The Minister of Labour and Social Affairs, Aleš Juchelka (ANO), within a single week made a comeback on two of his key legislative plans, with media speculation that the changes came under pressure from the prime minister, who was recently highly dissatisfied with Juchelka.",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 6,
         "security": 0,
         "foreign_affairs": 0
       },
