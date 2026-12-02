@@ -1,7 +1,384 @@
 {
-  "updated_at_utc": "2026-12-01T06:59:10Z",
-  "count": 217,
+  "updated_at_utc": "2026-12-02T05:53:42Z",
+  "count": 232,
   "articles": [
+    {
+      "source": "Seznam Zpravy",
+      "url": "https://www.seznamzpravy.cz/clanek/zahranicni-americka-snemovna-prijala-zakon-o-zverejneni-dalsich-epsteinovych-spisu-322000",
+      "published_utc": "2026-12-02T05:28:40Z",
+      "title_raw": "Americká sněmovna přijala zákon o zveřejnění dalších Epsteinových spisů",
+      "lead_raw": "Sněmovna reprezentantů požaduje, aby ministerstvo zveřejnilo všechny dokumenty o Jeffreym Epsteinovi. Proti byli jen čtyři republikáni.",
+      "fingerprint": "84ab15e3aee481ff5fbd5dcc6bc095f4912ae4f3be124aec8bd1eec208b8acc1",
+      "id": "84ab15e3aee481ff5fbd5dcc6bc095f4912ae4f3be124aec8bd1eec208b8acc1",
+      "title_en": "The U.S. House of Representatives has passed a bill to publish further Epstein papers.",
+      "lead_en": "The House of Representatives is demanding that the Department publish all the papers on Jeffrey Epstein.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 8,
+        "security": 0,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "iROZHLAS (Domestic)",
+      "url": "https://www.irozhlas.cz/zpravy-domov/nejdriv-zadali-jeho-hlavu-ted-ma-zuna-obrovskou-duveru-ministrovi-pomohl_2612020620_jgr",
+      "published_utc": "2026-12-02T05:20:00Z",
+      "title_raw": "Nejdřív žádali jeho hlavu, teď má Zůna ‚obrovskou‘ důvěru. Ministrovi pomohl prezidentův útok",
+      "lead_raw": "Jako jeden z vicepremiérů by měl mít ve vládě pevné místo. Brzy roční pobyt ve funkci ministra obrany Jaromíra Zůny (za SPD) je ale pravým opakem.",
+      "fingerprint": "b116308ca4f8cdebadb42c05ccc2e2a4d7d83a325cb816cc2a0f9e9ca09decfd",
+      "id": "b116308ca4f8cdebadb42c05ccc2e2a4d7d83a325cb816cc2a0f9e9ca09decfd",
+      "title_en": "First they asked for his head, now he's trusted by the giant zone.",
+      "lead_en": "As one of the deputy prime ministers, he should have a strong position in the government.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 8,
+        "security": 1,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "iROZHLAS (Domestic)",
+      "url": "https://www.irozhlas.cz/zpravy-domov/prezident-ma-v-kritice-zuny-pravdu-spd-na-ministerstvu-obrany-skodi-mini-general_2612020010_jkd",
+      "published_utc": "2026-12-01T23:10:00Z",
+      "title_raw": "Prezident má v kritice Zůny pravdu. SPD na ministerstvu obrany škodí, míní generál Šedivý",
+      "lead_raw": "„Prezident ukázal na zásadní a velmi hluboký problém. Působení SPD na ministerstvu obrany a ovlivňování rozhodování na nejvyšší úrovni je negativní ve vztahu k rozvoji bezpečnosti České republiky a plnění našich spojeneckých závazků,“ říká ve Dvaceti minutách Radiožurnálu bývalý náčelník generálního štábu a pedagog CEVRO Univerzity Jiří Šedivý.",
+      "fingerprint": "d6cf08581f30be5a5a6636aa2da642427c5d3abd36134e9e75572ab3336163d6",
+      "id": "d6cf08581f30be5a5a6636aa2da642427c5d3abd36134e9e75572ab3336163d6",
+      "title_en": "The president is right in his criticism of the zone.",
+      "lead_en": "The President pointed to a fundamental and very profound problem. The SPD's role in the Ministry of Defence and its influence on decision-making at the highest level is negative in relation to the development of the security of the Czech Republic and the fulfilment of our allied commitments, says in Twenty Minutes Radiožurnálu former Chief of the General Staff and CEVRO educator Jiří Šedivý.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 8,
+        "security": 5,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics",
+        "security"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "iROZHLAS (Domestic)",
+      "url": "https://www.irozhlas.cz/zpravy-domov/kyberutok-na-portal-obcana-umoznil-neaktualizovany-system-roli-hrala-i-lidska_2612012344_dns",
+      "published_utc": "2026-12-01T22:44:00Z",
+      "title_raw": "Kyberútok na Portál občana umožnil neaktualizovaný systém. Roli hrála i lidská chyba, uvedl šéf DIA",
+      "lead_raw": "V kybernetickém útoku na web státní správy Portál občana sehrála svoji roli neaktualizace části portálu a lidská chyba v administraci. V pořadu České televize (ČT) Události, komentáře to v úterý večer řekl ředitel Digitální a informační agentury (DIA) Bohdan Urban.",
+      "fingerprint": "505deaa04bb2083a2da290231141573e3d660b87f1854fc659098c4a8f2636ab",
+      "id": "505deaa04bb2083a2da290231141573e3d660b87f1854fc659098c4a8f2636ab",
+      "title_en": "A cyberattack on the Citizen Portal enabled an unupdated system.",
+      "lead_en": "In the cyber attack on the website of the state administration Portal of the citizen played its role in not updating part of the portal and human error in the administration.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 0,
+        "security": 4,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "security"
+      ],
+      "primary_topic": "security",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "Seznam Zpravy",
+      "url": "https://www.seznamzpravy.cz/clanek/domaci-zivot-v-cesku-snemovna-podporila-v-uvodnim-kole-zprisneni-podminek-pro-prodej-kratomu-321997",
+      "published_utc": "2026-12-01T22:43:22Z",
+      "title_raw": "Sněmovna podpořila v úvodním kole zpřísnění podmínek pro prodej kratomu",
+      "lead_raw": "Poslaneckou sněmovnou v úvodním kole prošla nová pravidla pro prodej kratomu. Nově si ho zřejmě budou smět pořídit lidé starší 21 let a zakázán by měl být i jeho prodej na e-shopech.",
+      "fingerprint": "b1927d318adbf231d775b1dae3e7d97eff445b39ff0ce084a55e291f1d673a08",
+      "id": "b1927d318adbf231d775b1dae3e7d97eff445b39ff0ce084a55e291f1d673a08",
+      "title_en": "In the opening round, the House supported stricter conditions for the sale of kratom.",
+      "lead_en": "The House of Representatives has passed new rules for the sale of kratom in the first round, which are likely to be renewed for people over the age of 21 and should also be banned from e-shops.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 5,
+        "security": 0,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "iROZHLAS (Domestic)",
+      "url": "https://www.irozhlas.cz/zpravy-domov/podani-omamne-latky-do-piti-mohlo-byt-trestne-navrh-je-pred-zaverecnym_2612012055_jkd",
+      "published_utc": "2026-12-01T19:55:00Z",
+      "title_raw": "Podání omamné látky do pití by mohlo být trestné. Návrh je před závěrečným schvalováním",
+      "lead_raw": "Neoprávněné podání omamných látek jinému člověku bez jeho vědomí patrně bude trestné. Předpokládá to koaliční poslanecká novela, která je ve Sněmovně po úterním druhém čtení před závěrečným schvalováním.",
+      "fingerprint": "2a81b5c025ee64912d458676468d21dc4e595b0cb1bd71c32c0d6d3b4135fac6",
+      "id": "2a81b5c025ee64912d458676468d21dc4e595b0cb1bd71c32c0d6d3b4135fac6",
+      "title_en": "The administration of the intoxicant could be a criminal offence.",
+      "lead_en": "The unauthorized administration of narcotics to another person without his or her knowledge is likely to be a criminal offence, according to the coalition parliamentary amendment, which is in the House after Tuesday's second reading before final approval.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 3,
+        "security": 0,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "CT24",
+      "url": "https://ct24.ceskatelevize.cz/clanek/domaci/armada-zavadi-nove-uniformy-cernou-na-unisex-stejnokroji-nahradi-hneda-380125",
+      "published_utc": "2026-12-01T19:16:22Z",
+      "title_raw": "Armáda zavádí nové uniformy. Černou na unisex stejnokroji nahradí hnědá",
+      "lead_raw": "V české armádě započalo velké převlékání. Příslušníci ozbrojených sil začali dostávat nové polní stejnokroje.",
+      "fingerprint": "910442106ac061774e70f14b87d883a544a66f62bb430f2c853d9ee11221d87f",
+      "id": "910442106ac061774e70f14b87d883a544a66f62bb430f2c853d9ee11221d87f",
+      "title_en": "The army is introducing new uniforms.",
+      "lead_en": "In the Czech army, a major change of clothes began, and members of the armed forces began receiving new field uniforms.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 0,
+        "security": 4,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "security"
+      ],
+      "primary_topic": "security",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "Aktualne.cz",
+      "url": "https://zpravy.aktualne.cz/domaci/skutecny-pritel-pavel-se-loucil-s-nemeckym-prezidentem-setkali-se-i-s-obetmi-nacismu/r~aaa295ea20034b6ede89ab5356856f86",
+      "published_utc": "2026-12-01T19:07:00Z",
+      "title_raw": "„Milý Petře.“ Prezident vychválil Pavla, nabídl i speciální vzpomínku na knížete",
+      "lead_raw": "„Česká republika ve vás má skutečného přítele,“ řekl Petr Pavel německému prezidentovi Franku-Walteru Steinmeierovi na Pražském hradě. Ten přiznal, že se na své poslední návštěvě Česka neubránil smutku.",
+      "fingerprint": "7680c733a0de2f4eb8613c7b319e5bab0bd6802557dccb3bc7904dd71a21d632",
+      "id": "7680c733a0de2f4eb8613c7b319e5bab0bd6802557dccb3bc7904dd71a21d632",
+      "title_en": "Dear Peter. The President praised Paul and offered a special memorial to the prince.",
+      "lead_en": "\"The Czech Republic has a true friend in you\", Peter Paul told German President Frank-Walter Steinmeier at Prague Castle.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 4,
+        "security": 0,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "Aktualne.cz",
+      "url": "https://zpravy.aktualne.cz/domaci/ty-tri-mega-mate-znama-advokatka-se-pustila-do-ministra-tejce/r~aaa2903a5cd4b5dd5a292b507671c7e3",
+      "published_utc": "2026-12-01T18:36:00Z",
+      "title_raw": "„Ty tři mega máte?“ Známá advokátka se pustila do ministra Tejce",
+      "lead_raw": "Spor o peníze v české justici se tentokrát přesunul na sociální síť X. Známá advokátka Lucie Hrdá si rýpla do ministra spravedlnosti Jeronýma Tejce (za ANO).",
+      "fingerprint": "0d53717712da1656b8823c015986cbb56f9e1262f75be64f9ec44ec1ea0afee1",
+      "id": "0d53717712da1656b8823c015986cbb56f9e1262f75be64f9ec44ec1ea0afee1",
+      "title_en": "A famous lawyer has gone to Minister Tejce.",
+      "lead_en": "The dispute over money in the Czech judiciary this time moved to the social network X. The well-known lawyer Lucie Hrdá took a leap to the Minister of Justice Jeroným Tejce (for ANO).",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 4,
+        "security": 0,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "Aktualne.cz",
+      "url": "https://zpravy.aktualne.cz/domaci/ods-resi-vymahani-dotaci-pro-agrofert-za-sedm-miliard-vymyslene-cislo-tvrdi-ministr/r~aaa299979e332a923991f76f5e90cc09",
+      "published_utc": "2026-12-01T18:23:00Z",
+      "title_raw": "Hrozí zánik plateb kvůli penězům pro Agrofert, tvrdí Decroix. Ministr ostře reaguje",
+      "lead_raw": "ODS se pustila do boje za dotace. Respektive za ty, které by měl stát podle ní vymáhat po firmách z holdingu Agrofert.",
+      "fingerprint": "176ea95d888cb50b9c4ab4c1f17eb9f8ef9cd6bacc77df053a0bc2de3b251098",
+      "id": "176ea95d888cb50b9c4ab4c1f17eb9f8ef9cd6bacc77df053a0bc2de3b251098",
+      "title_en": "There is a risk of bankruptcy of payments for Agrofert's money, says Decroix.",
+      "lead_en": "ODS has been engaged in a fight for subsidies, specifically those it believes should be recovered from Agrofert Holdings.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 3,
+        "security": 0,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "iROZHLAS (Domestic)",
+      "url": "https://www.irozhlas.cz/zpravy-domov/vysoke-skoly-jsou-prioritou-jen-na-papire-hrozi-odliv-akademiku-kvuli_2612011842_dns",
+      "published_utc": "2026-12-01T17:42:00Z",
+      "title_raw": "Vysoké školy jsou prioritou jen na papíře. Hrozí odliv akademiků kvůli podfinancování, říká rektor Pospíšil",
+      "lead_raw": "Návrh státního rozpočtu na rok 2027, který počítá se schodkem 386 miliard korun, jde zítra do třetího čtení v Poslanecké sněmovně. Pro vysoké školy se v něm počítalo s částkou téměř 36 miliard korun.",
+      "fingerprint": "7fa38ad2e5c5fff927095eb0720a762c5da785e87f785d2580c8b0cb3ae640b6",
+      "id": "7fa38ad2e5c5fff927095eb0720a762c5da785e87f785d2580c8b0cb3ae640b6",
+      "title_en": "Higher education is a paper-only priority, threatening an outflow of underfunded academics.",
+      "lead_en": "The draft state budget for 2027, with a deficit of CZK 386 billion, will go to the third reading tomorrow in the Chamber of Deputies.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 3,
+        "security": 0,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "Seznam Zpravy",
+      "url": "https://www.seznamzpravy.cz/clanek/obrazem-spoluprace-dronu-obrazem-v-praze-se-pracovalo-na-technologiich-pro-ukrajinu-321858",
+      "published_utc": "2026-12-01T17:10:00Z",
+      "title_raw": "Spolupráce dronů obrazem. V Praze se pracovalo na technologiích pro Ukrajinu",
+      "lead_raw": "Desítky vývojářů, vědců, inženýrů a dalších specialistů se o víkendu zapojily do hackathonu Aerorozvědky. Snažily se nabídnout ekonomicky a technologicky přijatelná řešení například pro válku na Ukrajině.",
+      "fingerprint": "d3dde935016c5b766eb661d62626bde20dd1a3a2496c338cee9cf46f1a85f4e2",
+      "id": "d3dde935016c5b766eb661d62626bde20dd1a3a2496c338cee9cf46f1a85f4e2",
+      "title_en": "In Prague, they were working on technology for Ukraine.",
+      "lead_en": "Dozens of developers, scientists, engineers and other specialists took part in the Aeroscience hackathon over the weekend, trying to offer economically and technologically acceptable solutions, for example, to the war in Ukraine.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 0,
+        "security": 3,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "security"
+      ],
+      "primary_topic": "security",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "iROZHLAS (Domestic)",
+      "url": "https://www.irozhlas.cz/zpravy-domov/dedicka-rodu-walderode-ziskala-44-pozemku-na-jablonecku-ustavni-soud-potvrdil_2612011745_lbl",
+      "published_utc": "2026-12-01T16:45:00Z",
+      "title_raw": "Dědička rodu Walderode získala 44 pozemků na Jablonecku. Ústavní soud potvrdil její nárok",
+      "lead_raw": "Dědička rodu Walderode uspěla u Ústavního soudu a dostane další pozemky na Jablonecku. Soudce odmítl stížnost Státního pozemkového úřadu a Johanna Kammerlanderová dostane parcely v Železném Brodě a Jenišovicích u Jablonce nad Nisou.",
+      "fingerprint": "f6497d893c8d3c8bcbf8588c4c0eb5eff48274311b7d9dd0dcc5cf4b907da4c4",
+      "id": "f6497d893c8d3c8bcbf8588c4c0eb5eff48274311b7d9dd0dcc5cf4b907da4c4",
+      "title_en": "The heiress of the Walderode family has acquired 44 plots in Jabloneck.",
+      "lead_en": "The heiress of the Walderode family succeeded in the Constitutional Court and will receive additional land in Jablonec. The judge rejected the complaint of the State Land Office and Johanna Kammerlander will receive parcels in the Iron Ship and the Jenišovice near Jablonec above Nissa.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 7,
+        "security": 0,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "CT24",
+      "url": "https://ct24.ceskatelevize.cz/clanek/domaci/evropska-komise-umoznila-vyplatit-agrofertu-dotace-ve-vysi-318-milionu-eur-380118",
+      "published_utc": "2026-12-01T13:50:45Z",
+      "title_raw": "Evropská komise umožnila vyplatit Agrofertu dotace ve výši 3,18 milionu eur",
+      "lead_raw": "Evropská komise (EK) v úterý umožnila proplacení dotací firmám z holdingu Agrofert ve výši 3,18 milionu eur (zhruba 77 milionů korun) z Evropského zemědělského fondu pro rozvoj venkova (EZFRV), jejichž proplácení v září dočasně přerušila kvůli pokračujícímu prověřování v kauze střetu zájmů premiéra Andreje Babiše (ANO). Informovala o tom mluvčí EK.",
+      "fingerprint": "c3474ced5282b3823f11ca80ce561031fde8ab95dc5ff93c6fb8846b9a65d48a",
+      "id": "c3474ced5282b3823f11ca80ce561031fde8ab95dc5ff93c6fb8846b9a65d48a",
+      "title_en": "The European Commission has authorised the payment of a grant of EUR 3.18 million to Agroferto",
+      "lead_en": "The European Commission (EC) on Tuesday authorised the repayment of €3.18 million (about CZK 77 million) in grants to Agrofert holding companies from the European Agricultural Fund for Rural Development (EAFRD), which it temporarily suspended in September due to the ongoing investigation into a conflict of interest by Prime Minister Andrey Babiš (ANO).",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 1,
+        "security": 0,
+        "foreign_affairs": 4
+      },
+      "topics": [
+        "foreign_affairs"
+      ],
+      "primary_topic": "foreign_affairs",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "CT24",
+      "url": "https://ct24.ceskatelevize.cz/clanek/domaci/pavel-prijal-na-hrade-nemeckeho-prezidenta-steinmeiera-380107",
+      "published_utc": "2026-12-01T10:11:12Z",
+      "title_raw": "Steinmeier: Německo zůstává v muniční iniciativě. Ukrajinu chce řešit s Babišem",
+      "lead_raw": "Německo chce, aby nadále pokračovala česká muniční iniciativa, a bude se na ní nadále podílet. Po jednání se svým českým protějškem Petrem Pavlem to v úterý v Praze řekl německý prezident Frank-Walter Steinmeier.",
+      "fingerprint": "68e3d4d1e09d7c7407bd44bb020d7d3e7041b66e34da7c0c6e80fafab485611f",
+      "id": "68e3d4d1e09d7c7407bd44bb020d7d3e7041b66e34da7c0c6e80fafab485611f",
+      "title_en": "Germany stays on the ammunition initiative.",
+      "lead_en": "Germany wants the Czech ammunition initiative to continue and will continue to participate in it, German President Frank-Walter Steinmeier said Tuesday in Prague after talks with his Czech counterpart Peter Paul.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 1,
+        "security": 4,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "security",
+        "foreign_affairs"
+      ],
+      "primary_topic": "security",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
     {
       "source": "Seznam Zpravy",
       "url": "https://www.seznamzpravy.cz/clanek/domaci-politika-babis-chce-zunu-odstavit-okamura-ho-drzi-ministerstvo-ale-ovlada-nekdo-jiny-321842",
