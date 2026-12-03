@@ -1,8 +1,33 @@
 {
-  "updated_at_utc": "2026-12-02T05:53:42Z",
+  "updated_at_utc": "2026-12-03T07:37:21Z",
   "topic": "foreign_affairs",
-  "count": 7,
+  "count": 3,
   "articles": [
+    {
+      "source": "iROZHLAS (Domestic)",
+      "url": "https://www.irozhlas.cz/zpravy-domov/deti-uprchliku-nemaji-byt-zavrene-v-detenci-zduraznuje-pravnicka-ktera-uspela-se_2612030010_jar",
+      "published_utc": "2026-12-02T23:10:00Z",
+      "title_raw": "Děti uprchlíků nemají být zavřené v detenci, zdůrazňuje právnička, která uspěla se stížností v OSN",
+      "lead_raw": "Česká republika podle výboru OSN porušila práva dětí při zadržení čtyřčlenné uprchlické rodiny, kterou umístila do detenčního zařízení pro migranty. „Ten případ nebyl ojedinělý, každý rok tam skončí několik desítek dětí.",
+      "fingerprint": "d5b1dcc4d78a2dd90fe90928da3110d02e9f8a10f5459103213100ef47c1f1da",
+      "id": "d5b1dcc4d78a2dd90fe90928da3110d02e9f8a10f5459103213100ef47c1f1da",
+      "title_en": "Refugees' children should not be held in detention, stresses a lawyer who successfully appealed to the UN",
+      "lead_en": "According to the UN Committee, the Czech Republic has violated children's rights by detaining a refugee family of four, which it has placed in a migrant detention facility.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 0,
+        "security": 0,
+        "foreign_affairs": 4
+      },
+      "topics": [
+        "foreign_affairs"
+      ],
+      "primary_topic": "foreign_affairs",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
     {
       "source": "CT24",
       "url": "https://ct24.ceskatelevize.cz/clanek/domaci/evropska-komise-umoznila-vyplatit-agrofertu-dotace-ve-vysi-318-milionu-eur-380118",
@@ -49,136 +74,6 @@
         "foreign_affairs"
       ],
       "primary_topic": "security",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "iROZHLAS (World)",
-      "url": "https://www.irozhlas.cz/zpravy-svet/evropska-pujcka-kyjevu-dostalova-vydiraji-nas-krutilek-muze-se-splacet-z-ruskych_2611302330_ntu",
-      "published_utc": "2026-11-30T22:30:00Z",
-      "title_raw": "Evropská půjčka Kyjevu? Dostálová: Vydírají nás. Krutílek: Může se to splácet z ruských reparací",
-      "lead_raw": "Česko zůstává po summitu EU jednou ze tří zemí, které odmítají propojit půjčku Ukrajině s víceletým unijním rozpočtem. Premiér Andrej Babiš (ANO) zároveň usiluje o to, aby se nekrátily peníze na politiku soudržnosti, které směřují i do Česka.",
-      "fingerprint": "15034a8b15b98502ffc370f548236705435ff14af7e7a9e5a7cfa3bc532548f3",
-      "id": "15034a8b15b98502ffc370f548236705435ff14af7e7a9e5a7cfa3bc532548f3",
-      "title_en": "European loan to Kiev? DST: They're blackmailing us.",
-      "lead_en": "Following the EU summit, the Czech Republic remains one of three countries to refuse to link a loan to Ukraine to the EU's multiannual budget, while Prime Minister Andrej Babiš (ANO) is also working to ensure that money is not stolen from the Cohesion Policy, which is also heading to the Czech Republic.",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 2,
-        "security": 0,
-        "foreign_affairs": 1
-      },
-      "topics": [
-        "foreign_affairs"
-      ],
-      "primary_topic": "foreign_affairs",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "iROZHLAS (Domestic)",
-      "url": "https://www.irozhlas.cz/zpravy-domov/foltyn-politici-maji-hajit-zajmy-ceska-pujcka-ukrajine-je-nejlevnejsi-zpusob-jak_2611301727_dci",
-      "published_utc": "2026-11-30T16:27:00Z",
-      "title_raw": "Foltýn: Politici mají hájit zájmy Česka. Půjčka Ukrajině je nejlevnější způsob, jak zastavit Rusko",
-      "lead_raw": "Prezident Petr Pavel zkritizoval ministra obrany Jaromíra Zůnu (za SPD) a jeho působení označil za destruktivní. Naopak SPD, které ministra do vlády nominovalo, považuje kritiku za pochvalu.",
-      "fingerprint": "58d67064a220ad88e4f5567297d0c1d9cf334d635723b513ddd97290e13d4229",
-      "id": "58d67064a220ad88e4f5567297d0c1d9cf334d635723b513ddd97290e13d4229",
-      "title_en": "Foltyn: Politicians are supposed to defend the interests of the Czech Republic.",
-      "lead_en": "President Petr Pavel criticized defence minister Jaromir Zonu (for the SPD) and called his actions destructive.",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 3,
-        "security": 1,
-        "foreign_affairs": 0
-      },
-      "topics": [
-        "politics",
-        "foreign_affairs"
-      ],
-      "primary_topic": "politics",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "Seznam Zpravy",
-      "url": "https://www.seznamzpravy.cz/clanek/domaci-politika-poradcem-pro-narodni-bezpecnost-jmenovala-vlada-jakuba-landovskeho-321855",
-      "published_utc": "2026-11-30T13:35:46Z",
-      "title_raw": "Poradcem pro národní bezpečnost jmenovala vláda Jakuba Landovského",
-      "lead_raw": "Vláda má nového poradce pro národní bezpečnost, stane se jím Jakub Landovský. Funkci do srpna vykonával diplomat Hynek Kmoníček, který v ní skončil po tom, co se stal velvyslancem Česka při OSN.",
-      "fingerprint": "c504c546612d445d6b94c8cecf7c6587077bcef2b503d9503464e52a218c90f3",
-      "id": "c504c546612d445d6b94c8cecf7c6587077bcef2b503d9503464e52a218c90f3",
-      "title_en": "National Security Advisor appointed by the Government of Jacob Landovsky",
-      "lead_en": "The government has a new national security adviser, Jakub Landovský, who until August was the diplomat Hynek Kmoníček, who left after becoming Czech ambassador to the United Nations.",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 4,
-        "security": 4,
-        "foreign_affairs": 3
-      },
-      "topics": [
-        "politics",
-        "security",
-        "foreign_affairs"
-      ],
-      "primary_topic": "politics",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "Seznam Zpravy",
-      "url": "https://www.seznamzpravy.cz/clanek/domaci-politika-obavali-jsme-se-aby-hlavac-na-ukrajine-neresil-vojaky-nebo-zbrane-rekl-fiala-321839",
-      "published_utc": "2026-11-30T11:23:46Z",
-      "title_raw": "Hlaváč podle Babiše na Ukrajinu pojede, výměnu Pavla a Zůny odmítl komentovat",
-      "lead_raw": "Podle předsedy vlády Andreje Babiše náčelník generálního štábu Miroslav Hlaváč pojede na Ukrajinu. Cestu do napadané země Hlaváčovi v minulém týdnu podle médií zakázal ministr obrany Zůna, což kritizoval prezident Pavel.",
-      "fingerprint": "df28a6f335714a1409afc3c48a96faca439ce60819ef47dc6ac8f21376a85928",
-      "id": "df28a6f335714a1409afc3c48a96faca439ce60819ef47dc6ac8f21376a85928",
-      "title_en": "Grandma says the boss is going to Ukraine, refused to comment on the exchange of Paul and Zona",
-      "lead_en": "According to Prime Minister Andrey Babiš, Chief of the General Staff Miroslav Glaváč will go to Ukraine.",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 3,
-        "security": 1,
-        "foreign_affairs": 0
-      },
-      "topics": [
-        "politics",
-        "foreign_affairs"
-      ],
-      "primary_topic": "politics",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "CT24",
-      "url": "https://ct24.ceskatelevize.cz/clanek/domaci/zuna-ma-duveru-spd-uvedli-lidri-strany-po-kritice-prezidenta-380072",
-      "published_utc": "2026-11-30T09:47:53Z",
-      "title_raw": "Hlaváč na Ukrajinu pojede, řekl Babiš. Pavlovu kritiku Zůny odmítl komentovat",
-      "lead_raw": "Náčelník generálního štábu Miroslav Hlaváč na Ukrajinu pojede, uvedl po jednání vlády premiér Andrej Babiš (ANO). Reagoval tak na kritiku prezidenta Petra Pavla vůči ministrovi obrany Jaromíru Zůnovi (za SPD).",
-      "fingerprint": "70d2984c6c44196b80c9f073c90d854f00956af57331792c2dcd3aacb105faa1",
-      "id": "70d2984c6c44196b80c9f073c90d854f00956af57331792c2dcd3aacb105faa1",
-      "title_en": "The headman is going to Ukraine, Babis said, refusing to comment on Pavlov's criticism of Zona",
-      "lead_en": "Head of the General Staff Miroslav Hlaváč will go to Ukraine, Prime Minister Andrej Babiš (ANO) said after the meeting of the government.",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 4,
-        "security": 1,
-        "foreign_affairs": 0
-      },
-      "topics": [
-        "politics",
-        "foreign_affairs"
-      ],
-      "primary_topic": "politics",
       "czech_related": true,
       "classification_version": "v3",
       "translation_provider": "nllb200",

@@ -1,8 +1,333 @@
 {
-  "updated_at_utc": "2026-12-02T05:53:42Z",
+  "updated_at_utc": "2026-12-03T07:37:21Z",
   "topic": "politics",
-  "count": 28,
+  "count": 25,
   "articles": [
+    {
+      "source": "iROZHLAS (World)",
+      "url": "https://www.irozhlas.cz/zpravy-svet/socialni-demokrate-v-eu-vladnou-uz-jen-ve-trech-statech-vetsi-dil-moci-chteji-i_2612030700_vdv",
+      "published_utc": "2026-12-03T06:00:00Z",
+      "title_raw": "Sociální demokraté v EU vládnou už jen ve třech státech. Větší díl moci chtějí i Babišovi Patrioti",
+      "lead_raw": "Sociální demokraté ve Španělsku i Švédsku míří po událostech minulého týdne do opozice. Na vině jsou národní témata, ale trend je evidentní napříč Evropskou unií – sociální demokracie vládne jen ve třech členských státech méně než dvěma procentům populace.",
+      "fingerprint": "b53e37a459d294980e0b1f8b020ee1ced002576a85d8d187e0b5e95413f4617d",
+      "id": "b53e37a459d294980e0b1f8b020ee1ced002576a85d8d187e0b5e95413f4617d",
+      "title_en": "The Social Democrats in the EU are now in power in just three states.",
+      "lead_en": "Social democrats in Spain and Sweden are heading for the opposition after last week's events.The blame lies with national issues, but the trend is evident across the European Union social democracy rules less than two percent of the population in only three Member States.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 5,
+        "security": 0,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "Aktualne.cz",
+      "url": "https://zpravy.aktualne.cz/domaci/kvuli-turkovi-opousti-ministerstvo-influencer-se-rozesel-s-motoristy-macinka-to-nechape/r~aaa297cb80e1fee2139e80fd31f10888",
+      "published_utc": "2026-12-03T05:22:00Z",
+      "title_raw": "Kvůli Turkovi opouští ministerstvo. Influencer se rozešel s Motoristy, Macinka to nechápe",
+      "lead_raw": "Kontroverzní 19letý influencer Adam Šejna opouští ministerstvo životního prostředí. Důvodem je podle něj přístup Motoristů k Filipu Turkovi, kterého dlouhodobě podporuje a kvůli němuž se prý na resort dostal.",
+      "fingerprint": "60f41c937626a5ea1850abf03eae436b887fc577dad4c9b994aff141496f998b",
+      "id": "60f41c937626a5ea1850abf03eae436b887fc577dad4c9b994aff141496f998b",
+      "title_en": "The influencer broke up with the Motorists, Macinka doesn't understand.",
+      "lead_en": "A controversial 19-year-old influencer named Adam Shayna is leaving the Department of the Environment, citing the Motorists' approach to Philip Turk, whom he has long been a supporter of.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 4,
+        "security": 0,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "iROZHLAS (Domestic)",
+      "url": "https://www.irozhlas.cz/zpravy-domov/snemovnu-ceka-smrst-16-unijnich-zakonu-spd-a-motoristum-se-nelibi-ano-je-ale-s_2612030620_mst",
+      "published_utc": "2026-12-03T05:20:00Z",
+      "title_raw": "Sněmovnu čeká smršť 16 ‚unijních zákonů‘. SPD a Motoristům se nelíbí, ANO je ale s opozicí může obejít",
+      "lead_raw": "Koalice si na čtvrtek naordinovala mimořádnou sněmovní schůzi, kde chce projednat 16 novel zapracovávajících do českého práva předpisy EU. Mnohé z nich jsou výrazně opožděné, a Česku tak hrozí až miliardové pokuty.",
+      "fingerprint": "837a5e32a2a23df5af27a68ca1bb5d25a226f78d9e64aa5d7d8e4cf88f23b7e7",
+      "id": "837a5e32a2a23df5af27a68ca1bb5d25a226f78d9e64aa5d7d8e4cf88f23b7e7",
+      "title_en": "The House is facing a crackdown on 16 Union laws.",
+      "lead_en": "The Coalition has called an extraordinary parliamentary meeting on Thursday to discuss 16 novels on EU law, many of which are markedly delayed, with the Czech Republic facing up to billions in fines.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 11,
+        "security": 0,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "Aktualne.cz",
+      "url": "https://nazory.aktualne.cz/komentar-prijdou-kvalifikovani-cizinci-vlada-tvrdi-ze-ano-databaze-ukazuje-opak/r~aaa2974750d6cd2835d38a481a6e9449",
+      "published_utc": "2026-12-03T04:30:00Z",
+      "title_raw": "Komentář: Přijdou kvalifikovaní cizinci? Vláda tvrdí, že ano. Databáze ukazuje opak",
+      "lead_raw": "Vláda schválila navýšení ročních kvót v Programu kvalifikovaný zaměstnanec. Od ledna tak může do Česka přijít o 3500 cizinců více – z Filipín, Indie, Kazachstánu a Indonésie.",
+      "fingerprint": "fe177b441a8778435a9ca778c3c050d170bba871435ef841623baa51c7646861",
+      "id": "fe177b441a8778435a9ca778c3c050d170bba871435ef841623baa51c7646861",
+      "title_en": "Commenter: Will qualified foreigners come? The government says yes.",
+      "lead_en": "The government has approved an increase in annual quotas under the Qualified Employee Programme.From January, more than 3,500 foreigners from the Philippines, India, Kazakhstan and Indonesia can come to the Czech Republic.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 4,
+        "security": 0,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "iROZHLAS (Domestic)",
+      "url": "https://www.irozhlas.cz/zpravy-domov/odhalil-jsem-skody-za-stovky-milionu-korun-prohlasil-turek-nevime-co-mel-na_2612030500_hrk",
+      "published_utc": "2026-12-03T04:00:00Z",
+      "title_raw": "Odhalil jsem škody za stovky milionů korun, prohlásil Turek. ‚Nevíme, co měl na mysli,‘ reaguje ministerstvo",
+      "lead_raw": "Vládní zmocněnec pro klimatickou politiku a Green Deal, poslanec Filip Turek (za Motoristy sobě), podle svých slov odhalil na ministerstvu životního prostředí po předchozím vedení škody ve výši stovek milionů korun. Web iROZHLAS.cz zjišťoval, v čem spočívaly a kdo za ně nese odpovědnost.",
+      "fingerprint": "7b44aa34b23b111d64e8bcfb62f49088bae9f534adff7ff066b7fd3bd93f75af",
+      "id": "7b44aa34b23b111d64e8bcfb62f49088bae9f534adff7ff066b7fd3bd93f75af",
+      "title_en": "\"We don't know what he meant\", the ministry responds.",
+      "lead_en": "The government official for climate policy and the Green Deal, MP Filip Turek (for Motorists itself), said he had exposed hundreds of millions of crowns of damages to the environment ministry after previously conducting a study.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 6,
+        "security": 0,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "CT24",
+      "url": "https://ct24.ceskatelevize.cz/clanek/svet/vybor-pro-tajne-sluzby-snemovny-reprezentantu-si-predvolal-sefa-nvidie-380165",
+      "published_utc": "2026-12-03T01:21:15Z",
+      "title_raw": "Výbory Sněmovny reprezentantů i Senátu USA si předvolaly šéfa Nvidie",
+      "lead_raw": "Výbor pro tajné služby americké Sněmovny reprezentantů si předvolal generálního ředitele společnosti Nvidia Jensena Huanga. Slyšení v utajeném režimu by se mělo konat ve středu 9.",
+      "fingerprint": "7a70a6f4025e4208efe2f37704839d9025a52349c6cb962e061e45d2adbee114",
+      "id": "7a70a6f4025e4208efe2f37704839d9025a52349c6cb962e061e45d2adbee114",
+      "title_en": "The House of Representatives and the U.S. Senate have summoned the Nvidia chief.",
+      "lead_en": "The U.S. House of Representatives Intelligence Committee has convened Nvidia CEO Jensen Huang.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 7,
+        "security": 1,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "Aktualne.cz",
+      "url": "https://zpravy.aktualne.cz/domaci/schodek-386-miliard-korun-snemovna-schvalila-rozpocet-na-pristi-rok/r~aaa29b0d799e547e26a27d7e731bb630",
+      "published_utc": "2026-12-02T21:33:00Z",
+      "title_raw": "Schodek 386 miliard korun. Sněmovna schválila rozpočet na příští rok",
+      "lead_raw": "Poslanci ve středu večer schválili státní rozpočet na příští rok se schodkem 386 miliard korun. Je to o 76 miliard více, než předpokládá rozpočet na letošek.",
+      "fingerprint": "fd136bd1fc0db7c108c644aad9c7fe148fac8bf3044c00692b186619ebe3a163",
+      "id": "fd136bd1fc0db7c108c644aad9c7fe148fac8bf3044c00692b186619ebe3a163",
+      "title_en": "A deficit of 386 billion crowns.",
+      "lead_en": "On Wednesday evening, lawmakers approved the state budget for next year with a deficit of 386 billion crowns, 76 billion more than this year's estimates.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 4,
+        "security": 0,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "iROZHLAS (Domestic)",
+      "url": "https://www.irozhlas.cz/zpravy-domov/snemovna-schvalila-rozpocet-na-rok-2027-stat-bude-hospodarit-se-schodkem-386_2612022221_adn",
+      "published_utc": "2026-12-02T21:21:00Z",
+      "title_raw": "Sněmovna schválila rozpočet na rok 2027. Stát bude hospodařit se schodkem 386 miliard",
+      "lead_raw": "Sněmovna ve středu večer schválila státní rozpočet na příští rok se schodkem 386 miliard korun. Je to o 76 miliard korun více, než předpokládá letošní rozpočet.",
+      "fingerprint": "a6369255d889efddccf7a092141a665607620dfb94945160f3b51f926284d1f8",
+      "id": "a6369255d889efddccf7a092141a665607620dfb94945160f3b51f926284d1f8",
+      "title_en": "The House has approved the budget for 2027, and the state will manage a deficit of $386 billion.",
+      "lead_en": "On Wednesday evening, the House approved the state budget for next year with a deficit of 386 billion crowns, 76 billion crowns more than this year's budget estimates.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 4,
+        "security": 0,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "iROZHLAS (Domestic)",
+      "url": "https://www.irozhlas.cz/zpravy-domov/objektivni-a-verohodny-je-rozpocet-na-rok-2027-rika-murova-cincila-je-krizovy_2612022111_adn",
+      "published_utc": "2026-12-02T20:11:00Z",
+      "title_raw": "Objektivní a věrohodný, to je rozpočet na rok 2027, říká Murová. Činčila: Je krizový, ale bez krize",
+      "lead_raw": "Schvalování státního rozpočtu na příští rok jde do finále. Zatímco vláda zdůrazňuje potřebné investice, opozice varuje před nekontrolovaným zadlužováním.",
+      "fingerprint": "041d7f25acf7a7ca5d2a174a535438fe8fbf93ac9ed9be1e1d94fc9beb30696c",
+      "id": "041d7f25acf7a7ca5d2a174a535438fe8fbf93ac9ed9be1e1d94fc9beb30696c",
+      "title_en": "Objective and credible, that's the budget for 2027, says Moore.",
+      "lead_en": "The approval of the state budget for next year is coming to a close, while the government emphasizes the necessary investments, the opposition warns against uncontrolled indebtedness.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 3,
+        "security": 0,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "iROZHLAS (Domestic)",
+      "url": "https://www.irozhlas.cz/zpravy-domov/reditel-sekce-it-konci-na-ministerstvu-prace-podle-juchelky-se-na-odchodu_2612021831_adn",
+      "published_utc": "2026-12-02T17:31:00Z",
+      "title_raw": "Ředitel sekce IT končí na ministerstvu práce. Podle Juchelky se na odchodu dohodli",
+      "lead_raw": "Na ministerstvu práce a sociálních věcí (MPSV) skončil vrchní ředitel sekce IT Karel Trpkoš, který měl na starosti digitalizaci. Odešla i ředitelka odboru nepojistných dávek Kateřina Jirková, napsal ve středu server Seznam Zprávy, podle něhož to souvisí se zaváděním takzvané superdávky.",
+      "fingerprint": "c57162fbc8ded05f5a8f10eae55c4357bfc15b2bc583a129d52d617e930b2a4d",
+      "id": "c57162fbc8ded05f5a8f10eae55c4357bfc15b2bc583a129d52d617e930b2a4d",
+      "title_en": "The head of the IT department ends up at the Department of Labor.",
+      "lead_en": "At the Ministry of Labour and Social Affairs (MPSV), the senior director of the IT section, Karel Trpkoš, who was in charge of digitisation, left.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 4,
+        "security": 0,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "Seznam Zpravy",
+      "url": "https://www.seznamzpravy.cz/clanek/ekonomika-finance-vlada-haji-ve-snemovne-rozpocet-podle-opozice-je-proziraci-322047",
+      "published_utc": "2026-12-02T15:16:31Z",
+      "title_raw": "Vláda uhájila ve Sněmovně rozpočet, podle opozice je „prožírací“",
+      "lead_raw": "Poslanci projednali ve třetím čtení o státním rozpočtu na rok 2027 a schválili ho. Opozice ještě před hlasováním obviňovala vládu z rozhazování peněz a špatného cílení podpory.",
+      "fingerprint": "7aa2b414888a0eadfde80de863b30503411bc64d158c0bd5a5dde249038e92cd",
+      "id": "7aa2b414888a0eadfde80de863b30503411bc64d158c0bd5a5dde249038e92cd",
+      "title_en": "The government's budget in the House has been flattered by the opposition.",
+      "lead_en": "In its third reading, MEPs discussed and approved the state budget for 2027, and before the vote, the opposition accused the government of wasting money and misdirecting support.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 13,
+        "security": 0,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "Seznam Zpravy",
+      "url": "https://www.seznamzpravy.cz/clanek/domaci-zivot-v-cesku-influencer-sejna-na-ministerstvu-skoncil-322024",
+      "published_utc": "2026-12-02T11:07:32Z",
+      "title_raw": "Influencera Šejnu naštvali Motoristé a na ministerstvu končí. Povede Mladé PRO",
+      "lead_raw": "Adam Šejna skončil na ministerstvu životního prostředí. Vysvětlil to tím, že přestal podporovat Motoristy kvůli tomu, jak se jejich vedení zachovalo k Filipu Turkovi.",
+      "fingerprint": "f4d5e81f9429e5002749bcdad84e0fed8c5c853153966084df8dfb77414a2238",
+      "id": "f4d5e81f9429e5002749bcdad84e0fed8c5c853153966084df8dfb77414a2238",
+      "title_en": "The influencer Shane is pissed off by the motorists and ends up in the ministry.",
+      "lead_en": "Adam Shayna ended up at the Ministry of the Environment, explaining this by ceasing to support the Motorists because of how their leadership treated Philip Turk.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 4,
+        "security": 0,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "iROZHLAS (World)",
+      "url": "https://www.irozhlas.cz/zpravy-svet/obeti-si-zaslouzi-spravedlnost-americka-snemovna-reprezentantu-zada-zverejneni_2612020635_jho",
+      "published_utc": "2026-12-02T05:35:00Z",
+      "title_raw": "‚Oběti si zaslouží spravedlnost.‘ Americká Sněmovna reprezentantů žádá zveřejnění dalších spisů o Epsteinovi",
+      "lead_raw": "Americká Sněmovna reprezentantů v úterý schválila návrh zákona, který má přimět ministerstvo spravedlnosti ke zveřejnění dalších dokumentů souvisejících se zesnulým americkým sexuálním delikventem Jeffreyem Epsteinem. Ve středu to napsala agentura Reuters, podle níž se tím znovu rozhořela bitva, která pronásleduje administrativu amerického prezidenta Donalda Trumpa.",
+      "fingerprint": "d69d087b63f5be8fad970c07539b8c0340104cf0c8b5a0c6436b08a1275d95ff",
+      "id": "d69d087b63f5be8fad970c07539b8c0340104cf0c8b5a0c6436b08a1275d95ff",
+      "title_en": "Victims deserve justice. The U.S. House of Representatives is asking for more papers on Epstein to be released.",
+      "lead_en": "The U.S. House of Representatives on Tuesday approved a bill that would force the Justice Department to release more documents related to the late American sex offender Jeffrey Epstein, Reuters reported Wednesday, adding that the battle has raged again against the administration of President Donald Trump.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 7,
+        "security": 0,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
     {
       "source": "Seznam Zpravy",
       "url": "https://www.seznamzpravy.cz/clanek/zahranicni-americka-snemovna-prijala-zakon-o-zverejneni-dalsich-epsteinovych-spisu-322000",
@@ -42,6 +367,56 @@
       "topic_scores": {
         "politics": 8,
         "security": 1,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "CT24",
+      "url": "https://ct24.ceskatelevize.cz/clanek/domaci/poslanci-budou-schvalovat-reformu-penzi-i-statni-rozpocet-380135",
+      "published_utc": "2026-12-02T02:47:04Z",
+      "title_raw": "Poslanci schválili důchodovou novelu",
+      "lead_raw": "Sněmovna hlasy koalice schválila upravenou vládní důchodovou novelu. Zvyšování penzí podle věku se po osmdesátce zřejmě rozšíří, budou růst i za práci v důchodu.",
+      "fingerprint": "136d5ae196e8d7ff707af674cb1b24ae8a2ad0b24dede3f0b4e8b7b51439581f",
+      "id": "136d5ae196e8d7ff707af674cb1b24ae8a2ad0b24dede3f0b4e8b7b51439581f",
+      "title_en": "Members approved the retirement newsletter",
+      "lead_en": "The coalition's House of Representatives voted to approve the government's revised retirement bill, and it's likely that retirement age increases will be widespread after the 1980s.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 6,
+        "security": 0,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "CT24",
+      "url": "https://ct24.ceskatelevize.cz/clanek/svet/snemovna-reprezentantu-usa-prijala-zakon-o-povolovani-infrastrukturnich-projektu-380134",
+      "published_utc": "2026-12-02T02:10:00Z",
+      "title_raw": "Sněmovna reprezentantů USA přijala zákony o Epsteinových spisech či infrastruktuře",
+      "lead_raw": "Americká Sněmovna reprezentantů schválila v úterý tamního času zákon o povolování energetických projektů, jehož cílem je urychlit schvalování elektráren, přenosových vedení, datových center a dalších velkých infrastrukturních projektů. Vyvrcholilo tím čtyřleté úsilí Kongresu o odstranění překážek považovaných za příčinu rostoucích nákladů na energie, píše agentura AP.",
+      "fingerprint": "fb2be674e8eb280026400b9ebf6acb7b32097482b30791442f6de17b91314b91",
+      "id": "fb2be674e8eb280026400b9ebf6acb7b32097482b30791442f6de17b91314b91",
+      "title_en": "The U.S. House of Representatives has passed laws on Epstein's files or infrastructure.",
+      "lead_en": "The U.S. House of Representatives passed the Energy Project Authorization Act on Tuesday to speed up the approval of power plants, power lines, data centers, and other major infrastructure projects, culminating a four-year effort by Congress to remove barriers that were seen as the cause of rising energy costs, the AP reports.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 8,
+        "security": 0,
         "foreign_affairs": 0
       },
       "topics": [
@@ -242,466 +617,6 @@
       "translation_status": "translated",
       "topic_scores": {
         "politics": 7,
-        "security": 0,
-        "foreign_affairs": 0
-      },
-      "topics": [
-        "politics"
-      ],
-      "primary_topic": "politics",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "Seznam Zpravy",
-      "url": "https://www.seznamzpravy.cz/clanek/domaci-politika-babis-chce-zunu-odstavit-okamura-ho-drzi-ministerstvo-ale-ovlada-nekdo-jiny-321842",
-      "published_utc": "2026-12-01T05:20:00Z",
-      "title_raw": "Babiš chce Zůnu odstavit, Okamura ho drží. Ministerstvo ale ovládá někdo jiný",
-      "lead_raw": "S výkonem ministra obrany Jaromíra Zůny (za SPD) je nespokojený nejen prezident, ale už delší dobu i premiér Andrej Babiš. S úvahami o jeho výměně ale naráží u předsedy SPD Tomia Okamury.",
-      "fingerprint": "5c0e3662c70ce60df1d189dbe9a2d850c4afde362f1194e4ad47079364b3be74",
-      "id": "5c0e3662c70ce60df1d189dbe9a2d850c4afde362f1194e4ad47079364b3be74",
-      "title_en": "Grandma wants to remove Zuna, Okamura holds him, but the Ministry is controlled by someone else.",
-      "lead_en": "Not only the President, but also Prime Minister Andrej Babiš has long been unhappy with the performance of Defense Minister Jaromir Zoni (for the SPD).",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 6,
-        "security": 1,
-        "foreign_affairs": 0
-      },
-      "topics": [
-        "politics"
-      ],
-      "primary_topic": "politics",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "Aktualne.cz",
-      "url": "https://magazin.aktualne.cz/kultura/film/pytle-papiroveho-snehu-a-metraky-jablek-od-premiery-andela-pane-2-je-to-uz-10-let/r~aaa29401b9867ac2ea4555f708212661",
-      "published_utc": "2026-12-01T05:00:00Z",
-      "title_raw": "Pytle papírového sněhu a metráky jablek. Od premiéry Anděla Páně 2 je to už 10 let",
-      "lead_raw": "Před deseti lety, 1. prosince 2016, vstoupilo do českých kin pokračování pohádky Anděl Páně.",
-      "fingerprint": "c3a261970809cda493e65d6ae7ddb0a2b8559b3ad50f90f5e465fa8ea04bc479",
-      "id": "c3a261970809cda493e65d6ae7ddb0a2b8559b3ad50f90f5e465fa8ea04bc479",
-      "title_en": "It's been 10 years since Angel of the Lord 2 premiered.",
-      "lead_en": "Ten years ago, on December 1, 2016, a sequel to Angel of the Lord entered the Czech cinemas.",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 3,
-        "security": 0,
-        "foreign_affairs": 0
-      },
-      "topics": [
-        "politics"
-      ],
-      "primary_topic": "politics",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "iROZHLAS (Domestic)",
-      "url": "https://www.irozhlas.cz/zpravy-domov/zadna-dohoda-nevydrzi-snemovnu-ceka-dalsi-dejstvi-valky-koalice-s-opozici-zlomem_2612010500_jgr",
-      "published_utc": "2026-12-01T04:00:00Z",
-      "title_raw": "‚Žádná dohoda nevydrží.‘ Sněmovnu čeká další dějství války koalice s opozicí, zlomem bylo ‚4.36‘",
-      "lead_raw": "Jestliže si předchozí vláda (dnešní opozice) v minulém volebním období stěžovala na zablokovanou Sněmovnu a historické obstrukce, v tomto období se děje to samé, jen s prohozením rolí. A tak ti, kteří dříve lámali rekordy v délce projevů, nyní vládnou a plánují další změnu jednacího řádu.",
-      "fingerprint": "233ad40ec11bf9d8b13724a29e4add45a59412b7e4f85a70d9cefc20fae12161",
-      "id": "233ad40ec11bf9d8b13724a29e4add45a59412b7e4f85a70d9cefc20fae12161",
-      "title_en": "No deal will hold. The House is waiting for another event of a coalition war with the opposition.",
-      "lead_en": "If the previous government (the current opposition) complained about a blocked House and historical obstructions in the last election period, the same thing is happening this time, just with rollovers.",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 13,
-        "security": 0,
-        "foreign_affairs": 0
-      },
-      "topics": [
-        "politics"
-      ],
-      "primary_topic": "politics",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "iROZHLAS (Domestic)",
-      "url": "https://www.irozhlas.cz/zpravy-domov/politolog-kopecek-restart-ods-posun-doprava-strane-nepomuze-resenim-je-obnoveni_2612010010_dci",
-      "published_utc": "2026-11-30T23:10:00Z",
-      "title_raw": "Politolog Kopeček: Restart ODS? Posun doprava straně nepomůže, řešením je obnovení koalice",
-      "lead_raw": "Ani nový předseda Občanské demokratické strany Martin Kupka zatím nezvládá stranu zvednout ze dna. „Stávající podpora kolem deseti procent je na dolní hranici standardu ODS.",
-      "fingerprint": "379ecb2bfbb5db61603e8bb29426c9510b6bdfe4cc7e18901d5e045365186dcf",
-      "id": "379ecb2bfbb5db61603e8bb29426c9510b6bdfe4cc7e18901d5e045365186dcf",
-      "title_en": "Political scientist Kopeček: Restarting the SDGs?",
-      "lead_en": "Even the new chairman of the Civic Democratic Party, Martin Kupka, is not yet able to lift the party from the bottom.",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 3,
-        "security": 0,
-        "foreign_affairs": 0
-      },
-      "topics": [
-        "politics"
-      ],
-      "primary_topic": "politics",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "Aktualne.cz",
-      "url": "https://zpravy.aktualne.cz/domaci/neomlouvam-se-za-to-ze-se-mi-libi-zeny-poslanec-ano-vysvetluje-vecer-se-stripterkami/r~aaa29975e64df8d634a9010951f00097",
-      "published_utc": "2026-11-30T19:08:00Z",
-      "title_raw": "„Neomlouvám se za to, že se mi líbí ženy.“ Poslanec ANO vysvětluje večer se striptérkami",
-      "lead_raw": "Proč se poslanec ANO Denis Doksanský ocitl v pražském nočním klubu s go-go tanečnicemi? Bývalý pastor v rozhovoru pro Aktuálně.cz tvrdí, že podnik navštívil poprvé v životě a původně šel pouze po náročném dni s přáteli na skleničku.",
-      "fingerprint": "591792eab7d479c77e873a02fb9f7d738102bd13c6a14136fdd5e84474e50999",
-      "id": "591792eab7d479c77e873a02fb9f7d738102bd13c6a14136fdd5e84474e50999",
-      "title_en": "I'm not sorry I like women. MP ANO explains the night with the strippers",
-      "lead_en": "A former pastor in an interview with Aktuálně.cz claims that he visited the business for the first time in his life and originally only went out for a drink with friends after a difficult day.",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 4,
-        "security": 0,
-        "foreign_affairs": 0
-      },
-      "topics": [
-        "politics"
-      ],
-      "primary_topic": "politics",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "CT24",
-      "url": "https://ct24.ceskatelevize.cz/clanek/domaci/vyssi-duchody-ve-skluzu-novela-jde-do-snemovny-hrozi-i-mimoradna-schuze-380090",
-      "published_utc": "2026-11-30T19:03:07Z",
-      "title_raw": "Vyšší důchody ve skluzu. Novela jde do sněmovny, hrozí i mimořádná schůze",
-      "lead_raw": "Vláda spěchá s prosazením důchodové novely. Počítá s výplatou mimořádné dvoutisícové dávky každému penzistovi a taky s lednovým zvýšením důchodů u seniorů nad 80 let.",
-      "fingerprint": "7a4683b475c1b852572ba840993724aa9976d13f422c4fc3a89a9acdffadc118",
-      "id": "7a4683b475c1b852572ba840993724aa9976d13f422c4fc3a89a9acdffadc118",
-      "title_en": "Higher pensions in the slide, new arrival in the chamber, emergency meetings threatened.",
-      "lead_en": "The government is in a hurry to roll out the retirement news, expecting an extraordinary $2,000 in benefits for every pensioner and a January increase in pensions for seniors over the age of 80.",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 4,
-        "security": 0,
-        "foreign_affairs": 0
-      },
-      "topics": [
-        "politics"
-      ],
-      "primary_topic": "politics",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "iROZHLAS (Domestic)",
-      "url": "https://www.irozhlas.cz/zpravy-domov/foltyn-politici-maji-hajit-zajmy-ceska-pujcka-ukrajine-je-nejlevnejsi-zpusob-jak_2611301727_dci",
-      "published_utc": "2026-11-30T16:27:00Z",
-      "title_raw": "Foltýn: Politici mají hájit zájmy Česka. Půjčka Ukrajině je nejlevnější způsob, jak zastavit Rusko",
-      "lead_raw": "Prezident Petr Pavel zkritizoval ministra obrany Jaromíra Zůnu (za SPD) a jeho působení označil za destruktivní. Naopak SPD, které ministra do vlády nominovalo, považuje kritiku za pochvalu.",
-      "fingerprint": "58d67064a220ad88e4f5567297d0c1d9cf334d635723b513ddd97290e13d4229",
-      "id": "58d67064a220ad88e4f5567297d0c1d9cf334d635723b513ddd97290e13d4229",
-      "title_en": "Foltyn: Politicians are supposed to defend the interests of the Czech Republic.",
-      "lead_en": "President Petr Pavel criticized defence minister Jaromir Zonu (for the SPD) and called his actions destructive.",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 3,
-        "security": 1,
-        "foreign_affairs": 0
-      },
-      "topics": [
-        "politics",
-        "foreign_affairs"
-      ],
-      "primary_topic": "politics",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "iROZHLAS (Domestic)",
-      "url": "https://www.irozhlas.cz/zpravy-domov/poradcem-pro-narodni-bezpecnost-se-stal-jakub-landovsky-podle-babise-ma-za-sebou_2611301501_ntu",
-      "published_utc": "2026-11-30T14:01:00Z",
-      "title_raw": "Poradcem pro národní bezpečnost se stal Jakub Landovský. Podle Babiše má za sebou bohatou kariéru",
-      "lead_raw": "Poradcem pro národní bezpečnost jmenovala v pondělí vláda vrchního ředitele sekce obranné politiky a strategie ministerstva obrany Jakuba Landovského. Novinářům to po zasedání řekl premiér Andrej Babiš (ANO).",
-      "fingerprint": "ac705f36c19d71a71a2819d162beb9570c597f7bfa5a31a461cf8efcc6d9f56f",
-      "id": "ac705f36c19d71a71a2819d162beb9570c597f7bfa5a31a461cf8efcc6d9f56f",
-      "title_en": "Jacob Landovsky has become a national security adviser.",
-      "lead_en": "The Prime Minister Andrej Babiš (ANO) told reporters after the meeting that the government had appointed the top director of the Defence Policy and Strategy Section of the Ministry of Defence, Jakub Landovsky, as national security adviser on Monday.",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 3,
-        "security": 5,
-        "foreign_affairs": 0
-      },
-      "topics": [
-        "security",
-        "politics"
-      ],
-      "primary_topic": "security",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "Seznam Zpravy",
-      "url": "https://www.seznamzpravy.cz/clanek/domaci-politika-poradcem-pro-narodni-bezpecnost-jmenovala-vlada-jakuba-landovskeho-321855",
-      "published_utc": "2026-11-30T13:35:46Z",
-      "title_raw": "Poradcem pro národní bezpečnost jmenovala vláda Jakuba Landovského",
-      "lead_raw": "Vláda má nového poradce pro národní bezpečnost, stane se jím Jakub Landovský. Funkci do srpna vykonával diplomat Hynek Kmoníček, který v ní skončil po tom, co se stal velvyslancem Česka při OSN.",
-      "fingerprint": "c504c546612d445d6b94c8cecf7c6587077bcef2b503d9503464e52a218c90f3",
-      "id": "c504c546612d445d6b94c8cecf7c6587077bcef2b503d9503464e52a218c90f3",
-      "title_en": "National Security Advisor appointed by the Government of Jacob Landovsky",
-      "lead_en": "The government has a new national security adviser, Jakub Landovský, who until August was the diplomat Hynek Kmoníček, who left after becoming Czech ambassador to the United Nations.",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 4,
-        "security": 4,
-        "foreign_affairs": 3
-      },
-      "topics": [
-        "politics",
-        "security",
-        "foreign_affairs"
-      ],
-      "primary_topic": "politics",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "Aktualne.cz",
-      "url": "https://zpravy.aktualne.cz/domaci/vlada-schvalila-nakup-techniky-proti-dronum-za-140-milionu-korun/r~aaa2922b716779eccb5488d6cc700e0e",
-      "published_utc": "2026-11-30T13:27:00Z",
-      "title_raw": "Vláda schválila nákup techniky proti dronům za 140 milionů korun",
-      "lead_raw": "Vláda v pondělí schválila nákup technologií na ochranu proti dronům pro policii za 140 milionů korun. Na tiskové konferenci po jednání kabinetu to řekl ministr vnitra Lubomír Metnar (ANO).",
-      "fingerprint": "6a85529393a24e9df448244e16d1fa75d896a7fd0d2cdc17871831faed38a10d",
-      "id": "6a85529393a24e9df448244e16d1fa75d896a7fd0d2cdc17871831faed38a10d",
-      "title_en": "The government has approved the purchase of drone technology for 140 million crowns",
-      "lead_en": "The government on Monday approved the purchase of drone protection technology for the police for 140 million crowns, Interior Minister Lubomír Metnar (ANO) said at a press conference after the cabinet meeting.",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 6,
-        "security": 4,
-        "foreign_affairs": 0
-      },
-      "topics": [
-        "politics",
-        "security"
-      ],
-      "primary_topic": "politics",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "Aktualne.cz",
-      "url": "https://zpravy.aktualne.cz/domaci/vlada-jmenovala-jakuba-landovskeho-poradcem-pro-narodni-bezpecnost/r~aaa2928755525f9122114e34edf8f032",
-      "published_utc": "2026-11-30T13:13:00Z",
-      "title_raw": "Vláda jmenovala Jakuba Landovského poradcem pro národní bezpečnost",
-      "lead_raw": "Poradcem pro národní bezpečnost jmenovala v pondělí vláda vrchního ředitele sekce obranné politiky a strategie ministerstva obrany Jakuba Landovského. Novinářům to po zasedání řekl premiér Andrej Babiš (ANO)",
-      "fingerprint": "624fee593155c31f95a4cc612d6db17059a4c16a65080d58e335deea454431ec",
-      "id": "624fee593155c31f95a4cc612d6db17059a4c16a65080d58e335deea454431ec",
-      "title_en": "The government has appointed Jacob Landovsky as national security adviser.",
-      "lead_en": "The Prime Minister Andrej Babiš (ANO) told reporters after the meeting that the government had appointed the top director of the Defence Policy and Strategy Section of the Ministry of Defence, Jakub Landovsky, as national security adviser on Monday.",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 6,
-        "security": 5,
-        "foreign_affairs": 0
-      },
-      "topics": [
-        "politics",
-        "security"
-      ],
-      "primary_topic": "politics",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "Seznam Zpravy",
-      "url": "https://www.seznamzpravy.cz/clanek/domaci-zivot-v-cesku-vetsina-ceske-armady-je-nebojeschopna-varoval-prezident-pavel-321850",
-      "published_utc": "2026-11-30T13:05:31Z",
-      "title_raw": "Většina české armády je nebojeschopná, varoval prezident Pavel",
-      "lead_raw": "Prezident uvedl, že na stav armády i nereálnost nové armádní koncepce do roku 2040 opakovaně upozorňoval při jednáních vlády a Bezpečnostní rady státu.",
-      "fingerprint": "74275bb01488889e1b6ca44baaa3e64f5e020c6afd65f7ffbca6e8dc6fb7bea3",
-      "id": "74275bb01488889e1b6ca44baaa3e64f5e020c6afd65f7ffbca6e8dc6fb7bea3",
-      "title_en": "Most of the Czech army is invincible, warned President Pavel",
-      "lead_en": "The President stated that he had repeatedly stressed the state of the military and the unreality of the new military concept by 2040 during the government and the State Security Council meetings.",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 5,
-        "security": 6,
-        "foreign_affairs": 0
-      },
-      "topics": [
-        "security",
-        "politics"
-      ],
-      "primary_topic": "security",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "Seznam Zpravy",
-      "url": "https://www.seznamzpravy.cz/clanek/domaci-politika-tohle-mi-napsali-politika-jako-virtualni-mse-v-podani-ministra-cerveneho-321811",
-      "published_utc": "2026-11-30T13:00:00Z",
-      "title_raw": "„Tohle mi napsali!“ Politika jako virtuální mše v podání ministra Červeného",
-      "lead_raw": "Igor Červený je takovou chytrou horákyní české politiky: Zatímco ta byla oblečená i neoblečená, on je zároveň ministrem i neministrem.",
-      "fingerprint": "79a947df6ac027b268c67207d83b7adfb0d4405dc97e0abd243f1e6ecdb7f0dc",
-      "id": "79a947df6ac027b268c67207d83b7adfb0d4405dc97e0abd243f1e6ecdb7f0dc",
-      "title_en": "\"They wrote this to me!\" \"Politics as a virtual mass in the submission of Minister Red\"",
-      "lead_en": "Igor Červený is such a clever hothead of Czech politics: while she was dressed and unclothed, he is both a minister and a non-minister.",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 4,
-        "security": 0,
-        "foreign_affairs": 0
-      },
-      "topics": [
-        "politics"
-      ],
-      "primary_topic": "politics",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "CT24",
-      "url": "https://ct24.ceskatelevize.cz/clanek/domaci/landovsky-bude-novym-poradcem-pro-narodni-bezpecnost-pise-denik-n-380077",
-      "published_utc": "2026-11-30T12:31:28Z",
-      "title_raw": "Landovský bude novým poradcem pro národní bezpečnost, oznámil Babiš",
-      "lead_raw": "Poradcem pro národní bezpečnost jmenovala v pondělí vláda šéfa sekce obranné politiky a strategie ministerstva obrany Jakuba Landovského, oznámil premiér Andrej Babiš (ANO). Landovský, který je i vládním zmocněncem pro plnění závazků vůči NATO, má podle Babiše za sebou bohatou kariéru a značné pracovní zkušenosti.",
-      "fingerprint": "b8429e1fd1f761b033c6b8c4263a85a50e5c7e30f5ab3702f846a399a9df6a7f",
-      "id": "b8429e1fd1f761b033c6b8c4263a85a50e5c7e30f5ab3702f846a399a9df6a7f",
-      "title_en": "Landovsky will be the new national security adviser, Babiš announced.",
-      "lead_en": "Prime Minister Andrej Babiš (ANO) announced the appointment on Monday of the Head of the Department of Defence Policy and Strategy of the Ministry of Defence, Jakub Landovsky.",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 3,
-        "security": 5,
-        "foreign_affairs": 1
-      },
-      "topics": [
-        "security",
-        "politics"
-      ],
-      "primary_topic": "security",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "Seznam Zpravy",
-      "url": "https://www.seznamzpravy.cz/clanek/domaci-kauzy-sef-gibs-mel-sedm-let-vedlejsak-ale-vlade-to-nerekl-delal-pro-ceske-drahy-321618",
-      "published_utc": "2026-11-30T12:25:03Z",
-      "title_raw": "Šéf GIBS měl sedm let vedlejšák, ale vládě to neřekl. Dělal pro České dráhy",
-      "lead_raw": "Ředitel GIBS Vít Hendrych si až do října přivydělával ve státních Českých drahách. Zda svou vedlejší činnost řádně oznámil, případně k ní získal potřebný souhlas, není jisté.",
-      "fingerprint": "9a953a1a472445a99309d6c707bfede6b64645ba6d2b7131a878e1d533a52d49",
-      "id": "9a953a1a472445a99309d6c707bfede6b64645ba6d2b7131a878e1d533a52d49",
-      "title_en": "The head of GIBS had a seven-year sidekick, but he didn't tell the government.",
-      "lead_en": "The director of GIBS, Vít Hendrych, was profiting from the Czech State Treasury until October.",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 3,
-        "security": 0,
-        "foreign_affairs": 0
-      },
-      "topics": [
-        "politics"
-      ],
-      "primary_topic": "politics",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "Seznam Zpravy",
-      "url": "https://www.seznamzpravy.cz/clanek/domaci-politika-obavali-jsme-se-aby-hlavac-na-ukrajine-neresil-vojaky-nebo-zbrane-rekl-fiala-321839",
-      "published_utc": "2026-11-30T11:23:46Z",
-      "title_raw": "Hlaváč podle Babiše na Ukrajinu pojede, výměnu Pavla a Zůny odmítl komentovat",
-      "lead_raw": "Podle předsedy vlády Andreje Babiše náčelník generálního štábu Miroslav Hlaváč pojede na Ukrajinu. Cestu do napadané země Hlaváčovi v minulém týdnu podle médií zakázal ministr obrany Zůna, což kritizoval prezident Pavel.",
-      "fingerprint": "df28a6f335714a1409afc3c48a96faca439ce60819ef47dc6ac8f21376a85928",
-      "id": "df28a6f335714a1409afc3c48a96faca439ce60819ef47dc6ac8f21376a85928",
-      "title_en": "Grandma says the boss is going to Ukraine, refused to comment on the exchange of Paul and Zona",
-      "lead_en": "According to Prime Minister Andrey Babiš, Chief of the General Staff Miroslav Glaváč will go to Ukraine.",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 3,
-        "security": 1,
-        "foreign_affairs": 0
-      },
-      "topics": [
-        "politics",
-        "foreign_affairs"
-      ],
-      "primary_topic": "politics",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "CT24",
-      "url": "https://ct24.ceskatelevize.cz/clanek/domaci/zuna-ma-duveru-spd-uvedli-lidri-strany-po-kritice-prezidenta-380072",
-      "published_utc": "2026-11-30T09:47:53Z",
-      "title_raw": "Hlaváč na Ukrajinu pojede, řekl Babiš. Pavlovu kritiku Zůny odmítl komentovat",
-      "lead_raw": "Náčelník generálního štábu Miroslav Hlaváč na Ukrajinu pojede, uvedl po jednání vlády premiér Andrej Babiš (ANO). Reagoval tak na kritiku prezidenta Petra Pavla vůči ministrovi obrany Jaromíru Zůnovi (za SPD).",
-      "fingerprint": "70d2984c6c44196b80c9f073c90d854f00956af57331792c2dcd3aacb105faa1",
-      "id": "70d2984c6c44196b80c9f073c90d854f00956af57331792c2dcd3aacb105faa1",
-      "title_en": "The headman is going to Ukraine, Babis said, refusing to comment on Pavlov's criticism of Zona",
-      "lead_en": "Head of the General Staff Miroslav Hlaváč will go to Ukraine, Prime Minister Andrej Babiš (ANO) said after the meeting of the government.",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 4,
-        "security": 1,
-        "foreign_affairs": 0
-      },
-      "topics": [
-        "politics",
-        "foreign_affairs"
-      ],
-      "primary_topic": "politics",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "iROZHLAS (Domestic)",
-      "url": "https://www.irozhlas.cz/zpravy-domov/spor-o-fond-vltavske-filharmonie-muze-ovlivnit-dalsi-fondy-mestsky-soud-zamitl_2611300915_zfr",
-      "published_utc": "2026-11-30T08:15:00Z",
-      "title_raw": "Spor o fond Vltavské filharmonie může ovlivnit další fondy. Městský soud zamítl žalobu ministerstva",
-      "lead_raw": "Města a kraje zřejmě můžou dál zakládat vlastní nadační fondy, třeba na podporu sportu, kultury nebo sociálně slabších lidí. Vyplývá to z prvního, zatím nepravomocného rozhodnutí ve sporu ministerstva financí s Nadačním fondem Vltavské filharmonie v Praze.",
-      "fingerprint": "915f00aa3d9a6e15d4c09b9b5a687f1b91e2cd6de97fda99a35db343df24c014",
-      "id": "915f00aa3d9a6e15d4c09b9b5a687f1b91e2cd6de97fda99a35db343df24c014",
-      "title_en": "The dispute over the Vltava Philharmonic Fund may affect other funds.",
-      "lead_en": "Cities and counties are likely to continue to set up their own foundation funds, for example to support sports, culture or socially disadvantaged people.This follows from the first, as yet invalid decision in a dispute between the Ministry of Finance and the Vltava Philharmonic Foundation in Prague.",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 4,
         "security": 0,
         "foreign_affairs": 0
       },
