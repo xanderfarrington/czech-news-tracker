@@ -1,7 +1,236 @@
 {
-  "updated_at_utc": "2026-12-03T07:37:21Z",
-  "count": 248,
+  "updated_at_utc": "2026-12-04T06:53:46Z",
+  "count": 258,
   "articles": [
+    {
+      "source": "iROZHLAS (Domestic)",
+      "url": "https://www.irozhlas.cz/zpravy-domov/pavlovi-dosla-trpelivost-zuna-je-fackovaci-panak-podle-novinare-ceske-obrane_2612040600_cen",
+      "published_utc": "2026-12-04T05:00:00Z",
+      "title_raw": "‚Pavlovi došla trpělivost, Zůna je fackovací panák.‘ Podle novináře české obraně velí šedá eminence",
+      "lead_raw": "Přestřelka Zůny s Pavlem. Proč si prezident a šéf obrany vjeli do vlasů?",
+      "fingerprint": "f4909f743315acfc8f82b5bc8818c13ea0c9dd22dcc326b6985367a561b28f3e",
+      "id": "f4909f743315acfc8f82b5bc8818c13ea0c9dd22dcc326b6985367a561b28f3e",
+      "title_en": "Paul's patience is running out, Zuna is a faggot.",
+      "lead_en": "Why did the president and the chief of defense get in each other's hair?",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 1,
+        "security": 4,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "security"
+      ],
+      "primary_topic": "security",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "Aktualne.cz",
+      "url": "https://nazory.aktualne.cz/vyber-sefredaktora-ringo-a-vlastizradny-ministr-dostali-nakladacku-jeste-ze-mame-batmana/r~aaa29f97c68f5ed8df97bc9f504c0880",
+      "published_utc": "2026-12-04T04:30:00Z",
+      "title_raw": "Výběr šéfredaktora: Ringo a „vlastizrádný“ ministr dostali nakládačku. Ještě že máme Batmana!",
+      "lead_raw": "Abyste na sítích nestáli opodál, měli byste mít názor na míru trapnosti Českého slavíka i na vtipkování Františka Ringo Čecha. Ale děje se toho víc, nebojte.",
+      "fingerprint": "81906050525514bb0f6288f34265049502a1b1576c0ba615cb1a2a7d83a3573a",
+      "id": "81906050525514bb0f6288f34265049502a1b1576c0ba615cb1a2a7d83a3573a",
+      "title_en": "Ringo and the treacherous secretary have been beaten up.",
+      "lead_en": "In order not to be left behind on the net, you should have an opinion on the level of embarrassment of the Czech celebrity and the joke of Franz Ringo the Czech.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 3,
+        "security": 0,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "Aktualne.cz",
+      "url": "https://zpravy.aktualne.cz/domaci/to-fialova-vlada-havlicek-vysvetluje-proc-zastavil-vymahani-od-pekaru-z-agrofertu/r~aaa292d849a0b68b9c1e4d1800f5aee4",
+      "published_utc": "2026-12-04T04:30:00Z",
+      "title_raw": "„To Fialova vláda.“ Havlíček vysvětluje, proč zastavil vymáhání od pekařů z Agrofertu",
+      "lead_raw": "Ministr průmyslu a obchodu Karel Havlíček hájí postup svého úřadu, který zastavil vymáhání stamilionové dotace od Pekárny Zelená louka spadající pod holding Agrofert. Havlíček v reakci na dotazy Aktuálně.cz odmítl, že by se snažil vyhovět svému „šéfovi“, premiéru Andreji Babišovi, který Agrofert uklidil do svěřenského fondu.",
+      "fingerprint": "e13c639edda77a3bd21935be2366d07c555a211a9a07a39757964cdadf41fb9a",
+      "id": "e13c639edda77a3bd21935be2366d07c555a211a9a07a39757964cdadf41fb9a",
+      "title_en": "It's Fial's government. The Hawk explains why he stopped recovering from the bakers at Agrofort.",
+      "lead_en": "Minister of Industry and Trade Karel Havlíček defends the procedure of his office, which has stopped the collection of the 100 million grant from Bakárny Zelená louka belonging to the holding Agrofert.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 5,
+        "security": 0,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "iROZHLAS (Domestic)",
+      "url": "https://www.irozhlas.cz/zpravy-domov/okamura-vydaje-na-obranu-ve-vysi-dvou-procent-hdp-jsou-dostacujici-ani-na-vic_2612040010_vaa",
+      "published_utc": "2026-12-03T23:10:00Z",
+      "title_raw": "Okamura: Výdaje na obranu ve výši dvou procent HDP jsou dostačující. Ani na víc nemáme peníze",
+      "lead_raw": "Bývalý náčelník generálního štábu Jiří Šedivý Českému rozhlasu řekl, že SPD na ministerstvu obrany škodí. Kritiku směrem k ministrovi obrany Jaromíru Zůnovi vyslovil i prezident Petr Pavel.",
+      "fingerprint": "e08c1e8420bdf1db2afd9847f2741aa699f7e7510854a93348ea0ec362e959f5",
+      "id": "e08c1e8420bdf1db2afd9847f2741aa699f7e7510854a93348ea0ec362e959f5",
+      "title_en": "Okamura: Defense spending of 2 percent of GDP is enough.",
+      "lead_en": "Former Chief of the General Staff, Jiří Šedivý, told Czech Radio that the SPD is harming the Ministry of Defence.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 3,
+        "security": 4,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "security",
+        "politics"
+      ],
+      "primary_topic": "security",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "CT24",
+      "url": "https://ct24.ceskatelevize.cz/clanek/domaci/pavel-rekl-ze-je-zklamany-vykonem-zuny-ve-funkci-ministra-obrany-380189",
+      "published_utc": "2026-12-03T18:21:59Z",
+      "title_raw": "Pavel řekl, že je zklamaný výkonem Zůny ve funkci ministra obrany",
+      "lead_raw": "Prezident Petr Pavel je zklamán z výkonu ministra obrany Jaromíra Zůny (za SPD) ve funkci. Řekl to serveru Deník.cz.",
+      "fingerprint": "d7a56f2ce1f9ceda243166c6258c685c1f096db0fe83441baa3c5169c1c1782c",
+      "id": "d7a56f2ce1f9ceda243166c6258c685c1f096db0fe83441baa3c5169c1c1782c",
+      "title_en": "Paul said he's disappointed in the zone's performance as defense secretary.",
+      "lead_en": "President Petr Pavel is disappointed with the performance of Defense Minister Jaromir Zůny (for the SPD) in office.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 5,
+        "security": 4,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics",
+        "security"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "iROZHLAS (Domestic)",
+      "url": "https://www.irozhlas.cz/zpravy-domov/zuna-ztratil-moji-duveru-rekl-prezident-pavel-z-jeho-vykonu-ve-funkci-ministra_2612031857_vaa",
+      "published_utc": "2026-12-03T17:57:00Z",
+      "title_raw": "Zůna ztratil moji důvěru, řekl prezident Pavel. Z jeho výkonu ve funkci ministra obrany je zklamaný",
+      "lead_raw": "Prezident Petr Pavel je zklamán z výkonu ministra obrany Jaromíra Zůny (SPD) ve funkci. Řekl to ve čtvrtek serveru Deník.cz.",
+      "fingerprint": "9bf91b54628bb164c8d4af965aa18119c19e3bf19a9e42e48fc70ded6489e87b",
+      "id": "9bf91b54628bb164c8d4af965aa18119c19e3bf19a9e42e48fc70ded6489e87b",
+      "title_en": "Zona has lost my trust, President Paul said.",
+      "lead_en": "President Petr Pavel is disappointed with the performance of Defense Minister Jaromir Zoni (SPD) in office.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 8,
+        "security": 4,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics",
+        "security"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "iROZHLAS (Domestic)",
+      "url": "https://www.irozhlas.cz/zpravy-domov/policie-zabavila-telefony-novinarum-alarmu-ti-podali-ustavni-stiznost-krok_2612031811_vsn",
+      "published_utc": "2026-12-03T17:11:00Z",
+      "title_raw": "Policie zabavila telefony novinářům Alarmu, ti podali ústavní stížnost. Krok kritizuje i Syndikát novinářů ČR",
+      "lead_raw": "Policie zabavila dvěma novinářům Deníku Alarm telefony v souvislosti s vyšetřováním žhářského útoku na pardubickou společnost LPP Holding. Postup policie vedení redakce na svém webu označila za nepřípustný zásah do novinářských práv a podala ústavní stížnost.",
+      "fingerprint": "930e7b60b3add57f4bd34b0960c5b69949bc5c4c55f328ffe5c8ec49035a7e2c",
+      "id": "930e7b60b3add57f4bd34b0960c5b69949bc5c4c55f328ffe5c8ec49035a7e2c",
+      "title_en": "The police confiscated the phones of the journalists of the Alarm, they filed a constitutional complaint.",
+      "lead_en": "Police confiscated the phones of two journalists of the Daily Alarm newspaper in connection with the investigation of the arson attack on the Pardubian company LPP Holding.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 4,
+        "security": 0,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "Seznam Zpravy",
+      "url": "https://www.seznamzpravy.cz/clanek/domaci-politika-pavel-je-zklamany-vykonem-zuny-ve-funkci-ministra-obrany-322151",
+      "published_utc": "2026-12-03T16:03:41Z",
+      "title_raw": "Pavel je zklamaný výkonem Zůny ve funkci ministra obrany",
+      "lead_raw": "Petra Pavla zklamal Jaromír Zůna ve funkci ministra obrany. Podle Pavla Zůna vykonává opatření, která například oslabují obranyschopnost ČR.",
+      "fingerprint": "048cfc739c1c32bcceed4b21f60ae6405eeff76a8583fc5d5901f48820a79e93",
+      "id": "048cfc739c1c32bcceed4b21f60ae6405eeff76a8583fc5d5901f48820a79e93",
+      "title_en": "Paul is disappointed in Zona's performance as defense minister.",
+      "lead_en": "According to Pavel Zón, he is implementing measures that, for example, weaken the defence capabilities of the Czech Republic.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 4,
+        "security": 4,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics",
+        "security"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "Seznam Zpravy",
+      "url": "https://www.seznamzpravy.cz/clanek/domaci-politika-dalsi-ruske-provokace-ukazaly-ze-neni-prostor-pro-zadne-ustupky-rekl-tusk-322136",
+      "published_utc": "2026-12-03T14:26:08Z",
+      "title_raw": "Další ruské provokace ukázaly, že není prostor pro žádné ústupky, řekl Tusk",
+      "lead_raw": "Hlavním tématem mezivládních konzultací ve Varšavě byla otázka bezpečnosti. Polský premiér Donald Tusk, který ve Varšavě přivítal českého premiéra Andreje Babiše, Tusk uvedl, že Rusko se snaží nás zastrašovat a rozdělovat.",
+      "fingerprint": "d509fa98c56ae910feeb31b7cd1ae56f3cc42f84e36cfc6f24f5f88e1403db94",
+      "id": "d509fa98c56ae910feeb31b7cd1ae56f3cc42f84e36cfc6f24f5f88e1403db94",
+      "title_en": "Other Russian provocations have shown there's no room for any concessions, Tusk said.",
+      "lead_en": "Polish Prime Minister Donald Tusk, who welcomed Czech Prime Minister Andrzej Babiš in Warsaw, Tusk said that Russia is trying to intimidate and divide us.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 1,
+        "security": 1,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "foreign_affairs"
+      ],
+      "primary_topic": "foreign_affairs",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
     {
       "source": "iROZHLAS (World)",
       "url": "https://www.irozhlas.cz/zpravy-svet/socialni-demokrate-v-eu-vladnou-uz-jen-ve-trech-statech-vetsi-dil-moci-chteji-i_2612030700_vdv",
@@ -129,18 +358,43 @@
     },
     {
       "source": "CT24",
+      "url": "https://ct24.ceskatelevize.cz/clanek/domaci/poslanci-se-sejdou-k-predloham-ktere-se-vztahuji-k-unijnim-predpisum-380164",
+      "published_utc": "2026-12-03T02:20:00Z",
+      "title_raw": "Sněmovna podpořila povinné elektronické žádanky a vedení zdravotní dokumentace",
+      "lead_raw": "Sněmovna ve čtvrtek posunula do závěrečného schvalování vládní předlohu k unijnímu systému uhlíkového vyrovnání (CBAM). Do závěrečného kola schvalování sněmovna poslala také novelu o účetnictví, která přinese zmírnění pravidel pro podávání zpráv o ekologické a společenské udržitelnosti.",
+      "fingerprint": "c5a2b5e4177e4ffaab760c384c1b3c0928c28e0f956ac7cfa3fc4707dbd78bd4",
+      "id": "c5a2b5e4177e4ffaab760c384c1b3c0928c28e0f956ac7cfa3fc4707dbd78bd4",
+      "title_en": "Parliament supported compulsory electronic applications and the maintenance of health records",
+      "lead_en": "On Thursday, the House moved to final approval of the Government's proposal for the Union's carbon balancing system (CBAM), and to the final round of approval, the House also sent an accounting newsletter to ease environmental and social sustainability reporting.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 5,
+        "security": 0,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "CT24",
       "url": "https://ct24.ceskatelevize.cz/clanek/svet/vybor-pro-tajne-sluzby-snemovny-reprezentantu-si-predvolal-sefa-nvidie-380165",
       "published_utc": "2026-12-03T01:21:15Z",
       "title_raw": "Výbory Sněmovny reprezentantů i Senátu USA si předvolaly šéfa Nvidie",
-      "lead_raw": "Výbor pro tajné služby americké Sněmovny reprezentantů si předvolal generálního ředitele společnosti Nvidia Jensena Huanga. Slyšení v utajeném režimu by se mělo konat ve středu 9.",
+      "lead_raw": "Šéf technologické společnosti Nvidia Jensen Huang vypovídal před bankovním výborem Senátu USA. V první veřejné výpovědi v zákonodárném sboru odmítl, že by předal firemní informace Číňance a údajné špionce Alice Huangové, se kterou udržoval poměr, či že by Nvidia porušila vývozní zákony.",
       "fingerprint": "7a70a6f4025e4208efe2f37704839d9025a52349c6cb962e061e45d2adbee114",
       "id": "7a70a6f4025e4208efe2f37704839d9025a52349c6cb962e061e45d2adbee114",
       "title_en": "The House of Representatives and the U.S. Senate have summoned the Nvidia chief.",
       "lead_en": "The U.S. House of Representatives Intelligence Committee has convened Nvidia CEO Jensen Huang.",
       "translation_status": "translated",
       "topic_scores": {
-        "politics": 7,
-        "security": 1,
+        "politics": 8,
+        "security": 0,
         "foreign_affairs": 0
       },
       "topics": [

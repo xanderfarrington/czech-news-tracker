@@ -1,22 +1,73 @@
 {
-  "updated_at_utc": "2026-12-03T07:37:21Z",
+  "updated_at_utc": "2026-12-04T06:53:46Z",
   "topic": "security",
   "count": 5,
   "articles": [
     {
       "source": "iROZHLAS (Domestic)",
-      "url": "https://www.irozhlas.cz/zpravy-domov/prezident-ma-v-kritice-zuny-pravdu-spd-na-ministerstvu-obrany-skodi-mini-general_2612020010_jkd",
-      "published_utc": "2026-12-01T23:10:00Z",
-      "title_raw": "Prezident má v kritice Zůny pravdu. SPD na ministerstvu obrany škodí, míní generál Šedivý",
-      "lead_raw": "„Prezident ukázal na zásadní a velmi hluboký problém. Působení SPD na ministerstvu obrany a ovlivňování rozhodování na nejvyšší úrovni je negativní ve vztahu k rozvoji bezpečnosti České republiky a plnění našich spojeneckých závazků,“ říká ve Dvaceti minutách Radiožurnálu bývalý náčelník generálního štábu a pedagog CEVRO Univerzity Jiří Šedivý.",
-      "fingerprint": "d6cf08581f30be5a5a6636aa2da642427c5d3abd36134e9e75572ab3336163d6",
-      "id": "d6cf08581f30be5a5a6636aa2da642427c5d3abd36134e9e75572ab3336163d6",
-      "title_en": "The president is right in his criticism of the zone.",
-      "lead_en": "The President pointed to a fundamental and very profound problem. The SPD's role in the Ministry of Defence and its influence on decision-making at the highest level is negative in relation to the development of the security of the Czech Republic and the fulfilment of our allied commitments, says in Twenty Minutes Radiožurnálu former Chief of the General Staff and CEVRO educator Jiří Šedivý.",
+      "url": "https://www.irozhlas.cz/zpravy-domov/pavlovi-dosla-trpelivost-zuna-je-fackovaci-panak-podle-novinare-ceske-obrane_2612040600_cen",
+      "published_utc": "2026-12-04T05:00:00Z",
+      "title_raw": "‚Pavlovi došla trpělivost, Zůna je fackovací panák.‘ Podle novináře české obraně velí šedá eminence",
+      "lead_raw": "Přestřelka Zůny s Pavlem. Proč si prezident a šéf obrany vjeli do vlasů?",
+      "fingerprint": "f4909f743315acfc8f82b5bc8818c13ea0c9dd22dcc326b6985367a561b28f3e",
+      "id": "f4909f743315acfc8f82b5bc8818c13ea0c9dd22dcc326b6985367a561b28f3e",
+      "title_en": "Paul's patience is running out, Zuna is a faggot.",
+      "lead_en": "Why did the president and the chief of defense get in each other's hair?",
       "translation_status": "translated",
       "topic_scores": {
-        "politics": 8,
-        "security": 5,
+        "politics": 1,
+        "security": 4,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "security"
+      ],
+      "primary_topic": "security",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "iROZHLAS (Domestic)",
+      "url": "https://www.irozhlas.cz/zpravy-domov/okamura-vydaje-na-obranu-ve-vysi-dvou-procent-hdp-jsou-dostacujici-ani-na-vic_2612040010_vaa",
+      "published_utc": "2026-12-03T23:10:00Z",
+      "title_raw": "Okamura: Výdaje na obranu ve výši dvou procent HDP jsou dostačující. Ani na víc nemáme peníze",
+      "lead_raw": "Bývalý náčelník generálního štábu Jiří Šedivý Českému rozhlasu řekl, že SPD na ministerstvu obrany škodí. Kritiku směrem k ministrovi obrany Jaromíru Zůnovi vyslovil i prezident Petr Pavel.",
+      "fingerprint": "e08c1e8420bdf1db2afd9847f2741aa699f7e7510854a93348ea0ec362e959f5",
+      "id": "e08c1e8420bdf1db2afd9847f2741aa699f7e7510854a93348ea0ec362e959f5",
+      "title_en": "Okamura: Defense spending of 2 percent of GDP is enough.",
+      "lead_en": "Former Chief of the General Staff, Jiří Šedivý, told Czech Radio that the SPD is harming the Ministry of Defence.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 3,
+        "security": 4,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "security",
+        "politics"
+      ],
+      "primary_topic": "security",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "CT24",
+      "url": "https://ct24.ceskatelevize.cz/clanek/domaci/pavel-rekl-ze-je-zklamany-vykonem-zuny-ve-funkci-ministra-obrany-380189",
+      "published_utc": "2026-12-03T18:21:59Z",
+      "title_raw": "Pavel řekl, že je zklamaný výkonem Zůny ve funkci ministra obrany",
+      "lead_raw": "Prezident Petr Pavel je zklamán z výkonu ministra obrany Jaromíra Zůny (za SPD) ve funkci. Řekl to serveru Deník.cz.",
+      "fingerprint": "d7a56f2ce1f9ceda243166c6258c685c1f096db0fe83441baa3c5169c1c1782c",
+      "id": "d7a56f2ce1f9ceda243166c6258c685c1f096db0fe83441baa3c5169c1c1782c",
+      "title_en": "Paul said he's disappointed in the zone's performance as defense secretary.",
+      "lead_en": "President Petr Pavel is disappointed with the performance of Defense Minister Jaromir Zůny (for the SPD) in office.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 5,
+        "security": 4,
         "foreign_affairs": 0
       },
       "topics": [
@@ -31,49 +82,25 @@
     },
     {
       "source": "iROZHLAS (Domestic)",
-      "url": "https://www.irozhlas.cz/zpravy-domov/kyberutok-na-portal-obcana-umoznil-neaktualizovany-system-roli-hrala-i-lidska_2612012344_dns",
-      "published_utc": "2026-12-01T22:44:00Z",
-      "title_raw": "Kyberútok na Portál občana umožnil neaktualizovaný systém. Roli hrála i lidská chyba, uvedl šéf DIA",
-      "lead_raw": "V kybernetickém útoku na web státní správy Portál občana sehrála svoji roli neaktualizace části portálu a lidská chyba v administraci. V pořadu České televize (ČT) Události, komentáře to v úterý večer řekl ředitel Digitální a informační agentury (DIA) Bohdan Urban.",
-      "fingerprint": "505deaa04bb2083a2da290231141573e3d660b87f1854fc659098c4a8f2636ab",
-      "id": "505deaa04bb2083a2da290231141573e3d660b87f1854fc659098c4a8f2636ab",
-      "title_en": "A cyberattack on the Citizen Portal enabled an unupdated system.",
-      "lead_en": "In the cyber attack on the website of the state administration Portal of the citizen played its role in not updating part of the portal and human error in the administration.",
+      "url": "https://www.irozhlas.cz/zpravy-domov/zuna-ztratil-moji-duveru-rekl-prezident-pavel-z-jeho-vykonu-ve-funkci-ministra_2612031857_vaa",
+      "published_utc": "2026-12-03T17:57:00Z",
+      "title_raw": "Zůna ztratil moji důvěru, řekl prezident Pavel. Z jeho výkonu ve funkci ministra obrany je zklamaný",
+      "lead_raw": "Prezident Petr Pavel je zklamán z výkonu ministra obrany Jaromíra Zůny (SPD) ve funkci. Řekl to ve čtvrtek serveru Deník.cz.",
+      "fingerprint": "9bf91b54628bb164c8d4af965aa18119c19e3bf19a9e42e48fc70ded6489e87b",
+      "id": "9bf91b54628bb164c8d4af965aa18119c19e3bf19a9e42e48fc70ded6489e87b",
+      "title_en": "Zona has lost my trust, President Paul said.",
+      "lead_en": "President Petr Pavel is disappointed with the performance of Defense Minister Jaromir Zoni (SPD) in office.",
       "translation_status": "translated",
       "topic_scores": {
-        "politics": 0,
+        "politics": 8,
         "security": 4,
         "foreign_affairs": 0
       },
       "topics": [
+        "politics",
         "security"
       ],
-      "primary_topic": "security",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "CT24",
-      "url": "https://ct24.ceskatelevize.cz/clanek/domaci/armada-zavadi-nove-uniformy-cernou-na-unisex-stejnokroji-nahradi-hneda-380125",
-      "published_utc": "2026-12-01T19:16:22Z",
-      "title_raw": "Armáda zavádí nové uniformy. Černou na unisex stejnokroji nahradí hnědá",
-      "lead_raw": "V české armádě započalo velké převlékání. Příslušníci ozbrojených sil začali dostávat nové polní stejnokroje.",
-      "fingerprint": "910442106ac061774e70f14b87d883a544a66f62bb430f2c853d9ee11221d87f",
-      "id": "910442106ac061774e70f14b87d883a544a66f62bb430f2c853d9ee11221d87f",
-      "title_en": "The army is introducing new uniforms.",
-      "lead_en": "In the Czech army, a major change of clothes began, and members of the armed forces began receiving new field uniforms.",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 0,
-        "security": 4,
-        "foreign_affairs": 0
-      },
-      "topics": [
-        "security"
-      ],
-      "primary_topic": "security",
+      "primary_topic": "politics",
       "czech_related": true,
       "classification_version": "v3",
       "translation_provider": "nllb200",
@@ -81,50 +108,25 @@
     },
     {
       "source": "Seznam Zpravy",
-      "url": "https://www.seznamzpravy.cz/clanek/obrazem-spoluprace-dronu-obrazem-v-praze-se-pracovalo-na-technologiich-pro-ukrajinu-321858",
-      "published_utc": "2026-12-01T17:10:00Z",
-      "title_raw": "Spolupráce dronů obrazem. V Praze se pracovalo na technologiích pro Ukrajinu",
-      "lead_raw": "Desítky vývojářů, vědců, inženýrů a dalších specialistů se o víkendu zapojily do hackathonu Aerorozvědky. Snažily se nabídnout ekonomicky a technologicky přijatelná řešení například pro válku na Ukrajině.",
-      "fingerprint": "d3dde935016c5b766eb661d62626bde20dd1a3a2496c338cee9cf46f1a85f4e2",
-      "id": "d3dde935016c5b766eb661d62626bde20dd1a3a2496c338cee9cf46f1a85f4e2",
-      "title_en": "In Prague, they were working on technology for Ukraine.",
-      "lead_en": "Dozens of developers, scientists, engineers and other specialists took part in the Aeroscience hackathon over the weekend, trying to offer economically and technologically acceptable solutions, for example, to the war in Ukraine.",
+      "url": "https://www.seznamzpravy.cz/clanek/domaci-politika-pavel-je-zklamany-vykonem-zuny-ve-funkci-ministra-obrany-322151",
+      "published_utc": "2026-12-03T16:03:41Z",
+      "title_raw": "Pavel je zklamaný výkonem Zůny ve funkci ministra obrany",
+      "lead_raw": "Petra Pavla zklamal Jaromír Zůna ve funkci ministra obrany. Podle Pavla Zůna vykonává opatření, která například oslabují obranyschopnost ČR.",
+      "fingerprint": "048cfc739c1c32bcceed4b21f60ae6405eeff76a8583fc5d5901f48820a79e93",
+      "id": "048cfc739c1c32bcceed4b21f60ae6405eeff76a8583fc5d5901f48820a79e93",
+      "title_en": "Paul is disappointed in Zona's performance as defense minister.",
+      "lead_en": "According to Pavel Zón, he is implementing measures that, for example, weaken the defence capabilities of the Czech Republic.",
       "translation_status": "translated",
       "topic_scores": {
-        "politics": 0,
-        "security": 3,
-        "foreign_affairs": 0
-      },
-      "topics": [
-        "security"
-      ],
-      "primary_topic": "security",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "CT24",
-      "url": "https://ct24.ceskatelevize.cz/clanek/domaci/pavel-prijal-na-hrade-nemeckeho-prezidenta-steinmeiera-380107",
-      "published_utc": "2026-12-01T10:11:12Z",
-      "title_raw": "Steinmeier: Německo zůstává v muniční iniciativě. Ukrajinu chce řešit s Babišem",
-      "lead_raw": "Německo chce, aby nadále pokračovala česká muniční iniciativa, a bude se na ní nadále podílet. Po jednání se svým českým protějškem Petrem Pavlem to v úterý v Praze řekl německý prezident Frank-Walter Steinmeier.",
-      "fingerprint": "68e3d4d1e09d7c7407bd44bb020d7d3e7041b66e34da7c0c6e80fafab485611f",
-      "id": "68e3d4d1e09d7c7407bd44bb020d7d3e7041b66e34da7c0c6e80fafab485611f",
-      "title_en": "Germany stays on the ammunition initiative.",
-      "lead_en": "Germany wants the Czech ammunition initiative to continue and will continue to participate in it, German President Frank-Walter Steinmeier said Tuesday in Prague after talks with his Czech counterpart Peter Paul.",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 1,
+        "politics": 4,
         "security": 4,
         "foreign_affairs": 0
       },
       "topics": [
-        "security",
-        "foreign_affairs"
+        "politics",
+        "security"
       ],
-      "primary_topic": "security",
+      "primary_topic": "politics",
       "czech_related": true,
       "classification_version": "v3",
       "translation_provider": "nllb200",

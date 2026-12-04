@@ -1,8 +1,33 @@
 {
-  "updated_at_utc": "2026-12-03T07:37:21Z",
+  "updated_at_utc": "2026-12-04T06:53:46Z",
   "topic": "foreign_affairs",
-  "count": 3,
+  "count": 2,
   "articles": [
+    {
+      "source": "Seznam Zpravy",
+      "url": "https://www.seznamzpravy.cz/clanek/domaci-politika-dalsi-ruske-provokace-ukazaly-ze-neni-prostor-pro-zadne-ustupky-rekl-tusk-322136",
+      "published_utc": "2026-12-03T14:26:08Z",
+      "title_raw": "Další ruské provokace ukázaly, že není prostor pro žádné ústupky, řekl Tusk",
+      "lead_raw": "Hlavním tématem mezivládních konzultací ve Varšavě byla otázka bezpečnosti. Polský premiér Donald Tusk, který ve Varšavě přivítal českého premiéra Andreje Babiše, Tusk uvedl, že Rusko se snaží nás zastrašovat a rozdělovat.",
+      "fingerprint": "d509fa98c56ae910feeb31b7cd1ae56f3cc42f84e36cfc6f24f5f88e1403db94",
+      "id": "d509fa98c56ae910feeb31b7cd1ae56f3cc42f84e36cfc6f24f5f88e1403db94",
+      "title_en": "Other Russian provocations have shown there's no room for any concessions, Tusk said.",
+      "lead_en": "Polish Prime Minister Donald Tusk, who welcomed Czech Prime Minister Andrzej Babiš in Warsaw, Tusk said that Russia is trying to intimidate and divide us.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 1,
+        "security": 1,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "foreign_affairs"
+      ],
+      "primary_topic": "foreign_affairs",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
     {
       "source": "iROZHLAS (Domestic)",
       "url": "https://www.irozhlas.cz/zpravy-domov/deti-uprchliku-nemaji-byt-zavrene-v-detenci-zduraznuje-pravnicka-ktera-uspela-se_2612030010_jar",
@@ -23,57 +48,6 @@
         "foreign_affairs"
       ],
       "primary_topic": "foreign_affairs",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "CT24",
-      "url": "https://ct24.ceskatelevize.cz/clanek/domaci/evropska-komise-umoznila-vyplatit-agrofertu-dotace-ve-vysi-318-milionu-eur-380118",
-      "published_utc": "2026-12-01T13:50:45Z",
-      "title_raw": "Evropská komise umožnila vyplatit Agrofertu dotace ve výši 3,18 milionu eur",
-      "lead_raw": "Evropská komise (EK) v úterý umožnila proplacení dotací firmám z holdingu Agrofert ve výši 3,18 milionu eur (zhruba 77 milionů korun) z Evropského zemědělského fondu pro rozvoj venkova (EZFRV), jejichž proplácení v září dočasně přerušila kvůli pokračujícímu prověřování v kauze střetu zájmů premiéra Andreje Babiše (ANO). Informovala o tom mluvčí EK.",
-      "fingerprint": "c3474ced5282b3823f11ca80ce561031fde8ab95dc5ff93c6fb8846b9a65d48a",
-      "id": "c3474ced5282b3823f11ca80ce561031fde8ab95dc5ff93c6fb8846b9a65d48a",
-      "title_en": "The European Commission has authorised the payment of a grant of EUR 3.18 million to Agroferto",
-      "lead_en": "The European Commission (EC) on Tuesday authorised the repayment of €3.18 million (about CZK 77 million) in grants to Agrofert holding companies from the European Agricultural Fund for Rural Development (EAFRD), which it temporarily suspended in September due to the ongoing investigation into a conflict of interest by Prime Minister Andrey Babiš (ANO).",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 1,
-        "security": 0,
-        "foreign_affairs": 4
-      },
-      "topics": [
-        "foreign_affairs"
-      ],
-      "primary_topic": "foreign_affairs",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "CT24",
-      "url": "https://ct24.ceskatelevize.cz/clanek/domaci/pavel-prijal-na-hrade-nemeckeho-prezidenta-steinmeiera-380107",
-      "published_utc": "2026-12-01T10:11:12Z",
-      "title_raw": "Steinmeier: Německo zůstává v muniční iniciativě. Ukrajinu chce řešit s Babišem",
-      "lead_raw": "Německo chce, aby nadále pokračovala česká muniční iniciativa, a bude se na ní nadále podílet. Po jednání se svým českým protějškem Petrem Pavlem to v úterý v Praze řekl německý prezident Frank-Walter Steinmeier.",
-      "fingerprint": "68e3d4d1e09d7c7407bd44bb020d7d3e7041b66e34da7c0c6e80fafab485611f",
-      "id": "68e3d4d1e09d7c7407bd44bb020d7d3e7041b66e34da7c0c6e80fafab485611f",
-      "title_en": "Germany stays on the ammunition initiative.",
-      "lead_en": "Germany wants the Czech ammunition initiative to continue and will continue to participate in it, German President Frank-Walter Steinmeier said Tuesday in Prague after talks with his Czech counterpart Peter Paul.",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 1,
-        "security": 4,
-        "foreign_affairs": 0
-      },
-      "topics": [
-        "security",
-        "foreign_affairs"
-      ],
-      "primary_topic": "security",
       "czech_related": true,
       "classification_version": "v3",
       "translation_provider": "nllb200",
