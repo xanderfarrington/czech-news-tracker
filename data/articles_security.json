@@ -1,8 +1,59 @@
 {
-  "updated_at_utc": "2026-12-04T06:53:46Z",
+  "updated_at_utc": "2026-12-04T17:07:07Z",
   "topic": "security",
-  "count": 5,
+  "count": 7,
   "articles": [
+    {
+      "source": "Seznam Zpravy",
+      "url": "https://www.seznamzpravy.cz/clanek/domaci-zivot-v-cesku-petka-sz-kdo-skodi-ceske-obrane-a-jake-vtipy-uz-nepotrebujeme-slyset-322196",
+      "published_utc": "2026-12-04T16:00:00Z",
+      "title_raw": "Pětka SZ: Kdo škodí české obraně a jaké „vtipy“ už nepotřebujeme slyšet",
+      "lead_raw": "Vážení čtenáři, Česko už zná finální podobu rozpočtu na příští rok. Poslanci ho odhlasovali s 386miliardovým schodkem, zadlužování státu tak prozatím nebrzdí.",
+      "fingerprint": "e9c1ced656ad4e4a3933a5e7298c767bd6c6cfc9a43987cbf7b11bc54faa238c",
+      "id": "e9c1ced656ad4e4a3933a5e7298c767bd6c6cfc9a43987cbf7b11bc54faa238c",
+      "title_en": "Five SZ: Who's hurting the Czech defense and what kind of stories we don't need to hear anymore",
+      "lead_en": "Dear readers, the Czech Republic already knows the final form of the budget for next year, which the deputies voted on with a deficit of 386 billion.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 2,
+        "security": 3,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "security"
+      ],
+      "primary_topic": "security",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "iROZHLAS (Domestic)",
+      "url": "https://www.irozhlas.cz/zpravy-domov/pavel-nebude-pozadovat-odvolani-zuny-babis-si-ma-vyhodnotit-zda-s-hlavou-statu_2612040817_adn",
+      "published_utc": "2026-12-04T07:17:00Z",
+      "title_raw": "Pavel nebude požadovat odvolání Zůny. Babiš si má vyhodnotit, zda s hlavou státu sdílí obavy o obranu",
+      "lead_raw": "Prezident Petr Pavel nebude na páteční schůzce s premiérem Andrejem Babišem (ANO) po předsedovi vlády požadovat odvolání ministra obrany Jaromíra Zůny (za SPD). Novinářům při příchodu na Pražský hrad řekl, že je na Babišovi, aby si vyhodnotil, zda s hlavou státu sdílí pohled na rizika v oblasti obrany.",
+      "fingerprint": "7891b201568a110235f5c9b049ca05f8b2b0db6f0e7e2c475042d785a5b6c8b0",
+      "id": "7891b201568a110235f5c9b049ca05f8b2b0db6f0e7e2c475042d785a5b6c8b0",
+      "title_en": "Paul's not going to appeal the district court's decision, but the grandmother's going to see if she shares her defense concerns with the head of state.",
+      "lead_en": "President Petr Pavel will not be meeting with Prime Minister Andrey Babiš (ANO) on Friday after the Prime Minister demanded the resignation of Defense Minister Jaromir Zóna (from the SPD).",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 4,
+        "security": 4,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics",
+        "security"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
     {
       "source": "iROZHLAS (Domestic)",
       "url": "https://www.irozhlas.cz/zpravy-domov/pavlovi-dosla-trpelivost-zuna-je-fackovaci-panak-podle-novinare-ceske-obrane_2612040600_cen",

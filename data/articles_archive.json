@@ -1,7 +1,233 @@
 {
-  "updated_at_utc": "2026-12-04T06:53:46Z",
-  "count": 258,
+  "updated_at_utc": "2026-12-04T17:07:07Z",
+  "count": 268,
   "articles": [
+    {
+      "source": "Seznam Zpravy",
+      "url": "https://www.seznamzpravy.cz/clanek/domaci-zivot-v-cesku-petka-sz-kdo-skodi-ceske-obrane-a-jake-vtipy-uz-nepotrebujeme-slyset-322196",
+      "published_utc": "2026-12-04T16:00:00Z",
+      "title_raw": "Pětka SZ: Kdo škodí české obraně a jaké „vtipy“ už nepotřebujeme slyšet",
+      "lead_raw": "Vážení čtenáři, Česko už zná finální podobu rozpočtu na příští rok. Poslanci ho odhlasovali s 386miliardovým schodkem, zadlužování státu tak prozatím nebrzdí.",
+      "fingerprint": "e9c1ced656ad4e4a3933a5e7298c767bd6c6cfc9a43987cbf7b11bc54faa238c",
+      "id": "e9c1ced656ad4e4a3933a5e7298c767bd6c6cfc9a43987cbf7b11bc54faa238c",
+      "title_en": "Five SZ: Who's hurting the Czech defense and what kind of stories we don't need to hear anymore",
+      "lead_en": "Dear readers, the Czech Republic already knows the final form of the budget for next year, which the deputies voted on with a deficit of 386 billion.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 2,
+        "security": 3,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "security"
+      ],
+      "primary_topic": "security",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "Seznam Zpravy",
+      "url": "https://www.seznamzpravy.cz/clanek/domaci-politika-ukladna-vrazda-a-nektere-dalsi-ciny-budou-zrejme-nepromlcitelne-322228",
+      "published_utc": "2026-12-04T14:13:08Z",
+      "title_raw": "Úkladná vražda a některé další činy budou zřejmě nepromlčitelné",
+      "lead_raw": "Poslanecká sněmovna schválila zařazení několika trestných činů mezi nepromlčitelné, změnu ještě musí posoudit Senát. Ten také posoudí možnost rozšíření pravidel trestného činu neplacení výživného.",
+      "fingerprint": "dc42f2a8374dc0eb7ffae594ddab34652c6f6aecdc22ed2593b1727e401a2a98",
+      "id": "dc42f2a8374dc0eb7ffae594ddab34652c6f6aecdc22ed2593b1727e401a2a98",
+      "title_en": "The mass murder and some other crimes will probably be unstoppable.",
+      "lead_en": "The House of Representatives has approved the classification of several criminal offences as indefensible, and the Senate has yet to consider the amendment.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 3,
+        "security": 0,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "iROZHLAS (Domestic)",
+      "url": "https://www.irozhlas.cz/zpravy-domov/poslanci-schvalili-rozsireni-trestneho-cinu-neplaceni-vyzivneho-odpurci-navrhuji_2612041455_bod",
+      "published_utc": "2026-12-04T13:55:00Z",
+      "title_raw": "Poslanci schválili rozšíření trestného činu neplacení výživného. Odpůrci navrhují alternativní tresty",
+      "lead_raw": "Úpravu trestného činu neplacení výživného zřejmě čeká rozšíření. Předpokládá to novela koaličních poslanců, kterou v pátek schválila Sněmovna hlasy 77 ze 128 přítomných poslanců.",
+      "fingerprint": "0bbc128563823f489938862e7f375c13225b615a807cfcae24026d0f2820d6c4",
+      "id": "0bbc128563823f489938862e7f375c13225b615a807cfcae24026d0f2820d6c4",
+      "title_en": "Members approved the extension of the penalty of non-payment of alimony.",
+      "lead_en": "The provision for the offence of non-payment of maintenance is likely to be extended, according to a coalition amendment passed by the House of Commons on Friday by 77 votes out of 128 in attendance.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 6,
+        "security": 0,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "iROZHLAS (Domestic)",
+      "url": "https://www.irozhlas.cz/zpravy-domov/babis-si-nemuze-dovolit-konflikt-s-spd-proto-lici-spor-mezi-pavlem-a-zunou-jako_2612041443_kvr",
+      "published_utc": "2026-12-04T12:43:00Z",
+      "title_raw": "Babiš si nemůže dovolit konflikt s SPD. Proto líčí spor mezi Pavlem a Zůnou jako osobní, usuzuje politolog",
+      "lead_raw": "Prezident Petr Pavel se v pátek sešel s premiérem Andrejem Babišem (ANO) poté, co několikrát kritizoval počínání ministra obrany Jaromíra Zůny (za SPD). Jeho kroky jsou podle prezidenta v poslední době destruktivní a škodící Česku.",
+      "fingerprint": "4182c9db2a2f0263f0e936ba5aecf43e7cb23ada81c9a9fe22bb0a38eced5ebf",
+      "id": "4182c9db2a2f0263f0e936ba5aecf43e7cb23ada81c9a9fe22bb0a38eced5ebf",
+      "title_en": "Granny cannot afford a conflict with the SPD.",
+      "lead_en": "President Petr Pavel met with Prime Minister Andrej Babiš (ANO) on Friday after repeatedly criticizing the actions of Defense Minister Jaromir Zóna (for the SPD).",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 3,
+        "security": 1,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "Seznam Zpravy",
+      "url": "https://www.seznamzpravy.cz/clanek/domaci-zivot-v-cesku-podminky-docasne-ochrany-ukrajincu-v-cesku-se-zprisni-schvalila-snemovna-322210",
+      "published_utc": "2026-12-04T11:21:12Z",
+      "title_raw": "Podmínky dočasné ochrany Ukrajinců v Česku se zpřísní, schválila Sněmovna",
+      "lead_raw": "Sněmovna schválila takzvaný lex Ukrajina, který mimo jiné zkracuje dobu zvýšené podpory pro uprchlíky nebo jim stanovuje přísnější podmínky.",
+      "fingerprint": "2e4db599fcd1279b7ca93d18240d92ae1f851a1105bc38d7e83cce6470533fdc",
+      "id": "2e4db599fcd1279b7ca93d18240d92ae1f851a1105bc38d7e83cce6470533fdc",
+      "title_en": "Conditions for the temporary protection of Ukrainians in the Czech Republic to be tightened, approved by Parliament",
+      "lead_en": "Parliament approved the so-called lex of Ukraine, which, among other things, shortened the period of increased support for refugees or set stricter conditions for them.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 4,
+        "security": 0,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "iROZHLAS (Domestic)",
+      "url": "https://www.irozhlas.cz/zpravy-domov/pravidla-pro-docasnou-ochranu-ukrajincu-se-v-cesku-zprisni-zmeny-schvalila_2612041208_kvr",
+      "published_utc": "2026-12-04T11:08:00Z",
+      "title_raw": "Pravidla pro dočasnou ochranu Ukrajinců se v Česku zpřísní. Změny schválila Sněmovna",
+      "lead_raw": "Podmínky dočasné ochrany Ukrajinců, kteří do Česka uprchli před ruskou agresí, budou během příštího roku zpřísněny. Změny má přinést vládní návrh zákona, který v pátek Sněmovna schválila.",
+      "fingerprint": "1d32eb94a5699568779877cb572060475f1fc4293ab669d1ba749227eaaeb297",
+      "id": "1d32eb94a5699568779877cb572060475f1fc4293ab669d1ba749227eaaeb297",
+      "title_en": "The rules for the temporary protection of Ukrainians will be tightened in the Czech Republic.",
+      "lead_en": "The conditions for the temporary protection of Ukrainians fleeing Russian aggression to the Czech Republic will be tightened over the next year, as amended by a government bill passed by the parliament on Friday.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 6,
+        "security": 0,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "Aktualne.cz",
+      "url": "https://zpravy.aktualne.cz/domaci/podminky-docasne-ochrany-ukrajincu-v-cesku-se-zprisni-snemovna-to-schvalila/r~aaa29206c3aeaaca1637e19e1003adfc",
+      "published_utc": "2026-12-04T10:48:00Z",
+      "title_raw": "Podmínky dočasné ochrany Ukrajinců v Česku se zpřísní, Sněmovna to schválila",
+      "lead_raw": "Podmínky dočasné ochrany Ukrajinců, kteří do Česka uprchli před ruskou agresí, budou během příštího roku zpřísněny. Změny má přinést vládní návrh zákona, který v pátek schválila Sněmovna.",
+      "fingerprint": "55408eaad7d9d5de724707940ae5c5c0939a670e78e24c12bd4b26c929b37188",
+      "id": "55408eaad7d9d5de724707940ae5c5c0939a670e78e24c12bd4b26c929b37188",
+      "title_en": "The conditions for the temporary protection of Ukrainians in the Czech Republic will be tightened.",
+      "lead_en": "The terms of temporary protection for Ukrainians fleeing Russian aggression to the Czech Republic will be tightened over the next year.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 6,
+        "security": 0,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "CT24",
+      "url": "https://ct24.ceskatelevize.cz/clanek/domaci/poslanci-budou-schvalovat-zprisneni-docasne-ochrany-uprchliku-z-ukrajiny-380198",
+      "published_utc": "2026-12-04T08:01:48Z",
+      "title_raw": "Sněmovna schválila nepromlčitelnost úkladné vraždy a dalších činů s úmyslným usmrcením",
+      "lead_raw": "Úkladná vražda a další činy s úmyslným usmrcením se zřejmě zařadí k nepromlčitelným. Sněmovna to schválila v novele o úpravě trestného činu neplacení výživného, jehož definice by se měla rozšířit.",
+      "fingerprint": "7e0ac15c23062f129000478bdf05c06727afb9d20cbfd28db9e7c7e84f022b0e",
+      "id": "7e0ac15c23062f129000478bdf05c06727afb9d20cbfd28db9e7c7e84f022b0e",
+      "title_en": "The House approved the immutability of premeditated murder and other acts of deliberate execution.",
+      "lead_en": "Deliberate homicide and other acts of deliberate execution are likely to be classified as immutable, as the House has approved in a new amendment to the non-payment of alimony crime, the definition of which should be broadened.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 4,
+        "security": 0,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "iROZHLAS (Domestic)",
+      "url": "https://www.irozhlas.cz/zpravy-domov/pavel-nebude-pozadovat-odvolani-zuny-babis-si-ma-vyhodnotit-zda-s-hlavou-statu_2612040817_adn",
+      "published_utc": "2026-12-04T07:17:00Z",
+      "title_raw": "Pavel nebude požadovat odvolání Zůny. Babiš si má vyhodnotit, zda s hlavou státu sdílí obavy o obranu",
+      "lead_raw": "Prezident Petr Pavel nebude na páteční schůzce s premiérem Andrejem Babišem (ANO) po předsedovi vlády požadovat odvolání ministra obrany Jaromíra Zůny (za SPD). Novinářům při příchodu na Pražský hrad řekl, že je na Babišovi, aby si vyhodnotil, zda s hlavou státu sdílí pohled na rizika v oblasti obrany.",
+      "fingerprint": "7891b201568a110235f5c9b049ca05f8b2b0db6f0e7e2c475042d785a5b6c8b0",
+      "id": "7891b201568a110235f5c9b049ca05f8b2b0db6f0e7e2c475042d785a5b6c8b0",
+      "title_en": "Paul's not going to appeal the district court's decision, but the grandmother's going to see if she shares her defense concerns with the head of state.",
+      "lead_en": "President Petr Pavel will not be meeting with Prime Minister Andrey Babiš (ANO) on Friday after the Prime Minister demanded the resignation of Defense Minister Jaromir Zóna (from the SPD).",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 4,
+        "security": 4,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics",
+        "security"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
     {
       "source": "iROZHLAS (Domestic)",
       "url": "https://www.irozhlas.cz/zpravy-domov/pavlovi-dosla-trpelivost-zuna-je-fackovaci-panak-podle-novinare-ceske-obrane_2612040600_cen",
@@ -67,6 +293,31 @@
         "politics": 5,
         "security": 0,
         "foreign_affairs": 0
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "CT24",
+      "url": "https://ct24.ceskatelevize.cz/clanek/domaci/pavel-bude-jednat-s-babisem-resit-maji-antimonopolni-urad-ci-bezpecnost-380194",
+      "published_utc": "2026-12-04T02:47:35Z",
+      "title_raw": "Zůna musí věnovat víc času řízení resortu, řekl Babiš po jednání s Pavlem",
+      "lead_raw": "Ministr obrany Jaromír Zůna (za SPD) musí podle premiéra Andreje Babiše (ANO) věnovat víc času řízení resortu než cestám do zahraničí a návštěvám velvyslanectví. Babiš to řekl po jednání s prezidentem Petrem Pavlem na Pražském hradě.",
+      "fingerprint": "4d07ce58358813caf80c5fda985690317f83dac51d6369edd1fe207f2c1c6623",
+      "id": "4d07ce58358813caf80c5fda985690317f83dac51d6369edd1fe207f2c1c6623",
+      "title_en": "Zona needs to spend more time running the resort, said Grandma after talking to Paul",
+      "lead_en": "According to Prime Minister Andrey Babiš (ANO), Minister of Defence Jaromír Zóna (for the SPD) must spend more time managing the resort than traveling abroad and visiting the embassy.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 3,
+        "security": 1,
+        "foreign_affairs": 1
       },
       "topics": [
         "politics"
