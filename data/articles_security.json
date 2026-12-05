@@ -1,8 +1,83 @@
 {
-  "updated_at_utc": "2026-12-05T10:50:21Z",
+  "updated_at_utc": "2026-12-05T20:37:56Z",
   "topic": "security",
   "count": 9,
   "articles": [
+    {
+      "source": "iROZHLAS (World)",
+      "url": "https://www.irozhlas.cz/zpravy-svet/byvaly-armadni-psychiatr-odsouzeny-za-vrazdu-13-lidi-byl-v-usa-popraven_2612052114_jor",
+      "published_utc": "2026-12-05T20:14:00Z",
+      "title_raw": "Bývalý armádní psychiatr odsouzený za vraždu 13 lidí byl v USA popraven zastřelením",
+      "lead_raw": "Na vojenské základně Fort Hood popravčí četa zastřelila bývalého majora americké armády Nidala Hasana, odsouzeného k trestu smrti za vraždu 13 lidí na téže texaské základně v roce 2009. Informují o tom zahraniční tiskové agentury.",
+      "fingerprint": "b76668cf242a0a6bffd19873fff8c7eabef0ce5082569720e5e7d980eb735156",
+      "id": "b76668cf242a0a6bffd19873fff8c7eabef0ce5082569720e5e7d980eb735156",
+      "title_en": "A former army psychiatrist convicted of killing 13 people was executed by firing squad in the United States.",
+      "lead_en": "At Fort Hood, a firing squad shot former U.S. Army Major Nidal Hassan, who was sentenced to death for killing 13 people at the same Texas base in 2009, foreign news agencies reported.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 0,
+        "security": 5,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "security"
+      ],
+      "primary_topic": "security",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "Aktualne.cz",
+      "url": "https://zpravy.aktualne.cz/zahranici/poprava-vraha-na-americke-zakladne-buh-je-velky-kricel-zatimco-do-nej-strileli/r~aaa2902fd69ea828bf64c1a45cab63a9",
+      "published_utc": "2026-12-05T20:12:00Z",
+      "title_raw": "Poprava na americké základně. „Bůh je velký,“ křičel, když předtím masakroval vojáky",
+      "lead_raw": "Na vojenské základně Fort Hood popravčí četa v sobotu zastřelila bývalého majora americké armády Nidala Hasana, odsouzeného k trestu smrti za vraždu 13 lidí na téže texaské základně v roce 2009. Informují o tom zahraniční tiskové agentury.",
+      "fingerprint": "b053c6b56db36ca8a2bfc64a39cd020043910879c7fa6b15e96ac921a390cae8",
+      "id": "b053c6b56db36ca8a2bfc64a39cd020043910879c7fa6b15e96ac921a390cae8",
+      "title_en": "\"God is great\", he shouted when he massacred soldiers earlier.",
+      "lead_en": "At Fort Hood military base, a firing squad on Saturday shot former U.S. Army Major Nidal Hassan, sentenced to death for killing 13 people at the same Texas base in 2009, foreign news agencies reported.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 0,
+        "security": 5,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "security"
+      ],
+      "primary_topic": "security",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "CT24",
+      "url": "https://ct24.ceskatelevize.cz/clanek/svet/v-usa-popravili-byvaleho-vojaka-odsouzeneho-za-vrazdu-13-lidi-380235",
+      "published_utc": "2026-12-05T19:33:06Z",
+      "title_raw": "V USA popravili bývalého vojáka odsouzeného za vraždu 13 lidí",
+      "lead_raw": "Na vojenské základně Fort Hood popravčí četa zastřelila bývalého majora americké armády Nidala Hasana, odsouzeného k trestu smrti za vraždu třinácti lidí na téže texaské základně v roce 2009. Informují o tom v sobotu večer SEČ agentury AP a Reuters.",
+      "fingerprint": "c6d2f445086dab333e7536a37171b371ef5f459007f6939bb0be50992ba2744d",
+      "id": "c6d2f445086dab333e7536a37171b371ef5f459007f6939bb0be50992ba2744d",
+      "title_en": "In the United States , a former soldier convicted of murdering 13 people was executed .",
+      "lead_en": "At Fort Hood, a firing squad shot former U.S. Army Major Nidal Hassan, who was sentenced to death for killing 13 people at the same Texas base in 2009.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 0,
+        "security": 5,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "security"
+      ],
+      "primary_topic": "security",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
     {
       "source": "iROZHLAS (Domestic)",
       "url": "https://www.irozhlas.cz/zpravy-domov/mam-obavy-aby-vubec-slo-napravit-predseda-vyboru-pro-obranu-jednal-s-prezidentem_2612042215_vsn",
@@ -151,84 +226,6 @@
         "politics"
       ],
       "primary_topic": "security",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "CT24",
-      "url": "https://ct24.ceskatelevize.cz/clanek/domaci/pavel-rekl-ze-je-zklamany-vykonem-zuny-ve-funkci-ministra-obrany-380189",
-      "published_utc": "2026-12-03T18:21:59Z",
-      "title_raw": "Pavel řekl, že je zklamaný výkonem Zůny ve funkci ministra obrany",
-      "lead_raw": "Prezident Petr Pavel je zklamán z výkonu ministra obrany Jaromíra Zůny (za SPD) ve funkci. Řekl to serveru Deník.cz.",
-      "fingerprint": "d7a56f2ce1f9ceda243166c6258c685c1f096db0fe83441baa3c5169c1c1782c",
-      "id": "d7a56f2ce1f9ceda243166c6258c685c1f096db0fe83441baa3c5169c1c1782c",
-      "title_en": "Paul said he's disappointed in the zone's performance as defense secretary.",
-      "lead_en": "President Petr Pavel is disappointed with the performance of Defense Minister Jaromir Zůny (for the SPD) in office.",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 5,
-        "security": 4,
-        "foreign_affairs": 0
-      },
-      "topics": [
-        "politics",
-        "security"
-      ],
-      "primary_topic": "politics",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "iROZHLAS (Domestic)",
-      "url": "https://www.irozhlas.cz/zpravy-domov/zuna-ztratil-moji-duveru-rekl-prezident-pavel-z-jeho-vykonu-ve-funkci-ministra_2612031857_vaa",
-      "published_utc": "2026-12-03T17:57:00Z",
-      "title_raw": "Zůna ztratil moji důvěru, řekl prezident Pavel. Z jeho výkonu ve funkci ministra obrany je zklamaný",
-      "lead_raw": "Prezident Petr Pavel je zklamán z výkonu ministra obrany Jaromíra Zůny (SPD) ve funkci. Řekl to ve čtvrtek serveru Deník.cz.",
-      "fingerprint": "9bf91b54628bb164c8d4af965aa18119c19e3bf19a9e42e48fc70ded6489e87b",
-      "id": "9bf91b54628bb164c8d4af965aa18119c19e3bf19a9e42e48fc70ded6489e87b",
-      "title_en": "Zona has lost my trust, President Paul said.",
-      "lead_en": "President Petr Pavel is disappointed with the performance of Defense Minister Jaromir Zoni (SPD) in office.",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 8,
-        "security": 4,
-        "foreign_affairs": 0
-      },
-      "topics": [
-        "politics",
-        "security"
-      ],
-      "primary_topic": "politics",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "Seznam Zpravy",
-      "url": "https://www.seznamzpravy.cz/clanek/domaci-politika-pavel-je-zklamany-vykonem-zuny-ve-funkci-ministra-obrany-322151",
-      "published_utc": "2026-12-03T16:03:41Z",
-      "title_raw": "Pavel je zklamaný výkonem Zůny ve funkci ministra obrany",
-      "lead_raw": "Petra Pavla zklamal Jaromír Zůna ve funkci ministra obrany. Podle Pavla Zůna vykonává opatření, která například oslabují obranyschopnost ČR.",
-      "fingerprint": "048cfc739c1c32bcceed4b21f60ae6405eeff76a8583fc5d5901f48820a79e93",
-      "id": "048cfc739c1c32bcceed4b21f60ae6405eeff76a8583fc5d5901f48820a79e93",
-      "title_en": "Paul is disappointed in Zona's performance as defense minister.",
-      "lead_en": "According to Pavel Zón, he is implementing measures that, for example, weaken the defence capabilities of the Czech Republic.",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 4,
-        "security": 4,
-        "foreign_affairs": 0
-      },
-      "topics": [
-        "politics",
-        "security"
-      ],
-      "primary_topic": "politics",
       "czech_related": true,
       "classification_version": "v3",
       "translation_provider": "nllb200",

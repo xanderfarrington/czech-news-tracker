@@ -1,32 +1,6 @@
 {
-  "updated_at_utc": "2026-12-05T10:50:21Z",
+  "updated_at_utc": "2026-12-05T20:37:56Z",
   "topic": "foreign_affairs",
-  "count": 1,
-  "articles": [
-    {
-      "source": "Seznam Zpravy",
-      "url": "https://www.seznamzpravy.cz/clanek/domaci-politika-dalsi-ruske-provokace-ukazaly-ze-neni-prostor-pro-zadne-ustupky-rekl-tusk-322136",
-      "published_utc": "2026-12-03T14:26:08Z",
-      "title_raw": "Další ruské provokace ukázaly, že není prostor pro žádné ústupky, řekl Tusk",
-      "lead_raw": "Hlavním tématem mezivládních konzultací ve Varšavě byla otázka bezpečnosti. Polský premiér Donald Tusk, který ve Varšavě přivítal českého premiéra Andreje Babiše, Tusk uvedl, že Rusko se snaží nás zastrašovat a rozdělovat.",
-      "fingerprint": "d509fa98c56ae910feeb31b7cd1ae56f3cc42f84e36cfc6f24f5f88e1403db94",
-      "id": "d509fa98c56ae910feeb31b7cd1ae56f3cc42f84e36cfc6f24f5f88e1403db94",
-      "title_en": "Other Russian provocations have shown there's no room for any concessions, Tusk said.",
-      "lead_en": "Polish Prime Minister Donald Tusk, who welcomed Czech Prime Minister Andrzej Babiš in Warsaw, Tusk said that Russia is trying to intimidate and divide us.",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 1,
-        "security": 1,
-        "foreign_affairs": 0
-      },
-      "topics": [
-        "foreign_affairs"
-      ],
-      "primary_topic": "foreign_affairs",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    }
-  ]
+  "count": 0,
+  "articles": []
 }
