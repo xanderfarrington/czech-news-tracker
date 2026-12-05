@@ -1,8 +1,83 @@
 {
-  "updated_at_utc": "2026-12-05T01:03:05Z",
+  "updated_at_utc": "2026-12-05T10:50:21Z",
   "keep_hours": 48,
-  "count": 30,
+  "count": 26,
   "articles": [
+    {
+      "source": "iROZHLAS (Domestic)",
+      "url": "https://www.irozhlas.cz/zpravy-domov/tydenik-irozhlasu-schuzka-na-benzince-dalsi-promlcena-dotace-a-blizici-se_2612050800_jkd",
+      "published_utc": "2026-12-05T07:00:00Z",
+      "title_raw": "Týdeník iROZHLASu: schůzka na benzince, další promlčená dotace a blížící se hodnocení ministrů",
+      "lead_raw": "V prvním prosincovém týdnu psal web iROZHLAS.cz o zakázkách v Krkonošském národním parku, znaleckém posudku z případu Viktorky brutálně usmrcené svým otcem i o blížícím se premiérově hodnocení ministrů. Redakce dál sleduje také přidělování dotací dceřinkám Agrofertu, po Pekárně Zelená louka se podívala na agropodnik Cerea.",
+      "fingerprint": "c70223a37b0cd2de3b06d216c0f9818b8d6b4c6cf43051a29d81f96b0ba1d5ed",
+      "id": "c70223a37b0cd2de3b06d216c0f9818b8d6b4c6cf43051a29d81f96b0ba1d5ed",
+      "title_en": "IROZHLAS weekly: meeting at the gas station, further silenced subsidies and upcoming ministerial evaluation",
+      "lead_en": "In the first week of December, the website iROZHLAS.cz wrote about the contracts in the Krkonoše National Park, the expert assessment of the case of Viktorka brutally killed by her father and about the upcoming Prime Minister's assessment of ministers.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 5,
+        "security": 0,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "iROZHLAS (Domestic)",
+      "url": "https://www.irozhlas.cz/zpravy-domov/cesko-rychle-starne-resorty-prace-a-zdravotnictvi-se-budou-sblizovat-ve-hre-je-i_2612050700_jgr",
+      "published_utc": "2026-12-05T06:00:00Z",
+      "title_raw": "Česko rychle stárne, resorty práce a zdravotnictví se budou sbližovat. Ve hře je i nový vládní zmocněnec",
+      "lead_raw": "Jak se může Česko připravit na stárnutí populace? I na to se zaměřují společně ministerstva práce a sociálních věcí a zdravotnictví.",
+      "fingerprint": "c14af44d0e351edeef94df2e8af318079c7bae35b814f72d4977fddaba53da47",
+      "id": "c14af44d0e351edeef94df2e8af318079c7bae35b814f72d4977fddaba53da47",
+      "title_en": "The Czech Republic is aging rapidly, labor and health sectors are coming closer together, and a new government official is at stake.",
+      "lead_en": "How can the Czech Republic prepare for an ageing population?",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 4,
+        "security": 0,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "iROZHLAS (Domestic)",
+      "url": "https://www.irozhlas.cz/zpravy-domov/dobrovolnik-bojoval-proti-rusum-navzdory-zakazu-prezidenta-trestny-cin-nespachal_2612050500_hrk",
+      "published_utc": "2026-12-05T04:00:00Z",
+      "title_raw": "Dobrovolník bojoval proti Rusům navzdory zákazu prezidenta. Trestný čin nespáchal, rozhodl úřad Bradáčové",
+      "lead_raw": "Před Nejvyšším státním zastupitelstvím obstálo rozhodnutí o zastavení trestního stíhání muže, který bez povolení prezidenta republiky bojoval na Ukrajině proti ruským okupantům. Tento závěr redakci iROZHLAS.cz potvrdil úřad nejvyšší žalobkyně Lenky Bradáčové.",
+      "fingerprint": "7fc03746b74fe01ac4e2a308530c58bd8ca63fce58eda1c5a51530f27353ec51",
+      "id": "7fc03746b74fe01ac4e2a308530c58bd8ca63fce58eda1c5a51530f27353ec51",
+      "title_en": "The volunteer fought against the Russians despite the President's ban.",
+      "lead_en": "The Supreme Prosecutor's Office has decided to suspend the prosecution of a man who fought against Russian occupiers in Ukraine without the President's permission.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 4,
+        "security": 0,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
     {
       "source": "iROZHLAS (Domestic)",
       "url": "https://www.irozhlas.cz/zpravy-domov/senator-sobotka-chceme-zrusit-zestatneni-stavebnich-uredniku-napadame_2612050010_bod",
@@ -579,181 +654,6 @@
         "foreign_affairs"
       ],
       "primary_topic": "foreign_affairs",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "iROZHLAS (World)",
-      "url": "https://www.irozhlas.cz/zpravy-svet/socialni-demokrate-v-eu-vladnou-uz-jen-ve-trech-statech-vetsi-dil-moci-chteji-i_2612030700_vdv",
-      "published_utc": "2026-12-03T06:00:00Z",
-      "title_raw": "Sociální demokraté v EU vládnou už jen ve třech státech. Větší díl moci chtějí i Babišovi Patrioti",
-      "lead_raw": "Sociální demokraté ve Španělsku i Švédsku míří po událostech minulého týdne do opozice. Na vině jsou národní témata, ale trend je evidentní napříč Evropskou unií – sociální demokracie vládne jen ve třech členských státech méně než dvěma procentům populace.",
-      "fingerprint": "b53e37a459d294980e0b1f8b020ee1ced002576a85d8d187e0b5e95413f4617d",
-      "id": "b53e37a459d294980e0b1f8b020ee1ced002576a85d8d187e0b5e95413f4617d",
-      "title_en": "The Social Democrats in the EU are now in power in just three states.",
-      "lead_en": "Social democrats in Spain and Sweden are heading for the opposition after last week's events.The blame lies with national issues, but the trend is evident across the European Union social democracy rules less than two percent of the population in only three Member States.",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 5,
-        "security": 0,
-        "foreign_affairs": 0
-      },
-      "topics": [
-        "politics"
-      ],
-      "primary_topic": "politics",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "Aktualne.cz",
-      "url": "https://zpravy.aktualne.cz/domaci/kvuli-turkovi-opousti-ministerstvo-influencer-se-rozesel-s-motoristy-macinka-to-nechape/r~aaa297cb80e1fee2139e80fd31f10888",
-      "published_utc": "2026-12-03T05:22:00Z",
-      "title_raw": "Kvůli Turkovi opouští ministerstvo. Influencer se rozešel s Motoristy, Macinka to nechápe",
-      "lead_raw": "Kontroverzní 19letý influencer Adam Šejna opouští ministerstvo životního prostředí. Důvodem je podle něj přístup Motoristů k Filipu Turkovi, kterého dlouhodobě podporuje a kvůli němuž se prý na resort dostal.",
-      "fingerprint": "60f41c937626a5ea1850abf03eae436b887fc577dad4c9b994aff141496f998b",
-      "id": "60f41c937626a5ea1850abf03eae436b887fc577dad4c9b994aff141496f998b",
-      "title_en": "The influencer broke up with the Motorists, Macinka doesn't understand.",
-      "lead_en": "A controversial 19-year-old influencer named Adam Shayna is leaving the Department of the Environment, citing the Motorists' approach to Philip Turk, whom he has long been a supporter of.",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 4,
-        "security": 0,
-        "foreign_affairs": 0
-      },
-      "topics": [
-        "politics"
-      ],
-      "primary_topic": "politics",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "iROZHLAS (Domestic)",
-      "url": "https://www.irozhlas.cz/zpravy-domov/snemovnu-ceka-smrst-16-unijnich-zakonu-spd-a-motoristum-se-nelibi-ano-je-ale-s_2612030620_mst",
-      "published_utc": "2026-12-03T05:20:00Z",
-      "title_raw": "Sněmovnu čeká smršť 16 ‚unijních zákonů‘. SPD a Motoristům se nelíbí, ANO je ale s opozicí může obejít",
-      "lead_raw": "Koalice si na čtvrtek naordinovala mimořádnou sněmovní schůzi, kde chce projednat 16 novel zapracovávajících do českého práva předpisy EU. Mnohé z nich jsou výrazně opožděné, a Česku tak hrozí až miliardové pokuty.",
-      "fingerprint": "837a5e32a2a23df5af27a68ca1bb5d25a226f78d9e64aa5d7d8e4cf88f23b7e7",
-      "id": "837a5e32a2a23df5af27a68ca1bb5d25a226f78d9e64aa5d7d8e4cf88f23b7e7",
-      "title_en": "The House is facing a crackdown on 16 Union laws.",
-      "lead_en": "The Coalition has called an extraordinary parliamentary meeting on Thursday to discuss 16 novels on EU law, many of which are markedly delayed, with the Czech Republic facing up to billions in fines.",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 11,
-        "security": 0,
-        "foreign_affairs": 0
-      },
-      "topics": [
-        "politics"
-      ],
-      "primary_topic": "politics",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "Aktualne.cz",
-      "url": "https://nazory.aktualne.cz/komentar-prijdou-kvalifikovani-cizinci-vlada-tvrdi-ze-ano-databaze-ukazuje-opak/r~aaa2974750d6cd2835d38a481a6e9449",
-      "published_utc": "2026-12-03T04:30:00Z",
-      "title_raw": "Komentář: Přijdou kvalifikovaní cizinci? Vláda tvrdí, že ano. Databáze ukazuje opak",
-      "lead_raw": "Vláda schválila navýšení ročních kvót v Programu kvalifikovaný zaměstnanec. Od ledna tak může do Česka přijít o 3500 cizinců více – z Filipín, Indie, Kazachstánu a Indonésie.",
-      "fingerprint": "fe177b441a8778435a9ca778c3c050d170bba871435ef841623baa51c7646861",
-      "id": "fe177b441a8778435a9ca778c3c050d170bba871435ef841623baa51c7646861",
-      "title_en": "Commenter: Will qualified foreigners come? The government says yes.",
-      "lead_en": "The government has approved an increase in annual quotas under the Qualified Employee Programme.From January, more than 3,500 foreigners from the Philippines, India, Kazakhstan and Indonesia can come to the Czech Republic.",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 4,
-        "security": 0,
-        "foreign_affairs": 0
-      },
-      "topics": [
-        "politics"
-      ],
-      "primary_topic": "politics",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "iROZHLAS (Domestic)",
-      "url": "https://www.irozhlas.cz/zpravy-domov/odhalil-jsem-skody-za-stovky-milionu-korun-prohlasil-turek-nevime-co-mel-na_2612030500_hrk",
-      "published_utc": "2026-12-03T04:00:00Z",
-      "title_raw": "Odhalil jsem škody za stovky milionů korun, prohlásil Turek. ‚Nevíme, co měl na mysli,‘ reaguje ministerstvo",
-      "lead_raw": "Vládní zmocněnec pro klimatickou politiku a Green Deal, poslanec Filip Turek (za Motoristy sobě), podle svých slov odhalil na ministerstvu životního prostředí po předchozím vedení škody ve výši stovek milionů korun. Web iROZHLAS.cz zjišťoval, v čem spočívaly a kdo za ně nese odpovědnost.",
-      "fingerprint": "7b44aa34b23b111d64e8bcfb62f49088bae9f534adff7ff066b7fd3bd93f75af",
-      "id": "7b44aa34b23b111d64e8bcfb62f49088bae9f534adff7ff066b7fd3bd93f75af",
-      "title_en": "\"We don't know what he meant\", the ministry responds.",
-      "lead_en": "The government official for climate policy and the Green Deal, MP Filip Turek (for Motorists itself), said he had exposed hundreds of millions of crowns of damages to the environment ministry after previously conducting a study.",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 6,
-        "security": 0,
-        "foreign_affairs": 0
-      },
-      "topics": [
-        "politics"
-      ],
-      "primary_topic": "politics",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "CT24",
-      "url": "https://ct24.ceskatelevize.cz/clanek/domaci/poslanci-se-sejdou-k-predloham-ktere-se-vztahuji-k-unijnim-predpisum-380164",
-      "published_utc": "2026-12-03T02:20:00Z",
-      "title_raw": "Sněmovna podpořila povinné elektronické žádanky a vedení zdravotní dokumentace",
-      "lead_raw": "Sněmovna ve čtvrtek posunula do závěrečného schvalování vládní předlohu k unijnímu systému uhlíkového vyrovnání (CBAM). Do závěrečného kola schvalování sněmovna poslala také novelu o účetnictví, která přinese zmírnění pravidel pro podávání zpráv o ekologické a společenské udržitelnosti.",
-      "fingerprint": "c5a2b5e4177e4ffaab760c384c1b3c0928c28e0f956ac7cfa3fc4707dbd78bd4",
-      "id": "c5a2b5e4177e4ffaab760c384c1b3c0928c28e0f956ac7cfa3fc4707dbd78bd4",
-      "title_en": "Parliament supported compulsory electronic applications and the maintenance of health records",
-      "lead_en": "On Thursday, the House moved to final approval of the Government's proposal for the Union's carbon balancing system (CBAM), and to the final round of approval, the House also sent an accounting newsletter to ease environmental and social sustainability reporting.",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 5,
-        "security": 0,
-        "foreign_affairs": 0
-      },
-      "topics": [
-        "politics"
-      ],
-      "primary_topic": "politics",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "CT24",
-      "url": "https://ct24.ceskatelevize.cz/clanek/svet/vybor-pro-tajne-sluzby-snemovny-reprezentantu-si-predvolal-sefa-nvidie-380165",
-      "published_utc": "2026-12-03T01:21:15Z",
-      "title_raw": "Výbory Sněmovny reprezentantů i Senátu USA si předvolaly šéfa Nvidie",
-      "lead_raw": "Šéf technologické společnosti Nvidia Jensen Huang vypovídal před bankovním výborem Senátu USA. V první veřejné výpovědi v zákonodárném sboru odmítl, že by předal firemní informace Číňance a údajné špionce Alice Huangové, se kterou udržoval poměr, či že by Nvidia porušila vývozní zákony.",
-      "fingerprint": "7a70a6f4025e4208efe2f37704839d9025a52349c6cb962e061e45d2adbee114",
-      "id": "7a70a6f4025e4208efe2f37704839d9025a52349c6cb962e061e45d2adbee114",
-      "title_en": "The House of Representatives and the U.S. Senate have summoned the Nvidia chief.",
-      "lead_en": "The U.S. House of Representatives Intelligence Committee has convened Nvidia CEO Jensen Huang.",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 8,
-        "security": 0,
-        "foreign_affairs": 0
-      },
-      "topics": [
-        "politics"
-      ],
-      "primary_topic": "politics",
       "czech_related": true,
       "classification_version": "v3",
       "translation_provider": "nllb200",

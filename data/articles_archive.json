@@ -1,7 +1,82 @@
 {
-  "updated_at_utc": "2026-12-05T01:03:05Z",
-  "count": 272,
+  "updated_at_utc": "2026-12-05T10:50:21Z",
+  "count": 275,
   "articles": [
+    {
+      "source": "iROZHLAS (Domestic)",
+      "url": "https://www.irozhlas.cz/zpravy-domov/tydenik-irozhlasu-schuzka-na-benzince-dalsi-promlcena-dotace-a-blizici-se_2612050800_jkd",
+      "published_utc": "2026-12-05T07:00:00Z",
+      "title_raw": "Týdeník iROZHLASu: schůzka na benzince, další promlčená dotace a blížící se hodnocení ministrů",
+      "lead_raw": "V prvním prosincovém týdnu psal web iROZHLAS.cz o zakázkách v Krkonošském národním parku, znaleckém posudku z případu Viktorky brutálně usmrcené svým otcem i o blížícím se premiérově hodnocení ministrů. Redakce dál sleduje také přidělování dotací dceřinkám Agrofertu, po Pekárně Zelená louka se podívala na agropodnik Cerea.",
+      "fingerprint": "c70223a37b0cd2de3b06d216c0f9818b8d6b4c6cf43051a29d81f96b0ba1d5ed",
+      "id": "c70223a37b0cd2de3b06d216c0f9818b8d6b4c6cf43051a29d81f96b0ba1d5ed",
+      "title_en": "IROZHLAS weekly: meeting at the gas station, further silenced subsidies and upcoming ministerial evaluation",
+      "lead_en": "In the first week of December, the website iROZHLAS.cz wrote about the contracts in the Krkonoše National Park, the expert assessment of the case of Viktorka brutally killed by her father and about the upcoming Prime Minister's assessment of ministers.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 5,
+        "security": 0,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "iROZHLAS (Domestic)",
+      "url": "https://www.irozhlas.cz/zpravy-domov/cesko-rychle-starne-resorty-prace-a-zdravotnictvi-se-budou-sblizovat-ve-hre-je-i_2612050700_jgr",
+      "published_utc": "2026-12-05T06:00:00Z",
+      "title_raw": "Česko rychle stárne, resorty práce a zdravotnictví se budou sbližovat. Ve hře je i nový vládní zmocněnec",
+      "lead_raw": "Jak se může Česko připravit na stárnutí populace? I na to se zaměřují společně ministerstva práce a sociálních věcí a zdravotnictví.",
+      "fingerprint": "c14af44d0e351edeef94df2e8af318079c7bae35b814f72d4977fddaba53da47",
+      "id": "c14af44d0e351edeef94df2e8af318079c7bae35b814f72d4977fddaba53da47",
+      "title_en": "The Czech Republic is aging rapidly, labor and health sectors are coming closer together, and a new government official is at stake.",
+      "lead_en": "How can the Czech Republic prepare for an ageing population?",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 4,
+        "security": 0,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "iROZHLAS (Domestic)",
+      "url": "https://www.irozhlas.cz/zpravy-domov/dobrovolnik-bojoval-proti-rusum-navzdory-zakazu-prezidenta-trestny-cin-nespachal_2612050500_hrk",
+      "published_utc": "2026-12-05T04:00:00Z",
+      "title_raw": "Dobrovolník bojoval proti Rusům navzdory zákazu prezidenta. Trestný čin nespáchal, rozhodl úřad Bradáčové",
+      "lead_raw": "Před Nejvyšším státním zastupitelstvím obstálo rozhodnutí o zastavení trestního stíhání muže, který bez povolení prezidenta republiky bojoval na Ukrajině proti ruským okupantům. Tento závěr redakci iROZHLAS.cz potvrdil úřad nejvyšší žalobkyně Lenky Bradáčové.",
+      "fingerprint": "7fc03746b74fe01ac4e2a308530c58bd8ca63fce58eda1c5a51530f27353ec51",
+      "id": "7fc03746b74fe01ac4e2a308530c58bd8ca63fce58eda1c5a51530f27353ec51",
+      "title_en": "The volunteer fought against the Russians despite the President's ban.",
+      "lead_en": "The Supreme Prosecutor's Office has decided to suspend the prosecution of a man who fought against Russian occupiers in Ukraine without the President's permission.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 4,
+        "security": 0,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
     {
       "source": "iROZHLAS (Domestic)",
       "url": "https://www.irozhlas.cz/zpravy-domov/senator-sobotka-chceme-zrusit-zestatneni-stavebnich-uredniku-napadame_2612050010_bod",
