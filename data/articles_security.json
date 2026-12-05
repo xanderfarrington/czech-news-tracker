@@ -1,8 +1,59 @@
 {
-  "updated_at_utc": "2026-12-04T17:07:07Z",
+  "updated_at_utc": "2026-12-05T01:03:05Z",
   "topic": "security",
-  "count": 7,
+  "count": 9,
   "articles": [
+    {
+      "source": "iROZHLAS (Domestic)",
+      "url": "https://www.irozhlas.cz/zpravy-domov/mam-obavy-aby-vubec-slo-napravit-predseda-vyboru-pro-obranu-jednal-s-prezidentem_2612042215_vsn",
+      "published_utc": "2026-12-04T21:15:00Z",
+      "title_raw": "‚Mám obavy, aby to vůbec šlo napravit.‘ Předseda výboru pro obranu jednal s prezidentem",
+      "lead_raw": "Prezident Petr Pavel v pátek jednal i s předsedou sněmovního výboru pro obranu Josefem Flekem (STAN). Jedním z témat byla právě i situace na ministerstvu obrany.",
+      "fingerprint": "be39cab9e8e7f3ac0e96f8ed3b4b1fc1ff7cf38fd1a42067ec7b2085ad254120",
+      "id": "be39cab9e8e7f3ac0e96f8ed3b4b1fc1ff7cf38fd1a42067ec7b2085ad254120",
+      "title_en": "I'm worried that this could be fixed at all. The chairman of the defense committee spoke to the president.",
+      "lead_en": "President Petr Pavel also spoke with the chairman of the Parliamentary Committee on Defence Josef Flek (STAN) on Friday, one of which was the situation at the Ministry of Defence.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 6,
+        "security": 4,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics",
+        "security"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "Aktualne.cz",
+      "url": "https://zpravy.aktualne.cz/domaci/bevka-do-srotu-nemohou-proc-stale-nejezdi-obrnenec-kvuli-nemuz-se-stretli-cesi-se-svedy/r~aaa29978748450f25bfce586da7b0991",
+      "published_utc": "2026-12-04T16:30:00Z",
+      "title_raw": "Co stojí za střetem Čechů se Švédy v Botnickém zálivu. Armádě dochází trpělivost",
+      "lead_raw": "Přestože už nyní měla být v Česku první hotová vozidla CV90, stále tu není žádné. Jediný „putovní“ exemplář, který se v říjnu předvedl na pražském zbrojním veletrhu Future Forces Forum, si Švédové hned po výstavě sbalili a odvezli.",
+      "fingerprint": "96ad16bb5028f232d954d844d660499d5cadc922cb8a4e9df99b8919628ee2e3",
+      "id": "96ad16bb5028f232d954d844d660499d5cadc922cb8a4e9df99b8919628ee2e3",
+      "title_en": "What lies behind the clash between the Czechs and the Swedes in the Gulf of Bothnia.",
+      "lead_en": "Although the first CV90s were to be produced in the Czech Republic by now, there are still none, the only putov model, which was presented at the Future Forces Forum arms fair in Prague in October, was packed and taken away by the Swedes immediately after the exhibition.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 0,
+        "security": 3,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "security"
+      ],
+      "primary_topic": "security",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
     {
       "source": "Seznam Zpravy",
       "url": "https://www.seznamzpravy.cz/clanek/domaci-zivot-v-cesku-petka-sz-kdo-skodi-ceske-obrane-a-jake-vtipy-uz-nepotrebujeme-slyset-322196",

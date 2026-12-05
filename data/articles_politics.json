@@ -1,8 +1,84 @@
 {
-  "updated_at_utc": "2026-12-04T17:07:07Z",
+  "updated_at_utc": "2026-12-05T01:03:05Z",
   "topic": "politics",
-  "count": 27,
+  "count": 26,
   "articles": [
+    {
+      "source": "iROZHLAS (Domestic)",
+      "url": "https://www.irozhlas.cz/zpravy-domov/senator-sobotka-chceme-zrusit-zestatneni-stavebnich-uredniku-napadame_2612050010_bod",
+      "published_utc": "2026-12-04T23:10:00Z",
+      "title_raw": "Senátor Sobotka: Chceme zrušit zestátnění stavebních úředníků. Napadáme transparentnost přijetí zákona",
+      "lead_raw": "Skoro padesátka senátorů napadla u Ústavního soudu novelu stavebního zákona. „Musíme předpokládat, že to nevzbudí chaos.",
+      "fingerprint": "ee18cf0e03a5e658cc760f13007d86f09affa80a29652a22fc40bb8eb2bfdf12",
+      "id": "ee18cf0e03a5e658cc760f13007d86f09affa80a29652a22fc40bb8eb2bfdf12",
+      "title_en": "Senator Sabotka: We want to abolish the nationalization of construction officials.",
+      "lead_en": "Almost 50 senators have challenged a new building code in the Constitutional Court.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 13,
+        "security": 0,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "iROZHLAS (World)",
+      "url": "https://www.irozhlas.cz/zpravy-svet/kalhousova-netanjahu-neumel-odejit-i-pro-cesko-bude-lepsi-kdyz-v-izraeli_2612042345_bod",
+      "published_utc": "2026-12-04T22:45:00Z",
+      "title_raw": "Kalhousová: Netanjahu neuměl odejít. I pro Česko bude lepší, když v Izraeli nepovládnou extremisté",
+      "lead_raw": "Izrael po říjnových parlamentních volbách stále nemá novou vládu – na její sestavení má lídr opozičního bloku Gadi Eisenkot lhůtu do neděle 6. prosince.",
+      "fingerprint": "04523a34bbcc307f40ea02f2dae6781f3d9fd61913890c55ce4c2606e92e0f5b",
+      "id": "04523a34bbcc307f40ea02f2dae6781f3d9fd61913890c55ce4c2606e92e0f5b",
+      "title_en": "Kalhous: Netanyahu couldn't leave, and it would be better for the Czech Republic if Israel is not ruled by extremists.",
+      "lead_en": "Israel still does not have a new government after the October parliamentary elections The leader of the opposition bloc, Gadi Eisenkot, has until Sunday, December 6.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 4,
+        "security": 0,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "iROZHLAS (Domestic)",
+      "url": "https://www.irozhlas.cz/zpravy-domov/mam-obavy-aby-vubec-slo-napravit-predseda-vyboru-pro-obranu-jednal-s-prezidentem_2612042215_vsn",
+      "published_utc": "2026-12-04T21:15:00Z",
+      "title_raw": "‚Mám obavy, aby to vůbec šlo napravit.‘ Předseda výboru pro obranu jednal s prezidentem",
+      "lead_raw": "Prezident Petr Pavel v pátek jednal i s předsedou sněmovního výboru pro obranu Josefem Flekem (STAN). Jedním z témat byla právě i situace na ministerstvu obrany.",
+      "fingerprint": "be39cab9e8e7f3ac0e96f8ed3b4b1fc1ff7cf38fd1a42067ec7b2085ad254120",
+      "id": "be39cab9e8e7f3ac0e96f8ed3b4b1fc1ff7cf38fd1a42067ec7b2085ad254120",
+      "title_en": "I'm worried that this could be fixed at all. The chairman of the defense committee spoke to the president.",
+      "lead_en": "President Petr Pavel also spoke with the chairman of the Parliamentary Committee on Defence Josef Flek (STAN) on Friday, one of which was the situation at the Ministry of Defence.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 6,
+        "security": 4,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics",
+        "security"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
     {
       "source": "Seznam Zpravy",
       "url": "https://www.seznamzpravy.cz/clanek/domaci-politika-ukladna-vrazda-a-nektere-dalsi-ciny-budou-zrejme-nepromlcitelne-322228",
@@ -571,106 +647,6 @@
       "translation_status": "translated",
       "topic_scores": {
         "politics": 8,
-        "security": 0,
-        "foreign_affairs": 0
-      },
-      "topics": [
-        "politics"
-      ],
-      "primary_topic": "politics",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "Aktualne.cz",
-      "url": "https://zpravy.aktualne.cz/domaci/schodek-386-miliard-korun-snemovna-schvalila-rozpocet-na-pristi-rok/r~aaa29b0d799e547e26a27d7e731bb630",
-      "published_utc": "2026-12-02T21:33:00Z",
-      "title_raw": "Schodek 386 miliard korun. Sněmovna schválila rozpočet na příští rok",
-      "lead_raw": "Poslanci ve středu večer schválili státní rozpočet na příští rok se schodkem 386 miliard korun. Je to o 76 miliard více, než předpokládá rozpočet na letošek.",
-      "fingerprint": "fd136bd1fc0db7c108c644aad9c7fe148fac8bf3044c00692b186619ebe3a163",
-      "id": "fd136bd1fc0db7c108c644aad9c7fe148fac8bf3044c00692b186619ebe3a163",
-      "title_en": "A deficit of 386 billion crowns.",
-      "lead_en": "On Wednesday evening, lawmakers approved the state budget for next year with a deficit of 386 billion crowns, 76 billion more than this year's estimates.",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 4,
-        "security": 0,
-        "foreign_affairs": 0
-      },
-      "topics": [
-        "politics"
-      ],
-      "primary_topic": "politics",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "iROZHLAS (Domestic)",
-      "url": "https://www.irozhlas.cz/zpravy-domov/snemovna-schvalila-rozpocet-na-rok-2027-stat-bude-hospodarit-se-schodkem-386_2612022221_adn",
-      "published_utc": "2026-12-02T21:21:00Z",
-      "title_raw": "Sněmovna schválila rozpočet na rok 2027. Stát bude hospodařit se schodkem 386 miliard",
-      "lead_raw": "Sněmovna ve středu večer schválila státní rozpočet na příští rok se schodkem 386 miliard korun. Je to o 76 miliard korun více, než předpokládá letošní rozpočet.",
-      "fingerprint": "a6369255d889efddccf7a092141a665607620dfb94945160f3b51f926284d1f8",
-      "id": "a6369255d889efddccf7a092141a665607620dfb94945160f3b51f926284d1f8",
-      "title_en": "The House has approved the budget for 2027, and the state will manage a deficit of $386 billion.",
-      "lead_en": "On Wednesday evening, the House approved the state budget for next year with a deficit of 386 billion crowns, 76 billion crowns more than this year's budget estimates.",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 4,
-        "security": 0,
-        "foreign_affairs": 0
-      },
-      "topics": [
-        "politics"
-      ],
-      "primary_topic": "politics",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "iROZHLAS (Domestic)",
-      "url": "https://www.irozhlas.cz/zpravy-domov/objektivni-a-verohodny-je-rozpocet-na-rok-2027-rika-murova-cincila-je-krizovy_2612022111_adn",
-      "published_utc": "2026-12-02T20:11:00Z",
-      "title_raw": "Objektivní a věrohodný, to je rozpočet na rok 2027, říká Murová. Činčila: Je krizový, ale bez krize",
-      "lead_raw": "Schvalování státního rozpočtu na příští rok jde do finále. Zatímco vláda zdůrazňuje potřebné investice, opozice varuje před nekontrolovaným zadlužováním.",
-      "fingerprint": "041d7f25acf7a7ca5d2a174a535438fe8fbf93ac9ed9be1e1d94fc9beb30696c",
-      "id": "041d7f25acf7a7ca5d2a174a535438fe8fbf93ac9ed9be1e1d94fc9beb30696c",
-      "title_en": "Objective and credible, that's the budget for 2027, says Moore.",
-      "lead_en": "The approval of the state budget for next year is coming to a close, while the government emphasizes the necessary investments, the opposition warns against uncontrolled indebtedness.",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 3,
-        "security": 0,
-        "foreign_affairs": 0
-      },
-      "topics": [
-        "politics"
-      ],
-      "primary_topic": "politics",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "iROZHLAS (Domestic)",
-      "url": "https://www.irozhlas.cz/zpravy-domov/reditel-sekce-it-konci-na-ministerstvu-prace-podle-juchelky-se-na-odchodu_2612021831_adn",
-      "published_utc": "2026-12-02T17:31:00Z",
-      "title_raw": "Ředitel sekce IT končí na ministerstvu práce. Podle Juchelky se na odchodu dohodli",
-      "lead_raw": "Na ministerstvu práce a sociálních věcí (MPSV) skončil vrchní ředitel sekce IT Karel Trpkoš, který měl na starosti digitalizaci. Odešla i ředitelka odboru nepojistných dávek Kateřina Jirková, napsal ve středu server Seznam Zprávy, podle něhož to souvisí se zaváděním takzvané superdávky.",
-      "fingerprint": "c57162fbc8ded05f5a8f10eae55c4357bfc15b2bc583a129d52d617e930b2a4d",
-      "id": "c57162fbc8ded05f5a8f10eae55c4357bfc15b2bc583a129d52d617e930b2a4d",
-      "title_en": "The head of the IT department ends up at the Department of Labor.",
-      "lead_en": "At the Ministry of Labour and Social Affairs (MPSV), the senior director of the IT section, Karel Trpkoš, who was in charge of digitisation, left.",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 4,
         "security": 0,
         "foreign_affairs": 0
       },

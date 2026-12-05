@@ -1,7 +1,7 @@
 {
-  "updated_at_utc": "2026-12-04T17:07:07Z",
+  "updated_at_utc": "2026-12-05T01:03:05Z",
   "topic": "foreign_affairs",
-  "count": 2,
+  "count": 1,
   "articles": [
     {
       "source": "Seznam Zpravy",
@@ -18,31 +18,6 @@
         "politics": 1,
         "security": 1,
         "foreign_affairs": 0
-      },
-      "topics": [
-        "foreign_affairs"
-      ],
-      "primary_topic": "foreign_affairs",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "iROZHLAS (Domestic)",
-      "url": "https://www.irozhlas.cz/zpravy-domov/deti-uprchliku-nemaji-byt-zavrene-v-detenci-zduraznuje-pravnicka-ktera-uspela-se_2612030010_jar",
-      "published_utc": "2026-12-02T23:10:00Z",
-      "title_raw": "Děti uprchlíků nemají být zavřené v detenci, zdůrazňuje právnička, která uspěla se stížností v OSN",
-      "lead_raw": "Česká republika podle výboru OSN porušila práva dětí při zadržení čtyřčlenné uprchlické rodiny, kterou umístila do detenčního zařízení pro migranty. „Ten případ nebyl ojedinělý, každý rok tam skončí několik desítek dětí.",
-      "fingerprint": "d5b1dcc4d78a2dd90fe90928da3110d02e9f8a10f5459103213100ef47c1f1da",
-      "id": "d5b1dcc4d78a2dd90fe90928da3110d02e9f8a10f5459103213100ef47c1f1da",
-      "title_en": "Refugees' children should not be held in detention, stresses a lawyer who successfully appealed to the UN",
-      "lead_en": "According to the UN Committee, the Czech Republic has violated children's rights by detaining a refugee family of four, which it has placed in a migrant detention facility.",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 0,
-        "security": 0,
-        "foreign_affairs": 4
       },
       "topics": [
         "foreign_affairs"
