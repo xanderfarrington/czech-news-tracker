@@ -1,8 +1,33 @@
 {
-  "updated_at_utc": "2026-12-06T13:39:00Z",
+  "updated_at_utc": "2026-12-06T21:56:46Z",
   "topic": "politics",
-  "count": 26,
+  "count": 24,
   "articles": [
+    {
+      "source": "CT24",
+      "url": "https://ct24.ceskatelevize.cz/clanek/domaci/babisova-vlada-uraduje-bezmala-rok-personalni-zmeny-premier-nechysta-380254",
+      "published_utc": "2026-12-06T19:04:20Z",
+      "title_raw": "Babišova vláda úřaduje bezmála rok. Personální změny premiér nechystá",
+      "lead_raw": "Za pár dní to bude rok, co se Andrej Babiš (ANO) vrátil do Strakovy akademie coby předseda vlády. Za tu dobu se jeho kabinet personálně téměř neproměnil a Babiš podle svého vyjádření pro ČT nyní žádné výměny ministrů nechystá.",
+      "fingerprint": "0cc24dbde5838389f1cf0a0cadd8a7e7b1452014c8596a37fd68cd9a99e0de94",
+      "id": "0cc24dbde5838389f1cf0a0cadd8a7e7b1452014c8596a37fd68cd9a99e0de94",
+      "title_en": "Grandma's government has been in office for almost a year.",
+      "lead_en": "In a few days, it will be the year that Andrej Babiš (ANO) returns to the Strak Academy as Prime Minister.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 10,
+        "security": 0,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
     {
       "source": "iROZHLAS (Domestic)",
       "url": "https://www.irozhlas.cz/zpravy-domov/ministr-vojtech-pripravuje-navrh-na-regulaci-nocniho-prodeje-alkoholu-o-jeho_2612061427_bva",
@@ -567,82 +592,6 @@
       "translation_status": "translated",
       "topic_scores": {
         "politics": 4,
-        "security": 0,
-        "foreign_affairs": 0
-      },
-      "topics": [
-        "politics"
-      ],
-      "primary_topic": "politics",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "iROZHLAS (Domestic)",
-      "url": "https://www.irozhlas.cz/zpravy-domov/mam-obavy-aby-vubec-slo-napravit-predseda-vyboru-pro-obranu-jednal-s-prezidentem_2612042215_vsn",
-      "published_utc": "2026-12-04T21:15:00Z",
-      "title_raw": "‚Mám obavy, aby to vůbec šlo napravit.‘ Předseda výboru pro obranu jednal s prezidentem",
-      "lead_raw": "Prezident Petr Pavel v pátek jednal i s předsedou sněmovního výboru pro obranu Josefem Flekem (STAN). Jedním z témat byla právě i situace na ministerstvu obrany.",
-      "fingerprint": "be39cab9e8e7f3ac0e96f8ed3b4b1fc1ff7cf38fd1a42067ec7b2085ad254120",
-      "id": "be39cab9e8e7f3ac0e96f8ed3b4b1fc1ff7cf38fd1a42067ec7b2085ad254120",
-      "title_en": "I'm worried that this could be fixed at all. The chairman of the defense committee spoke to the president.",
-      "lead_en": "President Petr Pavel also spoke with the chairman of the Parliamentary Committee on Defence Josef Flek (STAN) on Friday, one of which was the situation at the Ministry of Defence.",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 6,
-        "security": 4,
-        "foreign_affairs": 0
-      },
-      "topics": [
-        "politics",
-        "security"
-      ],
-      "primary_topic": "politics",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "Seznam Zpravy",
-      "url": "https://www.seznamzpravy.cz/clanek/domaci-politika-ukladna-vrazda-a-nektere-dalsi-ciny-budou-zrejme-nepromlcitelne-322228",
-      "published_utc": "2026-12-04T14:13:08Z",
-      "title_raw": "Úkladná vražda a některé další činy budou zřejmě nepromlčitelné",
-      "lead_raw": "Poslanecká sněmovna schválila zařazení několika trestných činů mezi nepromlčitelné, změnu ještě musí posoudit Senát. Ten také posoudí možnost rozšíření pravidel trestného činu neplacení výživného.",
-      "fingerprint": "dc42f2a8374dc0eb7ffae594ddab34652c6f6aecdc22ed2593b1727e401a2a98",
-      "id": "dc42f2a8374dc0eb7ffae594ddab34652c6f6aecdc22ed2593b1727e401a2a98",
-      "title_en": "The mass murder and some other crimes will probably be unstoppable.",
-      "lead_en": "The House of Representatives has approved the classification of several criminal offences as indefensible, and the Senate has yet to consider the amendment.",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 3,
-        "security": 0,
-        "foreign_affairs": 0
-      },
-      "topics": [
-        "politics"
-      ],
-      "primary_topic": "politics",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "iROZHLAS (Domestic)",
-      "url": "https://www.irozhlas.cz/zpravy-domov/poslanci-schvalili-rozsireni-trestneho-cinu-neplaceni-vyzivneho-odpurci-navrhuji_2612041455_bod",
-      "published_utc": "2026-12-04T13:55:00Z",
-      "title_raw": "Poslanci schválili rozšíření trestného činu neplacení výživného. Odpůrci navrhují alternativní tresty",
-      "lead_raw": "Úpravu trestného činu neplacení výživného zřejmě čeká rozšíření. Předpokládá to novela koaličních poslanců, kterou v pátek schválila Sněmovna hlasy 77 ze 128 přítomných poslanců.",
-      "fingerprint": "0bbc128563823f489938862e7f375c13225b615a807cfcae24026d0f2820d6c4",
-      "id": "0bbc128563823f489938862e7f375c13225b615a807cfcae24026d0f2820d6c4",
-      "title_en": "Members approved the extension of the penalty of non-payment of alimony.",
-      "lead_en": "The provision for the offence of non-payment of maintenance is likely to be extended, according to a coalition amendment passed by the House of Commons on Friday by 77 votes out of 128 in attendance.",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 6,
         "security": 0,
         "foreign_affairs": 0
       },
