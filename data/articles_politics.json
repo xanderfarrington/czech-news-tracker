@@ -1,8 +1,33 @@
 {
-  "updated_at_utc": "2026-12-05T20:37:56Z",
+  "updated_at_utc": "2026-12-06T03:19:07Z",
   "topic": "politics",
-  "count": 24,
+  "count": 23,
   "articles": [
+    {
+      "source": "Aktualne.cz",
+      "url": "https://zpravy.aktualne.cz/domaci/andrej-babis-ma-problem-nespokojenost-lidi-s-jeho-vladou-od-ledna-vyrazne-vzrostla/r~aaa292f777cdc669490196a8d2df7b01",
+      "published_utc": "2026-12-05T20:53:00Z",
+      "title_raw": "Babiš má problém. Nespokojenost lidí s jeho vládou prudce vzrostla",
+      "lead_raw": "S koaliční vládou ANO, SPD a Motoristů je spokojena čtvrtina Čechů, naopak nespokojena je téměř polovina. Vyplývá to z průzkumu společnosti STEM pro CNN Prima News.",
+      "fingerprint": "77b1b6f6953eec05120b793f97eb3ff6d298bd0cacc62b4a9333ba52caa9cb90",
+      "id": "77b1b6f6953eec05120b793f97eb3ff6d298bd0cacc62b4a9333ba52caa9cb90",
+      "title_en": "Grandma has a problem, and people's dissatisfaction with her government has skyrocketed.",
+      "lead_en": "A quarter of Czechs are satisfied with the coalition government of ANO, SPD and Motorists, while almost half are dissatisfied, according to a STEM survey for CNN Prima News.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 5,
+        "security": 0,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
     {
       "source": "Seznam Zpravy",
       "url": "https://www.seznamzpravy.cz/clanek/domaci-zivot-v-cesku-s-vladou-je-spokojena-ctvrtina-cechu-a-s-opozici-15-procent-lidi-322285",
@@ -550,57 +575,6 @@
         "politics"
       ],
       "primary_topic": "politics",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "CT24",
-      "url": "https://ct24.ceskatelevize.cz/clanek/domaci/pavel-bude-jednat-s-babisem-resit-maji-antimonopolni-urad-ci-bezpecnost-380194",
-      "published_utc": "2026-12-04T02:47:35Z",
-      "title_raw": "Zůna musí věnovat víc času řízení resortu, řekl Babiš po jednání s Pavlem",
-      "lead_raw": "Ministr obrany Jaromír Zůna (za SPD) musí podle premiéra Andreje Babiše (ANO) věnovat víc času řízení resortu než cestám do zahraničí a návštěvám velvyslanectví. Babiš to řekl po jednání s prezidentem Petrem Pavlem na Pražském hradě.",
-      "fingerprint": "4d07ce58358813caf80c5fda985690317f83dac51d6369edd1fe207f2c1c6623",
-      "id": "4d07ce58358813caf80c5fda985690317f83dac51d6369edd1fe207f2c1c6623",
-      "title_en": "Zona needs to spend more time running the resort, said Grandma after talking to Paul",
-      "lead_en": "According to Prime Minister Andrey Babiš (ANO), Minister of Defence Jaromír Zóna (for the SPD) must spend more time managing the resort than traveling abroad and visiting the embassy.",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 3,
-        "security": 1,
-        "foreign_affairs": 1
-      },
-      "topics": [
-        "politics"
-      ],
-      "primary_topic": "politics",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "iROZHLAS (Domestic)",
-      "url": "https://www.irozhlas.cz/zpravy-domov/okamura-vydaje-na-obranu-ve-vysi-dvou-procent-hdp-jsou-dostacujici-ani-na-vic_2612040010_vaa",
-      "published_utc": "2026-12-03T23:10:00Z",
-      "title_raw": "Okamura: Výdaje na obranu ve výši dvou procent HDP jsou dostačující. Ani na víc nemáme peníze",
-      "lead_raw": "Bývalý náčelník generálního štábu Jiří Šedivý Českému rozhlasu řekl, že SPD na ministerstvu obrany škodí. Kritiku směrem k ministrovi obrany Jaromíru Zůnovi vyslovil i prezident Petr Pavel.",
-      "fingerprint": "e08c1e8420bdf1db2afd9847f2741aa699f7e7510854a93348ea0ec362e959f5",
-      "id": "e08c1e8420bdf1db2afd9847f2741aa699f7e7510854a93348ea0ec362e959f5",
-      "title_en": "Okamura: Defense spending of 2 percent of GDP is enough.",
-      "lead_en": "Former Chief of the General Staff, Jiří Šedivý, told Czech Radio that the SPD is harming the Ministry of Defence.",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 3,
-        "security": 4,
-        "foreign_affairs": 0
-      },
-      "topics": [
-        "security",
-        "politics"
-      ],
-      "primary_topic": "security",
       "czech_related": true,
       "classification_version": "v3",
       "translation_provider": "nllb200",

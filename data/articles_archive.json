@@ -1,7 +1,32 @@
 {
-  "updated_at_utc": "2026-12-05T20:37:56Z",
-  "count": 284,
+  "updated_at_utc": "2026-12-06T03:19:07Z",
+  "count": 285,
   "articles": [
+    {
+      "source": "Aktualne.cz",
+      "url": "https://zpravy.aktualne.cz/domaci/andrej-babis-ma-problem-nespokojenost-lidi-s-jeho-vladou-od-ledna-vyrazne-vzrostla/r~aaa292f777cdc669490196a8d2df7b01",
+      "published_utc": "2026-12-05T20:53:00Z",
+      "title_raw": "Babiš má problém. Nespokojenost lidí s jeho vládou prudce vzrostla",
+      "lead_raw": "S koaliční vládou ANO, SPD a Motoristů je spokojena čtvrtina Čechů, naopak nespokojena je téměř polovina. Vyplývá to z průzkumu společnosti STEM pro CNN Prima News.",
+      "fingerprint": "77b1b6f6953eec05120b793f97eb3ff6d298bd0cacc62b4a9333ba52caa9cb90",
+      "id": "77b1b6f6953eec05120b793f97eb3ff6d298bd0cacc62b4a9333ba52caa9cb90",
+      "title_en": "Grandma has a problem, and people's dissatisfaction with her government has skyrocketed.",
+      "lead_en": "A quarter of Czechs are satisfied with the coalition government of ANO, SPD and Motorists, while almost half are dissatisfied, according to a STEM survey for CNN Prima News.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 5,
+        "security": 0,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
     {
       "source": "Seznam Zpravy",
       "url": "https://www.seznamzpravy.cz/clanek/domaci-zivot-v-cesku-s-vladou-je-spokojena-ctvrtina-cechu-a-s-opozici-15-procent-lidi-322285",

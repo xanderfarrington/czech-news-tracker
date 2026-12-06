@@ -1,7 +1,7 @@
 {
-  "updated_at_utc": "2026-12-05T20:37:56Z",
+  "updated_at_utc": "2026-12-06T03:19:07Z",
   "topic": "security",
-  "count": 9,
+  "count": 8,
   "articles": [
     {
       "source": "iROZHLAS (World)",
@@ -198,32 +198,6 @@
       },
       "topics": [
         "security"
-      ],
-      "primary_topic": "security",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "iROZHLAS (Domestic)",
-      "url": "https://www.irozhlas.cz/zpravy-domov/okamura-vydaje-na-obranu-ve-vysi-dvou-procent-hdp-jsou-dostacujici-ani-na-vic_2612040010_vaa",
-      "published_utc": "2026-12-03T23:10:00Z",
-      "title_raw": "Okamura: Výdaje na obranu ve výši dvou procent HDP jsou dostačující. Ani na víc nemáme peníze",
-      "lead_raw": "Bývalý náčelník generálního štábu Jiří Šedivý Českému rozhlasu řekl, že SPD na ministerstvu obrany škodí. Kritiku směrem k ministrovi obrany Jaromíru Zůnovi vyslovil i prezident Petr Pavel.",
-      "fingerprint": "e08c1e8420bdf1db2afd9847f2741aa699f7e7510854a93348ea0ec362e959f5",
-      "id": "e08c1e8420bdf1db2afd9847f2741aa699f7e7510854a93348ea0ec362e959f5",
-      "title_en": "Okamura: Defense spending of 2 percent of GDP is enough.",
-      "lead_en": "Former Chief of the General Staff, Jiří Šedivý, told Czech Radio that the SPD is harming the Ministry of Defence.",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 3,
-        "security": 4,
-        "foreign_affairs": 0
-      },
-      "topics": [
-        "security",
-        "politics"
       ],
       "primary_topic": "security",
       "czech_related": true,
