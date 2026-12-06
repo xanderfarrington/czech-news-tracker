@@ -1,8 +1,34 @@
 {
-  "updated_at_utc": "2026-12-06T03:19:07Z",
+  "updated_at_utc": "2026-12-06T13:39:00Z",
   "topic": "security",
-  "count": 8,
+  "count": 7,
   "articles": [
+    {
+      "source": "Aktualne.cz",
+      "url": "https://zpravy.aktualne.cz/domaci/zuna-ma-dalsi-problem-v-jeho-podniku-ve-vyskove-zasahovala-vojenska-policie/r~aaa29a70577337a3ee302978a9d6f925",
+      "published_utc": "2026-12-06T07:30:00Z",
+      "title_raw": "Zůna má další problém. V „jeho“ podniku ve Vyškově zasahovala Vojenská policie",
+      "lead_raw": "Jestli je o některém z ministrů současné vlády v posledních dnech slyšet opravdu hodně – a to hlavně v negativních souvislostech –, pak je to Jaromír Zůna (za SPD). Kromě útoků od prezidenta či premiérovy kritiky čelí i potížím uvnitř vlastního resortu.",
+      "fingerprint": "172fc785e2637622f0a0f0d908198ab491a41ce6f37bcf42a1ec96ad22c38958",
+      "id": "172fc785e2637622f0a0f0d908198ab491a41ce6f37bcf42a1ec96ad22c38958",
+      "title_en": "The zone has another problem.",
+      "lead_en": "If one of the ministers of the current government has been heard a lot in recent days, mainly in negative contexts, then it is Jaromír Zóna (for the SPD).",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 4,
+        "security": 3,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics",
+        "security"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
     {
       "source": "iROZHLAS (World)",
       "url": "https://www.irozhlas.cz/zpravy-svet/byvaly-armadni-psychiatr-odsouzeny-za-vrazdu-13-lidi-byl-v-usa-popraven_2612052114_jor",
@@ -143,57 +169,6 @@
       "topic_scores": {
         "politics": 2,
         "security": 3,
-        "foreign_affairs": 0
-      },
-      "topics": [
-        "security"
-      ],
-      "primary_topic": "security",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "iROZHLAS (Domestic)",
-      "url": "https://www.irozhlas.cz/zpravy-domov/pavel-nebude-pozadovat-odvolani-zuny-babis-si-ma-vyhodnotit-zda-s-hlavou-statu_2612040817_adn",
-      "published_utc": "2026-12-04T07:17:00Z",
-      "title_raw": "Pavel nebude požadovat odvolání Zůny. Babiš si má vyhodnotit, zda s hlavou státu sdílí obavy o obranu",
-      "lead_raw": "Prezident Petr Pavel nebude na páteční schůzce s premiérem Andrejem Babišem (ANO) po předsedovi vlády požadovat odvolání ministra obrany Jaromíra Zůny (za SPD). Novinářům při příchodu na Pražský hrad řekl, že je na Babišovi, aby si vyhodnotil, zda s hlavou státu sdílí pohled na rizika v oblasti obrany.",
-      "fingerprint": "7891b201568a110235f5c9b049ca05f8b2b0db6f0e7e2c475042d785a5b6c8b0",
-      "id": "7891b201568a110235f5c9b049ca05f8b2b0db6f0e7e2c475042d785a5b6c8b0",
-      "title_en": "Paul's not going to appeal the district court's decision, but the grandmother's going to see if she shares her defense concerns with the head of state.",
-      "lead_en": "President Petr Pavel will not be meeting with Prime Minister Andrey Babiš (ANO) on Friday after the Prime Minister demanded the resignation of Defense Minister Jaromir Zóna (from the SPD).",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 4,
-        "security": 4,
-        "foreign_affairs": 0
-      },
-      "topics": [
-        "politics",
-        "security"
-      ],
-      "primary_topic": "politics",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "iROZHLAS (Domestic)",
-      "url": "https://www.irozhlas.cz/zpravy-domov/pavlovi-dosla-trpelivost-zuna-je-fackovaci-panak-podle-novinare-ceske-obrane_2612040600_cen",
-      "published_utc": "2026-12-04T05:00:00Z",
-      "title_raw": "‚Pavlovi došla trpělivost, Zůna je fackovací panák.‘ Podle novináře české obraně velí šedá eminence",
-      "lead_raw": "Přestřelka Zůny s Pavlem. Proč si prezident a šéf obrany vjeli do vlasů?",
-      "fingerprint": "f4909f743315acfc8f82b5bc8818c13ea0c9dd22dcc326b6985367a561b28f3e",
-      "id": "f4909f743315acfc8f82b5bc8818c13ea0c9dd22dcc326b6985367a561b28f3e",
-      "title_en": "Paul's patience is running out, Zuna is a faggot.",
-      "lead_en": "Why did the president and the chief of defense get in each other's hair?",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 1,
-        "security": 4,
         "foreign_affairs": 0
       },
       "topics": [

@@ -1,8 +1,284 @@
 {
-  "updated_at_utc": "2026-12-06T03:19:07Z",
+  "updated_at_utc": "2026-12-06T13:39:00Z",
   "keep_hours": 48,
-  "count": 29,
+  "count": 31,
   "articles": [
+    {
+      "source": "iROZHLAS (Domestic)",
+      "url": "https://www.irozhlas.cz/zpravy-domov/ministr-vojtech-pripravuje-navrh-na-regulaci-nocniho-prodeje-alkoholu-o-jeho_2612061427_bva",
+      "published_utc": "2026-12-06T13:27:00Z",
+      "title_raw": "Ministr Vojtěch připravuje návrh na regulaci nočního prodeje alkoholu. O jeho zavedení by rozhodovaly obce",
+      "lead_raw": "Ministr zdravotnictví Adam Vojtěch (ANO) v příštích týdnech představí návrh na regulaci nočního prodeje alkoholu v obchodech. O jeho případném zavedení by rozhodovaly obce, kterým by návrh dával pravomoc zakázat prodej alkoholu v období od 22.00 do 6.00 například ve večerkách nebo na čerpacích stanicích.",
+      "fingerprint": "706ca66525e39ef7a1d42a99df9848f47d887ef21f9c184471f6e5ba22efc2b9",
+      "id": "706ca66525e39ef7a1d42a99df9848f47d887ef21f9c184471f6e5ba22efc2b9",
+      "title_en": "Minister Vojtěch is preparing a proposal to regulate the nighttime sale of alcohol.",
+      "lead_en": "In the coming weeks, Minister of Health Adam Vojtěch (ANO) will present a proposal to regulate the nighttime sale of alcohol in shops.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 4,
+        "security": 0,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "Aktualne.cz",
+      "url": "https://zpravy.aktualne.cz/domaci/kdo-je-nejvetsi-cech-havel-skoncil-druhy-prezident-pavel-se-deli-o-misto-s-cimrmanem/r~aaa2932ed9bec541402c88caff9580ee",
+      "published_utc": "2026-12-06T13:00:00Z",
+      "title_raw": "Kdo je největší Čech? Havel skončil druhý, prezident Pavel se dělí o místo s Cimrmanem",
+      "lead_raw": "Češi dostali jednoduchou otázku a žádnou nabídku jmen. Nejčastěji sáhli po prvním československém prezidentovi Tomáši Garriguu Masarykovi.",
+      "fingerprint": "c03724e85a1c8fef6bacbed020cd605a74bd9c27eac1cf3570ca2508d9cf7d9a",
+      "id": "c03724e85a1c8fef6bacbed020cd605a74bd9c27eac1cf3570ca2508d9cf7d9a",
+      "title_en": "Havel finished second, President Pavel shares a seat with Cimrman",
+      "lead_en": "The Czechs were given a simple question and no name offer, most often after the first President of Czechoslovakia, Tomáš Garrigue Masaryk.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 4,
+        "security": 0,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "Aktualne.cz",
+      "url": "https://zpravy.aktualne.cz/domaci/ano-by-podle-pruzkumu-vyhralo-volby-vladni-motoriste-by-ale-ze-snemovny-vypadli/r~aaa2906a97a019fd45a251ad9a8ffd56",
+      "published_utc": "2026-12-06T12:59:00Z",
+      "title_raw": "ANO by podle průzkumu vyhrálo volby, vládní Motoristé by ale ze Sněmovny vypadli",
+      "lead_raw": "Sněmovní volby by v listopadu vyhrálo vládní hnutí ANO se ziskem 31,6 procenta hlasů. S odstupem následují opoziční hnutí STAN s podporou 17,2 procenta a ODS s 10,7 pct.",
+      "fingerprint": "a9b08c1fc5acb6202bb2bf635fbbe3dbd2cf30da5d0815983cb2dcfb4f66a54f",
+      "id": "a9b08c1fc5acb6202bb2bf635fbbe3dbd2cf30da5d0815983cb2dcfb4f66a54f",
+      "title_en": "Yes, according to the poll, he would win the election, but the government motorists would be out of the House.",
+      "lead_en": "The parliamentary elections in November would be won by the government's ANO with 31.6 percent of the vote, followed by the opposition STAN with 17.2 percent support and the ODS with 10.7 percent.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 13,
+        "security": 0,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "Seznam Zpravy",
+      "url": "https://www.seznamzpravy.cz/clanek/domaci-politika-nebudu-po-11-letech-do-ano-kopat-rika-prazak-mesic-po-odchodu-od-babise-321916",
+      "published_utc": "2026-12-06T11:54:18Z",
+      "title_raw": "Nejsem vyvrženec, mám volnější myšlení, říká poslanec měsíc po odchodu z ANO",
+      "lead_raw": "Poslanec David Pražák je od konce října nezařazený, rozhodnutí ukončit členství v ANO ani s odstupem nelituje. Vstup do jiné strany neplánuje.",
+      "fingerprint": "98fe6ea930404d6bf02ead34ec9a2a2c8329e8b3317b9aeb080b364d9c68e927",
+      "id": "98fe6ea930404d6bf02ead34ec9a2a2c8329e8b3317b9aeb080b364d9c68e927",
+      "title_en": "I'm not an outcast, I'm more free-thinking, says the MP a month after leaving the ANO",
+      "lead_en": "MP David Pražák has not been a member since the end of October, does not regret the decision to terminate his membership in the ANO or withdraw.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 4,
+        "security": 0,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "iROZHLAS (Domestic)",
+      "url": "https://www.irozhlas.cz/zpravy-domov/nejhorsi-ministri-klempir-zuna-a-cerveny-volici-vladnich-stran-hodnotili-cleny_2612061242_jgr",
+      "published_utc": "2026-12-06T11:42:00Z",
+      "title_raw": "Nejhorší ministři? Klempíř, Zůna a Červený. Voliči vládních stran hodnotili členy kabinetu",
+      "lead_raw": "Nejlepší je premiér Andrej Babiš (ANO) a nejhorší ministr kultury Oto Klempíř (za Motoristy). Takový verdikt dali voliči vládních stran členům vlády v průzkumu analytického ústavu STEM pro CNN Prima News.",
+      "fingerprint": "4dc3183e3a10701f73e24487a0f8c2f7fefe5c879bb7e025bceb32ec2930bfd2",
+      "id": "4dc3183e3a10701f73e24487a0f8c2f7fefe5c879bb7e025bceb32ec2930bfd2",
+      "title_en": "The worst ministers, the Plumber, the Zone and the Red, were voted on by the cabinet members by the voters of the government parties.",
+      "lead_en": "The best is Prime Minister Andrej Babiš (ANO) and the worst is Culture Minister Oto Klempir (for Motorists).",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 12,
+        "security": 0,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "Seznam Zpravy",
+      "url": "https://www.seznamzpravy.cz/clanek/domaci-politika-volby-do-snemovny-by-vyhralo-ano-v-pruzkumech-posilili-lidovci-322299",
+      "published_utc": "2026-12-06T11:34:01Z",
+      "title_raw": "Volby do Sněmovny by vyhrálo ANO, v průzkumech posílili lidovci",
+      "lead_raw": "Podle průzkumu agentury STEM by v listopadu sněmovní volby vyhrálo hnutí ANO, druzí by skončili s odstupem Starostové. Do dolní komory by prošli i ODS, SPD, Piráti a lidovci, kteří zdvojnásobili svou podporu.",
+      "fingerprint": "8ef07fd197a636bde3f47531947908d6831d4ee62c1c8a77e78a4c5782f5a117",
+      "id": "8ef07fd197a636bde3f47531947908d6831d4ee62c1c8a77e78a4c5782f5a117",
+      "title_en": "Yes, yes, yes, yes, yes, yes, yes, yes, yes, yes.",
+      "lead_en": "According to a survey by the STEM agency, in November the parliamentary elections would be won by the ANO movement, the others would end with the resignation of the mayor, and the ODS, the SPD, the Pirates and the people would also pass the lower chamber, who doubled their support.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 8,
+        "security": 0,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "Seznam Zpravy",
+      "url": "https://www.seznamzpravy.cz/clanek/audio-podcast-vlevo-dole-penze-geriatr-pecovatelka-kazda-dalsi-vlada-bude-jeste-vic-pro-duchodce-322213",
+      "published_utc": "2026-12-06T11:17:19Z",
+      "title_raw": "Penze, geriatr, pečovatelka. Každá další vláda bude ještě víc pro důchodce",
+      "lead_raw": "Pokud v programech politických stran postrádáte větší důraz na témata pro mladé, přinášíme cynické vysvětlení, proč tomu tak je. Stačí se podívat na věkovou pyramidu Česka, kolik lidí (tedy hlasů) žije v jaké generaci.",
+      "fingerprint": "5f5c45c528086128a7039a9804d5a1d2d935d2e05b0c6c90c1c3b84863ff607d",
+      "id": "5f5c45c528086128a7039a9804d5a1d2d935d2e05b0c6c90c1c3b84863ff607d",
+      "title_en": "Pensioners, geriatricians, nurses, every other government will be even more for retirees.",
+      "lead_en": "If in the programmes of political parties there is a lack of emphasis on youth issues, we offer a cynical explanation as to why this is so.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 4,
+        "security": 0,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "iROZHLAS (Domestic)",
+      "url": "https://www.irozhlas.cz/zpravy-domov/efekt-grolich-zafungoval-lidovci-jsou-poprve-po-letech-nad-peti-procenty_2612061125_jgr",
+      "published_utc": "2026-12-06T10:25:00Z",
+      "title_raw": "Efekt Grolich zafungoval, lidovci jsou poprvé po letech nad pěti procenty. Hegemonem zůstává ANO",
+      "lead_raw": "Volby do Poslanecké sněmovny by podle nejnovějšího modelu analytického ústavu STEM pro CNN Prima News vyhrálo se ziskem 31,6 procenta hnutí ANO. Na druhém místě posílili Starostové, na třetím oslabila ODS.",
+      "fingerprint": "e79877971b2bd8a254a158a7f610d8738c5dbf05829467747b08a6da1a98d44c",
+      "id": "e79877971b2bd8a254a158a7f610d8738c5dbf05829467747b08a6da1a98d44c",
+      "title_en": "The Grolich effect has worked, people are above 5 percent for the first time in years.",
+      "lead_en": "According to the latest model of the STEM analytics institute for CNN Prima News, the election to the Chamber of Deputies would have been won by the ANO with a gain of 31.6 percent.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 3,
+        "security": 0,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "iROZHLAS (Domestic)",
+      "url": "https://www.irozhlas.cz/zpravy-domov/soudci-a-statni-zastupci-varuji-pred-novym-vladnim-navrhem-muze-podle-nich_2612061052_jor",
+      "published_utc": "2026-12-06T09:52:00Z",
+      "title_raw": "Soudci a státní zástupci varují před novým vládním návrhem, může podle nich ohrozit nezávislost justice",
+      "lead_raw": "Soudci a státní zástupci se obávají, že by mohli být v budoucnu popotahováni za svůj právní názor. Připravovaná novela by umožnila po nich vymáhat finanční náhradu za způsobené škody i bez předchozích výtek nebo mimo trestní a kárná řízení.",
+      "fingerprint": "03c0bbd2d9b2edc12cf8634f9c594e99f1ef24ab07fa7d2568787887074f928a",
+      "id": "03c0bbd2d9b2edc12cf8634f9c594e99f1ef24ab07fa7d2568787887074f928a",
+      "title_en": "Judges and prosecutors warn a new government proposal could threaten the independence of the judiciary",
+      "lead_en": "Judges and prosecutors are concerned that in the future they may be challenged for their legal opinions, and the proposed amendment would allow them to seek financial compensation for damages even without prior redress or outside criminal and penal proceedings.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 3,
+        "security": 0,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "Aktualne.cz",
+      "url": "https://zpravy.aktualne.cz/domaci/zuna-ma-dalsi-problem-v-jeho-podniku-ve-vyskove-zasahovala-vojenska-policie/r~aaa29a70577337a3ee302978a9d6f925",
+      "published_utc": "2026-12-06T07:30:00Z",
+      "title_raw": "Zůna má další problém. V „jeho“ podniku ve Vyškově zasahovala Vojenská policie",
+      "lead_raw": "Jestli je o některém z ministrů současné vlády v posledních dnech slyšet opravdu hodně – a to hlavně v negativních souvislostech –, pak je to Jaromír Zůna (za SPD). Kromě útoků od prezidenta či premiérovy kritiky čelí i potížím uvnitř vlastního resortu.",
+      "fingerprint": "172fc785e2637622f0a0f0d908198ab491a41ce6f37bcf42a1ec96ad22c38958",
+      "id": "172fc785e2637622f0a0f0d908198ab491a41ce6f37bcf42a1ec96ad22c38958",
+      "title_en": "The zone has another problem.",
+      "lead_en": "If one of the ministers of the current government has been heard a lot in recent days, mainly in negative contexts, then it is Jaromír Zóna (for the SPD).",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 4,
+        "security": 3,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics",
+        "security"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "iROZHLAS (Domestic)",
+      "url": "https://www.irozhlas.cz/zpravy-domov/ods-v-usti-se-nepoucila-a-zase-ji-zbehl-zastupitel-ke-koalici-s-ano-a-spd-skodi_2612060600_jgr",
+      "published_utc": "2026-12-06T05:00:00Z",
+      "title_raw": "ODS v Ústí se nepoučila a zase jí ‚zběhl‘ zastupitel ke koalici s ANO a SPD. ‚Škodí nám,‘ stěžují si straníci",
+      "lead_raw": "Historie se možná neopakuje, v případě ústecké ODS se ale alespoň rýmuje. Zatímco v roce 2022 šlo o ‚zradu‘ na ústeckém magistrátu, letos jde o městský obvod Severní Terasa, kde se zastupitel Michal Šidák přidal ke koalici s ANO, SPD či Motoristy.",
+      "fingerprint": "8c827e2691bb71f669b49a1756a20b9df3578c1def8796175251932861d98841",
+      "id": "8c827e2691bb71f669b49a1756a20b9df3578c1def8796175251932861d98841",
+      "title_en": "The ODS in Usti did not learn, and again it was run by a representative to the coalition with the ANO and SPD.",
+      "lead_en": "History may not repeat itself, but at least it rhymes in the case of the ODS.While in 2022 it was a betrayal at the Ossetian magistrate, this year it is the city district of North Terrace, where MP Michal Šidák joined the coalition with the ANO, SPD or Motorists.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 4,
+        "security": 0,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
     {
       "source": "Aktualne.cz",
       "url": "https://zpravy.aktualne.cz/domaci/andrej-babis-ma-problem-nespokojenost-lidi-s-jeho-vladou-od-ledna-vyrazne-vzrostla/r~aaa292f777cdc669490196a8d2df7b01",
@@ -492,232 +768,6 @@
       "translation_status": "translated",
       "topic_scores": {
         "politics": 6,
-        "security": 0,
-        "foreign_affairs": 0
-      },
-      "topics": [
-        "politics"
-      ],
-      "primary_topic": "politics",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "iROZHLAS (Domestic)",
-      "url": "https://www.irozhlas.cz/zpravy-domov/babis-si-nemuze-dovolit-konflikt-s-spd-proto-lici-spor-mezi-pavlem-a-zunou-jako_2612041443_kvr",
-      "published_utc": "2026-12-04T12:43:00Z",
-      "title_raw": "Babiš si nemůže dovolit konflikt s SPD. Proto líčí spor mezi Pavlem a Zůnou jako osobní, usuzuje politolog",
-      "lead_raw": "Prezident Petr Pavel se v pátek sešel s premiérem Andrejem Babišem (ANO) poté, co několikrát kritizoval počínání ministra obrany Jaromíra Zůny (za SPD). Jeho kroky jsou podle prezidenta v poslední době destruktivní a škodící Česku.",
-      "fingerprint": "4182c9db2a2f0263f0e936ba5aecf43e7cb23ada81c9a9fe22bb0a38eced5ebf",
-      "id": "4182c9db2a2f0263f0e936ba5aecf43e7cb23ada81c9a9fe22bb0a38eced5ebf",
-      "title_en": "Granny cannot afford a conflict with the SPD.",
-      "lead_en": "President Petr Pavel met with Prime Minister Andrej Babiš (ANO) on Friday after repeatedly criticizing the actions of Defense Minister Jaromir Zóna (for the SPD).",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 3,
-        "security": 1,
-        "foreign_affairs": 0
-      },
-      "topics": [
-        "politics"
-      ],
-      "primary_topic": "politics",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "Seznam Zpravy",
-      "url": "https://www.seznamzpravy.cz/clanek/domaci-zivot-v-cesku-podminky-docasne-ochrany-ukrajincu-v-cesku-se-zprisni-schvalila-snemovna-322210",
-      "published_utc": "2026-12-04T11:21:12Z",
-      "title_raw": "Podmínky dočasné ochrany Ukrajinců v Česku se zpřísní, schválila Sněmovna",
-      "lead_raw": "Sněmovna schválila takzvaný lex Ukrajina, který mimo jiné zkracuje dobu zvýšené podpory pro uprchlíky nebo jim stanovuje přísnější podmínky.",
-      "fingerprint": "2e4db599fcd1279b7ca93d18240d92ae1f851a1105bc38d7e83cce6470533fdc",
-      "id": "2e4db599fcd1279b7ca93d18240d92ae1f851a1105bc38d7e83cce6470533fdc",
-      "title_en": "Conditions for the temporary protection of Ukrainians in the Czech Republic to be tightened, approved by Parliament",
-      "lead_en": "Parliament approved the so-called lex of Ukraine, which, among other things, shortened the period of increased support for refugees or set stricter conditions for them.",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 4,
-        "security": 0,
-        "foreign_affairs": 0
-      },
-      "topics": [
-        "politics"
-      ],
-      "primary_topic": "politics",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "iROZHLAS (Domestic)",
-      "url": "https://www.irozhlas.cz/zpravy-domov/pravidla-pro-docasnou-ochranu-ukrajincu-se-v-cesku-zprisni-zmeny-schvalila_2612041208_kvr",
-      "published_utc": "2026-12-04T11:08:00Z",
-      "title_raw": "Pravidla pro dočasnou ochranu Ukrajinců se v Česku zpřísní. Změny schválila Sněmovna",
-      "lead_raw": "Podmínky dočasné ochrany Ukrajinců, kteří do Česka uprchli před ruskou agresí, budou během příštího roku zpřísněny. Změny má přinést vládní návrh zákona, který v pátek Sněmovna schválila.",
-      "fingerprint": "1d32eb94a5699568779877cb572060475f1fc4293ab669d1ba749227eaaeb297",
-      "id": "1d32eb94a5699568779877cb572060475f1fc4293ab669d1ba749227eaaeb297",
-      "title_en": "The rules for the temporary protection of Ukrainians will be tightened in the Czech Republic.",
-      "lead_en": "The conditions for the temporary protection of Ukrainians fleeing Russian aggression to the Czech Republic will be tightened over the next year, as amended by a government bill passed by the parliament on Friday.",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 6,
-        "security": 0,
-        "foreign_affairs": 0
-      },
-      "topics": [
-        "politics"
-      ],
-      "primary_topic": "politics",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "Aktualne.cz",
-      "url": "https://zpravy.aktualne.cz/domaci/podminky-docasne-ochrany-ukrajincu-v-cesku-se-zprisni-snemovna-to-schvalila/r~aaa29206c3aeaaca1637e19e1003adfc",
-      "published_utc": "2026-12-04T10:48:00Z",
-      "title_raw": "Podmínky dočasné ochrany Ukrajinců v Česku se zpřísní, Sněmovna to schválila",
-      "lead_raw": "Podmínky dočasné ochrany Ukrajinců, kteří do Česka uprchli před ruskou agresí, budou během příštího roku zpřísněny. Změny má přinést vládní návrh zákona, který v pátek schválila Sněmovna.",
-      "fingerprint": "55408eaad7d9d5de724707940ae5c5c0939a670e78e24c12bd4b26c929b37188",
-      "id": "55408eaad7d9d5de724707940ae5c5c0939a670e78e24c12bd4b26c929b37188",
-      "title_en": "The conditions for the temporary protection of Ukrainians in the Czech Republic will be tightened.",
-      "lead_en": "The terms of temporary protection for Ukrainians fleeing Russian aggression to the Czech Republic will be tightened over the next year.",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 6,
-        "security": 0,
-        "foreign_affairs": 0
-      },
-      "topics": [
-        "politics"
-      ],
-      "primary_topic": "politics",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "CT24",
-      "url": "https://ct24.ceskatelevize.cz/clanek/domaci/poslanci-budou-schvalovat-zprisneni-docasne-ochrany-uprchliku-z-ukrajiny-380198",
-      "published_utc": "2026-12-04T08:01:48Z",
-      "title_raw": "Sněmovna schválila nepromlčitelnost úkladné vraždy a dalších činů s úmyslným usmrcením",
-      "lead_raw": "Úkladná vražda a další činy s úmyslným usmrcením se zřejmě zařadí k nepromlčitelným. Sněmovna to schválila v novele o úpravě trestného činu neplacení výživného, jehož definice by se měla rozšířit.",
-      "fingerprint": "7e0ac15c23062f129000478bdf05c06727afb9d20cbfd28db9e7c7e84f022b0e",
-      "id": "7e0ac15c23062f129000478bdf05c06727afb9d20cbfd28db9e7c7e84f022b0e",
-      "title_en": "The House approved the immutability of premeditated murder and other acts of deliberate execution.",
-      "lead_en": "Deliberate homicide and other acts of deliberate execution are likely to be classified as immutable, as the House has approved in a new amendment to the non-payment of alimony crime, the definition of which should be broadened.",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 4,
-        "security": 0,
-        "foreign_affairs": 0
-      },
-      "topics": [
-        "politics"
-      ],
-      "primary_topic": "politics",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "iROZHLAS (Domestic)",
-      "url": "https://www.irozhlas.cz/zpravy-domov/pavel-nebude-pozadovat-odvolani-zuny-babis-si-ma-vyhodnotit-zda-s-hlavou-statu_2612040817_adn",
-      "published_utc": "2026-12-04T07:17:00Z",
-      "title_raw": "Pavel nebude požadovat odvolání Zůny. Babiš si má vyhodnotit, zda s hlavou státu sdílí obavy o obranu",
-      "lead_raw": "Prezident Petr Pavel nebude na páteční schůzce s premiérem Andrejem Babišem (ANO) po předsedovi vlády požadovat odvolání ministra obrany Jaromíra Zůny (za SPD). Novinářům při příchodu na Pražský hrad řekl, že je na Babišovi, aby si vyhodnotil, zda s hlavou státu sdílí pohled na rizika v oblasti obrany.",
-      "fingerprint": "7891b201568a110235f5c9b049ca05f8b2b0db6f0e7e2c475042d785a5b6c8b0",
-      "id": "7891b201568a110235f5c9b049ca05f8b2b0db6f0e7e2c475042d785a5b6c8b0",
-      "title_en": "Paul's not going to appeal the district court's decision, but the grandmother's going to see if she shares her defense concerns with the head of state.",
-      "lead_en": "President Petr Pavel will not be meeting with Prime Minister Andrey Babiš (ANO) on Friday after the Prime Minister demanded the resignation of Defense Minister Jaromir Zóna (from the SPD).",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 4,
-        "security": 4,
-        "foreign_affairs": 0
-      },
-      "topics": [
-        "politics",
-        "security"
-      ],
-      "primary_topic": "politics",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "iROZHLAS (Domestic)",
-      "url": "https://www.irozhlas.cz/zpravy-domov/pavlovi-dosla-trpelivost-zuna-je-fackovaci-panak-podle-novinare-ceske-obrane_2612040600_cen",
-      "published_utc": "2026-12-04T05:00:00Z",
-      "title_raw": "‚Pavlovi došla trpělivost, Zůna je fackovací panák.‘ Podle novináře české obraně velí šedá eminence",
-      "lead_raw": "Přestřelka Zůny s Pavlem. Proč si prezident a šéf obrany vjeli do vlasů?",
-      "fingerprint": "f4909f743315acfc8f82b5bc8818c13ea0c9dd22dcc326b6985367a561b28f3e",
-      "id": "f4909f743315acfc8f82b5bc8818c13ea0c9dd22dcc326b6985367a561b28f3e",
-      "title_en": "Paul's patience is running out, Zuna is a faggot.",
-      "lead_en": "Why did the president and the chief of defense get in each other's hair?",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 1,
-        "security": 4,
-        "foreign_affairs": 0
-      },
-      "topics": [
-        "security"
-      ],
-      "primary_topic": "security",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "Aktualne.cz",
-      "url": "https://nazory.aktualne.cz/vyber-sefredaktora-ringo-a-vlastizradny-ministr-dostali-nakladacku-jeste-ze-mame-batmana/r~aaa29f97c68f5ed8df97bc9f504c0880",
-      "published_utc": "2026-12-04T04:30:00Z",
-      "title_raw": "Výběr šéfredaktora: Ringo a „vlastizrádný“ ministr dostali nakládačku. Ještě že máme Batmana!",
-      "lead_raw": "Abyste na sítích nestáli opodál, měli byste mít názor na míru trapnosti Českého slavíka i na vtipkování Františka Ringo Čecha. Ale děje se toho víc, nebojte.",
-      "fingerprint": "81906050525514bb0f6288f34265049502a1b1576c0ba615cb1a2a7d83a3573a",
-      "id": "81906050525514bb0f6288f34265049502a1b1576c0ba615cb1a2a7d83a3573a",
-      "title_en": "Ringo and the treacherous secretary have been beaten up.",
-      "lead_en": "In order not to be left behind on the net, you should have an opinion on the level of embarrassment of the Czech celebrity and the joke of Franz Ringo the Czech.",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 3,
-        "security": 0,
-        "foreign_affairs": 0
-      },
-      "topics": [
-        "politics"
-      ],
-      "primary_topic": "politics",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "Aktualne.cz",
-      "url": "https://zpravy.aktualne.cz/domaci/to-fialova-vlada-havlicek-vysvetluje-proc-zastavil-vymahani-od-pekaru-z-agrofertu/r~aaa292d849a0b68b9c1e4d1800f5aee4",
-      "published_utc": "2026-12-04T04:30:00Z",
-      "title_raw": "„To Fialova vláda.“ Havlíček vysvětluje, proč zastavil vymáhání od pekařů z Agrofertu",
-      "lead_raw": "Ministr průmyslu a obchodu Karel Havlíček hájí postup svého úřadu, který zastavil vymáhání stamilionové dotace od Pekárny Zelená louka spadající pod holding Agrofert. Havlíček v reakci na dotazy Aktuálně.cz odmítl, že by se snažil vyhovět svému „šéfovi“, premiéru Andreji Babišovi, který Agrofert uklidil do svěřenského fondu.",
-      "fingerprint": "e13c639edda77a3bd21935be2366d07c555a211a9a07a39757964cdadf41fb9a",
-      "id": "e13c639edda77a3bd21935be2366d07c555a211a9a07a39757964cdadf41fb9a",
-      "title_en": "It's Fial's government. The Hawk explains why he stopped recovering from the bakers at Agrofort.",
-      "lead_en": "Minister of Industry and Trade Karel Havlíček defends the procedure of his office, which has stopped the collection of the 100 million grant from Bakárny Zelená louka belonging to the holding Agrofert.",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 5,
         "security": 0,
         "foreign_affairs": 0
       },
