@@ -1,7 +1,7 @@
 {
-  "updated_at_utc": "2026-12-06T21:56:46Z",
+  "updated_at_utc": "2026-12-07T03:34:04Z",
   "keep_hours": 48,
-  "count": 27,
+  "count": 25,
   "articles": [
     {
       "source": "CT24",
@@ -614,56 +614,6 @@
       "id": "7fc03746b74fe01ac4e2a308530c58bd8ca63fce58eda1c5a51530f27353ec51",
       "title_en": "The volunteer fought against the Russians despite the President's ban.",
       "lead_en": "The Supreme Prosecutor's Office has decided to suspend the prosecution of a man who fought against Russian occupiers in Ukraine without the President's permission.",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 4,
-        "security": 0,
-        "foreign_affairs": 0
-      },
-      "topics": [
-        "politics"
-      ],
-      "primary_topic": "politics",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "iROZHLAS (Domestic)",
-      "url": "https://www.irozhlas.cz/zpravy-domov/senator-sobotka-chceme-zrusit-zestatneni-stavebnich-uredniku-napadame_2612050010_bod",
-      "published_utc": "2026-12-04T23:10:00Z",
-      "title_raw": "Senátor Sobotka: Chceme zrušit zestátnění stavebních úředníků. Napadáme transparentnost přijetí zákona",
-      "lead_raw": "Skoro padesátka senátorů napadla u Ústavního soudu novelu stavebního zákona. „Musíme předpokládat, že to nevzbudí chaos.",
-      "fingerprint": "ee18cf0e03a5e658cc760f13007d86f09affa80a29652a22fc40bb8eb2bfdf12",
-      "id": "ee18cf0e03a5e658cc760f13007d86f09affa80a29652a22fc40bb8eb2bfdf12",
-      "title_en": "Senator Sabotka: We want to abolish the nationalization of construction officials.",
-      "lead_en": "Almost 50 senators have challenged a new building code in the Constitutional Court.",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 13,
-        "security": 0,
-        "foreign_affairs": 0
-      },
-      "topics": [
-        "politics"
-      ],
-      "primary_topic": "politics",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "iROZHLAS (World)",
-      "url": "https://www.irozhlas.cz/zpravy-svet/kalhousova-netanjahu-neumel-odejit-i-pro-cesko-bude-lepsi-kdyz-v-izraeli_2612042345_bod",
-      "published_utc": "2026-12-04T22:45:00Z",
-      "title_raw": "Kalhousová: Netanjahu neuměl odejít. I pro Česko bude lepší, když v Izraeli nepovládnou extremisté",
-      "lead_raw": "Izrael po říjnových parlamentních volbách stále nemá novou vládu – na její sestavení má lídr opozičního bloku Gadi Eisenkot lhůtu do neděle 6. prosince.",
-      "fingerprint": "04523a34bbcc307f40ea02f2dae6781f3d9fd61913890c55ce4c2606e92e0f5b",
-      "id": "04523a34bbcc307f40ea02f2dae6781f3d9fd61913890c55ce4c2606e92e0f5b",
-      "title_en": "Kalhous: Netanyahu couldn't leave, and it would be better for the Czech Republic if Israel is not ruled by extremists.",
-      "lead_en": "Israel still does not have a new government after the October parliamentary elections The leader of the opposition bloc, Gadi Eisenkot, has until Sunday, December 6.",
       "translation_status": "translated",
       "topic_scores": {
         "politics": 4,
