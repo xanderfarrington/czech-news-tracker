@@ -1,8 +1,33 @@
 {
-  "updated_at_utc": "2026-12-07T03:34:04Z",
+  "updated_at_utc": "2026-12-07T15:33:16Z",
   "topic": "security",
-  "count": 4,
+  "count": 5,
   "articles": [
+    {
+      "source": "CT24",
+      "url": "https://ct24.ceskatelevize.cz/clanek/domaci/cesko-a-vietnam-se-dohodly-na-posileni-spoluprace-v-mnoha-oblastech-uvedl-babis-380260",
+      "published_utc": "2026-12-07T05:24:15Z",
+      "title_raw": "Česko a Vietnam posílí spolupráci v obchodu či bezpečnosti, uvedl Babiš",
+      "lead_raw": "Premiéři Česka a Vietnamu přijali akční plán partnerství obou zemí na roky 2027 až 2029, který počítá s posílením spolupráce v oblastech obchodu, investic, bezpečnosti a dalších oblastí. Řekl to český premiér Andrej Babiš (ANO) po jednání s předsedou vietnamské vlády Le Minh Hungem.",
+      "fingerprint": "64f6f642080ca4f16a8973cb88944004bb27d17340934ec43571b1cfa6af89bf",
+      "id": "64f6f642080ca4f16a8973cb88944004bb27d17340934ec43571b1cfa6af89bf",
+      "title_en": "The Czech Republic and Vietnam will strengthen cooperation in trade or security, Babiš said",
+      "lead_en": "The Prime Ministers of the Czech Republic and Vietnam adopted an Action Plan for a Partnership between the two countries for 2027-2029, which includes strengthening cooperation in the areas of trade, investment, security and other areas, Czech Prime Minister Andrej Babiš (ANO) said after talks with Vietnamese Prime Minister Le Minh Hung.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 2,
+        "security": 4,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "security"
+      ],
+      "primary_topic": "security",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
     {
       "source": "Aktualne.cz",
       "url": "https://zpravy.aktualne.cz/domaci/zuna-ma-dalsi-problem-v-jeho-podniku-ve-vyskove-zasahovala-vojenska-policie/r~aaa29a70577337a3ee302978a9d6f925",

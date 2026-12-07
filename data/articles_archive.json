@@ -1,7 +1,132 @@
 {
-  "updated_at_utc": "2026-12-07T03:34:04Z",
-  "count": 297,
+  "updated_at_utc": "2026-12-07T15:33:16Z",
+  "count": 302,
   "articles": [
+    {
+      "source": "iROZHLAS (Domestic)",
+      "url": "https://www.irozhlas.cz/zpravy-domov/ministerstvo-prohralo-u-soudu-musi-zaplatit-za-ujmu-zpusobenou-ockovanim-proti_2612071600_ako",
+      "published_utc": "2026-12-07T15:00:00Z",
+      "title_raw": "Ministerstvo prohrálo u soudu. Musí zaplatit za újmu způsobenou očkováním proti covidu",
+      "lead_raw": "Nejvyšší soud odmítl dovolání ministerstva zdravotnictví v kauze náhrad za poškození zdraví způsobené očkováním proti covidu-19. Konstatoval, že zákon o odškodnění újmy způsobené očkováním obsahuje „neadekvátní“ pojem „zvlášť závažné ublížení na zdraví“.",
+      "fingerprint": "683c25f8a18589f122da02baf64d3bf460041b59f438ef123f31ea446a2fb024",
+      "id": "683c25f8a18589f122da02baf64d3bf460041b59f438ef123f31ea446a2fb024",
+      "title_en": "The Ministry has lost in court, must pay for the damage caused by the COVID vaccine",
+      "lead_en": "The Supreme Court rejected the Ministry of Health's request for compensation for health damage caused by the COVID-19 vaccination. It found that the vaccine damages act contained an inadequate concept of 'especially serious health damage'.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 5,
+        "security": 0,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "Aktualne.cz",
+      "url": "https://zpravy.aktualne.cz/domaci/jedine-co-filipinci-potrebuji-je-ryzovar-a-wi-fi-studie-pro-ministerstvo-rika-neco-jineho/r~aaa295a285f4cf1f6424f95b6ed8a476",
+      "published_utc": "2026-12-07T11:58:00Z",
+      "title_raw": "Jediné, co Filipínci potřebují, je rýžovar a Wi-Fi? Studie pro ministerstvo říká něco jiného",
+      "lead_raw": "„Jejich integrace je snadná – jediné, co potřebují, je rýžovar a dobrá Wi-Fi na ubytovně,“ vypočítává výhody zaměstnávání Filipínců v rozhovoru pro DVTV Jana Míčková Sladká, zakladatelka agentury GrapeCare, která Filipínce do Česka dováží. Jenže jiný obraz kreslí studie pro ministerstvo práce.",
+      "fingerprint": "99dbb5bad5be00f55da495ac9d91e53f1242356dfec05f8731e182a8e382c474",
+      "id": "99dbb5bad5be00f55da495ac9d91e53f1242356dfec05f8731e182a8e382c474",
+      "title_en": "All the Filipinos need is a rice paddy and Wi-Fi?",
+      "lead_en": "Their integration is easy all they need is a rice paddy and good Wi-Fi in the living room, calculates the benefits of employing Filipinos in an interview with DVTV by Jan Mičička Sladka, founder of GrapeCare, which imports Filipinos to the Czech Republic.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 4,
+        "security": 0,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "iROZHLAS (Domestic)",
+      "url": "https://www.irozhlas.cz/zpravy-domov/byvaly-europoslanec-polcak-ma-svedcit-o-dozimetru-znamosti-s-redlem-ho-driv_2612070851_mst",
+      "published_utc": "2026-12-07T07:51:00Z",
+      "title_raw": "Hlubuček mi vyčítal, že jsem zmizel do Bruselu, svědčí Polčák. K Redlovi ho váže advokátní mlčenlivost",
+      "lead_raw": "Senát soudce Jakuba Kriebela se po dvoutýdenní pauze opět vrací k projednávání rozsáhlé korupční kauzy Dozimetr. V pondělí vyslýchá bývalého europoslance Stanislava Polčáka (STAN).",
+      "fingerprint": "a087cc7215b12a9e6af6d0e1d445311202c1bcddae8c09583b9418ea09d5db37",
+      "id": "a087cc7215b12a9e6af6d0e1d445311202c1bcddae8c09583b9418ea09d5db37",
+      "title_en": "He blamed me for disappearing to Brussels, the Polish witness testified.",
+      "lead_en": "Following a two-week break, the Senate of Judge Jacob Kriebel is returning to hear the large-scale corruption case Dozimetr.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 1,
+        "security": 0,
+        "foreign_affairs": 3
+      },
+      "topics": [
+        "foreign_affairs"
+      ],
+      "primary_topic": "foreign_affairs",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "iROZHLAS (World)",
+      "url": "https://www.irozhlas.cz/zpravy-svet/sikela-povest-ceska-v-bruselu-se-meni-me-vztahy-s-babisem-prerostly-v-animozitu_2612070715_ako",
+      "published_utc": "2026-12-07T06:15:00Z",
+      "title_raw": "Síkela: Pověst Česka v Bruselu se mění. Mé vztahy s Babišem přerostly v animozitu",
+      "lead_raw": "Exministr průmyslu a obchodu za STAN Jozef Síkela už dva roky zastává funkci eurokomisaře pro mezinárodní partnerství. Pověst Česka v Bruselu se podle něj po nástupu současné vlády premiéra Andreje Babiše z hnutí ANO mění k horšímu.",
+      "fingerprint": "0d2e44a5f7198166ed1160c10946877b8ff5fec7c6ae0996bd45f88f41a46aea",
+      "id": "0d2e44a5f7198166ed1160c10946877b8ff5fec7c6ae0996bd45f88f41a46aea",
+      "title_en": "The reputation of the Czech Republic in Brussels is changing.",
+      "lead_en": "For two years, the former Minister of Industry and Trade for STAN, Jozef Sykel, has been the European Commissioner for International Partnerships.The Czech Republic's reputation in Brussels has deteriorated following the accession of the current government of Prime Minister Andrey Babiš from the ANO.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 2,
+        "security": 0,
+        "foreign_affairs": 4
+      },
+      "topics": [
+        "foreign_affairs"
+      ],
+      "primary_topic": "foreign_affairs",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "CT24",
+      "url": "https://ct24.ceskatelevize.cz/clanek/domaci/cesko-a-vietnam-se-dohodly-na-posileni-spoluprace-v-mnoha-oblastech-uvedl-babis-380260",
+      "published_utc": "2026-12-07T05:24:15Z",
+      "title_raw": "Česko a Vietnam posílí spolupráci v obchodu či bezpečnosti, uvedl Babiš",
+      "lead_raw": "Premiéři Česka a Vietnamu přijali akční plán partnerství obou zemí na roky 2027 až 2029, který počítá s posílením spolupráce v oblastech obchodu, investic, bezpečnosti a dalších oblastí. Řekl to český premiér Andrej Babiš (ANO) po jednání s předsedou vietnamské vlády Le Minh Hungem.",
+      "fingerprint": "64f6f642080ca4f16a8973cb88944004bb27d17340934ec43571b1cfa6af89bf",
+      "id": "64f6f642080ca4f16a8973cb88944004bb27d17340934ec43571b1cfa6af89bf",
+      "title_en": "The Czech Republic and Vietnam will strengthen cooperation in trade or security, Babiš said",
+      "lead_en": "The Prime Ministers of the Czech Republic and Vietnam adopted an Action Plan for a Partnership between the two countries for 2027-2029, which includes strengthening cooperation in the areas of trade, investment, security and other areas, Czech Prime Minister Andrej Babiš (ANO) said after talks with Vietnamese Prime Minister Le Minh Hung.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 2,
+        "security": 4,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "security"
+      ],
+      "primary_topic": "security",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
     {
       "source": "CT24",
       "url": "https://ct24.ceskatelevize.cz/clanek/domaci/babisova-vlada-uraduje-bezmala-rok-personalni-zmeny-premier-nechysta-380254",
