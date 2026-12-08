@@ -1,7 +1,182 @@
 {
-  "updated_at_utc": "2026-12-07T15:33:16Z",
-  "count": 302,
+  "updated_at_utc": "2026-12-08T05:07:57Z",
+  "count": 310,
   "articles": [
+    {
+      "source": "iROZHLAS (Domestic)",
+      "url": "https://www.irozhlas.cz/zpravy-domov/v-elitni-jednotce-skoncil-kvuli-clenstvi-v-politicke-strane-operativec-predtim_2612080500_hrk",
+      "published_utc": "2026-12-08T04:00:00Z",
+      "title_raw": "V elitní jednotce skončil kvůli členství v politické straně operativec, předtím vynášel informace ze spisu",
+      "lead_raw": "Ve službě definitivně skončil příslušník Národní centrály proti organizovanému zločinu, který se zodpovídal z vynášení informací z trestního spisu. Poznatek o prověřování pražského politika z ODS měl poskytnout konkurentovi z TOP 09.",
+      "fingerprint": "4926f053d04a69dc29c47a0356e11aa4355abaf40cf7a47c0f8efbb11bb9b27b",
+      "id": "4926f053d04a69dc29c47a0356e11aa4355abaf40cf7a47c0f8efbb11bb9b27b",
+      "title_en": "He ended up in an elite unit because of his membership in a political party.",
+      "lead_en": "A member of the National Centre against Organised Crime, which was responsible for removing information from the criminal record, was definitively terminated.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 3,
+        "security": 0,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "Seznam Zpravy",
+      "url": "https://www.seznamzpravy.cz/clanek/domaci-zivot-v-cesku-soud-zamitl-zadost-vlady-o-nove-projednani-smrti-tomase-a-utoku-na-romy-322407",
+      "published_utc": "2026-12-07T22:03:37Z",
+      "title_raw": "Soud zamítl žádost vlády o nové projednání smrti Tomáše a útoku na Romy",
+      "lead_raw": "Červencové rozsudky Evropského soudu pro lidská práva, které českým úřadům vytýkaly, že se ve dvou případech dostatečně nezabývaly rasovým motivem činů, jsou konečné. Vláda se svou žádostí neuspěla.",
+      "fingerprint": "5a8a17ff87559a969a91818f79ca4e6b410cf98b8d290897e0ee092920a8bf0a",
+      "id": "5a8a17ff87559a969a91818f79ca4e6b410cf98b8d290897e0ee092920a8bf0a",
+      "title_en": "The court rejected the government's request to renegotiate Thomas' death and the Roma attack.",
+      "lead_en": "The judgments of the European Court of Human Rights in June, which accused the Czech authorities of failing to address racial motives sufficiently in two cases, are final.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 4,
+        "security": 0,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "iROZHLAS (Domestic)",
+      "url": "https://www.irozhlas.cz/zpravy-domov/prvni-povolebni-schuzka-ve-frantiskovych-laznich-stiznosti-na-prubeh-voleb_2612072100_lbl",
+      "published_utc": "2026-12-07T20:00:00Z",
+      "title_raw": "První povolební schůzka ve Františkových Lázních. Stížnosti na průběh voleb opozdily ustavující zasedání",
+      "lead_raw": "Hned dvě stížnosti na průběh komunálních voleb ve Františkových Lázních řešil v uplynulých týdnech plzeňský krajský soud. Obě stížnosti nakonec zamítl a tak se mohli na ustavujícím zasedání v opožděném termínu sejít nově zvolení zastupitelé lázeňského města.",
+      "fingerprint": "53b567dd4d8fd4c3ef722b3c6c892b8a201779118bbedda4128fd1eb4864f233",
+      "id": "53b567dd4d8fd4c3ef722b3c6c892b8a201779118bbedda4128fd1eb4864f233",
+      "title_en": "The first pro-choice meeting in the Franciscan Gardens.",
+      "lead_en": "In recent weeks, the Plzeň District Court has dealt with two complaints in connection with the municipal elections in Františky Lázny.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 4,
+        "security": 0,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "iROZHLAS (Domestic)",
+      "url": "https://www.irozhlas.cz/zpravy-domov/maji-strach-o-zdroje-pitne-vody-lide-na-plzensku-se-v-referendu-postavili-proti_2612072005_jos",
+      "published_utc": "2026-12-07T19:05:00Z",
+      "title_raw": "Mají strach o zdroje pitné vody. Lidé na Plzeňsku se v referendu postavili proti plánu recyklocentra",
+      "lead_raw": "Obyvatelé Ledců na Plzeňsku se obávají zamoření spodních zdrojů pitné vody. A to kvůli plánovanému recyklačnímu centru na pozemku bývalé skládky Oprám.",
+      "fingerprint": "88e08c1816fbd3a989b915c6812f2fe0246e402a3484d5d53dbb8a016ab59e48",
+      "id": "88e08c1816fbd3a989b915c6812f2fe0246e402a3484d5d53dbb8a016ab59e48",
+      "title_en": "People in Plzeňska voted against the recycling plan in a referendum.",
+      "lead_en": "The inhabitants of the Ice in Plzeňska are concerned about the contamination of the bottom sources of drinking water due to the planned recycling center on the site of the former Opram landfill.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 3,
+        "security": 0,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "iROZHLAS (Domestic)",
+      "url": "https://www.irozhlas.cz/zpravy-domov/zive-prisnejsi-regulace-kratomu-koalice-chce-latce-zasadit-smrtici-uder_2612071826_aru",
+      "published_utc": "2026-12-07T17:26:00Z",
+      "title_raw": "Přísnější regulace kratomu? Koalice chce látce zasadit smrtící úder. Poslechněte si debatu Kulatý stůl",
+      "lead_raw": "Vládní koalice podle premiéra Babiše ještě v prosinci zasadí smrtící úder kratomu. Co všechno v tomto směru koaliční politici chystají?",
+      "fingerprint": "ae9b996634ec3c39d39ab9cf00580dd0470a0f22e051e2f4d95f0f7f88f22862",
+      "id": "ae9b996634ec3c39d39ab9cf00580dd0470a0f22e051e2f4d95f0f7f88f22862",
+      "title_en": "The Coalition wants the substance to strike a deadly blow.",
+      "lead_en": "According to Prime Minister Babiš, the government coalition will strike a deadly blow to kratom in December.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 6,
+        "security": 0,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "iROZHLAS (Domestic)",
+      "url": "https://www.irozhlas.cz/zpravy-domov/pan-ministr-po-dvou-vetach-odesel-z-kancelare-popisuje-stehlik-sve-odvolani-z_2612071714_elv",
+      "published_utc": "2026-12-07T16:14:00Z",
+      "title_raw": "Pan ministr po dvou větách odešel z kanceláře, popisuje Stehlík své odvolání z funkce ředitele",
+      "lead_raw": "Ministr kultury Oto Klempíř za Motoristy odvolal ředitele Památníku Lidice Eduarda Stehlíka. Důvodem je podle ministerstva ztráta ministrovy důvěry.",
+      "fingerprint": "481060fb14fd069e8e455ed192cc21053c347e399b8ebbbc0fa565099f98f9fd",
+      "id": "481060fb14fd069e8e455ed192cc21053c347e399b8ebbbc0fa565099f98f9fd",
+      "title_en": "Mr. Minister left office after two sentences, describing his resignation as director",
+      "lead_en": "Minister of Culture Oto Klempíř has dismissed the director of the Lidice Monument, Eduard Stehliek, as the Minister's mistrust has been lost.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 5,
+        "security": 0,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "Seznam Zpravy",
+      "url": "https://www.seznamzpravy.cz/clanek/domaci-zivot-v-cesku-petka-sz-kdyz-statni-data-lzou-a-spd-nechava-ceske-vojaky-v-nejistote-322339",
+      "published_utc": "2026-12-07T16:00:00Z",
+      "title_raw": "Když státní data lžou a SPD nechává české vojáky v nejistotě",
+      "lead_raw": "Denní přehled Seznam Zpráv.",
+      "fingerprint": "200f98d6b44cb9646642a5baaed0e3fc2064ae0d7ee1c0af600b8aade0b2d149",
+      "id": "200f98d6b44cb9646642a5baaed0e3fc2064ae0d7ee1c0af600b8aade0b2d149",
+      "title_en": "When the state data lie and the SPD leaves the Czech troops in uncertainty",
+      "lead_en": "A daily overview of the News List.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 0,
+        "security": 3,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "security"
+      ],
+      "primary_topic": "security",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
     {
       "source": "iROZHLAS (Domestic)",
       "url": "https://www.irozhlas.cz/zpravy-domov/ministerstvo-prohralo-u-soudu-musi-zaplatit-za-ujmu-zpusobenou-ockovanim-proti_2612071600_ako",
@@ -12,6 +187,31 @@
       "id": "683c25f8a18589f122da02baf64d3bf460041b59f438ef123f31ea446a2fb024",
       "title_en": "The Ministry has lost in court, must pay for the damage caused by the COVID vaccine",
       "lead_en": "The Supreme Court rejected the Ministry of Health's request for compensation for health damage caused by the COVID-19 vaccination. It found that the vaccine damages act contained an inadequate concept of 'especially serious health damage'.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 5,
+        "security": 0,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "Aktualne.cz",
+      "url": "https://zpravy.aktualne.cz/domaci/ministr-kultury-odvolal-eduarda-stehlika-z-vedeni-pamatniku-lidice/r~aaa29a83187e0c005adb27c864d9d81f",
+      "published_utc": "2026-12-07T13:38:00Z",
+      "title_raw": "Nařkl ministra z vlastizrady. Klempíř vysvětluje, proč vyhodil šéfa Památníku Lidice",
+      "lead_raw": "Ministr kultury Oto Klempíř (za Motoristy) v pondělí rozhodl o odvolání Eduarda Stehlíka z funkce ředitele Památníku Lidice, státní příspěvkové organizace ministerstva. Důvodem jsou Stehlíkova veřejná vyjádření, kdy na akci Dialog 4:36 pořádané minulý týden Milionem chvilek hovořil o možnosti budoucího souzení vrcholných představitelů České republiky za vlastizradu, sdělil Klempíř.",
+      "fingerprint": "b0b3bdbc3e8a11362c1c28108bc68984b78757cd86ba28c6530da91c172860e3",
+      "id": "b0b3bdbc3e8a11362c1c28108bc68984b78757cd86ba28c6530da91c172860e3",
+      "title_en": "The minister of treason has complained that the clerk explains why he fired the head of the Lidice Monument.",
+      "lead_en": "Minister of Culture Oto Klempíř (for Motorists) on Monday decided to remove Eduard Stehlík from the post of director of the Lidice Monument, the state contribution organization of the ministry.",
       "translation_status": "translated",
       "topic_scores": {
         "politics": 5,

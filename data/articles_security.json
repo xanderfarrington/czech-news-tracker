@@ -1,8 +1,33 @@
 {
-  "updated_at_utc": "2026-12-07T15:33:16Z",
+  "updated_at_utc": "2026-12-08T05:07:57Z",
   "topic": "security",
-  "count": 5,
+  "count": 3,
   "articles": [
+    {
+      "source": "Seznam Zpravy",
+      "url": "https://www.seznamzpravy.cz/clanek/domaci-zivot-v-cesku-petka-sz-kdyz-statni-data-lzou-a-spd-nechava-ceske-vojaky-v-nejistote-322339",
+      "published_utc": "2026-12-07T16:00:00Z",
+      "title_raw": "Když státní data lžou a SPD nechává české vojáky v nejistotě",
+      "lead_raw": "Denní přehled Seznam Zpráv.",
+      "fingerprint": "200f98d6b44cb9646642a5baaed0e3fc2064ae0d7ee1c0af600b8aade0b2d149",
+      "id": "200f98d6b44cb9646642a5baaed0e3fc2064ae0d7ee1c0af600b8aade0b2d149",
+      "title_en": "When the state data lie and the SPD leaves the Czech troops in uncertainty",
+      "lead_en": "A daily overview of the News List.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 0,
+        "security": 3,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "security"
+      ],
+      "primary_topic": "security",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
     {
       "source": "CT24",
       "url": "https://ct24.ceskatelevize.cz/clanek/domaci/cesko-a-vietnam-se-dohodly-na-posileni-spoluprace-v-mnoha-oblastech-uvedl-babis-380260",
@@ -49,81 +74,6 @@
         "security"
       ],
       "primary_topic": "politics",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "iROZHLAS (World)",
-      "url": "https://www.irozhlas.cz/zpravy-svet/byvaly-armadni-psychiatr-odsouzeny-za-vrazdu-13-lidi-byl-v-usa-popraven_2612052114_jor",
-      "published_utc": "2026-12-05T20:14:00Z",
-      "title_raw": "Bývalý armádní psychiatr odsouzený za vraždu 13 lidí byl v USA popraven zastřelením",
-      "lead_raw": "Na vojenské základně Fort Hood popravčí četa zastřelila bývalého majora americké armády Nidala Hasana, odsouzeného k trestu smrti za vraždu 13 lidí na téže texaské základně v roce 2009. Informují o tom zahraniční tiskové agentury.",
-      "fingerprint": "b76668cf242a0a6bffd19873fff8c7eabef0ce5082569720e5e7d980eb735156",
-      "id": "b76668cf242a0a6bffd19873fff8c7eabef0ce5082569720e5e7d980eb735156",
-      "title_en": "A former army psychiatrist convicted of killing 13 people was executed by firing squad in the United States.",
-      "lead_en": "At Fort Hood, a firing squad shot former U.S. Army Major Nidal Hassan, who was sentenced to death for killing 13 people at the same Texas base in 2009, foreign news agencies reported.",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 0,
-        "security": 5,
-        "foreign_affairs": 0
-      },
-      "topics": [
-        "security"
-      ],
-      "primary_topic": "security",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "Aktualne.cz",
-      "url": "https://zpravy.aktualne.cz/zahranici/poprava-vraha-na-americke-zakladne-buh-je-velky-kricel-zatimco-do-nej-strileli/r~aaa2902fd69ea828bf64c1a45cab63a9",
-      "published_utc": "2026-12-05T20:12:00Z",
-      "title_raw": "Poprava na americké základně. „Bůh je velký,“ křičel, když předtím masakroval vojáky",
-      "lead_raw": "Na vojenské základně Fort Hood popravčí četa v sobotu zastřelila bývalého majora americké armády Nidala Hasana, odsouzeného k trestu smrti za vraždu 13 lidí na téže texaské základně v roce 2009. Informují o tom zahraniční tiskové agentury.",
-      "fingerprint": "b053c6b56db36ca8a2bfc64a39cd020043910879c7fa6b15e96ac921a390cae8",
-      "id": "b053c6b56db36ca8a2bfc64a39cd020043910879c7fa6b15e96ac921a390cae8",
-      "title_en": "\"God is great\", he shouted when he massacred soldiers earlier.",
-      "lead_en": "At Fort Hood military base, a firing squad on Saturday shot former U.S. Army Major Nidal Hassan, sentenced to death for killing 13 people at the same Texas base in 2009, foreign news agencies reported.",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 0,
-        "security": 5,
-        "foreign_affairs": 0
-      },
-      "topics": [
-        "security"
-      ],
-      "primary_topic": "security",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "CT24",
-      "url": "https://ct24.ceskatelevize.cz/clanek/svet/v-usa-popravili-byvaleho-vojaka-odsouzeneho-za-vrazdu-13-lidi-380235",
-      "published_utc": "2026-12-05T19:33:06Z",
-      "title_raw": "V USA popravili bývalého vojáka odsouzeného za vraždu 13 lidí",
-      "lead_raw": "Na vojenské základně Fort Hood popravčí četa zastřelila bývalého majora americké armády Nidala Hasana, odsouzeného k trestu smrti za vraždu třinácti lidí na téže texaské základně v roce 2009. Informují o tom v sobotu večer SEČ agentury AP a Reuters.",
-      "fingerprint": "c6d2f445086dab333e7536a37171b371ef5f459007f6939bb0be50992ba2744d",
-      "id": "c6d2f445086dab333e7536a37171b371ef5f459007f6939bb0be50992ba2744d",
-      "title_en": "In the United States , a former soldier convicted of murdering 13 people was executed .",
-      "lead_en": "At Fort Hood, a firing squad shot former U.S. Army Major Nidal Hassan, who was sentenced to death for killing 13 people at the same Texas base in 2009.",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 0,
-        "security": 5,
-        "foreign_affairs": 0
-      },
-      "topics": [
-        "security"
-      ],
-      "primary_topic": "security",
       "czech_related": true,
       "classification_version": "v3",
       "translation_provider": "nllb200",
