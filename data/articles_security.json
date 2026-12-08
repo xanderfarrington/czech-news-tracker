@@ -1,8 +1,134 @@
 {
-  "updated_at_utc": "2026-12-08T05:07:57Z",
+  "updated_at_utc": "2026-12-08T18:41:27Z",
   "topic": "security",
-  "count": 3,
+  "count": 7,
   "articles": [
+    {
+      "source": "CT24",
+      "url": "https://ct24.ceskatelevize.cz/clanek/domaci/armada-neplni-vetsinu-cilu-vnitrni-dluh-roste-380302",
+      "published_utc": "2026-12-08T14:17:54Z",
+      "title_raw": "Armáda neplní většinu cílů, vnitřní dluh roste, zkoumala Bilance ČT",
+      "lead_raw": "Česko ani v roce 2026 nesplní alianční závazek vydávat na obranu nejméně dvě procenta HDP a jeho vnitřní dluh v obranyschopnosti se bude dále prohlubovat. Vyplývá to z podkladů ministerstva obrany, které získal pořad Bilance, jenž mapoval dopady podfinancování české armády.",
+      "fingerprint": "b30795c9de23f9bc380a6e729be18b18609b47e3c23be1d2bfb59ac2bbd04ae6",
+      "id": "b30795c9de23f9bc380a6e729be18b18609b47e3c23be1d2bfb59ac2bbd04ae6",
+      "title_en": "The military fails to meet most of its targets, internal debt rises, Balance TV said.",
+      "lead_en": "Even in 2026, the Czech Republic will not meet the alliance's commitment to spend at least 2% of GDP on defence and its internal defence debt will deepen further.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 1,
+        "security": 5,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "security"
+      ],
+      "primary_topic": "security",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "iROZHLAS (World)",
+      "url": "https://www.irozhlas.cz/zpravy-svet/vztahy-s-prahou-se-vietnamu-hodi-rozsiruje-tak-prumyslove-i-obranne-vazby-mini_2612081421_elev",
+      "published_utc": "2026-12-08T13:21:00Z",
+      "title_raw": "Vztahy s Prahou se Vietnamu hodí. Rozšiřuje tak průmyslové i obranné vazby, míní vietnamistka",
+      "lead_raw": "V Česku se budou cvičit vietnamští piloti. Premiér Andrej Babiš (ANO) v Hanoji jednal také o dalších obchodech a přímém leteckém spojení.",
+      "fingerprint": "3b312f624e6dd96dba5bea01d41ba4e9eb02199e4bee505caa9e57a0b99e33e7",
+      "id": "3b312f624e6dd96dba5bea01d41ba4e9eb02199e4bee505caa9e57a0b99e33e7",
+      "title_en": "Relations with Prague are good for Vietnam, expanding both industrial and defense ties, says the Vietnamese",
+      "lead_en": "Prime Minister Andrej Babiš (ANO) in Hanoi also discussed other shops and direct air connections.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 1,
+        "security": 3,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "security"
+      ],
+      "primary_topic": "security",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "Seznam Zpravy",
+      "url": "https://www.seznamzpravy.cz/clanek/domaci-zivot-v-cesku-uk-se-omluvila-poskozenym-po-strelbe-na-ff-za-komunikaci-nabidla-odskodneni-322463",
+      "published_utc": "2026-12-08T13:00:43Z",
+      "title_raw": "UK se omluvila poškozeným po střelbě na FF za komunikaci, nabídla odškodnění",
+      "lead_raw": "Tři roky bez odškodnění. Univerzita Karlova se omluvila pozůstalým a přeživším střelby z 21.",
+      "fingerprint": "27d64d58b4fcb41abfa471dd80d2aae606fc5751d69a0d26f01f001f54ea37d1",
+      "id": "27d64d58b4fcb41abfa471dd80d2aae606fc5751d69a0d26f01f001f54ea37d1",
+      "title_en": "The UK has apologized to the victims of the FF shooting for communication, offered compensation.",
+      "lead_en": "Charles University has apologized to the survivors of the 21st shooting.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 0,
+        "security": 4,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "security"
+      ],
+      "primary_topic": "security",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "iROZHLAS (Domestic)",
+      "url": "https://www.irozhlas.cz/zpravy-domov/novy-poradce-pro-narodni-bezpecnost-landovsky-kvuli-soubehu-funkci-konci-na_2612081135_hrk",
+      "published_utc": "2026-12-08T10:35:00Z",
+      "title_raw": "Nový poradce pro národní bezpečnost Landovský kvůli souběhu funkcí končí na obraně jako šéf klíčové sekce",
+      "lead_raw": "Jakub Landovský opustí místo vrchního ředitele klíčové sekce ministerstva obrany. Důvodem je jeho jmenování poradcem pro národní bezpečnost.",
+      "fingerprint": "c79d70be3fe40f1b11cac0b7b074651161caa433dc9ba88e81f084a5833451c1",
+      "id": "c79d70be3fe40f1b11cac0b7b074651161caa433dc9ba88e81f084a5833451c1",
+      "title_en": "The new national security adviser Landovsky, due to the concurrent functions, ends up in the defense as head of the key section.",
+      "lead_en": "Jakub Landovsky resigns as Chief of Staff of the Defense Department's Key Section on the grounds of his appointment as National Security Advisor.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 1,
+        "security": 8,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "security"
+      ],
+      "primary_topic": "security",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "iROZHLAS (Domestic)",
+      "url": "https://www.irozhlas.cz/zpravy-domov/stehlik-deni-na-ministerstvu-poskozuje-obranyschopnost-ceska-prehodnocovat-nic_2612081129_ako",
+      "published_utc": "2026-12-08T10:29:00Z",
+      "title_raw": "Stehlík: Dění na ministerstvu poškozuje obranyschopnost Česka. Přehodnocovat nic nebudu",
+      "lead_raw": "Odvolání Eduarda Stehlíka z postu šéfa Památníku Lidice vyvolalo vlnu kritiky. Podle ministra kultury Oty Klempíře (za Motoristy) skončil pro ztrátu důvěry.",
+      "fingerprint": "13d73029aaecb6194bc056ac173ec52debeee007d7bef733a6b02a25cbd8d291",
+      "id": "13d73029aaecb6194bc056ac173ec52debeee007d7bef733a6b02a25cbd8d291",
+      "title_en": "Stegler: Acting at the Ministry is damaging the defence of the Czech Republic",
+      "lead_en": "Eduard Stehliek's dismissal from the post of head of the Lidice Monument has sparked a wave of criticism.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 4,
+        "security": 3,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics",
+        "security"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
     {
       "source": "Seznam Zpravy",
       "url": "https://www.seznamzpravy.cz/clanek/domaci-zivot-v-cesku-petka-sz-kdyz-statni-data-lzou-a-spd-nechava-ceske-vojaky-v-nejistote-322339",
@@ -48,32 +174,6 @@
         "security"
       ],
       "primary_topic": "security",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "Aktualne.cz",
-      "url": "https://zpravy.aktualne.cz/domaci/zuna-ma-dalsi-problem-v-jeho-podniku-ve-vyskove-zasahovala-vojenska-policie/r~aaa29a70577337a3ee302978a9d6f925",
-      "published_utc": "2026-12-06T07:30:00Z",
-      "title_raw": "Zůna má další problém. V „jeho“ podniku ve Vyškově zasahovala Vojenská policie",
-      "lead_raw": "Jestli je o některém z ministrů současné vlády v posledních dnech slyšet opravdu hodně – a to hlavně v negativních souvislostech –, pak je to Jaromír Zůna (za SPD). Kromě útoků od prezidenta či premiérovy kritiky čelí i potížím uvnitř vlastního resortu.",
-      "fingerprint": "172fc785e2637622f0a0f0d908198ab491a41ce6f37bcf42a1ec96ad22c38958",
-      "id": "172fc785e2637622f0a0f0d908198ab491a41ce6f37bcf42a1ec96ad22c38958",
-      "title_en": "The zone has another problem.",
-      "lead_en": "If one of the ministers of the current government has been heard a lot in recent days, mainly in negative contexts, then it is Jaromír Zóna (for the SPD).",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 4,
-        "security": 3,
-        "foreign_affairs": 0
-      },
-      "topics": [
-        "politics",
-        "security"
-      ],
-      "primary_topic": "politics",
       "czech_related": true,
       "classification_version": "v3",
       "translation_provider": "nllb200",
