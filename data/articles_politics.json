@@ -1,8 +1,109 @@
 {
-  "updated_at_utc": "2026-12-08T18:41:27Z",
+  "updated_at_utc": "2026-12-09T04:52:14Z",
   "topic": "politics",
-  "count": 19,
+  "count": 22,
   "articles": [
+    {
+      "source": "Aktualne.cz",
+      "url": "https://zpravy.aktualne.cz/domaci/z-vlady-prisel-pozadavek-general-odkryl-jak-babis-zasahl-zunovi-do-koncepce-armady/r~aaa2907dbb3a2b9156d7358eaaba4e72",
+      "published_utc": "2026-12-09T04:30:00Z",
+      "title_raw": "„Z vlády přišel požadavek.“ Generál odkryl, jak Babiš zasáhl Zůnovi do koncepce armády",
+      "lead_raw": "V úterý do sněmovny dorazil ministr obrany Jaromír Zůna, a jak je v poslední době pravidlem, opět musel čelit výrazné kritice. Tentokrát na půdě branného výboru, kam spolu s náčelníkem generálního štábu přišli obhajovat novou koncepci české armády.",
+      "fingerprint": "cb2dabfb0baeb4e1b81d858b486514a01a21a8f45b9b81a9baf9c217078c800e",
+      "id": "cb2dabfb0baeb4e1b81d858b486514a01a21a8f45b9b81a9baf9c217078c800e",
+      "title_en": "A request came from the government. The general discovered how Grandma had interfered with Zuno's conception of the army.",
+      "lead_en": "On Tuesday, defence minister Jaromír Zóna arrived in the Chamber of Deputies, and as a recent rule, he had to face sharp criticism again, this time on the grounds of the Defence Committee, where he and the Chief of the General Staff came to defend the new concept of the Czech army.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 5,
+        "security": 5,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics",
+        "security"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "Seznam Zpravy",
+      "url": "https://www.seznamzpravy.cz/clanek/domaci-kauzy-metnar-zrusil-zpravy-o-extremismu-hrozilo-ze-v-nich-budou-koalicni-strany-322338",
+      "published_utc": "2026-12-09T04:00:00Z",
+      "title_raw": "Metnar zrušil zprávy o extremismu. Hrozilo, že v nich budou koaliční strany",
+      "lead_raw": "Ministerstvo vnitra nejprve vypustilo z pravidelné zprávy o extremismu koaliční SPD. Nyní už tento dokument přestalo po téměř 30 letech vydávat úplně.",
+      "fingerprint": "bb82f8466dd4f51b331b096505aa59e47e37057ce8218213d8e225bfac68b46d",
+      "id": "bb82f8466dd4f51b331b096505aa59e47e37057ce8218213d8e225bfac68b46d",
+      "title_en": "Metnar canceled reports of extremism, threatening coalition parties.",
+      "lead_en": "The Ministry of Interior initially excluded the SPD from its regular report on extremism, but now it has ceased publication after almost 30 years.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 5,
+        "security": 0,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "iROZHLAS (Domestic)",
+      "url": "https://www.irozhlas.cz/zpravy-domov/kritika-superdavky-ministerstvo-neudelalo-potrebne-upravy-parametru-tvrdi_2612090010_elv",
+      "published_utc": "2026-12-08T23:10:00Z",
+      "title_raw": "Kritika superdávky? Ministerstvo neudělalo potřebné úpravy parametrů, tvrdí Jurečka",
+      "lead_raw": "Superdávka čelí kritice. Mnozí žadatelé dostávají méně než dříve, některým navíc peníze chodí pozdě.",
+      "fingerprint": "8913dcd8b55f31693b7671d9793f09cc50549310b21e60974c60cb38116f6509",
+      "id": "8913dcd8b55f31693b7671d9793f09cc50549310b21e60974c60cb38116f6509",
+      "title_en": "The Ministry has not made the necessary adjustments to the parameters, says Jurecki.",
+      "lead_en": "Many applicants are receiving less than before, and some are receiving money late.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 3,
+        "security": 0,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "CT24",
+      "url": "https://ct24.ceskatelevize.cz/clanek/domaci/zuna-rezignaci-nezvazuje-odmita-i-vytky-premiera-380315",
+      "published_utc": "2026-12-08T19:30:00Z",
+      "title_raw": "Zůna rezignaci nezvažuje, odmítá i výtky premiéra",
+      "lead_raw": "Ministr obrany Jaromír Zůna (za SPD) odmítl kritiku premiéra Andreje Babiše (ANO), že by měl věnovat víc času vnitřnímu řízení svého resortu a méně času trávit na zahraničních cestách a ambasádách. Pro Českou televizi se vyjádřil, že řízení ministerstva věnuje veškerý svůj pracovní čas, zbytečné výjezdy prý nepodniká.",
+      "fingerprint": "1f3483cd535719ec32b4df33f4716c0982423db2931a36aed82cb28b8c0f35de",
+      "id": "1f3483cd535719ec32b4df33f4716c0982423db2931a36aed82cb28b8c0f35de",
+      "title_en": "The resignation zone does not accept or reject the Prime Minister's demands.",
+      "lead_en": "Defence Minister Jaromír Zóna (for the SPD) rejected the criticism of Prime Minister Andrej Babiš (ANO) that he should devote more time to the internal management of his resort and spend less time on foreign trips and embassies.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 6,
+        "security": 1,
+        "foreign_affairs": 1
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
     {
       "source": "Aktualne.cz",
       "url": "https://zpravy.aktualne.cz/domaci/tvrdy-odpor-v-koalici-proti-planu-adama-vojtecha-zase-to-zkousi-namitaji-motoriste/r~aaa2917ba77cf334c86c092f3c578f9b",
@@ -442,31 +543,6 @@
       "translation_status": "translated",
       "topic_scores": {
         "politics": 4,
-        "security": 0,
-        "foreign_affairs": 0
-      },
-      "topics": [
-        "politics"
-      ],
-      "primary_topic": "politics",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "CT24",
-      "url": "https://ct24.ceskatelevize.cz/clanek/domaci/babisova-vlada-uraduje-bezmala-rok-personalni-zmeny-premier-nechysta-380254",
-      "published_utc": "2026-12-06T19:04:20Z",
-      "title_raw": "Babišova vláda úřaduje bezmála rok. Personální změny premiér nechystá",
-      "lead_raw": "Za pár dní to bude rok, co se Andrej Babiš (ANO) vrátil do Strakovy akademie coby předseda vlády. Za tu dobu se jeho kabinet personálně téměř neproměnil a Babiš podle svého vyjádření pro ČT nyní žádné výměny ministrů nechystá.",
-      "fingerprint": "0cc24dbde5838389f1cf0a0cadd8a7e7b1452014c8596a37fd68cd9a99e0de94",
-      "id": "0cc24dbde5838389f1cf0a0cadd8a7e7b1452014c8596a37fd68cd9a99e0de94",
-      "title_en": "Grandma's government has been in office for almost a year.",
-      "lead_en": "In a few days, it will be the year that Andrej Babiš (ANO) returns to the Strak Academy as Prime Minister.",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 10,
         "security": 0,
         "foreign_affairs": 0
       },

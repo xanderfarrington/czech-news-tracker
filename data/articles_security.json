@@ -1,8 +1,34 @@
 {
-  "updated_at_utc": "2026-12-08T18:41:27Z",
+  "updated_at_utc": "2026-12-09T04:52:14Z",
   "topic": "security",
-  "count": 7,
+  "count": 8,
   "articles": [
+    {
+      "source": "Aktualne.cz",
+      "url": "https://zpravy.aktualne.cz/domaci/z-vlady-prisel-pozadavek-general-odkryl-jak-babis-zasahl-zunovi-do-koncepce-armady/r~aaa2907dbb3a2b9156d7358eaaba4e72",
+      "published_utc": "2026-12-09T04:30:00Z",
+      "title_raw": "„Z vlády přišel požadavek.“ Generál odkryl, jak Babiš zasáhl Zůnovi do koncepce armády",
+      "lead_raw": "V úterý do sněmovny dorazil ministr obrany Jaromír Zůna, a jak je v poslední době pravidlem, opět musel čelit výrazné kritice. Tentokrát na půdě branného výboru, kam spolu s náčelníkem generálního štábu přišli obhajovat novou koncepci české armády.",
+      "fingerprint": "cb2dabfb0baeb4e1b81d858b486514a01a21a8f45b9b81a9baf9c217078c800e",
+      "id": "cb2dabfb0baeb4e1b81d858b486514a01a21a8f45b9b81a9baf9c217078c800e",
+      "title_en": "A request came from the government. The general discovered how Grandma had interfered with Zuno's conception of the army.",
+      "lead_en": "On Tuesday, defence minister Jaromír Zóna arrived in the Chamber of Deputies, and as a recent rule, he had to face sharp criticism again, this time on the grounds of the Defence Committee, where he and the Chief of the General Staff came to defend the new concept of the Czech army.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 5,
+        "security": 5,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics",
+        "security"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
     {
       "source": "CT24",
       "url": "https://ct24.ceskatelevize.cz/clanek/domaci/armada-neplni-vetsinu-cilu-vnitrni-dluh-roste-380302",
