@@ -1,8 +1,34 @@
 {
-  "updated_at_utc": "2026-12-09T04:52:14Z",
+  "updated_at_utc": "2026-12-09T21:14:06Z",
   "topic": "security",
-  "count": 8,
+  "count": 7,
   "articles": [
+    {
+      "source": "iROZHLAS (Domestic)",
+      "url": "https://www.irozhlas.cz/zpravy-domov/cesko-ma-v-protivzdusne-obrane-co-dohanet-prohlasil-pavel-dulezite-je-podle-nej_2612091523_ako",
+      "published_utc": "2026-12-09T14:23:00Z",
+      "title_raw": "Česko má v protivzdušné obraně co dohánět, prohlásil Pavel. Důležité je podle něj sladit se s NATO",
+      "lead_raw": "Česko má v souvislosti s protivzdušnou obranou podle prezidenta Petra Pavla co dohánět, ale nemělo by nakupovat to, co nedokáže využít. Nejdříve by se Česko mělo soustředit na správné nastavení systému s palebnými prostředky v návaznosti na systém Severoatlantické aliance (NATO), řekl ve středu prezident při své návštěvě 25.",
+      "fingerprint": "df0711ecfe1f0fb58afd747061c59a500b3617170da20f0a1c09208b66519edb",
+      "id": "df0711ecfe1f0fb58afd747061c59a500b3617170da20f0a1c09208b66519edb",
+      "title_en": "The Czech Republic has a lot to catch up on in air defense, Pavel said.",
+      "lead_en": "According to President Peter Paul, the Czech Republic has something to pursue with regard to air defense, but it should not buy what it cannot use.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 1,
+        "security": 8,
+        "foreign_affairs": 5
+      },
+      "topics": [
+        "security",
+        "foreign_affairs"
+      ],
+      "primary_topic": "security",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
     {
       "source": "Aktualne.cz",
       "url": "https://zpravy.aktualne.cz/domaci/z-vlady-prisel-pozadavek-general-odkryl-jak-babis-zasahl-zunovi-do-koncepce-armady/r~aaa2907dbb3a2b9156d7358eaaba4e72",
@@ -150,56 +176,6 @@
         "security"
       ],
       "primary_topic": "politics",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "Seznam Zpravy",
-      "url": "https://www.seznamzpravy.cz/clanek/domaci-zivot-v-cesku-petka-sz-kdyz-statni-data-lzou-a-spd-nechava-ceske-vojaky-v-nejistote-322339",
-      "published_utc": "2026-12-07T16:00:00Z",
-      "title_raw": "Když státní data lžou a SPD nechává české vojáky v nejistotě",
-      "lead_raw": "Denní přehled Seznam Zpráv.",
-      "fingerprint": "200f98d6b44cb9646642a5baaed0e3fc2064ae0d7ee1c0af600b8aade0b2d149",
-      "id": "200f98d6b44cb9646642a5baaed0e3fc2064ae0d7ee1c0af600b8aade0b2d149",
-      "title_en": "When the state data lie and the SPD leaves the Czech troops in uncertainty",
-      "lead_en": "A daily overview of the News List.",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 0,
-        "security": 3,
-        "foreign_affairs": 0
-      },
-      "topics": [
-        "security"
-      ],
-      "primary_topic": "security",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "CT24",
-      "url": "https://ct24.ceskatelevize.cz/clanek/domaci/cesko-a-vietnam-se-dohodly-na-posileni-spoluprace-v-mnoha-oblastech-uvedl-babis-380260",
-      "published_utc": "2026-12-07T05:24:15Z",
-      "title_raw": "Česko a Vietnam posílí spolupráci v obchodu či bezpečnosti, uvedl Babiš",
-      "lead_raw": "Premiéři Česka a Vietnamu přijali akční plán partnerství obou zemí na roky 2027 až 2029, který počítá s posílením spolupráce v oblastech obchodu, investic, bezpečnosti a dalších oblastí. Řekl to český premiér Andrej Babiš (ANO) po jednání s předsedou vietnamské vlády Le Minh Hungem.",
-      "fingerprint": "64f6f642080ca4f16a8973cb88944004bb27d17340934ec43571b1cfa6af89bf",
-      "id": "64f6f642080ca4f16a8973cb88944004bb27d17340934ec43571b1cfa6af89bf",
-      "title_en": "The Czech Republic and Vietnam will strengthen cooperation in trade or security, Babiš said",
-      "lead_en": "The Prime Ministers of the Czech Republic and Vietnam adopted an Action Plan for a Partnership between the two countries for 2027-2029, which includes strengthening cooperation in the areas of trade, investment, security and other areas, Czech Prime Minister Andrej Babiš (ANO) said after talks with Vietnamese Prime Minister Le Minh Hung.",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 2,
-        "security": 4,
-        "foreign_affairs": 0
-      },
-      "topics": [
-        "security"
-      ],
-      "primary_topic": "security",
       "czech_related": true,
       "classification_version": "v3",
       "translation_provider": "nllb200",

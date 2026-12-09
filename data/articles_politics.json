@@ -1,8 +1,259 @@
 {
-  "updated_at_utc": "2026-12-09T04:52:14Z",
+  "updated_at_utc": "2026-12-09T21:14:06Z",
   "topic": "politics",
-  "count": 22,
+  "count": 26,
   "articles": [
+    {
+      "source": "Seznam Zpravy",
+      "url": "https://www.seznamzpravy.cz/clanek/zahranicni-snemovna-reprezentantu-schvalila-navrh-odvracejici-shutdown-ceka-se-na-senat-322594",
+      "published_utc": "2026-12-09T20:39:59Z",
+      "title_raw": "Sněmovna reprezentantů schválila návrh odvracející shutdown, čeká se na Senát",
+      "lead_raw": "Americká Sněmovna reprezentantů schválila návrh na prodloužení financování federální vlády do 19. března.",
+      "fingerprint": "290a464e5739613877c15bb6e48896a825347a977185276e2f4057f95568f1b6",
+      "id": "290a464e5739613877c15bb6e48896a825347a977185276e2f4057f95568f1b6",
+      "title_en": "The House of Representatives has passed a bill to prevent the shutdown, pending the Senate.",
+      "lead_en": "The U.S. House of Representatives has approved a proposal to extend federal funding until March 19.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 8,
+        "security": 0,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "iROZHLAS (Domestic)",
+      "url": "https://www.irozhlas.cz/zpravy-domov/poslankyne-piratu-sankce-za-porusovani-prav-kuryru-jsou-smesne-aplikace-si-na-ne_2612091950_ntu",
+      "published_utc": "2026-12-09T18:50:00Z",
+      "title_raw": "Poslankyně Pirátů: Sankce za porušování práv kurýrů jsou směšné. Aplikace si na ně vydělají za poledne",
+      "lead_raw": "Poslanecká sněmovna odpoledne schválila zákon, který má zajistit minimální pracovní podmínky kurýrům, dovozcům jídla nebo lidem pracujícím prostřednictvím aplikací či webových stránek. „Původní návrh tohoto zákona mluvil o společné a nerozdílné odpovědnosti platformy a zprostředkovatele.",
+      "fingerprint": "f08c0650d6727c287b3264d3b818f01fd104acbd37586634a4bc6cc91359a5b5",
+      "id": "f08c0650d6727c287b3264d3b818f01fd104acbd37586634a4bc6cc91359a5b5",
+      "title_en": "Pirate MP: The penalties for violating courier rights are ridiculous.",
+      "lead_en": "In the afternoon, the Parliament passed a law to ensure minimum working conditions for couriers, food importers or people working through applications or websites. The original draft of this law spoke of the shared and undivided responsibilities of the platform and the intermediary.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 6,
+        "security": 0,
+        "foreign_affairs": 3
+      },
+      "topics": [
+        "politics",
+        "foreign_affairs"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "Aktualne.cz",
+      "url": "https://zpravy.aktualne.cz/domaci/macinka-za-sebe-vyslal-na-radu-o-migraci-cyrila-svobodu-cilena-provokace-zuri-lidovci/r~aaa2983783d834efa865462889dc55b2",
+      "published_utc": "2026-12-09T18:15:00Z",
+      "title_raw": "„Macinkova provokace.“ Lidovci zuří, ministr vyslal jejich exšéfa na speciální misi",
+      "lead_raw": "Někdejší ministr zahraničí Cyril Svoboda se na chvíli vrátí do diplomatických služeb. Současný šéf resortu zahraničí Petr Macinka (Motoristé) ho totiž zplnomocnil k zastupování Česka na zasedání Rady Mezinárodní organizace pro migraci (IOM) v Ženevě.",
+      "fingerprint": "1c806d7f458bd9430f5ae42605bc6ba5d767e1600ef5b955d6307385750ac9eb",
+      "id": "1c806d7f458bd9430f5ae42605bc6ba5d767e1600ef5b955d6307385750ac9eb",
+      "title_en": "Macink's provocation. The people are furious, the minister has sent their former boss on a special mission",
+      "lead_en": "Former Foreign Minister Cyril Svoboda is returning to the diplomatic service for a while, as the current head of the Foreign Office, Petr Macinka (Motorists), has authorized him to represent the Czech Republic at the meeting of the International Organization for Migration (IOM) Council in Geneva.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 4,
+        "security": 0,
+        "foreign_affairs": 1
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "Seznam Zpravy",
+      "url": "https://www.seznamzpravy.cz/clanek/ekonomika-finance-duchody-pojisteni-poplatky-u-penzijniho-sporeni-klesnou-snemovna-schvalila-i-dalsi-zmeny-322579",
+      "published_utc": "2026-12-09T15:00:47Z",
+      "title_raw": "Poplatky u penzijního spoření klesnou. Sněmovna schválila i další změny",
+      "lead_raw": "Poslanci schválili sadu změn, které mají zatraktivnit penzijní spoření, a to hlavně pro mladé střadatele. U většiny penzijních fondů se sníží odváděné poplatky.",
+      "fingerprint": "51d44395512b5b53b98cca42731b187e3b06f124816934f881575c418c103853",
+      "id": "51d44395512b5b53b98cca42731b187e3b06f124816934f881575c418c103853",
+      "title_en": "Retirement savings will be reduced, and the House has passed other amendments.",
+      "lead_en": "MEPs approved a set of amendments aimed at attracting pension savings, especially for young workers.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 4,
+        "security": 0,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "Seznam Zpravy",
+      "url": "https://www.seznamzpravy.cz/clanek/domaci-zivot-v-cesku-zakon-o-platformove-praci-snemovna-schvalila-i-hlasy-vetsiny-opozice-322571",
+      "published_utc": "2026-12-09T14:39:29Z",
+      "title_raw": "Zákon o platformové práci Sněmovna schválila i hlasy většiny opozice",
+      "lead_raw": "Sněmovna schválila zákon o platformové práci, který má zajistit minimální pracovní podmínky a ochranu osobních údajů kurýrů či dalších lidí pracujících prostřednictvím digitálních platforem. Normu nyní posoudí Senát.",
+      "fingerprint": "b3894023f0b1e1deccde1d26adae8a19956d3a2fb477045dd09a1433df8932c7",
+      "id": "b3894023f0b1e1deccde1d26adae8a19956d3a2fb477045dd09a1433df8932c7",
+      "title_en": "The platform work bill passed the House by a majority of the opposition.",
+      "lead_en": "The House has passed the Platform Work Act, which aims to ensure minimum working conditions and the protection of personal data of couriers and other people working through digital platforms.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 12,
+        "security": 0,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "iROZHLAS (Domestic)",
+      "url": "https://www.irozhlas.cz/zpravy-domov/babis-ma-na-koalicni-partnery-upiri-efekt-mini-politolog-kubacek-motoriste-a-spd_2612091500_ako",
+      "published_utc": "2026-12-09T14:00:00Z",
+      "title_raw": "Babiš má na koaliční partnery upíří efekt, míní politolog Kubáček. Motoristé a SPD se ale poučili",
+      "lead_raw": "Premiér Andrej Babiš z ANO zahajuje sérii hodnoticích schůzek s ministry své vlády. Jeho možnosti obměnit vládní tým jsou ale podle politologa Jana Kubáčka omezené.",
+      "fingerprint": "134f2fa6c672a03cf14f4d5a7d3031a5439bd0c1d408b27cdfdd6dac29fb4e3d",
+      "id": "134f2fa6c672a03cf14f4d5a7d3031a5439bd0c1d408b27cdfdd6dac29fb4e3d",
+      "title_en": "Grandma has a vampire effect on coalition partners, says Cuban political scientist, but motorists and SPD have learned",
+      "lead_en": "Prime Minister Andrej Babiš of the ANO is holding a series of evaluation meetings with his government's ministers, but according to the political scientist Jan Kubica, his ability to change the government team is limited.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 6,
+        "security": 0,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "iROZHLAS (Domestic)",
+      "url": "https://www.irozhlas.cz/zpravy-domov/na-useku-dalnice-d3-bude-dal-povolena-stopadesatka-ministerstvo-prodlouzilo_2612091435_tez",
+      "published_utc": "2026-12-09T13:35:00Z",
+      "title_raw": "Na úseku dálnice D3 bude dál povolená ‚stopadesátka‘. Ministerstvo prodloužilo zkušební provoz",
+      "lead_raw": "Na dálnici D3 mezi Planou nad Lužnicí a Úsilným na jihu Čech bude možné jezdit maximální rychlostí 150 kilometrů za hodinu až do konce roku 2028. O prodloužení pilotního projektu informoval ve středu ministr dopravy Ivan Bednárik (SPD) na síti X.",
+      "fingerprint": "524dbda83112c2572a9eaf8eb4c466b2f519f071157f9962c3e8e1dcea55846b",
+      "id": "524dbda83112c2572a9eaf8eb4c466b2f519f071157f9962c3e8e1dcea55846b",
+      "title_en": "The D3 motorway will continue to operate at a maximum speed of 150 km/h.",
+      "lead_en": "On the D3 motorway between Planá nad Lužnicí and Úsilným in the south of the Czech Republic, a maximum speed of 150 kilometers per hour will be possible until the end of 2028.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 4,
+        "security": 0,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "iROZHLAS (Domestic)",
+      "url": "https://www.irozhlas.cz/zpravy-domov/konec-zpravy-o-extremismu-bych-povazoval-za-chybu-nejsem-ale-jediny-kdo-s-ni-mel_2612091425_ako",
+      "published_utc": "2026-12-09T13:25:00Z",
+      "title_raw": "Konec zprávy o extremismu bych považoval za chybu. Nejsem ale jediný, kdo s ní měl problém, říká Charvát",
+      "lead_raw": "Zástupci opozice kritizují, že ministerstvo vnitra přestalo vydávat zprávy o extremismu. Spojují to s tím, že se v nich dříve objevovalo nyní vládní hnutí SPD.",
+      "fingerprint": "33e17902d2e3495beebc5af8e9bcbd9dbce3962557625b3603073aea15bee9b4",
+      "id": "33e17902d2e3495beebc5af8e9bcbd9dbce3962557625b3603073aea15bee9b4",
+      "title_en": "I would consider the end of the report on extremism a mistake, but I'm not the only one who had a problem with it, says Charvat.",
+      "lead_en": "Opposition figures criticize the Interior Ministry's decision to stop reporting on extremism, which they attribute to the SPD's current government.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 3,
+        "security": 0,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "CT24",
+      "url": "https://ct24.ceskatelevize.cz/clanek/domaci/babis-zahaji-hodnotici-schuzky-se-svymi-ministry-380330",
+      "published_utc": "2026-12-09T10:23:42Z",
+      "title_raw": "Splnil jsem přes čtvrtinu úkolů, řekl Tejc po schůzce s Babišem",
+      "lead_raw": "Premiér Andrej Babiš (ANO) ve středu ve Strakově akademii otevřel sérii hodnoticích schůzek s ministry své vlády. Výsledky ročního působení kabinetu chce shrnout na tiskové konferenci v pondělí.",
+      "fingerprint": "e2ad675b1ba858a5cc3de8ccdff4f7d5615387045be9623c9f7be67bdc041cac",
+      "id": "e2ad675b1ba858a5cc3de8ccdff4f7d5615387045be9623c9f7be67bdc041cac",
+      "title_en": "I've done more than a quarter of my homework, Tejc said after meeting Grandma",
+      "lead_en": "Prime Minister Andrej Babiš (ANO) opened a series of evaluation meetings with his government's ministers at the Strak Academy on Wednesday.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 4,
+        "security": 0,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "CT24",
+      "url": "https://ct24.ceskatelevize.cz/clanek/domaci/us-odmitl-zrusit-zprisnene-podminky-pro-ruske-zadatele-o-obcanstvi-380325",
+      "published_utc": "2026-12-09T09:21:07Z",
+      "title_raw": "ÚS odmítl zrušit zpřísněné podmínky pro ruské žadatele o občanství",
+      "lead_raw": "Ústavní soud těsným poměrem hlasů zamítl návrh na zrušení zpřísněných podmínek pro ruské žadatele o české občanství podaný skupinou sedmnácti senátorů. Rozlišování na základě státního občanství podle něj není diskriminační.",
+      "fingerprint": "7e2e78d34026a73c5d7281a6cbac872a5ccfd821548f3efb321e26725538edba",
+      "id": "7e2e78d34026a73c5d7281a6cbac872a5ccfd821548f3efb321e26725538edba",
+      "title_en": "The EE refused to lift the stricter conditions for Russian citizenship applicants",
+      "lead_en": "The Constitutional Court rejected a proposal by a group of 17 senators to abolish the restricted conditions for Russian applicants for Czech citizenship by a narrow margin of voting.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 4,
+        "security": 0,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
     {
       "source": "Aktualne.cz",
       "url": "https://zpravy.aktualne.cz/domaci/z-vlady-prisel-pozadavek-general-odkryl-jak-babis-zasahl-zunovi-do-koncepce-armady/r~aaa2907dbb3a2b9156d7358eaaba4e72",
@@ -22,6 +273,31 @@
       "topics": [
         "politics",
         "security"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "CT24",
+      "url": "https://ct24.ceskatelevize.cz/clanek/domaci/poslanci-budou-schvalovat-snizeni-podpor-v-nezamestnanosti-380320",
+      "published_utc": "2026-12-09T04:18:41Z",
+      "title_raw": "Sněmovna schválila snížení podpor v nezaměstnanosti i novelu platformové práce",
+      "lead_raw": "Podpory v nezaměstnanosti se zřejmě sníží v mírnější podobě, než jak navrhovala vláda. Sněmovna schválila novelu zákoníku práce s koaliční úpravou, míří zejména na některé zranitelnější skupiny lidí.",
+      "fingerprint": "31c62b2022f71bfc39e68b19c6716ee5ed0685d5766209fdab5749bdf9783784",
+      "id": "31c62b2022f71bfc39e68b19c6716ee5ed0685d5766209fdab5749bdf9783784",
+      "title_en": "Parliament approved a reduction in unemployment support and a new platform for work",
+      "lead_en": "Unemployment support is likely to be reduced in a milder form than proposed by the government.The House has approved a new Labour Code with a coalition arrangement, aimed in particular at some of the more vulnerable groups of people.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 7,
+        "security": 0,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics"
       ],
       "primary_topic": "politics",
       "czech_related": true,
@@ -365,181 +641,6 @@
       "id": "5a8a17ff87559a969a91818f79ca4e6b410cf98b8d290897e0ee092920a8bf0a",
       "title_en": "The court rejected the government's request to renegotiate Thomas' death and the Roma attack.",
       "lead_en": "The judgments of the European Court of Human Rights in June, which accused the Czech authorities of failing to address racial motives sufficiently in two cases, are final.",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 4,
-        "security": 0,
-        "foreign_affairs": 0
-      },
-      "topics": [
-        "politics"
-      ],
-      "primary_topic": "politics",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "iROZHLAS (Domestic)",
-      "url": "https://www.irozhlas.cz/zpravy-domov/prvni-povolebni-schuzka-ve-frantiskovych-laznich-stiznosti-na-prubeh-voleb_2612072100_lbl",
-      "published_utc": "2026-12-07T20:00:00Z",
-      "title_raw": "První povolební schůzka ve Františkových Lázních. Stížnosti na průběh voleb opozdily ustavující zasedání",
-      "lead_raw": "Hned dvě stížnosti na průběh komunálních voleb ve Františkových Lázních řešil v uplynulých týdnech plzeňský krajský soud. Obě stížnosti nakonec zamítl a tak se mohli na ustavujícím zasedání v opožděném termínu sejít nově zvolení zastupitelé lázeňského města.",
-      "fingerprint": "53b567dd4d8fd4c3ef722b3c6c892b8a201779118bbedda4128fd1eb4864f233",
-      "id": "53b567dd4d8fd4c3ef722b3c6c892b8a201779118bbedda4128fd1eb4864f233",
-      "title_en": "The first pro-choice meeting in the Franciscan Gardens.",
-      "lead_en": "In recent weeks, the Plzeň District Court has dealt with two complaints in connection with the municipal elections in Františky Lázny.",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 4,
-        "security": 0,
-        "foreign_affairs": 0
-      },
-      "topics": [
-        "politics"
-      ],
-      "primary_topic": "politics",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "iROZHLAS (Domestic)",
-      "url": "https://www.irozhlas.cz/zpravy-domov/maji-strach-o-zdroje-pitne-vody-lide-na-plzensku-se-v-referendu-postavili-proti_2612072005_jos",
-      "published_utc": "2026-12-07T19:05:00Z",
-      "title_raw": "Mají strach o zdroje pitné vody. Lidé na Plzeňsku se v referendu postavili proti plánu recyklocentra",
-      "lead_raw": "Obyvatelé Ledců na Plzeňsku se obávají zamoření spodních zdrojů pitné vody. A to kvůli plánovanému recyklačnímu centru na pozemku bývalé skládky Oprám.",
-      "fingerprint": "88e08c1816fbd3a989b915c6812f2fe0246e402a3484d5d53dbb8a016ab59e48",
-      "id": "88e08c1816fbd3a989b915c6812f2fe0246e402a3484d5d53dbb8a016ab59e48",
-      "title_en": "People in Plzeňska voted against the recycling plan in a referendum.",
-      "lead_en": "The inhabitants of the Ice in Plzeňska are concerned about the contamination of the bottom sources of drinking water due to the planned recycling center on the site of the former Opram landfill.",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 3,
-        "security": 0,
-        "foreign_affairs": 0
-      },
-      "topics": [
-        "politics"
-      ],
-      "primary_topic": "politics",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "iROZHLAS (Domestic)",
-      "url": "https://www.irozhlas.cz/zpravy-domov/zive-prisnejsi-regulace-kratomu-koalice-chce-latce-zasadit-smrtici-uder_2612071826_aru",
-      "published_utc": "2026-12-07T17:26:00Z",
-      "title_raw": "Přísnější regulace kratomu? Koalice chce látce zasadit smrtící úder. Poslechněte si debatu Kulatý stůl",
-      "lead_raw": "Vládní koalice podle premiéra Babiše ještě v prosinci zasadí smrtící úder kratomu. Co všechno v tomto směru koaliční politici chystají?",
-      "fingerprint": "ae9b996634ec3c39d39ab9cf00580dd0470a0f22e051e2f4d95f0f7f88f22862",
-      "id": "ae9b996634ec3c39d39ab9cf00580dd0470a0f22e051e2f4d95f0f7f88f22862",
-      "title_en": "The Coalition wants the substance to strike a deadly blow.",
-      "lead_en": "According to Prime Minister Babiš, the government coalition will strike a deadly blow to kratom in December.",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 6,
-        "security": 0,
-        "foreign_affairs": 0
-      },
-      "topics": [
-        "politics"
-      ],
-      "primary_topic": "politics",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "iROZHLAS (Domestic)",
-      "url": "https://www.irozhlas.cz/zpravy-domov/pan-ministr-po-dvou-vetach-odesel-z-kancelare-popisuje-stehlik-sve-odvolani-z_2612071714_elv",
-      "published_utc": "2026-12-07T16:14:00Z",
-      "title_raw": "Pan ministr po dvou větách odešel z kanceláře, popisuje Stehlík své odvolání z funkce ředitele",
-      "lead_raw": "Ministr kultury Oto Klempíř za Motoristy odvolal ředitele Památníku Lidice Eduarda Stehlíka. Důvodem je podle ministerstva ztráta ministrovy důvěry.",
-      "fingerprint": "481060fb14fd069e8e455ed192cc21053c347e399b8ebbbc0fa565099f98f9fd",
-      "id": "481060fb14fd069e8e455ed192cc21053c347e399b8ebbbc0fa565099f98f9fd",
-      "title_en": "Mr. Minister left office after two sentences, describing his resignation as director",
-      "lead_en": "Minister of Culture Oto Klempíř has dismissed the director of the Lidice Monument, Eduard Stehliek, as the Minister's mistrust has been lost.",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 5,
-        "security": 0,
-        "foreign_affairs": 0
-      },
-      "topics": [
-        "politics"
-      ],
-      "primary_topic": "politics",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "iROZHLAS (Domestic)",
-      "url": "https://www.irozhlas.cz/zpravy-domov/ministerstvo-prohralo-u-soudu-musi-zaplatit-za-ujmu-zpusobenou-ockovanim-proti_2612071600_ako",
-      "published_utc": "2026-12-07T15:00:00Z",
-      "title_raw": "Ministerstvo prohrálo u soudu. Musí zaplatit za újmu způsobenou očkováním proti covidu",
-      "lead_raw": "Nejvyšší soud odmítl dovolání ministerstva zdravotnictví v kauze náhrad za poškození zdraví způsobené očkováním proti covidu-19. Konstatoval, že zákon o odškodnění újmy způsobené očkováním obsahuje „neadekvátní“ pojem „zvlášť závažné ublížení na zdraví“.",
-      "fingerprint": "683c25f8a18589f122da02baf64d3bf460041b59f438ef123f31ea446a2fb024",
-      "id": "683c25f8a18589f122da02baf64d3bf460041b59f438ef123f31ea446a2fb024",
-      "title_en": "The Ministry has lost in court, must pay for the damage caused by the COVID vaccine",
-      "lead_en": "The Supreme Court rejected the Ministry of Health's request for compensation for health damage caused by the COVID-19 vaccination. It found that the vaccine damages act contained an inadequate concept of 'especially serious health damage'.",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 5,
-        "security": 0,
-        "foreign_affairs": 0
-      },
-      "topics": [
-        "politics"
-      ],
-      "primary_topic": "politics",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "Aktualne.cz",
-      "url": "https://zpravy.aktualne.cz/domaci/ministr-kultury-odvolal-eduarda-stehlika-z-vedeni-pamatniku-lidice/r~aaa29a83187e0c005adb27c864d9d81f",
-      "published_utc": "2026-12-07T13:38:00Z",
-      "title_raw": "Nařkl ministra z vlastizrady. Klempíř vysvětluje, proč vyhodil šéfa Památníku Lidice",
-      "lead_raw": "Ministr kultury Oto Klempíř (za Motoristy) v pondělí rozhodl o odvolání Eduarda Stehlíka z funkce ředitele Památníku Lidice, státní příspěvkové organizace ministerstva. Důvodem jsou Stehlíkova veřejná vyjádření, kdy na akci Dialog 4:36 pořádané minulý týden Milionem chvilek hovořil o možnosti budoucího souzení vrcholných představitelů České republiky za vlastizradu, sdělil Klempíř.",
-      "fingerprint": "b0b3bdbc3e8a11362c1c28108bc68984b78757cd86ba28c6530da91c172860e3",
-      "id": "b0b3bdbc3e8a11362c1c28108bc68984b78757cd86ba28c6530da91c172860e3",
-      "title_en": "The minister of treason has complained that the clerk explains why he fired the head of the Lidice Monument.",
-      "lead_en": "Minister of Culture Oto Klempíř (for Motorists) on Monday decided to remove Eduard Stehlík from the post of director of the Lidice Monument, the state contribution organization of the ministry.",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 5,
-        "security": 0,
-        "foreign_affairs": 0
-      },
-      "topics": [
-        "politics"
-      ],
-      "primary_topic": "politics",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "Aktualne.cz",
-      "url": "https://zpravy.aktualne.cz/domaci/jedine-co-filipinci-potrebuji-je-ryzovar-a-wi-fi-studie-pro-ministerstvo-rika-neco-jineho/r~aaa295a285f4cf1f6424f95b6ed8a476",
-      "published_utc": "2026-12-07T11:58:00Z",
-      "title_raw": "Jediné, co Filipínci potřebují, je rýžovar a Wi-Fi? Studie pro ministerstvo říká něco jiného",
-      "lead_raw": "„Jejich integrace je snadná – jediné, co potřebují, je rýžovar a dobrá Wi-Fi na ubytovně,“ vypočítává výhody zaměstnávání Filipínců v rozhovoru pro DVTV Jana Míčková Sladká, zakladatelka agentury GrapeCare, která Filipínce do Česka dováží. Jenže jiný obraz kreslí studie pro ministerstvo práce.",
-      "fingerprint": "99dbb5bad5be00f55da495ac9d91e53f1242356dfec05f8731e182a8e382c474",
-      "id": "99dbb5bad5be00f55da495ac9d91e53f1242356dfec05f8731e182a8e382c474",
-      "title_en": "All the Filipinos need is a rice paddy and Wi-Fi?",
-      "lead_en": "Their integration is easy all they need is a rice paddy and good Wi-Fi in the living room, calculates the benefits of employing Filipinos in an interview with DVTV by Jan Mičička Sladka, founder of GrapeCare, which imports Filipinos to the Czech Republic.",
       "translation_status": "translated",
       "topic_scores": {
         "politics": 4,
