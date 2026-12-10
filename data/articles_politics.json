@@ -1,8 +1,310 @@
 {
-  "updated_at_utc": "2026-12-09T21:14:06Z",
+  "updated_at_utc": "2026-12-10T10:30:43Z",
   "topic": "politics",
-  "count": 26,
+  "count": 35,
   "articles": [
+    {
+      "source": "iROZHLAS (Domestic)",
+      "url": "https://www.irozhlas.cz/zpravy-domov/ministr-vojtech-chce-sloucit-dve-zdravotni-pojistovny-zmena-se-ma-dotknout-vice_2612101051_mst",
+      "published_utc": "2026-12-10T09:51:00Z",
+      "title_raw": "Ministr Vojtěch chce sloučit dvě zdravotní pojišťovny. Změna se má dotknout více než milionu lidí",
+      "lead_raw": "Ministr zdravotnictví Adam Vojtěch (za ANO) navrhuje od 1. ledna 2028 sloučit Zdravotní pojišťovnu ministerstva vnitra s menší Vojenskou zdravotní pojišťovnou.",
+      "fingerprint": "f9e0752d196171e961f4ce01da004ea309bd8eab117052d9509e18ba3eefa01f",
+      "id": "f9e0752d196171e961f4ce01da004ea309bd8eab117052d9509e18ba3eefa01f",
+      "title_en": "The Minister of Health intends to merge two health insurance companies.",
+      "lead_en": "Minister of Health Adam Vojtěch (for ANO) proposes to merge the Ministry of Interior Health Insurance with the smaller Military Health Insurance from 1 January 2028.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 5,
+        "security": 1,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "Aktualne.cz",
+      "url": "https://zpravy.aktualne.cz/domaci/ministerstvo-zdravotnictvi-planuje-zavrit-27-porodnic-schytalo-kritiku-od-kuby/r~aaa298cb6f092a66a8d27c17fc268234",
+      "published_utc": "2026-12-10T09:45:00Z",
+      "title_raw": "Ministerstvo zdravotnictví plánuje zavřít 27 porodnic, schytalo kritiku od Kuby",
+      "lead_raw": "Ministerstvo zdravotnictví chce zrušit v České republice 27 porodnic z 83. Rušení se dotkne všech krajů.",
+      "fingerprint": "94bb0ed1344e334fefdd984bc79ae35733e980722d4881358922263baefdc93f",
+      "id": "94bb0ed1344e334fefdd984bc79ae35733e980722d4881358922263baefdc93f",
+      "title_en": "The Ministry of Health plans to close 27 maternity facilities, received criticism from Cuba",
+      "lead_en": "The Ministry of Health wants to abolish 27 of the 83 maternity wards in the Czech Republic.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 4,
+        "security": 0,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "Aktualne.cz",
+      "url": "https://zpravy.aktualne.cz/domaci/babisova-vlada-podle-poloviny-cechu-neplni-svuj-program-nastvani-jsou-i-jeji-volici/r~aaa29ab85663090434fd40585af89903",
+      "published_utc": "2026-12-10T09:21:00Z",
+      "title_raw": "Babišova vláda podle poloviny Čechů neplní svůj program, naštvaní jsou i její voliči",
+      "lead_raw": "Vláda Andreje Babiše (ANO) podle téměř poloviny Čechů špatně naplňuje svůj program. I pětina voličů vlády ji v tomto směru hodnotí negativně.",
+      "fingerprint": "7dc3b90cf97f7d54c22d4bca7844df6d8d608cde1104d195770ca0b9182f40ab",
+      "id": "7dc3b90cf97f7d54c22d4bca7844df6d8d608cde1104d195770ca0b9182f40ab",
+      "title_en": "Babiš's government says half of the Czechs are not following their agenda, and her constituents are angry.",
+      "lead_en": "The government of Andrej Babiš (ANO) says that almost half of the Czechs are failing to implement their programme and that even a fifth of the voters in the government rate it negatively.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 4,
+        "security": 0,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "iROZHLAS (Domestic)",
+      "url": "https://www.irozhlas.cz/zpravy-domov/web-vlny-musi-stahnout-miniserii-o-strelbe-na-filozoficke-fakulte-ustavni-soud_2612101010_bva",
+      "published_utc": "2026-12-10T09:10:00Z",
+      "title_raw": "Web Vlny musí stáhnout minisérii o střelbě na filozofické fakultě. Ústavní soud vyhověl pozůstalým",
+      "lead_raw": "Web Vlny.cz musí stáhnout minisérii Vina o tři roky staré tragické střelbě a policejním zásahu na Filozofické fakultě Univerzity Karlovy. Ústavní soud vyhověl stížnosti rodičů šesti obětí a zrušil verdikt Městského soudu v Praze, který rozhodl ve prospěch zveřejnění.",
+      "fingerprint": "a08976473e5a05842a84ab5aba4e8e85e842268e964e90a21cf9b1ac28b392a3",
+      "id": "a08976473e5a05842a84ab5aba4e8e85e842268e964e90a21cf9b1ac28b392a3",
+      "title_en": "The Web Wave must withdraw the filing of the shooting at the philosophy faculty.",
+      "lead_en": "Web Vlny.cz must withdraw from the Ministry of Vina after a three-year-old tragic shooting and police intervention at the Faculty of Philosophy of Charles University.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 8,
+        "security": 4,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics",
+        "security"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "Seznam Zpravy",
+      "url": "https://www.seznamzpravy.cz/clanek/domaci-politika-ministerstvo-zdravotnictvi-planuje-v-cr-uzavrit-27-porodnic-z-83-rika-kuba-322612",
+      "published_utc": "2026-12-10T09:00:28Z",
+      "title_raw": "Ministerstvo zdravotnictví plánuje v ČR uzavřít 27 porodnic z 83, říká Kuba",
+      "lead_raw": "Ministerstvo zdravotnictví plánuje zrušit celkem 27 porodnic. Rušení se dotkne všech krajů, v Praze zůstane počet porodnic stejný.",
+      "fingerprint": "27787d49eb739575b16f235432bd782e09817e46af8bd502131c1f899e694252",
+      "id": "27787d49eb739575b16f235432bd782e09817e46af8bd502131c1f899e694252",
+      "title_en": "Ministry of Health plans to close 27 of 83 maternity wards in the Czech Republic, says Cuba",
+      "lead_en": "The Ministry of Health plans to abolish a total of 27 maternity wards.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 4,
+        "security": 0,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "iROZHLAS (Domestic)",
+      "url": "https://www.irozhlas.cz/zpravy-domov/ministerstvo-chce-zrusit-27-z-83-porodnic-zmena-se-dotkne-vsech-kraju-krome_2612100942_bva",
+      "published_utc": "2026-12-10T08:42:00Z",
+      "title_raw": "Ministerstvo chce zrušit 27 z 83 porodnic. Změna se dotkne všech krajů kromě Prahy, řekl hejtman Kuba",
+      "lead_raw": "Ministerstvo zdravotnictví chce v Česku zrušit 27 z 83 porodnic. Rušení se dotkne téměř všech krajů.",
+      "fingerprint": "2657e70763be7b4cdd6ca9202b456ed3ae7bbc3671570a189cf156ed6194f3f8",
+      "id": "2657e70763be7b4cdd6ca9202b456ed3ae7bbc3671570a189cf156ed6194f3f8",
+      "title_en": "The ministry wants to abolish 27 of the 83 maternity wards.",
+      "lead_en": "The Ministry of Health wants to cancel 27 of the 83 maternity wards in the Czech Republic.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 4,
+        "security": 0,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "iROZHLAS (World)",
+      "url": "https://www.irozhlas.cz/zpravy-svet/vystrcil-dorazil-do-kyjeva-chceme-podporit-ukrajince-v-jejich-boji-za-svobodu_2612100926_bva",
+      "published_utc": "2026-12-10T08:26:00Z",
+      "title_raw": "Vystrčil dorazil do Kyjeva. ‚Chceme podpořit Ukrajince v jejich boji za svobodu,‘ zdůraznil předseda Senátu",
+      "lead_raw": "Předseda Senátu Miloš Vystrčil (ODS) ve čtvrtek přicestoval spolu s dalšími čtyřmi senátory na pracovní návštěvu Kyjeva. Setkají se s vysoce postavenými ukrajinskými představiteli, uctí památku obětí války a připomenou také odkaz Václava Havla, sdělila Lada Faldynová z tiskového oddělení Senátu.",
+      "fingerprint": "6e9fc92357fac9cecb7dbdab2759517f391ed41393022af41b9748aa88b328a9",
+      "id": "6e9fc92357fac9cecb7dbdab2759517f391ed41393022af41b9748aa88b328a9",
+      "title_en": "\"We want to support the Ukrainians in their fight for freedom\", stressed the Senate president.",
+      "lead_en": "Senate President Miloš Vystrčil (ODS) and four other senators are on a business visit to Kyiv on Thursday, meeting with senior Ukrainian officials, honoring the memory of war victims and also commemorating the legacy of Václav Havel, Lada Faldyn of the Senate Press Department said.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 5,
+        "security": 0,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "CT24",
+      "url": "https://ct24.ceskatelevize.cz/clanek/domaci/babis-pokracuje-v-bilancnich-schuzkach-s-ministry-sejde-se-se-zunou-ci-macinkou-380358",
+      "published_utc": "2026-12-10T08:17:37Z",
+      "title_raw": "Babiš pokračuje v bilančních schůzkách s ministry, nejprve jedná s Juchelkou",
+      "lead_raw": "Premiér Andrej Babiš (ANO) ve čtvrtek pokračuje ve schůzkách s ministry k hodnocení prvního roku od nástupu vlády. Jako první do Strakovy akademie dorazil ministr práce a sociálních věcí Aleš Juchelka (ANO).",
+      "fingerprint": "2dbf968fc637515ae5498179923198a7aa61fdbbe261a73989f3008f49bd66aa",
+      "id": "2dbf968fc637515ae5498179923198a7aa61fdbbe261a73989f3008f49bd66aa",
+      "title_en": "The grandmother continues her balance sheet meetings with the ministers, first dealing with Juchelka",
+      "lead_en": "Prime Minister Andrej Babiš (ANO) continues his meetings with ministers on Thursday to evaluate the first year since the accession of the government.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 6,
+        "security": 0,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "CT24",
+      "url": "https://ct24.ceskatelevize.cz/clanek/svet/predseda-senatu-vystrcil-prijel-s-nekolika-senatory-do-kyjeva-380359",
+      "published_utc": "2026-12-10T08:16:21Z",
+      "title_raw": "Předseda Senátu Vystrčil přijel s několika senátory do Kyjeva",
+      "lead_raw": "Předseda Senátu Miloš Vystrčil (ODS) ve čtvrtek přicestoval spolu s dalšími čtyřmi senátory na pracovní návštěvu Kyjeva. Setkají se s vysoce postavenými ukrajinskými představiteli, uctí památku obětí války a připomenou také odkaz Václava Havla, sdělila Lada Faldynová z tiskového oddělení Senátu.",
+      "fingerprint": "c200325399835cf72cb29cfed269fb7db57e21e657a0e779075cdc6d2382ef72",
+      "id": "c200325399835cf72cb29cfed269fb7db57e21e657a0e779075cdc6d2382ef72",
+      "title_en": "The chairman of the Senate pushed a few senators to Kiev",
+      "lead_en": "Senate President Miloš Vystrčil (ODS) and four other senators are on a business visit to Kyiv on Thursday, meeting with senior Ukrainian officials, honoring the memory of war victims and also commemorating the legacy of Václav Havel, Lada Faldyn of the Senate Press Department said.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 8,
+        "security": 0,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "Seznam Zpravy",
+      "url": "https://www.seznamzpravy.cz/clanek/domaci-politika-ministerstvo-zahranici-uz-nema-zvlastniho-zmocnence-pro-rusko-322603",
+      "published_utc": "2026-12-10T07:28:54Z",
+      "title_raw": "Ministerstvo zahraničí už nemá zvláštního zmocněnce pro Rusko",
+      "lead_raw": "Ministerstvo zahraničních věcí už nemá zvláštního zmocněnce pro Rusko. Petr Macinka neprodloužil mandát Čeňku Hajnému a jeho nástupce nejmenoval.",
+      "fingerprint": "78c198d76ab09d21f4d3cc5d26d07b34f385338261487c44d1ddab8296bce99c",
+      "id": "78c198d76ab09d21f4d3cc5d26d07b34f385338261487c44d1ddab8296bce99c",
+      "title_en": "The Foreign Ministry no longer has a special representative for Russia",
+      "lead_en": "The Ministry of Foreign Affairs no longer has a special representative for Russia.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 4,
+        "security": 0,
+        "foreign_affairs": 3
+      },
+      "topics": [
+        "politics",
+        "foreign_affairs"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "iROZHLAS (Domestic)",
+      "url": "https://www.irozhlas.cz/zpravy-domov/vyhazov-jsem-necekal-dotaz-vladnim-predstavitelum-bych-ale-formuloval-stejne_2612100823_bva",
+      "published_utc": "2026-12-10T07:23:00Z",
+      "title_raw": "Vyhazov jsem nečekal, dotaz vládním představitelům bych ale formuloval stejně, říká odvolaný Stehlík",
+      "lead_raw": "Ministr kultury Oto Klempíř (za Motoristy) odvolal po vystoupení ve Švandově divadle ředitele Památníku Lidice Eduarda Stehlíka. Co přesně historik na pódiu řekl?",
+      "fingerprint": "14fcb828b050c58d054d4aa28f319fc3be603d3af1f6b98e22e55a60abfa1319",
+      "id": "14fcb828b050c58d054d4aa28f319fc3be603d3af1f6b98e22e55a60abfa1319",
+      "title_en": "I didn't expect to be fired, but I would ask the government officials the same way, says the dismissed Steeley",
+      "lead_en": "Minister of Culture Oto Klempíř (for Motorists) has recalled after the performance at the Švandov Theatre the director of the Lidice Monument Eduard Stehliek.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 4,
+        "security": 0,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "iROZHLAS (Domestic)",
+      "url": "https://www.irozhlas.cz/zpravy-domov/prezident-petr-pavel-na-navsteve-v-jiznich-cechach-navstivil-pisek-vimperk-ci_2612100729_jor",
+      "published_utc": "2026-12-10T06:29:00Z",
+      "title_raw": "Prezident Petr Pavel v jižních Čechách. Navštívil Písek či Volyni, debatoval ve Vimperku, míří na Klatovsko",
+      "lead_raw": "Prezident Petr Pavel ve středu zakončil první den návštěvy jižních Čech debatou s obyvateli Vimperka. Ptali se na armádu, komunikaci s premiérem nebo slučování agend obcí.",
+      "fingerprint": "9795c78a8cede30397d2b21403c80dc8639e68080039713c8a1774e6ced9e562",
+      "id": "9795c78a8cede30397d2b21403c80dc8639e68080039713c8a1774e6ced9e562",
+      "title_en": "President Petr Pavel in the southern Czech Republic, visited Písek or Volyni, debated in Vimperk, headed for Klatovsk",
+      "lead_en": "President Petr Pavel on Wednesday concluded the first day of his visit to the southern Czech Republic with a debate with the inhabitants of Vimperk asking about the army, communication with the prime minister or aligning the agendas of the communities.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 6,
+        "security": 1,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
     {
       "source": "Seznam Zpravy",
       "url": "https://www.seznamzpravy.cz/clanek/zahranicni-snemovna-reprezentantu-schvalila-navrh-odvracejici-shutdown-ceka-se-na-senat-322594",
@@ -568,82 +870,6 @@
       "translation_status": "translated",
       "topic_scores": {
         "politics": 5,
-        "security": 0,
-        "foreign_affairs": 0
-      },
-      "topics": [
-        "politics"
-      ],
-      "primary_topic": "politics",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "iROZHLAS (Domestic)",
-      "url": "https://www.irozhlas.cz/zpravy-domov/stehlik-deni-na-ministerstvu-poskozuje-obranyschopnost-ceska-prehodnocovat-nic_2612081129_ako",
-      "published_utc": "2026-12-08T10:29:00Z",
-      "title_raw": "Stehlík: Dění na ministerstvu poškozuje obranyschopnost Česka. Přehodnocovat nic nebudu",
-      "lead_raw": "Odvolání Eduarda Stehlíka z postu šéfa Památníku Lidice vyvolalo vlnu kritiky. Podle ministra kultury Oty Klempíře (za Motoristy) skončil pro ztrátu důvěry.",
-      "fingerprint": "13d73029aaecb6194bc056ac173ec52debeee007d7bef733a6b02a25cbd8d291",
-      "id": "13d73029aaecb6194bc056ac173ec52debeee007d7bef733a6b02a25cbd8d291",
-      "title_en": "Stegler: Acting at the Ministry is damaging the defence of the Czech Republic",
-      "lead_en": "Eduard Stehliek's dismissal from the post of head of the Lidice Monument has sparked a wave of criticism.",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 4,
-        "security": 3,
-        "foreign_affairs": 0
-      },
-      "topics": [
-        "politics",
-        "security"
-      ],
-      "primary_topic": "politics",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "iROZHLAS (Domestic)",
-      "url": "https://www.irozhlas.cz/zpravy-domov/v-elitni-jednotce-skoncil-kvuli-clenstvi-v-politicke-strane-operativec-predtim_2612080500_hrk",
-      "published_utc": "2026-12-08T04:00:00Z",
-      "title_raw": "V elitní jednotce skončil kvůli členství v politické straně operativec, předtím vynášel informace ze spisu",
-      "lead_raw": "Ve službě definitivně skončil příslušník Národní centrály proti organizovanému zločinu, který se zodpovídal z vynášení informací z trestního spisu. Poznatek o prověřování pražského politika z ODS měl poskytnout konkurentovi z TOP 09.",
-      "fingerprint": "4926f053d04a69dc29c47a0356e11aa4355abaf40cf7a47c0f8efbb11bb9b27b",
-      "id": "4926f053d04a69dc29c47a0356e11aa4355abaf40cf7a47c0f8efbb11bb9b27b",
-      "title_en": "He ended up in an elite unit because of his membership in a political party.",
-      "lead_en": "A member of the National Centre against Organised Crime, which was responsible for removing information from the criminal record, was definitively terminated.",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 3,
-        "security": 0,
-        "foreign_affairs": 0
-      },
-      "topics": [
-        "politics"
-      ],
-      "primary_topic": "politics",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "Seznam Zpravy",
-      "url": "https://www.seznamzpravy.cz/clanek/domaci-zivot-v-cesku-soud-zamitl-zadost-vlady-o-nove-projednani-smrti-tomase-a-utoku-na-romy-322407",
-      "published_utc": "2026-12-07T22:03:37Z",
-      "title_raw": "Soud zamítl žádost vlády o nové projednání smrti Tomáše a útoku na Romy",
-      "lead_raw": "Červencové rozsudky Evropského soudu pro lidská práva, které českým úřadům vytýkaly, že se ve dvou případech dostatečně nezabývaly rasovým motivem činů, jsou konečné. Vláda se svou žádostí neuspěla.",
-      "fingerprint": "5a8a17ff87559a969a91818f79ca4e6b410cf98b8d290897e0ee092920a8bf0a",
-      "id": "5a8a17ff87559a969a91818f79ca4e6b410cf98b8d290897e0ee092920a8bf0a",
-      "title_en": "The court rejected the government's request to renegotiate Thomas' death and the Roma attack.",
-      "lead_en": "The judgments of the European Court of Human Rights in June, which accused the Czech authorities of failing to address racial motives sufficiently in two cases, are final.",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 4,
         "security": 0,
         "foreign_affairs": 0
       },

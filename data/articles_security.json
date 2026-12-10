@@ -1,8 +1,59 @@
 {
-  "updated_at_utc": "2026-12-09T21:14:06Z",
+  "updated_at_utc": "2026-12-10T10:30:43Z",
   "topic": "security",
-  "count": 7,
+  "count": 8,
   "articles": [
+    {
+      "source": "Seznam Zpravy",
+      "url": "https://www.seznamzpravy.cz/clanek/domaci-zivot-v-cesku-web-vlny-cz-musi-stahnout-miniserii-o-strelbe-na-filozoficke-fakulte-322620",
+      "published_utc": "2026-12-10T09:50:26Z",
+      "title_raw": "Web Vlny.cz musí stáhnout minisérii o střelbě na filozofické fakultě",
+      "lead_raw": "Ústavní soud vyhověl stížnosti rodičů obětí střelby na Filosofické fakultě a zrušil rozhodnutí Městského soudu v Praze ohledně minisérie Vina na webu Vlny.cz. Platí tak předběžné opatření zakazující zveřejnění série.",
+      "fingerprint": "831f2a4fb2c59a2dff5839704de5cd184a025ef75c2e5bfc8bdd47ee4c145552",
+      "id": "831f2a4fb2c59a2dff5839704de5cd184a025ef75c2e5bfc8bdd47ee4c145552",
+      "title_en": "WebVlny.cz must withdraw the miniseries about the shooting at the philosophy faculty",
+      "lead_en": "The Constitutional Court granted the complaints of the parents of the victims of the shooting at the Faculty of Philosophy and annulled the decision of the Municipal Court in Prague regarding the Vina miniseries on the Vlny.cz website.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 2,
+        "security": 4,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "security"
+      ],
+      "primary_topic": "security",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "iROZHLAS (Domestic)",
+      "url": "https://www.irozhlas.cz/zpravy-domov/web-vlny-musi-stahnout-miniserii-o-strelbe-na-filozoficke-fakulte-ustavni-soud_2612101010_bva",
+      "published_utc": "2026-12-10T09:10:00Z",
+      "title_raw": "Web Vlny musí stáhnout minisérii o střelbě na filozofické fakultě. Ústavní soud vyhověl pozůstalým",
+      "lead_raw": "Web Vlny.cz musí stáhnout minisérii Vina o tři roky staré tragické střelbě a policejním zásahu na Filozofické fakultě Univerzity Karlovy. Ústavní soud vyhověl stížnosti rodičů šesti obětí a zrušil verdikt Městského soudu v Praze, který rozhodl ve prospěch zveřejnění.",
+      "fingerprint": "a08976473e5a05842a84ab5aba4e8e85e842268e964e90a21cf9b1ac28b392a3",
+      "id": "a08976473e5a05842a84ab5aba4e8e85e842268e964e90a21cf9b1ac28b392a3",
+      "title_en": "The Web Wave must withdraw the filing of the shooting at the philosophy faculty.",
+      "lead_en": "Web Vlny.cz must withdraw from the Ministry of Vina after a three-year-old tragic shooting and police intervention at the Faculty of Philosophy of Charles University.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 8,
+        "security": 4,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics",
+        "security"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
     {
       "source": "iROZHLAS (Domestic)",
       "url": "https://www.irozhlas.cz/zpravy-domov/cesko-ma-v-protivzdusne-obrane-co-dohanet-prohlasil-pavel-dulezite-je-podle-nej_2612091523_ako",
@@ -150,32 +201,6 @@
         "security"
       ],
       "primary_topic": "security",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "iROZHLAS (Domestic)",
-      "url": "https://www.irozhlas.cz/zpravy-domov/stehlik-deni-na-ministerstvu-poskozuje-obranyschopnost-ceska-prehodnocovat-nic_2612081129_ako",
-      "published_utc": "2026-12-08T10:29:00Z",
-      "title_raw": "Stehlík: Dění na ministerstvu poškozuje obranyschopnost Česka. Přehodnocovat nic nebudu",
-      "lead_raw": "Odvolání Eduarda Stehlíka z postu šéfa Památníku Lidice vyvolalo vlnu kritiky. Podle ministra kultury Oty Klempíře (za Motoristy) skončil pro ztrátu důvěry.",
-      "fingerprint": "13d73029aaecb6194bc056ac173ec52debeee007d7bef733a6b02a25cbd8d291",
-      "id": "13d73029aaecb6194bc056ac173ec52debeee007d7bef733a6b02a25cbd8d291",
-      "title_en": "Stegler: Acting at the Ministry is damaging the defence of the Czech Republic",
-      "lead_en": "Eduard Stehliek's dismissal from the post of head of the Lidice Monument has sparked a wave of criticism.",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 4,
-        "security": 3,
-        "foreign_affairs": 0
-      },
-      "topics": [
-        "politics",
-        "security"
-      ],
-      "primary_topic": "politics",
       "czech_related": true,
       "classification_version": "v3",
       "translation_provider": "nllb200",

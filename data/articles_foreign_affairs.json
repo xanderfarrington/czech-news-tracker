@@ -1,8 +1,34 @@
 {
-  "updated_at_utc": "2026-12-09T21:14:06Z",
+  "updated_at_utc": "2026-12-10T10:30:43Z",
   "topic": "foreign_affairs",
-  "count": 2,
+  "count": 3,
   "articles": [
+    {
+      "source": "Seznam Zpravy",
+      "url": "https://www.seznamzpravy.cz/clanek/domaci-politika-ministerstvo-zahranici-uz-nema-zvlastniho-zmocnence-pro-rusko-322603",
+      "published_utc": "2026-12-10T07:28:54Z",
+      "title_raw": "Ministerstvo zahraničí už nemá zvláštního zmocněnce pro Rusko",
+      "lead_raw": "Ministerstvo zahraničních věcí už nemá zvláštního zmocněnce pro Rusko. Petr Macinka neprodloužil mandát Čeňku Hajnému a jeho nástupce nejmenoval.",
+      "fingerprint": "78c198d76ab09d21f4d3cc5d26d07b34f385338261487c44d1ddab8296bce99c",
+      "id": "78c198d76ab09d21f4d3cc5d26d07b34f385338261487c44d1ddab8296bce99c",
+      "title_en": "The Foreign Ministry no longer has a special representative for Russia",
+      "lead_en": "The Ministry of Foreign Affairs no longer has a special representative for Russia.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 4,
+        "security": 0,
+        "foreign_affairs": 3
+      },
+      "topics": [
+        "politics",
+        "foreign_affairs"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
     {
       "source": "iROZHLAS (Domestic)",
       "url": "https://www.irozhlas.cz/zpravy-domov/poslankyne-piratu-sankce-za-porusovani-prav-kuryru-jsou-smesne-aplikace-si-na-ne_2612091950_ntu",
