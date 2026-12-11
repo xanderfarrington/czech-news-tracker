@@ -1,8 +1,33 @@
 {
-  "updated_at_utc": "2026-12-10T10:30:43Z",
+  "updated_at_utc": "2026-12-11T05:58:24Z",
   "topic": "foreign_affairs",
-  "count": 3,
+  "count": 4,
   "articles": [
+    {
+      "source": "Seznam Zpravy",
+      "url": "https://www.seznamzpravy.cz/clanek/zahranicni-nechce-spojence-ale-partnery-pro-dalsiho-si-modi-prijel-do-prahy-322638",
+      "published_utc": "2026-12-10T15:15:00Z",
+      "title_raw": "Partner Moskvy i Washingtonu nyní obrací pozornost k Česku",
+      "lead_raw": "Česko přivítalo premiéra země, která nakupuje ruskou ropu, spolupracuje s USA a soupeří s Čínou. Indie si totiž nevytváří spojence, ale partnery – a o to nyní usiluje také s Evropou.",
+      "fingerprint": "449a2dc5772cb8d5917acfea80d02c462218b54c86f0e55100d0e9c3b55f5c56",
+      "id": "449a2dc5772cb8d5917acfea80d02c462218b54c86f0e55100d0e9c3b55f5c56",
+      "title_en": "The Moscow-Washington partners are now turning their attention to the Czech Republic.",
+      "lead_en": "The Czech Republic welcomed the prime minister of a country that buys Russian oil, cooperates with the United States and competes with China, because India is not making allies, but partners and is now also making efforts with Europe.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 1,
+        "security": 0,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "foreign_affairs"
+      ],
+      "primary_topic": "foreign_affairs",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
     {
       "source": "Seznam Zpravy",
       "url": "https://www.seznamzpravy.cz/clanek/domaci-politika-ministerstvo-zahranici-uz-nema-zvlastniho-zmocnence-pro-rusko-322603",

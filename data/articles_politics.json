@@ -1,8 +1,261 @@
 {
-  "updated_at_utc": "2026-12-10T10:30:43Z",
+  "updated_at_utc": "2026-12-11T05:58:24Z",
   "topic": "politics",
-  "count": 35,
+  "count": 32,
   "articles": [
+    {
+      "source": "Aktualne.cz",
+      "url": "https://zpravy.aktualne.cz/zahranici/snemovna-podporila-konec-valky-s-iranem-trump-ovsem-rozhodnuti-muze-ignorovat/r~aaa29267e7cf6ded3514b729a8d35882",
+      "published_utc": "2026-12-11T05:43:00Z",
+      "title_raw": "Sněmovna podpořila konec války s Íránem, Trump ovšem rozhodnutí může ignorovat",
+      "lead_raw": "Sněmovna reprezentantů USA ve čtvrtek těsnou většinou schválila rezoluci, jejímž cílem je zastavit válku s Íránem, pokud Kongres k válečným akcím výslovně nedá souhlas. I kdyby rezoluce prošla Senátem, neměla by právní závaznost a Donald Trump by ji mohl ignorovat, poznamenala agentura AFP.",
+      "fingerprint": "db2cea38fd4eab330d4485d397493c641f1c8ccc5e18176e264f7b21e38d2750",
+      "id": "db2cea38fd4eab330d4485d397493c641f1c8ccc5e18176e264f7b21e38d2750",
+      "title_en": "The House has endorsed an end to the war with Iran, but Trump can ignore the decision.",
+      "lead_en": "The U.S. House of Representatives passed a resolution on Thursday by a narrow majority aimed at stopping the war with Iran unless Congress explicitly approves war action.Even if passed by the Senate, the resolution would have no legal force and Donald Trump could ignore it, AFP reported.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 5,
+        "security": 0,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "Seznam Zpravy",
+      "url": "https://www.seznamzpravy.cz/clanek/zahranicni-snemovna-reprezentantu-usa-podporila-rezoluci-usilujici-o-konec-valky-s-iranem-322688",
+      "published_utc": "2026-12-11T05:21:27Z",
+      "title_raw": "Sněmovna reprezentantů USA podpořila rezoluci usilující o konec války s Íránem",
+      "lead_raw": "Rezoluce schválená americkou sněmovnou žádá zastavení války v Íránu, pokud Kongres k válečným akcím výslovně nedá souhlas. Pro její přijetí hlasovali také čtyři republikánští zákonodárci.",
+      "fingerprint": "744c94ae0d123bbeba6a4b36cec0154f251e22704794bc7314410a61d77d2086",
+      "id": "744c94ae0d123bbeba6a4b36cec0154f251e22704794bc7314410a61d77d2086",
+      "title_en": "The U.S. House of Representatives has backed a resolution seeking an end to the war with Iran.",
+      "lead_en": "A resolution passed by the U.S. House of Representatives calls for an end to the war in Iran unless Congress explicitly authorizes military action.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 5,
+        "security": 0,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "Aktualne.cz",
+      "url": "https://zpravy.aktualne.cz/domaci/ministr-stastny-o-vlade-a-motoristech-turek-vas-obcas-nakopne-obcas-z-nej-busi-srdce/r~aaa29fcf01568a895e9e8c7b1b12d873",
+      "published_utc": "2026-12-11T04:30:00Z",
+      "title_raw": "Ministr Šťastný o vládě a Motoristech: Turek vás občas nakopne, občas z něj buší srdce",
+      "lead_raw": "Bude tomu rok, kdy byla jmenována vláda Andreje Babiše (ANO). Za tu dobu už to párkrát v koalici ANO, SPD a Motoristů zaskřípalo.",
+      "fingerprint": "e38352fd116815e60e7859def10360d79274bc6346deb728775c3f5d3028baa9",
+      "id": "e38352fd116815e60e7859def10360d79274bc6346deb728775c3f5d3028baa9",
+      "title_en": "Minister Happy about the Government and Motorists: The Turkish sometimes kicks you, sometimes his heart beats",
+      "lead_en": "It will be the year that the government of Andrei Babiš (ANO) was appointed, and it has already been scratched a few times in the coalition of ANO, SPD and Motorists.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 8,
+        "security": 0,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "iROZHLAS (Domestic)",
+      "url": "https://www.irozhlas.cz/zpravy-domov/vysetrovali-ho-kvuli-vice-pripadum-psalo-o-generalovi-ministerstvo-obrany_2612110500_hrk",
+      "published_utc": "2026-12-11T04:00:00Z",
+      "title_raw": "Vyšetřovali ho kvůli více případům, psalo o generálovi ministerstvo obrany. Výsledek? Další trest už nedostal",
+      "lead_raw": "Bývalý velitel informačních a kybernetických sil, brigádní generál Radek Haratek, se tento měsíc stal poradcem náčelníka generálního štábu Miroslava Hlaváče. Jeho odvolání z velitelské pozice provázelo prohlášení ministerstva obrany, že se v souvislosti s jeho velením vedlo šetření kvůli „více případům“.",
+      "fingerprint": "1edaa720f7cb646c88207e0f583b45b9f98e85ad5ae4104968f0b2e87ea18d37",
+      "id": "1edaa720f7cb646c88207e0f583b45b9f98e85ad5ae4104968f0b2e87ea18d37",
+      "title_en": "He's been investigated for multiple cases, the Defense Department wrote about the general.",
+      "lead_en": "The former commander of the information and cyber forces, Brigadier General Radek Haratek, this month became an adviser to the Chief of the General Staff Miroslav Glaváče.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 4,
+        "security": 8,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "security",
+        "politics"
+      ],
+      "primary_topic": "security",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "Seznam Zpravy",
+      "url": "https://www.seznamzpravy.cz/clanek/domaci-zivot-v-cesku-ministerstvo-chce-od-roku-2028-sloucit-dve-zdravotni-pojistovny-322676",
+      "published_utc": "2026-12-10T19:27:03Z",
+      "title_raw": "Ministerstvo chce od roku 2028 sloučit dvě zdravotní pojišťovny",
+      "lead_raw": "Druhá největší zdravotní pojišťovna v Česku by podle plánů ministerstva měla za rok zaniknout. Sloučila by se s Vojenskou zdravotní pojišťovnou.",
+      "fingerprint": "4d10f22136238d1a4b5702c646e61e937b2047d1b7ba96750f7951a94382e9ae",
+      "id": "4d10f22136238d1a4b5702c646e61e937b2047d1b7ba96750f7951a94382e9ae",
+      "title_en": "The Ministry intends to merge two health insurance companies by 2028",
+      "lead_en": "The second-largest health insurance company in the Czech Republic, according to the Ministry's plans, is set to expire in a year.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 4,
+        "security": 1,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "iROZHLAS (Domestic)",
+      "url": "https://www.irozhlas.cz/zpravy-domov/sedli-si-k-mape-a-jedinym-argumentem-bylo-600-porodu-kuba-kritizuje-plan_2612101945_lbl",
+      "published_utc": "2026-12-10T18:45:00Z",
+      "title_raw": "‚Sedli si k mapě a jediným argumentem bylo 600 porodů.‘ Kuba kritizuje plán ministerstva",
+      "lead_raw": "Ministr zdravotnictví Adam Vojtěch (ANO) očekává, že během 3 až 5 let klesne počet porodnic v Česku kvůli klesajícímu počtu porodů. Za poslední 4 roky klesl o 31 %.",
+      "fingerprint": "230e89a4aa63de73277975d5de808f02174e60ba25e45876db2553773b8b532f",
+      "id": "230e89a4aa63de73277975d5de808f02174e60ba25e45876db2553773b8b532f",
+      "title_en": "They sat down on the map and the only argument was 600 births. Cuba criticizes the ministry's plan.",
+      "lead_en": "Health Minister Adam Vojtěch (ANO) expects the number of births in the Czech Republic to decline in 3 to 5 years due to declining births.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 4,
+        "security": 0,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "Seznam Zpravy",
+      "url": "https://www.seznamzpravy.cz/clanek/domaci-zivot-v-cesku-na-weby-ministerstva-vnitra-nekdo-zautocil-docasne-odpojilo-sve-systemy-322671",
+      "published_utc": "2026-12-10T17:22:15Z",
+      "title_raw": "Na weby ministerstva vnitra někdo zaútočil, dočasně odpojilo své systémy",
+      "lead_raw": "Aktuálně jsou nedostupné stránky ministerstva vnitra i weby policie a hasičů. Ministerstvo uvedlo, že na odstranění hrozby a bezpečném obnovení provozu intenzivně pracuje.",
+      "fingerprint": "b1e01295478aa073ef2f02d5f03f49d1542405f91d3fe4a0863a4dab88d71e38",
+      "id": "b1e01295478aa073ef2f02d5f03f49d1542405f91d3fe4a0863a4dab88d71e38",
+      "title_en": "The Interior Department's website was hacked, temporarily disconnected.",
+      "lead_en": "The Interior Ministry's website, as well as the police and fire department's website, are currently unavailable.The ministry said it was working intensively to remove the threat and restore operations safely.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 4,
+        "security": 0,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "iROZHLAS (Domestic)",
+      "url": "https://www.irozhlas.cz/zpravy-domov/stranky-ministerstva-vnitra-celi-kybernetickemu-utoku-nefunguji-ani-weby-policie_2612101812_bod",
+      "published_utc": "2026-12-10T17:12:00Z",
+      "title_raw": "Stránky ministerstva vnitra čelí kybernetickému útoku. Nefungují ani weby policie a hasičů",
+      "lead_raw": "Na weby ministerstva vnitra někdo zaútočil, ministerstvo přijalo bezpečnostní opatření a dočasně odpojilo své systémy, uvedlo ve čtvrtek večer. Informace bude postupně upřesňovat, dodalo.",
+      "fingerprint": "5e9ab30d5e282eca8eb2c97d1dfc57880e3a955e5b68fce4f31cb501ed3de72f",
+      "id": "5e9ab30d5e282eca8eb2c97d1dfc57880e3a955e5b68fce4f31cb501ed3de72f",
+      "title_en": "The Interior Department's website is facing a cyber attack.",
+      "lead_en": "The interior ministry's website was hacked, the ministry took security measures and temporarily disconnected its systems, it said Thursday night.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 4,
+        "security": 5,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "security",
+        "politics"
+      ],
+      "primary_topic": "security",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "CT24",
+      "url": "https://ct24.ceskatelevize.cz/clanek/domaci/komplexni-koalicni-zmena-financovani-televize-a-rozhlasu-asi-bude-az-po-vanocich-380379",
+      "published_utc": "2026-12-10T16:00:20Z",
+      "title_raw": "Komplexní koaliční změna financování televize a rozhlasu asi bude až po Vánocích",
+      "lead_raw": "Komplexní koaliční změna vládního návrhu, který má změnit způsob financování České televize (ČT) a Českého rozhlasu (ČRo), zřejmě nebude připravená dříve než po Vánocích. Při pokračování projednávání předlohy ve sněmovním výboru pro média to ve čtvrtek uvedla poslankyně vládních Motoristů Gabriela Sedláčková.",
+      "fingerprint": "2e106a4e9751a424003dcc009658537425ac0962c8596c636ab05f086d5cf569",
+      "id": "2e106a4e9751a424003dcc009658537425ac0962c8596c636ab05f086d5cf569",
+      "title_en": "A comprehensive coalition shift in television and radio funding is likely to occur after Christmas.",
+      "lead_en": "A comprehensive coalition change to the government proposal to change the way Czech Television (ČT) and Czech Radio (ČRO) are financed is likely not to be ready until after Christmas.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 7,
+        "security": 0,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "iROZHLAS (World)",
+      "url": "https://www.irozhlas.cz/zpravy-svet/cesti-senatori-navstivili-kyjev-vystrcil-vidi-prilezitost-v-predavani-vojenskych_2612101518_bod",
+      "published_utc": "2026-12-10T14:18:00Z",
+      "title_raw": "Čeští senátoři navštívili Kyjev. Vystrčil vidí příležitost v předávání vojenských zkušeností",
+      "lead_raw": "Předseda českého Senátu Miloš Vystrčil za ODS a další čtyři senátoři jsou na návštěvě Ukrajiny. V tamní metropoli si mimo jiné společně s ukrajinskými politiky připomněli Mezinárodní den lidských práv.",
+      "fingerprint": "e11ef71c190b47a113b89dbd7d2e3e1fbbe569a6f7bfa29ff82ff75425953aa6",
+      "id": "e11ef71c190b47a113b89dbd7d2e3e1fbbe569a6f7bfa29ff82ff75425953aa6",
+      "title_en": "Czech senators have visited Kiev.",
+      "lead_en": "The President of the Czech Senate, Miloš Vystrčil, and four other senators are on a visit to Ukraine, where, among other things, together with Ukrainian politicians, they commemorated International Human Rights Day.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 8,
+        "security": 3,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics",
+        "security"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
     {
       "source": "iROZHLAS (Domestic)",
       "url": "https://www.irozhlas.cz/zpravy-domov/ministr-vojtech-chce-sloucit-dve-zdravotni-pojistovny-zmena-se-ma-dotknout-vice_2612101051_mst",
@@ -184,14 +437,14 @@
       "url": "https://ct24.ceskatelevize.cz/clanek/domaci/babis-pokracuje-v-bilancnich-schuzkach-s-ministry-sejde-se-se-zunou-ci-macinkou-380358",
       "published_utc": "2026-12-10T08:17:37Z",
       "title_raw": "Babiš pokračuje v bilančních schůzkách s ministry, nejprve jedná s Juchelkou",
-      "lead_raw": "Premiér Andrej Babiš (ANO) ve čtvrtek pokračuje ve schůzkách s ministry k hodnocení prvního roku od nástupu vlády. Jako první do Strakovy akademie dorazil ministr práce a sociálních věcí Aleš Juchelka (ANO).",
+      "lead_raw": "Návrh daňových změn probere koalice až po Novém roce, řekla ministryně financí Alena Schillerová (ANO) po schůzce s premiérem Andrejem Babišem (ANO). Předseda vlády ve čtvrtek pokračoval ve schůzkách s ministry k hodnocení prvního roku od nástupu vlády.",
       "fingerprint": "2dbf968fc637515ae5498179923198a7aa61fdbbe261a73989f3008f49bd66aa",
       "id": "2dbf968fc637515ae5498179923198a7aa61fdbbe261a73989f3008f49bd66aa",
       "title_en": "The grandmother continues her balance sheet meetings with the ministers, first dealing with Juchelka",
       "lead_en": "Prime Minister Andrej Babiš (ANO) continues his meetings with ministers on Thursday to evaluate the first year since the accession of the government.",
       "translation_status": "translated",
       "topic_scores": {
-        "politics": 6,
+        "politics": 8,
         "security": 0,
         "foreign_affairs": 0
       },
@@ -544,332 +797,6 @@
       "translation_status": "translated",
       "topic_scores": {
         "politics": 4,
-        "security": 0,
-        "foreign_affairs": 0
-      },
-      "topics": [
-        "politics"
-      ],
-      "primary_topic": "politics",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "Aktualne.cz",
-      "url": "https://zpravy.aktualne.cz/domaci/z-vlady-prisel-pozadavek-general-odkryl-jak-babis-zasahl-zunovi-do-koncepce-armady/r~aaa2907dbb3a2b9156d7358eaaba4e72",
-      "published_utc": "2026-12-09T04:30:00Z",
-      "title_raw": "„Z vlády přišel požadavek.“ Generál odkryl, jak Babiš zasáhl Zůnovi do koncepce armády",
-      "lead_raw": "V úterý do sněmovny dorazil ministr obrany Jaromír Zůna, a jak je v poslední době pravidlem, opět musel čelit výrazné kritice. Tentokrát na půdě branného výboru, kam spolu s náčelníkem generálního štábu přišli obhajovat novou koncepci české armády.",
-      "fingerprint": "cb2dabfb0baeb4e1b81d858b486514a01a21a8f45b9b81a9baf9c217078c800e",
-      "id": "cb2dabfb0baeb4e1b81d858b486514a01a21a8f45b9b81a9baf9c217078c800e",
-      "title_en": "A request came from the government. The general discovered how Grandma had interfered with Zuno's conception of the army.",
-      "lead_en": "On Tuesday, defence minister Jaromír Zóna arrived in the Chamber of Deputies, and as a recent rule, he had to face sharp criticism again, this time on the grounds of the Defence Committee, where he and the Chief of the General Staff came to defend the new concept of the Czech army.",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 5,
-        "security": 5,
-        "foreign_affairs": 0
-      },
-      "topics": [
-        "politics",
-        "security"
-      ],
-      "primary_topic": "politics",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "CT24",
-      "url": "https://ct24.ceskatelevize.cz/clanek/domaci/poslanci-budou-schvalovat-snizeni-podpor-v-nezamestnanosti-380320",
-      "published_utc": "2026-12-09T04:18:41Z",
-      "title_raw": "Sněmovna schválila snížení podpor v nezaměstnanosti i novelu platformové práce",
-      "lead_raw": "Podpory v nezaměstnanosti se zřejmě sníží v mírnější podobě, než jak navrhovala vláda. Sněmovna schválila novelu zákoníku práce s koaliční úpravou, míří zejména na některé zranitelnější skupiny lidí.",
-      "fingerprint": "31c62b2022f71bfc39e68b19c6716ee5ed0685d5766209fdab5749bdf9783784",
-      "id": "31c62b2022f71bfc39e68b19c6716ee5ed0685d5766209fdab5749bdf9783784",
-      "title_en": "Parliament approved a reduction in unemployment support and a new platform for work",
-      "lead_en": "Unemployment support is likely to be reduced in a milder form than proposed by the government.The House has approved a new Labour Code with a coalition arrangement, aimed in particular at some of the more vulnerable groups of people.",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 7,
-        "security": 0,
-        "foreign_affairs": 0
-      },
-      "topics": [
-        "politics"
-      ],
-      "primary_topic": "politics",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "Seznam Zpravy",
-      "url": "https://www.seznamzpravy.cz/clanek/domaci-kauzy-metnar-zrusil-zpravy-o-extremismu-hrozilo-ze-v-nich-budou-koalicni-strany-322338",
-      "published_utc": "2026-12-09T04:00:00Z",
-      "title_raw": "Metnar zrušil zprávy o extremismu. Hrozilo, že v nich budou koaliční strany",
-      "lead_raw": "Ministerstvo vnitra nejprve vypustilo z pravidelné zprávy o extremismu koaliční SPD. Nyní už tento dokument přestalo po téměř 30 letech vydávat úplně.",
-      "fingerprint": "bb82f8466dd4f51b331b096505aa59e47e37057ce8218213d8e225bfac68b46d",
-      "id": "bb82f8466dd4f51b331b096505aa59e47e37057ce8218213d8e225bfac68b46d",
-      "title_en": "Metnar canceled reports of extremism, threatening coalition parties.",
-      "lead_en": "The Ministry of Interior initially excluded the SPD from its regular report on extremism, but now it has ceased publication after almost 30 years.",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 5,
-        "security": 0,
-        "foreign_affairs": 0
-      },
-      "topics": [
-        "politics"
-      ],
-      "primary_topic": "politics",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "iROZHLAS (Domestic)",
-      "url": "https://www.irozhlas.cz/zpravy-domov/kritika-superdavky-ministerstvo-neudelalo-potrebne-upravy-parametru-tvrdi_2612090010_elv",
-      "published_utc": "2026-12-08T23:10:00Z",
-      "title_raw": "Kritika superdávky? Ministerstvo neudělalo potřebné úpravy parametrů, tvrdí Jurečka",
-      "lead_raw": "Superdávka čelí kritice. Mnozí žadatelé dostávají méně než dříve, některým navíc peníze chodí pozdě.",
-      "fingerprint": "8913dcd8b55f31693b7671d9793f09cc50549310b21e60974c60cb38116f6509",
-      "id": "8913dcd8b55f31693b7671d9793f09cc50549310b21e60974c60cb38116f6509",
-      "title_en": "The Ministry has not made the necessary adjustments to the parameters, says Jurecki.",
-      "lead_en": "Many applicants are receiving less than before, and some are receiving money late.",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 3,
-        "security": 0,
-        "foreign_affairs": 0
-      },
-      "topics": [
-        "politics"
-      ],
-      "primary_topic": "politics",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "CT24",
-      "url": "https://ct24.ceskatelevize.cz/clanek/domaci/zuna-rezignaci-nezvazuje-odmita-i-vytky-premiera-380315",
-      "published_utc": "2026-12-08T19:30:00Z",
-      "title_raw": "Zůna rezignaci nezvažuje, odmítá i výtky premiéra",
-      "lead_raw": "Ministr obrany Jaromír Zůna (za SPD) odmítl kritiku premiéra Andreje Babiše (ANO), že by měl věnovat víc času vnitřnímu řízení svého resortu a méně času trávit na zahraničních cestách a ambasádách. Pro Českou televizi se vyjádřil, že řízení ministerstva věnuje veškerý svůj pracovní čas, zbytečné výjezdy prý nepodniká.",
-      "fingerprint": "1f3483cd535719ec32b4df33f4716c0982423db2931a36aed82cb28b8c0f35de",
-      "id": "1f3483cd535719ec32b4df33f4716c0982423db2931a36aed82cb28b8c0f35de",
-      "title_en": "The resignation zone does not accept or reject the Prime Minister's demands.",
-      "lead_en": "Defence Minister Jaromír Zóna (for the SPD) rejected the criticism of Prime Minister Andrej Babiš (ANO) that he should devote more time to the internal management of his resort and spend less time on foreign trips and embassies.",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 6,
-        "security": 1,
-        "foreign_affairs": 1
-      },
-      "topics": [
-        "politics"
-      ],
-      "primary_topic": "politics",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "Aktualne.cz",
-      "url": "https://zpravy.aktualne.cz/domaci/tvrdy-odpor-v-koalici-proti-planu-adama-vojtecha-zase-to-zkousi-namitaji-motoriste/r~aaa2917ba77cf334c86c092f3c578f9b",
-      "published_utc": "2026-12-08T17:49:00Z",
-      "title_raw": "Tvrdý odpor v koalici proti plánu Adama Vojtěcha. Zase to zkouší, namítají Motoristé",
-      "lead_raw": "Ve vládní koalici doutná další rozepře. Ministr zdravotnictví Adam Vojtěch (ANO) chce zakázat noční prodej alkoholu v obchodech.",
-      "fingerprint": "aba44f7a7c6fee27408c518769ba343f7d730b1e56db2167bc7059b6e1708358",
-      "id": "aba44f7a7c6fee27408c518769ba343f7d730b1e56db2167bc7059b6e1708358",
-      "title_en": "Strong resistance in the coalition against the plan of Adam Vojtěch.",
-      "lead_en": "In the government coalition, another dispute is raging, with Minister of Health Adam Vojtěch (ANO) wanting to ban the nightly sale of alcohol in shops.",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 6,
-        "security": 0,
-        "foreign_affairs": 0
-      },
-      "topics": [
-        "politics"
-      ],
-      "primary_topic": "politics",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "CT24",
-      "url": "https://ct24.ceskatelevize.cz/clanek/kultura/rok-ministra-klempire-odvolal-uz-nekolik-reditelu-kritici-chteji-i-jeho-konec-380306",
-      "published_utc": "2026-12-08T16:13:59Z",
-      "title_raw": "Rok ministra Klempíře. Odvolal už několik ředitelů, kritici chtějí i jeho konec",
-      "lead_raw": "Ministr kultury Oto Klempíř (za Motoristy) stojí v čele resortu necelý rok. Za dobu svého působení přistoupil k několika personálním změnám ve vedení příspěvkových organizacích, jako je Národní galerie Praha nebo Památník Lidice, a také ve Státním fondu audiovize.",
-      "fingerprint": "2fee661d6c0aa3927aa65a3f41f3952ab9cec2b76a5137d333fd737475846893",
-      "id": "2fee661d6c0aa3927aa65a3f41f3952ab9cec2b76a5137d333fd737475846893",
-      "title_en": "Minister Klemper's year, he's already dismissed several directors, and critics want his end.",
-      "lead_en": "Minister of Culture Oto Klempíř (for Motorists) has been at the head of the resort for less than a year. During his tenure he has undergone several personnel changes in the management of charitable organizations, such as the National Gallery of Prague or the Monument of Lidice, as well as in the State Audiovisual Fund.",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 4,
-        "security": 0,
-        "foreign_affairs": 0
-      },
-      "topics": [
-        "politics"
-      ],
-      "primary_topic": "politics",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "Aktualne.cz",
-      "url": "https://zpravy.aktualne.cz/podcasty/strelnice-54f191a2-29d3-40d2-825e-dfd4b56c233f/volebni-pravo-deti-a-do-kazde-rodiny-posluhovacka-experti-hledaji-reseni-na-porodnost/r~aaa29f918d83d9d34c4c8950205fa3c0",
-      "published_utc": "2026-12-08T16:00:00Z",
-      "title_raw": "Volební právo dětí a do každé rodiny posluhovačka? Experti hledají řešení na porodnost",
-      "lead_raw": "„Většina lidí, kteří jsou v Česku bezdětní, by děti chtěla. Nemají ale s kým,“ říká v podcastu Střelnice Matyáše Zrna psycholog a redaktor týdeníku Echo Adam Růžička.",
-      "fingerprint": "712f031cb125b4e185d3db448355358494dc31aaee8ff99c6591e3e6c80398e3",
-      "id": "712f031cb125b4e185d3db448355358494dc31aaee8ff99c6591e3e6c80398e3",
-      "title_en": "Children's right to vote and a maid in every family?",
-      "lead_en": "\"Most people who are childless in the Czech Republic would like to have children, but they have no one to be with\", says psychologist and editor of the weekly Echo Adam Růžička.",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 3,
-        "security": 1,
-        "foreign_affairs": 0
-      },
-      "topics": [
-        "politics"
-      ],
-      "primary_topic": "politics",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "Seznam Zpravy",
-      "url": "https://www.seznamzpravy.cz/clanek/zahranicni-vladni-dokument-priznava-ze-cesky-postoj-vuci-ukrajine-poskodi-firmy-322470",
-      "published_utc": "2026-12-08T15:49:43Z",
-      "title_raw": "Vláda nechce ručit za půjčku Ukrajině. Sama ale varuje před riziky pro firmy",
-      "lead_raw": "Ve vládním stanovisku se píše, že rozhodnutí Česka neručit za evropskou půjčku na Ukrajině může mít negativní dopady pro český obranný průmysl. Vyplývá to z dokumentu, který mají Seznam Zprávy k dispozici.",
-      "fingerprint": "cf90d40f0b119fe749169a8512817ecdfbaed0152c7911961fed91b0e8838250",
-      "id": "cf90d40f0b119fe749169a8512817ecdfbaed0152c7911961fed91b0e8838250",
-      "title_en": "The government does not want to guarantee a loan to Ukraine, but it warns against the risks to companies",
-      "lead_en": "According to the government's opinion, the Czech Republic's decision not to accept a European loan to Ukraine could have negative consequences for the Czech defence industry, according to a document at the disposal of the News Register.",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 4,
-        "security": 1,
-        "foreign_affairs": 0
-      },
-      "topics": [
-        "politics"
-      ],
-      "primary_topic": "politics",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "iROZHLAS (Domestic)",
-      "url": "https://www.irozhlas.cz/zpravy-domov/v-zadnem-pripade-nezvazuji-rezignaci-uvedl-ministr-zuna-v-reakci-na-prezidentovu_2612081545_elv",
-      "published_utc": "2026-12-08T14:45:00Z",
-      "title_raw": "V žádném případě nezvažuji rezignaci, uvedl ministr Zůna v reakci na prezidentovu kritiku",
-      "lead_raw": "Ministr obrany Jaromír Zůna (za SPD) v žádném případě nezvažuje odstoupení v souvislosti s kritikou prezidenta Petra Pavla. Řekl to v úterý novinářům na sněmovním výboru pro obranu.",
-      "fingerprint": "4464d9c7c6a6a6c60880835dc3609c863cfa7fbbcd62703280b3e97b3a2a827d",
-      "id": "4464d9c7c6a6a6c60880835dc3609c863cfa7fbbcd62703280b3e97b3a2a827d",
-      "title_en": "Under no circumstances will I resign, Minister Zuna said in response to the president's criticism",
-      "lead_en": "Defence Minister Jaromír Zóna (for the SPD) is in no way considering resigning in connection with the criticism of President Peter Paul, he told reporters on Tuesday at the parliamentary defence committee.",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 9,
-        "security": 1,
-        "foreign_affairs": 0
-      },
-      "topics": [
-        "politics"
-      ],
-      "primary_topic": "politics",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "iROZHLAS (Domestic)",
-      "url": "https://www.irozhlas.cz/zpravy-domov/pruzkum-stan-ods-ano-nms-volby-snemovna_2612081447_ako",
-      "published_utc": "2026-12-08T14:17:00Z",
-      "title_raw": "PRŮZKUM: Volby by vyhrálo ANO. STAN se vyhoupl nad 20 procent, ODS spadla pod deset",
-      "lead_raw": "Sněmovní volby by nyní podle průzkumu agentury NMS pro server Novinky.cz vyhrálo vládní hnutí ANO s 31,7 procenta hlasů. Na druhém místě by skončilo opoziční hnutí STAN, které si od listopadu polepšilo zhruba o tři procentní body na 20,9 procenta.",
-      "fingerprint": "944cdfbb75274430f18a824d3a3ebe7ebb6df80f693c7c82b3565b694be40154",
-      "id": "944cdfbb75274430f18a824d3a3ebe7ebb6df80f693c7c82b3565b694be40154",
-      "title_en": "STAN jumped above 20 percent, the ODS fell below 10.",
-      "lead_en": "The parliamentary elections would now be won by the government's ANO with 31.7 percent of the vote, according to a survey by NMS for the Novinky.cz server, while the opposition STAN would finish in second place, having improved by about three percentage points since November to 20.9 percent.",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 7,
-        "security": 0,
-        "foreign_affairs": 0
-      },
-      "topics": [
-        "politics"
-      ],
-      "primary_topic": "politics",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "Seznam Zpravy",
-      "url": "https://www.seznamzpravy.cz/clanek/domaci-politika-o-volbe-stan-uvazuje-uz-tretina-volicu-posililo-i-ano-tvrdi-pruzkum-322473",
-      "published_utc": "2026-12-08T14:04:07Z",
-      "title_raw": "O volbě STAN uvažuje už třetina voličů, posílilo i ANO, tvrdí průzkum",
-      "lead_raw": "Prosincový průzkum NMS ukázal, že podpora Starostů se od loňských sněmovních voleb takřka zdvojnásobila. Hnutí ANO s SPD by nicméně mělo ve Sněmovně většinu.",
-      "fingerprint": "16d77e70e7469dbe2cdeb76dfaef3df1602a6a45fb60119bd638815b9d6ec8db",
-      "id": "16d77e70e7469dbe2cdeb76dfaef3df1602a6a45fb60119bd638815b9d6ec8db",
-      "title_en": "One-third of voters are already considering STAN, and YES has been reinforced, according to a survey.",
-      "lead_en": "A December NMS survey showed that support for the Mayors had almost doubled since last year's parliamentary elections.",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 5,
-        "security": 0,
-        "foreign_affairs": 0
-      },
-      "topics": [
-        "politics"
-      ],
-      "primary_topic": "politics",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "iROZHLAS (Domestic)",
-      "url": "https://www.irozhlas.cz/zpravy-domov/ministerstvo-nechce-zaplatit-mynarovi-vyssi-odskodneni-rozsudek-vsak-napadl-i_2612081459_hrk",
-      "published_utc": "2026-12-08T13:59:00Z",
-      "title_raw": "Ministerstvo nechce zaplatit Mynářovi vyšší odškodnění, rozsudek však napadl i bývalý hradní kancléř",
-      "lead_raw": "Příběh odškodnění bývalého vedoucího prezidentské kanceláře z éry Miloše Zemana Vratislava Mynáře za nezákonné trestní stíhání nekončí. Jak redakci iROZHLAS.cz potvrdil příslušný soud, proti rozsudku o kompenzaci se odvolalo žalované ministerstvo spravedlnosti i sám Mynář.",
-      "fingerprint": "a9ceb8935ee1e42aebfc55dc2f293c0d4ba6ed904297df0679fb21183b59aa97",
-      "id": "a9ceb8935ee1e42aebfc55dc2f293c0d4ba6ed904297df0679fb21183b59aa97",
-      "title_en": "The Ministry does not want to pay a higher compensation to Minar, but the former chancellor of the castle has also challenged the verdict.",
-      "lead_en": "The story of the compensation of the former head of the presidential office of the Milos Zeman era Vratislav Mynara for illegal prosecutions does not end.",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 5,
         "security": 0,
         "foreign_affairs": 0
       },
