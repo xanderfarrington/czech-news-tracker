@@ -1,7 +1,332 @@
 {
-  "updated_at_utc": "2026-12-11T05:58:24Z",
-  "count": 365,
+  "updated_at_utc": "2026-12-11T23:41:30Z",
+  "count": 378,
   "articles": [
+    {
+      "source": "iROZHLAS (World)",
+      "url": "https://www.irozhlas.cz/zpravy-svet/japonsko-posiluje-obranu-na-ostrov-hokkaido-rozmistilo-rakety-rusko-a-cina-krok_2612111838_tez",
+      "published_utc": "2026-12-11T17:38:00Z",
+      "title_raw": "Japonsko posiluje obranu. Na ostrov Hokkaidó rozmístilo rakety, Rusko a Čína krok odsoudily",
+      "lead_raw": "Japonsko v pátek rozmístilo rakety dlouhého doletu na severním ostrově Hokkaidó nedaleko Ruska, oznámilo podle agentury AFP japonské ministerstvo obrany. Krok kritizovala Čína i Rusko, které mají s Japonskem velmi napjaté vztahy.",
+      "fingerprint": "148ffbad710121998898512c53a99bbc14df0ab4d2ed3d136a2d317dce286f5f",
+      "id": "148ffbad710121998898512c53a99bbc14df0ab4d2ed3d136a2d317dce286f5f",
+      "title_en": "Japan is strengthening its defenses, and Russia and China have condemned the missile attack on Hokkaido.",
+      "lead_en": "Japan deployed long-range missiles on the northern island of Hokkaido near Russia on Friday, Japan's defense ministry said, criticizing China and Russia, which have very strained relations with Japan.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 1,
+        "security": 9,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "security"
+      ],
+      "primary_topic": "security",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "iROZHLAS (Domestic)",
+      "url": "https://www.irozhlas.cz/zpravy-domov/proti-klempirovi-v-praze-protestovaly-stovky-lidi-maji-pravo-podporit-minaruv_2612111746_jho",
+      "published_utc": "2026-12-11T16:46:00Z",
+      "title_raw": "Proti Klempířovi v Praze protestovaly stovky lidí. ‚Mají právo podpořit Minářův byznys,‘ reagoval ministr",
+      "lead_raw": "Stovky lidí odpoledne protestovaly v centru Prahy proti ministru kultury Otovi Klempířovi (za Motoristy). Zaplnily Maltézské náměstí před ministerstvem.",
+      "fingerprint": "63a8c215175b28b50fd44e8eb9db1c27ef0309281be11f693ad520bf57b67297",
+      "id": "63a8c215175b28b50fd44e8eb9db1c27ef0309281be11f693ad520bf57b67297",
+      "title_en": "Hundreds of people protested against Klempyr in Prague.",
+      "lead_en": "Hundreds of people protested in the centre of Prague this afternoon against the Minister of Culture, Otto Klempyr (for Motorists), filling the Maltese Square in front of the Ministry.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 5,
+        "security": 0,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "Aktualne.cz",
+      "url": "https://zpravy.aktualne.cz/zahranici/inspirace-pro-cesko-v-polsku-zavadi-nocni-prohibici-a-zakaz-reklamy-na-pivo/r~aaa29510fd0a001ee15c25862658971f",
+      "published_utc": "2026-12-11T16:42:00Z",
+      "title_raw": "Inspirace pro Česko? V Polsku zavádí noční prohibici a zákaz reklamy na pivo",
+      "lead_raw": "Zákon, který v Polsku zavede zákaz nočního prodeje alkoholu s výjimkou gastronomických podniků a rozšíří zákaz reklamy alkoholu i na pivo, v pátek podepsal prezident Karol Nawrocki. Informovala o tom tamní média.",
+      "fingerprint": "28500da7c9c83aa19d6e052099b80a11699eaa686a0a96276d45b8d01296f9f8",
+      "id": "28500da7c9c83aa19d6e052099b80a11699eaa686a0a96276d45b8d01296f9f8",
+      "title_en": "Inspiration for the Czech Republic? In Poland, it introduces a night ban and a ban on beer advertising",
+      "lead_en": "The law, which will ban the sale of alcohol at night in Poland except for food businesses and extend the ban on advertising alcohol and beer, was signed by President Karol Nawrocki on Friday, local media reported.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 2,
+        "security": 0,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "foreign_affairs"
+      ],
+      "primary_topic": "foreign_affairs",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "Seznam Zpravy",
+      "url": "https://www.seznamzpravy.cz/clanek/domaci-politika-oto-zabal-to-stovky-lidi-burcuji-proti-ministrovi-ne-kultury-322701",
+      "published_utc": "2026-12-11T16:20:19Z",
+      "title_raw": "„Oto, zabal to!“ Stovky lidí burcují proti „ministrovi nekultury“",
+      "lead_raw": "Lidé se v pátek shromáždili před ministerstvem kultury, žádají konec ministra Oty Klempíře (Motoristé). Demonstraci svolal spolek Milion chvilek v reakci na odvolání ředitele Památníku Lidice Eduarda Stehlíka.",
+      "fingerprint": "c30d8d20be85ecf1ff3582331aeeef3da947db8bd06ab870cdc9dd5dfc1881f2",
+      "id": "c30d8d20be85ecf1ff3582331aeeef3da947db8bd06ab870cdc9dd5dfc1881f2",
+      "title_en": "Here, pack it up! Hundreds of people are fighting against the Minister of Culture",
+      "lead_en": "People gathered in front of the Ministry of Culture on Friday, demanding the end of Minister Ota Klempir (Motorists).",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 5,
+        "security": 0,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "Aktualne.cz",
+      "url": "https://zpravy.aktualne.cz/domaci/dodavka-pro-armadu-za-60-miliard-se-zpozdi-vozidla-cv90-neprosla-testy/r~aaa29de109996727e74bb83ae457daff",
+      "published_utc": "2026-12-11T14:16:00Z",
+      "title_raw": "Dodávka pro armádu za 60 miliard se zpozdí. Vozidla CV90 neprošla testy",
+      "lead_raw": "Pásová bojová vozidla pěchoty CV90, která má české armádě dodat švédská společnost BAE Systems Hägglunds, zatím neuspěla při zkouškách odolnosti proti explozím min a improvizovaných výbušných zařízení. Oddálí se kvůli tomu další zkoušky obrněnců i jejich dodávky české armádě.",
+      "fingerprint": "2b62da8896f52ef032a048e3f386febed613c092d26d4ac3c50a26ad983c759f",
+      "id": "2b62da8896f52ef032a048e3f386febed613c092d26d4ac3c50a26ad983c759f",
+      "title_en": "The military's 60-billion-dollar supply is delayed.",
+      "lead_en": "The CV90 Infantry Combat Vehicle, to be supplied to the Czech Army by the Swedish company BAE Systems Hägglunds, has so far failed tests of resistance to mine explosions and improvised explosive devices.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 0,
+        "security": 4,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "security"
+      ],
+      "primary_topic": "security",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "Seznam Zpravy",
+      "url": "https://www.seznamzpravy.cz/clanek/domaci-zivot-v-cesku-obrnenci-cv90-pro-ceskou-armadu-neprosli-minovymi-testy-dodavky-se-zpozdi-322737",
+      "published_utc": "2026-12-11T14:04:40Z",
+      "title_raw": "Obrněnci CV90 pro českou armádu neprošli minovými testy, dodávky se zpozdí",
+      "lead_raw": "Nová bojová vozidla pěchoty CV90 pro českou armádu neuspěla při zkouškách odolnosti proti minám a výbušninám. Ministerstvo obrany kvůli tomu nyní počítá se zhruba půlročním zpožděním dodávek od švédského výrobce.",
+      "fingerprint": "af321f892681c1063aa6a367136267003423b7299db784e66fbeaf88f7a33524",
+      "id": "af321f892681c1063aa6a367136267003423b7299db784e66fbeaf88f7a33524",
+      "title_en": "CV90s for the Czech Army failed mine tests, deliveries are delayed",
+      "lead_en": "The new CV90 infantry fighting vehicle for the Czech Army has failed mine and explosive resistance tests and the Ministry of Defence now expects deliveries from the Swedish manufacturer to be delayed by about six months.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 1,
+        "security": 6,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "security"
+      ],
+      "primary_topic": "security",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "iROZHLAS (Domestic)",
+      "url": "https://www.irozhlas.cz/zpravy-domov/cilem-mohlo-byt-naruseni-fungovani-statu-nebo-vyvolani-neduvery-obcanu-rika-o_2612111500_elv",
+      "published_utc": "2026-12-11T13:40:00Z",
+      "title_raw": "Cílem mohlo být narušení fungování státu nebo vyvolání nedůvěry občanů, říká o kyberútoku expert",
+      "lead_raw": "Odstávka webů ministerstva vnitra po kybernetickém útoku je preventivní, stát má nadále podle ministra Metnara k systému přístup. Zatím není jasné, kdo za útokem stojí.",
+      "fingerprint": "a162d3b7b4b0bfe87faed9716c79be21e91f5d0960a59f7cbd6de5121413b8aa",
+      "id": "a162d3b7b4b0bfe87faed9716c79be21e91f5d0960a59f7cbd6de5121413b8aa",
+      "title_en": "The target could have been to disrupt the functioning of the state or to create distrust among citizens, says an expert on the cyberattack",
+      "lead_en": "The Department of the Interior's website shutdown after the cyberattack is preventive, the state still has access to the system, according to Minister Metnar.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 2,
+        "security": 4,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "security"
+      ],
+      "primary_topic": "security",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "CT24",
+      "url": "https://ct24.ceskatelevize.cz/clanek/domaci/vozidla-cv90-pro-ceskou-armadu-neuspela-v-minovych-testech-dodavky-se-zpozdi-380398",
+      "published_utc": "2026-12-11T13:30:21Z",
+      "title_raw": "Vozidla CV90 pro českou armádu neuspěla v minových testech, dodávky se zpozdí",
+      "lead_raw": "Nová pásová bojová vozidla pěchoty CV90, která má české armádě dodat švédská společnost BAE Systems Hägglunds, zatím neuspěla při zkouškách odolnosti proti explozím min a improvizovaných výbušných zařízení. Oddálí se kvůli tomu další zkoušky obrněnců i jejich dodávky české armádě.",
+      "fingerprint": "2c2e0839d1f5b2501af78326c28a2beee09bc72292fe4055c059a728da5383dd",
+      "id": "2c2e0839d1f5b2501af78326c28a2beee09bc72292fe4055c059a728da5383dd",
+      "title_en": "CV90s for the Czech army failed mine tests, deliveries are delayed",
+      "lead_en": "The new CV90 infantry fighting vehicle, to be supplied to the Czech Army by the Swedish company BAE Systems Hägglunds, has so far failed tests of resistance to mine explosions and improvised explosive devices.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 0,
+        "security": 4,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "security"
+      ],
+      "primary_topic": "security",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "iROZHLAS (Domestic)",
+      "url": "https://www.irozhlas.cz/zpravy-domov/cesko-indicke-vztahy-se-budou-dal-posilovat-profitovat-z-toho-muze-skoda-nebo_2612111329_bva",
+      "published_utc": "2026-12-11T12:29:00Z",
+      "title_raw": "Česko-indické vztahy se budou dál posilovat. Profitovat z toho může Škoda nebo CSG, míní politolog",
+      "lead_raw": "Objem obchodů mezi Indií a Českem by se mohl do pěti let ztrojnásobit, uvedl ve čtvrtek po jednání s premiérem Andrejem Babišem (ANO) indický předseda vlády Naréndra Módí. V pátek ho čeká setkání s prezidentem Petrem Pavlem.",
+      "fingerprint": "ae525bbf156df7f8bb5ad8ef6b3441911ff84984de7a11651ba265f9ece6e667",
+      "id": "ae525bbf156df7f8bb5ad8ef6b3441911ff84984de7a11651ba265f9ece6e667",
+      "title_en": "Czech-Indian relations will continue to strengthen.",
+      "lead_en": "The volume of trade between India and the Czech Republic could triple in five years, Indian Prime Minister Narendra Modi said after a meeting with Prime Minister Andrey Babis (ANO) on Thursday.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 4,
+        "security": 0,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "iROZHLAS (Domestic)",
+      "url": "https://www.irozhlas.cz/zpravy-domov/hayato-okamura-nevim-jestli-spd-nesabotuje-pripravu-na-krize-samas-neni-jen_2612111317_cen",
+      "published_utc": "2026-12-11T12:17:00Z",
+      "title_raw": "Hayato Okamura: Nevím, jestli SPD nesabotuje přípravu na krize. Samaš: Není to jen otázka armády",
+      "lead_raw": "Česko čelí hackerskému útoku. Polsko řeší, jak zasahovat proti ruským dronům a raketám.",
+      "fingerprint": "3d49f0d0780c8d95435d888a97f808beadafdb434627df269dbafa179c2a5578",
+      "id": "3d49f0d0780c8d95435d888a97f808beadafdb434627df269dbafa179c2a5578",
+      "title_en": "Hayato Okamura: I don't know if the SPD doesn't sabotage the preparations for the crisis.",
+      "lead_en": "The Czech Republic is facing a hacker attack, Poland is figuring out how to intervene against Russian drones and missiles.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 0,
+        "security": 5,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "security"
+      ],
+      "primary_topic": "security",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "iROZHLAS (Domestic)",
+      "url": "https://www.irozhlas.cz/zpravy-domov/prehled-nefunguji-edoklady-ridici-v-praze-nezaplati-parkovani-svatby-podle_2612111233_bva",
+      "published_utc": "2026-12-11T11:33:00Z",
+      "title_raw": "PŘEHLED: Nefungují eDoklady, řidiči v Praze nezaplatí parkování. Svatby podle ministerstva není nutné rušit",
+      "lead_raw": "Ministerstvo vnitra odstavilo po čtvrtečním kybernetickém útoku webové stránky. Podle ministra vnitra Lubomíra Metnara z hnutí ANO jde o preventivní opatření.",
+      "fingerprint": "179a63e731d8f231e03c556371abca54c26dda56fdd4611a28c8333533d53498",
+      "id": "179a63e731d8f231e03c556371abca54c26dda56fdd4611a28c8333533d53498",
+      "title_en": "NOTE: e-Documents are not working, drivers in Prague do not pay for parking.",
+      "lead_en": "The Ministry of Interior has suspended the website after Thursday's cyber attack, according to Interior Minister Lubomir Metnar of the ANO movement.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 5,
+        "security": 1,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "iROZHLAS (Domestic)",
+      "url": "https://www.irozhlas.cz/zpravy-domov/az-desitky-tisic-korun-mesicne-pro-brnenske-politiky-ve-vedeni-mestskych-firem_2612111209_aln",
+      "published_utc": "2026-12-11T11:09:00Z",
+      "title_raw": "Až desítky tisíc korun měsíčně pro brněnské politiky ve vedení městských firem. Rozpor se zákonem?",
+      "lead_raw": "Desítky tisíc korun měsíčně mohou brněnští politici získat za své členství ve vedení městských firem, a to včetně starostů nebo místostarostů městských částí. Podle některých protikorupčních organizací se tím ale mohou dostat do sporu se zákonem.",
+      "fingerprint": "e3446564580ea1078041f1df2b55904041ec838cfedbf5f75e3135046d3614e0",
+      "id": "e3446564580ea1078041f1df2b55904041ec838cfedbf5f75e3135046d3614e0",
+      "title_en": "Up to tens of thousands of crowns a month for Brno politicians running city corporations.",
+      "lead_en": "Tens of thousands of crowns a month can be earned by Brno politicians for their membership in city corporations, including mayors or city aldermen, but according to some anti-corruption organizations, they can get into trouble with the law.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 4,
+        "security": 0,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "CT24",
+      "url": "https://ct24.ceskatelevize.cz/clanek/domaci/weby-resortu-vnitra-po-kyberutoku-stale-nefunguji-lide-si-nevyridi-prukazy-380392",
+      "published_utc": "2026-12-11T06:36:49Z",
+      "title_raw": "Vnitro po kyberútoku zprovoznilo základní registry, nefunguje vydávání dokladů",
+      "lead_raw": "Odstávka webů ministerstva vnitra po kybernetickém útoku je preventivní, stát má nadále k systému přístup, řekl ministr vnitra Lubomír Metnar (ANO). Útok byl podle něj velmi razantní a závažný, žádná data ale pravděpodobně neunikla.",
+      "fingerprint": "b0db64d664e8f48d33ea35aa111b9a54604fa780bb2be35198dba1882ea264f5",
+      "id": "b0db64d664e8f48d33ea35aa111b9a54604fa780bb2be35198dba1882ea264f5",
+      "title_en": "The intruder after the cyberattack set up the basic registries, it doesn't work issuing documents.",
+      "lead_en": "The shutdown of the Interior Ministry's websites after the cyberattack is preventive, the state continues to have access to the system, Interior Minister Lubomír Metnar (ANO) said.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 2,
+        "security": 4,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "security"
+      ],
+      "primary_topic": "security",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
     {
       "source": "Aktualne.cz",
       "url": "https://zpravy.aktualne.cz/zahranici/snemovna-podporila-konec-valky-s-iranem-trump-ovsem-rozhodnuti-muze-ignorovat/r~aaa29267e7cf6ded3514b729a8d35882",

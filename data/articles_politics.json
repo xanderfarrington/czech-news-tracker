@@ -1,8 +1,133 @@
 {
-  "updated_at_utc": "2026-12-11T05:58:24Z",
+  "updated_at_utc": "2026-12-11T23:41:30Z",
   "topic": "politics",
-  "count": 32,
+  "count": 27,
   "articles": [
+    {
+      "source": "iROZHLAS (Domestic)",
+      "url": "https://www.irozhlas.cz/zpravy-domov/proti-klempirovi-v-praze-protestovaly-stovky-lidi-maji-pravo-podporit-minaruv_2612111746_jho",
+      "published_utc": "2026-12-11T16:46:00Z",
+      "title_raw": "Proti Klempířovi v Praze protestovaly stovky lidí. ‚Mají právo podpořit Minářův byznys,‘ reagoval ministr",
+      "lead_raw": "Stovky lidí odpoledne protestovaly v centru Prahy proti ministru kultury Otovi Klempířovi (za Motoristy). Zaplnily Maltézské náměstí před ministerstvem.",
+      "fingerprint": "63a8c215175b28b50fd44e8eb9db1c27ef0309281be11f693ad520bf57b67297",
+      "id": "63a8c215175b28b50fd44e8eb9db1c27ef0309281be11f693ad520bf57b67297",
+      "title_en": "Hundreds of people protested against Klempyr in Prague.",
+      "lead_en": "Hundreds of people protested in the centre of Prague this afternoon against the Minister of Culture, Otto Klempyr (for Motorists), filling the Maltese Square in front of the Ministry.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 5,
+        "security": 0,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "Seznam Zpravy",
+      "url": "https://www.seznamzpravy.cz/clanek/domaci-politika-oto-zabal-to-stovky-lidi-burcuji-proti-ministrovi-ne-kultury-322701",
+      "published_utc": "2026-12-11T16:20:19Z",
+      "title_raw": "„Oto, zabal to!“ Stovky lidí burcují proti „ministrovi nekultury“",
+      "lead_raw": "Lidé se v pátek shromáždili před ministerstvem kultury, žádají konec ministra Oty Klempíře (Motoristé). Demonstraci svolal spolek Milion chvilek v reakci na odvolání ředitele Památníku Lidice Eduarda Stehlíka.",
+      "fingerprint": "c30d8d20be85ecf1ff3582331aeeef3da947db8bd06ab870cdc9dd5dfc1881f2",
+      "id": "c30d8d20be85ecf1ff3582331aeeef3da947db8bd06ab870cdc9dd5dfc1881f2",
+      "title_en": "Here, pack it up! Hundreds of people are fighting against the Minister of Culture",
+      "lead_en": "People gathered in front of the Ministry of Culture on Friday, demanding the end of Minister Ota Klempir (Motorists).",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 5,
+        "security": 0,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "iROZHLAS (Domestic)",
+      "url": "https://www.irozhlas.cz/zpravy-domov/cesko-indicke-vztahy-se-budou-dal-posilovat-profitovat-z-toho-muze-skoda-nebo_2612111329_bva",
+      "published_utc": "2026-12-11T12:29:00Z",
+      "title_raw": "Česko-indické vztahy se budou dál posilovat. Profitovat z toho může Škoda nebo CSG, míní politolog",
+      "lead_raw": "Objem obchodů mezi Indií a Českem by se mohl do pěti let ztrojnásobit, uvedl ve čtvrtek po jednání s premiérem Andrejem Babišem (ANO) indický předseda vlády Naréndra Módí. V pátek ho čeká setkání s prezidentem Petrem Pavlem.",
+      "fingerprint": "ae525bbf156df7f8bb5ad8ef6b3441911ff84984de7a11651ba265f9ece6e667",
+      "id": "ae525bbf156df7f8bb5ad8ef6b3441911ff84984de7a11651ba265f9ece6e667",
+      "title_en": "Czech-Indian relations will continue to strengthen.",
+      "lead_en": "The volume of trade between India and the Czech Republic could triple in five years, Indian Prime Minister Narendra Modi said after a meeting with Prime Minister Andrey Babis (ANO) on Thursday.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 4,
+        "security": 0,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "iROZHLAS (Domestic)",
+      "url": "https://www.irozhlas.cz/zpravy-domov/prehled-nefunguji-edoklady-ridici-v-praze-nezaplati-parkovani-svatby-podle_2612111233_bva",
+      "published_utc": "2026-12-11T11:33:00Z",
+      "title_raw": "PŘEHLED: Nefungují eDoklady, řidiči v Praze nezaplatí parkování. Svatby podle ministerstva není nutné rušit",
+      "lead_raw": "Ministerstvo vnitra odstavilo po čtvrtečním kybernetickém útoku webové stránky. Podle ministra vnitra Lubomíra Metnara z hnutí ANO jde o preventivní opatření.",
+      "fingerprint": "179a63e731d8f231e03c556371abca54c26dda56fdd4611a28c8333533d53498",
+      "id": "179a63e731d8f231e03c556371abca54c26dda56fdd4611a28c8333533d53498",
+      "title_en": "NOTE: e-Documents are not working, drivers in Prague do not pay for parking.",
+      "lead_en": "The Ministry of Interior has suspended the website after Thursday's cyber attack, according to Interior Minister Lubomir Metnar of the ANO movement.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 5,
+        "security": 1,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "iROZHLAS (Domestic)",
+      "url": "https://www.irozhlas.cz/zpravy-domov/az-desitky-tisic-korun-mesicne-pro-brnenske-politiky-ve-vedeni-mestskych-firem_2612111209_aln",
+      "published_utc": "2026-12-11T11:09:00Z",
+      "title_raw": "Až desítky tisíc korun měsíčně pro brněnské politiky ve vedení městských firem. Rozpor se zákonem?",
+      "lead_raw": "Desítky tisíc korun měsíčně mohou brněnští politici získat za své členství ve vedení městských firem, a to včetně starostů nebo místostarostů městských částí. Podle některých protikorupčních organizací se tím ale mohou dostat do sporu se zákonem.",
+      "fingerprint": "e3446564580ea1078041f1df2b55904041ec838cfedbf5f75e3135046d3614e0",
+      "id": "e3446564580ea1078041f1df2b55904041ec838cfedbf5f75e3135046d3614e0",
+      "title_en": "Up to tens of thousands of crowns a month for Brno politicians running city corporations.",
+      "lead_en": "Tens of thousands of crowns a month can be earned by Brno politicians for their membership in city corporations, including mayors or city aldermen, but according to some anti-corruption organizations, they can get into trouble with the law.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 4,
+        "security": 0,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
     {
       "source": "Aktualne.cz",
       "url": "https://zpravy.aktualne.cz/zahranici/snemovna-podporila-konec-valky-s-iranem-trump-ovsem-rozhodnuti-muze-ignorovat/r~aaa29267e7cf6ded3514b729a8d35882",
@@ -547,257 +672,6 @@
       "topic_scores": {
         "politics": 6,
         "security": 1,
-        "foreign_affairs": 0
-      },
-      "topics": [
-        "politics"
-      ],
-      "primary_topic": "politics",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "Seznam Zpravy",
-      "url": "https://www.seznamzpravy.cz/clanek/zahranicni-snemovna-reprezentantu-schvalila-navrh-odvracejici-shutdown-ceka-se-na-senat-322594",
-      "published_utc": "2026-12-09T20:39:59Z",
-      "title_raw": "Sněmovna reprezentantů schválila návrh odvracející shutdown, čeká se na Senát",
-      "lead_raw": "Americká Sněmovna reprezentantů schválila návrh na prodloužení financování federální vlády do 19. března.",
-      "fingerprint": "290a464e5739613877c15bb6e48896a825347a977185276e2f4057f95568f1b6",
-      "id": "290a464e5739613877c15bb6e48896a825347a977185276e2f4057f95568f1b6",
-      "title_en": "The House of Representatives has passed a bill to prevent the shutdown, pending the Senate.",
-      "lead_en": "The U.S. House of Representatives has approved a proposal to extend federal funding until March 19.",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 8,
-        "security": 0,
-        "foreign_affairs": 0
-      },
-      "topics": [
-        "politics"
-      ],
-      "primary_topic": "politics",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "iROZHLAS (Domestic)",
-      "url": "https://www.irozhlas.cz/zpravy-domov/poslankyne-piratu-sankce-za-porusovani-prav-kuryru-jsou-smesne-aplikace-si-na-ne_2612091950_ntu",
-      "published_utc": "2026-12-09T18:50:00Z",
-      "title_raw": "Poslankyně Pirátů: Sankce za porušování práv kurýrů jsou směšné. Aplikace si na ně vydělají za poledne",
-      "lead_raw": "Poslanecká sněmovna odpoledne schválila zákon, který má zajistit minimální pracovní podmínky kurýrům, dovozcům jídla nebo lidem pracujícím prostřednictvím aplikací či webových stránek. „Původní návrh tohoto zákona mluvil o společné a nerozdílné odpovědnosti platformy a zprostředkovatele.",
-      "fingerprint": "f08c0650d6727c287b3264d3b818f01fd104acbd37586634a4bc6cc91359a5b5",
-      "id": "f08c0650d6727c287b3264d3b818f01fd104acbd37586634a4bc6cc91359a5b5",
-      "title_en": "Pirate MP: The penalties for violating courier rights are ridiculous.",
-      "lead_en": "In the afternoon, the Parliament passed a law to ensure minimum working conditions for couriers, food importers or people working through applications or websites. The original draft of this law spoke of the shared and undivided responsibilities of the platform and the intermediary.",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 6,
-        "security": 0,
-        "foreign_affairs": 3
-      },
-      "topics": [
-        "politics",
-        "foreign_affairs"
-      ],
-      "primary_topic": "politics",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "Aktualne.cz",
-      "url": "https://zpravy.aktualne.cz/domaci/macinka-za-sebe-vyslal-na-radu-o-migraci-cyrila-svobodu-cilena-provokace-zuri-lidovci/r~aaa2983783d834efa865462889dc55b2",
-      "published_utc": "2026-12-09T18:15:00Z",
-      "title_raw": "„Macinkova provokace.“ Lidovci zuří, ministr vyslal jejich exšéfa na speciální misi",
-      "lead_raw": "Někdejší ministr zahraničí Cyril Svoboda se na chvíli vrátí do diplomatických služeb. Současný šéf resortu zahraničí Petr Macinka (Motoristé) ho totiž zplnomocnil k zastupování Česka na zasedání Rady Mezinárodní organizace pro migraci (IOM) v Ženevě.",
-      "fingerprint": "1c806d7f458bd9430f5ae42605bc6ba5d767e1600ef5b955d6307385750ac9eb",
-      "id": "1c806d7f458bd9430f5ae42605bc6ba5d767e1600ef5b955d6307385750ac9eb",
-      "title_en": "Macink's provocation. The people are furious, the minister has sent their former boss on a special mission",
-      "lead_en": "Former Foreign Minister Cyril Svoboda is returning to the diplomatic service for a while, as the current head of the Foreign Office, Petr Macinka (Motorists), has authorized him to represent the Czech Republic at the meeting of the International Organization for Migration (IOM) Council in Geneva.",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 4,
-        "security": 0,
-        "foreign_affairs": 1
-      },
-      "topics": [
-        "politics"
-      ],
-      "primary_topic": "politics",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "Seznam Zpravy",
-      "url": "https://www.seznamzpravy.cz/clanek/ekonomika-finance-duchody-pojisteni-poplatky-u-penzijniho-sporeni-klesnou-snemovna-schvalila-i-dalsi-zmeny-322579",
-      "published_utc": "2026-12-09T15:00:47Z",
-      "title_raw": "Poplatky u penzijního spoření klesnou. Sněmovna schválila i další změny",
-      "lead_raw": "Poslanci schválili sadu změn, které mají zatraktivnit penzijní spoření, a to hlavně pro mladé střadatele. U většiny penzijních fondů se sníží odváděné poplatky.",
-      "fingerprint": "51d44395512b5b53b98cca42731b187e3b06f124816934f881575c418c103853",
-      "id": "51d44395512b5b53b98cca42731b187e3b06f124816934f881575c418c103853",
-      "title_en": "Retirement savings will be reduced, and the House has passed other amendments.",
-      "lead_en": "MEPs approved a set of amendments aimed at attracting pension savings, especially for young workers.",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 4,
-        "security": 0,
-        "foreign_affairs": 0
-      },
-      "topics": [
-        "politics"
-      ],
-      "primary_topic": "politics",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "Seznam Zpravy",
-      "url": "https://www.seznamzpravy.cz/clanek/domaci-zivot-v-cesku-zakon-o-platformove-praci-snemovna-schvalila-i-hlasy-vetsiny-opozice-322571",
-      "published_utc": "2026-12-09T14:39:29Z",
-      "title_raw": "Zákon o platformové práci Sněmovna schválila i hlasy většiny opozice",
-      "lead_raw": "Sněmovna schválila zákon o platformové práci, který má zajistit minimální pracovní podmínky a ochranu osobních údajů kurýrů či dalších lidí pracujících prostřednictvím digitálních platforem. Normu nyní posoudí Senát.",
-      "fingerprint": "b3894023f0b1e1deccde1d26adae8a19956d3a2fb477045dd09a1433df8932c7",
-      "id": "b3894023f0b1e1deccde1d26adae8a19956d3a2fb477045dd09a1433df8932c7",
-      "title_en": "The platform work bill passed the House by a majority of the opposition.",
-      "lead_en": "The House has passed the Platform Work Act, which aims to ensure minimum working conditions and the protection of personal data of couriers and other people working through digital platforms.",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 12,
-        "security": 0,
-        "foreign_affairs": 0
-      },
-      "topics": [
-        "politics"
-      ],
-      "primary_topic": "politics",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "iROZHLAS (Domestic)",
-      "url": "https://www.irozhlas.cz/zpravy-domov/babis-ma-na-koalicni-partnery-upiri-efekt-mini-politolog-kubacek-motoriste-a-spd_2612091500_ako",
-      "published_utc": "2026-12-09T14:00:00Z",
-      "title_raw": "Babiš má na koaliční partnery upíří efekt, míní politolog Kubáček. Motoristé a SPD se ale poučili",
-      "lead_raw": "Premiér Andrej Babiš z ANO zahajuje sérii hodnoticích schůzek s ministry své vlády. Jeho možnosti obměnit vládní tým jsou ale podle politologa Jana Kubáčka omezené.",
-      "fingerprint": "134f2fa6c672a03cf14f4d5a7d3031a5439bd0c1d408b27cdfdd6dac29fb4e3d",
-      "id": "134f2fa6c672a03cf14f4d5a7d3031a5439bd0c1d408b27cdfdd6dac29fb4e3d",
-      "title_en": "Grandma has a vampire effect on coalition partners, says Cuban political scientist, but motorists and SPD have learned",
-      "lead_en": "Prime Minister Andrej Babiš of the ANO is holding a series of evaluation meetings with his government's ministers, but according to the political scientist Jan Kubica, his ability to change the government team is limited.",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 6,
-        "security": 0,
-        "foreign_affairs": 0
-      },
-      "topics": [
-        "politics"
-      ],
-      "primary_topic": "politics",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "iROZHLAS (Domestic)",
-      "url": "https://www.irozhlas.cz/zpravy-domov/na-useku-dalnice-d3-bude-dal-povolena-stopadesatka-ministerstvo-prodlouzilo_2612091435_tez",
-      "published_utc": "2026-12-09T13:35:00Z",
-      "title_raw": "Na úseku dálnice D3 bude dál povolená ‚stopadesátka‘. Ministerstvo prodloužilo zkušební provoz",
-      "lead_raw": "Na dálnici D3 mezi Planou nad Lužnicí a Úsilným na jihu Čech bude možné jezdit maximální rychlostí 150 kilometrů za hodinu až do konce roku 2028. O prodloužení pilotního projektu informoval ve středu ministr dopravy Ivan Bednárik (SPD) na síti X.",
-      "fingerprint": "524dbda83112c2572a9eaf8eb4c466b2f519f071157f9962c3e8e1dcea55846b",
-      "id": "524dbda83112c2572a9eaf8eb4c466b2f519f071157f9962c3e8e1dcea55846b",
-      "title_en": "The D3 motorway will continue to operate at a maximum speed of 150 km/h.",
-      "lead_en": "On the D3 motorway between Planá nad Lužnicí and Úsilným in the south of the Czech Republic, a maximum speed of 150 kilometers per hour will be possible until the end of 2028.",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 4,
-        "security": 0,
-        "foreign_affairs": 0
-      },
-      "topics": [
-        "politics"
-      ],
-      "primary_topic": "politics",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "iROZHLAS (Domestic)",
-      "url": "https://www.irozhlas.cz/zpravy-domov/konec-zpravy-o-extremismu-bych-povazoval-za-chybu-nejsem-ale-jediny-kdo-s-ni-mel_2612091425_ako",
-      "published_utc": "2026-12-09T13:25:00Z",
-      "title_raw": "Konec zprávy o extremismu bych považoval za chybu. Nejsem ale jediný, kdo s ní měl problém, říká Charvát",
-      "lead_raw": "Zástupci opozice kritizují, že ministerstvo vnitra přestalo vydávat zprávy o extremismu. Spojují to s tím, že se v nich dříve objevovalo nyní vládní hnutí SPD.",
-      "fingerprint": "33e17902d2e3495beebc5af8e9bcbd9dbce3962557625b3603073aea15bee9b4",
-      "id": "33e17902d2e3495beebc5af8e9bcbd9dbce3962557625b3603073aea15bee9b4",
-      "title_en": "I would consider the end of the report on extremism a mistake, but I'm not the only one who had a problem with it, says Charvat.",
-      "lead_en": "Opposition figures criticize the Interior Ministry's decision to stop reporting on extremism, which they attribute to the SPD's current government.",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 3,
-        "security": 0,
-        "foreign_affairs": 0
-      },
-      "topics": [
-        "politics"
-      ],
-      "primary_topic": "politics",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "CT24",
-      "url": "https://ct24.ceskatelevize.cz/clanek/domaci/babis-zahaji-hodnotici-schuzky-se-svymi-ministry-380330",
-      "published_utc": "2026-12-09T10:23:42Z",
-      "title_raw": "Splnil jsem přes čtvrtinu úkolů, řekl Tejc po schůzce s Babišem",
-      "lead_raw": "Premiér Andrej Babiš (ANO) ve středu ve Strakově akademii otevřel sérii hodnoticích schůzek s ministry své vlády. Výsledky ročního působení kabinetu chce shrnout na tiskové konferenci v pondělí.",
-      "fingerprint": "e2ad675b1ba858a5cc3de8ccdff4f7d5615387045be9623c9f7be67bdc041cac",
-      "id": "e2ad675b1ba858a5cc3de8ccdff4f7d5615387045be9623c9f7be67bdc041cac",
-      "title_en": "I've done more than a quarter of my homework, Tejc said after meeting Grandma",
-      "lead_en": "Prime Minister Andrej Babiš (ANO) opened a series of evaluation meetings with his government's ministers at the Strak Academy on Wednesday.",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 4,
-        "security": 0,
-        "foreign_affairs": 0
-      },
-      "topics": [
-        "politics"
-      ],
-      "primary_topic": "politics",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "CT24",
-      "url": "https://ct24.ceskatelevize.cz/clanek/domaci/us-odmitl-zrusit-zprisnene-podminky-pro-ruske-zadatele-o-obcanstvi-380325",
-      "published_utc": "2026-12-09T09:21:07Z",
-      "title_raw": "ÚS odmítl zrušit zpřísněné podmínky pro ruské žadatele o občanství",
-      "lead_raw": "Ústavní soud těsným poměrem hlasů zamítl návrh na zrušení zpřísněných podmínek pro ruské žadatele o české občanství podaný skupinou sedmnácti senátorů. Rozlišování na základě státního občanství podle něj není diskriminační.",
-      "fingerprint": "7e2e78d34026a73c5d7281a6cbac872a5ccfd821548f3efb321e26725538edba",
-      "id": "7e2e78d34026a73c5d7281a6cbac872a5ccfd821548f3efb321e26725538edba",
-      "title_en": "The EE refused to lift the stricter conditions for Russian citizenship applicants",
-      "lead_en": "The Constitutional Court rejected a proposal by a group of 17 senators to abolish the restricted conditions for Russian applicants for Czech citizenship by a narrow margin of voting.",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 4,
-        "security": 0,
         "foreign_affairs": 0
       },
       "topics": [

@@ -1,8 +1,33 @@
 {
-  "updated_at_utc": "2026-12-11T05:58:24Z",
+  "updated_at_utc": "2026-12-11T23:41:30Z",
   "topic": "foreign_affairs",
-  "count": 4,
+  "count": 3,
   "articles": [
+    {
+      "source": "Aktualne.cz",
+      "url": "https://zpravy.aktualne.cz/zahranici/inspirace-pro-cesko-v-polsku-zavadi-nocni-prohibici-a-zakaz-reklamy-na-pivo/r~aaa29510fd0a001ee15c25862658971f",
+      "published_utc": "2026-12-11T16:42:00Z",
+      "title_raw": "Inspirace pro Česko? V Polsku zavádí noční prohibici a zákaz reklamy na pivo",
+      "lead_raw": "Zákon, který v Polsku zavede zákaz nočního prodeje alkoholu s výjimkou gastronomických podniků a rozšíří zákaz reklamy alkoholu i na pivo, v pátek podepsal prezident Karol Nawrocki. Informovala o tom tamní média.",
+      "fingerprint": "28500da7c9c83aa19d6e052099b80a11699eaa686a0a96276d45b8d01296f9f8",
+      "id": "28500da7c9c83aa19d6e052099b80a11699eaa686a0a96276d45b8d01296f9f8",
+      "title_en": "Inspiration for the Czech Republic? In Poland, it introduces a night ban and a ban on beer advertising",
+      "lead_en": "The law, which will ban the sale of alcohol at night in Poland except for food businesses and extend the ban on advertising alcohol and beer, was signed by President Karol Nawrocki on Friday, local media reported.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 2,
+        "security": 0,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "foreign_affairs"
+      ],
+      "primary_topic": "foreign_affairs",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
     {
       "source": "Seznam Zpravy",
       "url": "https://www.seznamzpravy.cz/clanek/zahranicni-nechce-spojence-ale-partnery-pro-dalsiho-si-modi-prijel-do-prahy-322638",
@@ -49,58 +74,6 @@
         "foreign_affairs"
       ],
       "primary_topic": "politics",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "iROZHLAS (Domestic)",
-      "url": "https://www.irozhlas.cz/zpravy-domov/poslankyne-piratu-sankce-za-porusovani-prav-kuryru-jsou-smesne-aplikace-si-na-ne_2612091950_ntu",
-      "published_utc": "2026-12-09T18:50:00Z",
-      "title_raw": "Poslankyně Pirátů: Sankce za porušování práv kurýrů jsou směšné. Aplikace si na ně vydělají za poledne",
-      "lead_raw": "Poslanecká sněmovna odpoledne schválila zákon, který má zajistit minimální pracovní podmínky kurýrům, dovozcům jídla nebo lidem pracujícím prostřednictvím aplikací či webových stránek. „Původní návrh tohoto zákona mluvil o společné a nerozdílné odpovědnosti platformy a zprostředkovatele.",
-      "fingerprint": "f08c0650d6727c287b3264d3b818f01fd104acbd37586634a4bc6cc91359a5b5",
-      "id": "f08c0650d6727c287b3264d3b818f01fd104acbd37586634a4bc6cc91359a5b5",
-      "title_en": "Pirate MP: The penalties for violating courier rights are ridiculous.",
-      "lead_en": "In the afternoon, the Parliament passed a law to ensure minimum working conditions for couriers, food importers or people working through applications or websites. The original draft of this law spoke of the shared and undivided responsibilities of the platform and the intermediary.",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 6,
-        "security": 0,
-        "foreign_affairs": 3
-      },
-      "topics": [
-        "politics",
-        "foreign_affairs"
-      ],
-      "primary_topic": "politics",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "iROZHLAS (Domestic)",
-      "url": "https://www.irozhlas.cz/zpravy-domov/cesko-ma-v-protivzdusne-obrane-co-dohanet-prohlasil-pavel-dulezite-je-podle-nej_2612091523_ako",
-      "published_utc": "2026-12-09T14:23:00Z",
-      "title_raw": "Česko má v protivzdušné obraně co dohánět, prohlásil Pavel. Důležité je podle něj sladit se s NATO",
-      "lead_raw": "Česko má v souvislosti s protivzdušnou obranou podle prezidenta Petra Pavla co dohánět, ale nemělo by nakupovat to, co nedokáže využít. Nejdříve by se Česko mělo soustředit na správné nastavení systému s palebnými prostředky v návaznosti na systém Severoatlantické aliance (NATO), řekl ve středu prezident při své návštěvě 25.",
-      "fingerprint": "df0711ecfe1f0fb58afd747061c59a500b3617170da20f0a1c09208b66519edb",
-      "id": "df0711ecfe1f0fb58afd747061c59a500b3617170da20f0a1c09208b66519edb",
-      "title_en": "The Czech Republic has a lot to catch up on in air defense, Pavel said.",
-      "lead_en": "According to President Peter Paul, the Czech Republic has something to pursue with regard to air defense, but it should not buy what it cannot use.",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 1,
-        "security": 8,
-        "foreign_affairs": 5
-      },
-      "topics": [
-        "security",
-        "foreign_affairs"
-      ],
-      "primary_topic": "security",
       "czech_related": true,
       "classification_version": "v3",
       "translation_provider": "nllb200",
