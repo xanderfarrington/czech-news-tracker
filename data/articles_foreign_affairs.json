@@ -1,8 +1,60 @@
 {
-  "updated_at_utc": "2026-12-11T23:41:30Z",
+  "updated_at_utc": "2026-12-12T14:54:55Z",
   "topic": "foreign_affairs",
-  "count": 3,
+  "count": 4,
   "articles": [
+    {
+      "source": "iROZHLAS (World)",
+      "url": "https://www.irozhlas.cz/zpravy-svet/zmena-trestniho-prava-na-slovensku-opozice-mluvi-o-oslabeni-boje-s-korupci-fico_2612121338_cen",
+      "published_utc": "2026-12-12T12:38:00Z",
+      "title_raw": "Změna trestního práva na Slovensku. Opozice mluví o oslabení boje s korupcí, Fico hřímal o ‚netvorovi v sukni‘",
+      "lead_raw": "Slovenský parlament schválil změny v trestním právu, který podle opozice a generálního prokurátora Maroše Žilinky oslabí boj proti korupci. O předloze, kterou ve čtvrtek navrhla vláda premiéra Roberta Fica, sněmovna jednala od pátečního dopoledne ve zrychleném režimu.",
+      "fingerprint": "508e26b85cfe5f3cfd385983c3c20393d8e853d5be9109616b506128ef704a53",
+      "id": "508e26b85cfe5f3cfd385983c3c20393d8e853d5be9109616b506128ef704a53",
+      "title_en": "The opposition is talking about weakening the fight against corruption, Fico was gossiping about the prostitute in a skirt",
+      "lead_en": "The Slovak parliament has approved amendments to criminal law, which opposition and prosecutor general Maroš Žilinska say will weaken the fight against corruption.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 8,
+        "security": 0,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics",
+        "foreign_affairs"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "CT24",
+      "url": "https://ct24.ceskatelevize.cz/clanek/svet/na-slovensku-schvalili-zmeny-v-trestnim-pravu-dle-opozice-oslabi-boj-proti-korupci-380417",
+      "published_utc": "2026-12-12T12:09:42Z",
+      "title_raw": "Na Slovensku schválili změny v trestním právu, dle opozice oslabí boj proti korupci",
+      "lead_raw": "Slovenský parlament schválil změny v trestním právu, které podle opozice a generálního prokurátora Maroše Žilinky oslabí boj proti korupci. O předloze, kterou ve čtvrtek navrhla vláda premiéra Roberta Fica (Smer), sněmovna jednala od pátečního dopoledne ve zrychleném režimu.",
+      "fingerprint": "0399d526a759734abc02d15ff475c91f23e7e836b603d1a498a23e53bf91b0cf",
+      "id": "0399d526a759734abc02d15ff475c91f23e7e836b603d1a498a23e53bf91b0cf",
+      "title_en": "In Slovakia, changes to criminal law have been approved, the opposition says the fight against corruption will weaken",
+      "lead_en": "The Slovak parliament approved amendments to criminal law, which opposition and Prosecutor General Maroš Žilinka said would weaken the fight against corruption.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 8,
+        "security": 0,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics",
+        "foreign_affairs"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
     {
       "source": "Aktualne.cz",
       "url": "https://zpravy.aktualne.cz/zahranici/inspirace-pro-cesko-v-polsku-zavadi-nocni-prohibici-a-zakaz-reklamy-na-pivo/r~aaa29510fd0a001ee15c25862658971f",
@@ -48,32 +100,6 @@
         "foreign_affairs"
       ],
       "primary_topic": "foreign_affairs",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "Seznam Zpravy",
-      "url": "https://www.seznamzpravy.cz/clanek/domaci-politika-ministerstvo-zahranici-uz-nema-zvlastniho-zmocnence-pro-rusko-322603",
-      "published_utc": "2026-12-10T07:28:54Z",
-      "title_raw": "Ministerstvo zahraničí už nemá zvláštního zmocněnce pro Rusko",
-      "lead_raw": "Ministerstvo zahraničních věcí už nemá zvláštního zmocněnce pro Rusko. Petr Macinka neprodloužil mandát Čeňku Hajnému a jeho nástupce nejmenoval.",
-      "fingerprint": "78c198d76ab09d21f4d3cc5d26d07b34f385338261487c44d1ddab8296bce99c",
-      "id": "78c198d76ab09d21f4d3cc5d26d07b34f385338261487c44d1ddab8296bce99c",
-      "title_en": "The Foreign Ministry no longer has a special representative for Russia",
-      "lead_en": "The Ministry of Foreign Affairs no longer has a special representative for Russia.",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 4,
-        "security": 0,
-        "foreign_affairs": 3
-      },
-      "topics": [
-        "politics",
-        "foreign_affairs"
-      ],
-      "primary_topic": "politics",
       "czech_related": true,
       "classification_version": "v3",
       "translation_provider": "nllb200",
