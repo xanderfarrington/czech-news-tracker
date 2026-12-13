@@ -1,7 +1,7 @@
 {
-  "updated_at_utc": "2026-12-13T06:30:21Z",
+  "updated_at_utc": "2026-12-13T23:53:50Z",
   "topic": "foreign_affairs",
-  "count": 3,
+  "count": 2,
   "articles": [
     {
       "source": "iROZHLAS (World)",
@@ -50,31 +50,6 @@
         "foreign_affairs"
       ],
       "primary_topic": "politics",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "Aktualne.cz",
-      "url": "https://zpravy.aktualne.cz/zahranici/inspirace-pro-cesko-v-polsku-zavadi-nocni-prohibici-a-zakaz-reklamy-na-pivo/r~aaa29510fd0a001ee15c25862658971f",
-      "published_utc": "2026-12-11T16:42:00Z",
-      "title_raw": "Inspirace pro Česko? V Polsku zavádí noční prohibici a zákaz reklamy na pivo",
-      "lead_raw": "Zákon, který v Polsku zavede zákaz nočního prodeje alkoholu s výjimkou gastronomických podniků a rozšíří zákaz reklamy alkoholu i na pivo, v pátek podepsal prezident Karol Nawrocki. Informovala o tom tamní média.",
-      "fingerprint": "28500da7c9c83aa19d6e052099b80a11699eaa686a0a96276d45b8d01296f9f8",
-      "id": "28500da7c9c83aa19d6e052099b80a11699eaa686a0a96276d45b8d01296f9f8",
-      "title_en": "Inspiration for the Czech Republic? In Poland, it introduces a night ban and a ban on beer advertising",
-      "lead_en": "The law, which will ban the sale of alcohol at night in Poland except for food businesses and extend the ban on advertising alcohol and beer, was signed by President Karol Nawrocki on Friday, local media reported.",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 2,
-        "security": 0,
-        "foreign_affairs": 0
-      },
-      "topics": [
-        "foreign_affairs"
-      ],
-      "primary_topic": "foreign_affairs",
       "czech_related": true,
       "classification_version": "v3",
       "translation_provider": "nllb200",
