@@ -1,8 +1,58 @@
 {
-  "updated_at_utc": "2026-12-12T14:54:55Z",
+  "updated_at_utc": "2026-12-13T06:30:21Z",
   "topic": "security",
-  "count": 22,
+  "count": 20,
   "articles": [
+    {
+      "source": "Seznam Zpravy",
+      "url": "https://www.seznamzpravy.cz/clanek/domaci-zivot-v-cesku-po-kyberutoku-se-zpristupnuji-portaly-obcana-verejne-spravy-ci-edoklady-322789",
+      "published_utc": "2026-12-12T18:46:01Z",
+      "title_raw": "Po kyberútoku se zpřístupňují portály občana, veřejné správy či eDoklady",
+      "lead_raw": "Systémy byly v odstávce z preventivních důvodů kvůli ochraně dat a zabránění škodám. Digitální a informační agentura je nyní postupně zpřístupňuje.",
+      "fingerprint": "e91c8f5dd98feba2e7cd62aa1c80fcf7abc74ee16f70d73d1487806efd2e72b5",
+      "id": "e91c8f5dd98feba2e7cd62aa1c80fcf7abc74ee16f70d73d1487806efd2e72b5",
+      "title_en": "After a cyberattack, citizens' portals, public administrations or e-Documents are made available",
+      "lead_en": "The systems have been discontinued for data protection and damage prevention reasons and are now gradually being made available by the Digital and Information Agency.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 0,
+        "security": 3,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "security"
+      ],
+      "primary_topic": "security",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "Aktualne.cz",
+      "url": "https://zpravy.aktualne.cz/domaci/problemy-prazskeho-systemu-parkovani-podle-metnara-s-kyberutoky-na-vnitru-nesouvisi/r~aaa292cc8e0b3496d1bb9d2b45ba7eb7",
+      "published_utc": "2026-12-12T17:31:00Z",
+      "title_raw": "Problémy pražského systému parkování podle Metnara s kyberútoky na vnitru nesouvisí",
+      "lead_raw": "Odstávka pražského systému zón placeného parkování nesouvisí s kybernetickými útoky, které postihly systém ministerstva vnitra. Novinářům to po jednání krizového štábu svého úřadu řekl ministr vnitra Lubomír Metnar (ANO).",
+      "fingerprint": "917d8c6726b2d8ffc02e5e50b327b81fd4a8b30ed74ede5eb45d53b6aac15ce7",
+      "id": "917d8c6726b2d8ffc02e5e50b327b81fd4a8b30ed74ede5eb45d53b6aac15ce7",
+      "title_en": "The problems of the Metnar parking system in Prague are not related to cyberattacks on the inside",
+      "lead_en": "The dismantling of Prague's paid parking system is not related to the cyber attacks that affected the interior ministry's system, Interior Minister Lubomír Metnar (ANO) told reporters after a meeting with his office's crisis staff.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 2,
+        "security": 4,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "security"
+      ],
+      "primary_topic": "security",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
     {
       "source": "CT24",
       "url": "https://ct24.ceskatelevize.cz/clanek/svet/od-technologickeho-pokroku-po-bezpecnostni-rizika-hoste-devadesatky-hodnotili-rok-ai-380413",
@@ -110,7 +160,7 @@
       "url": "https://ct24.ceskatelevize.cz/clanek/domaci/vnitro-po-kyberutoku-obnovilo-systemy-evidence-obyvatel-a-vydavani-dokladu-380419",
       "published_utc": "2026-12-12T09:48:23Z",
       "title_raw": "Vnitro po kyberútoku obnovilo systémy evidence obyvatel a vydávání dokladů",
-      "lead_raw": "Ministerstvo vnitra po čtvrtečním kyberútoku obnovilo systémy evidence obyvatel, vydávání občanských průkazů, cestovních dokladů a řidičských průkazů. Funkční jsou i Czech Pointy a justiční systémy, oznámil ministr Lubomír Metnar (ANO).",
+      "lead_raw": "Ministerstvo vnitra po čtvrtečním kyberútoku obnovilo systémy evidence obyvatel, vydávání občanských průkazů, cestovních dokladů a řidičských průkazů. Funkční jsou i Czech Pointy a justiční systémy, oznámil v sobotu dopoledne ministr Lubomír Metnar (ANO).",
       "fingerprint": "d956079c88e9c255e790ce3602a393925d6c3c1e6c75db187b71d4a936c3e0ea",
       "id": "d956079c88e9c255e790ce3602a393925d6c3c1e6c75db187b71d4a936c3e0ea",
       "title_en": "After the cyberattack, the interior restored the systems of population registration and documentation.",
@@ -210,7 +260,7 @@
       "url": "https://ct24.ceskatelevize.cz/clanek/domaci/sukl-kvuli-podezreni-na-kyberutok-odstavil-erecept-a-dalsi-sluzby-380418",
       "published_utc": "2026-12-12T07:12:47Z",
       "title_raw": "eRecept je po odstávce kvůli podezření na kyberútok opět funkční",
-      "lead_raw": "Státní ústav pro kontrolu léčiv (SÚKL) kvůli podezření na kybernetický útok dočasně odstavil v pátek večer systém eRecept. V sobotu po poledni informoval, že aplikace pro elektronické recepty je opět plně funkční.",
+      "lead_raw": "Státní ústav pro kontrolu léčiv (SÚKL) kvůli podezření na kybernetický útok dočasně odstavil v pátek večer systém eRecept a další služby. Během dne se většina jeho odstavených služeb vrátila do běžného provozu, včetně aplikace pro elektronické recepty.",
       "fingerprint": "eb286345ee02fda9b07aac01f8d5c39c417ae23fb229a3e29e1ee32acdc93509",
       "id": "eb286345ee02fda9b07aac01f8d5c39c417ae23fb229a3e29e1ee32acdc93509",
       "title_en": "eRecept is back on the air after being shut down due to a suspected cyberattack.",
@@ -448,108 +498,6 @@
       },
       "topics": [
         "security"
-      ],
-      "primary_topic": "security",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "Seznam Zpravy",
-      "url": "https://www.seznamzpravy.cz/clanek/domaci-zivot-v-cesku-kvuli-odstavce-webu-vnitra-po-kyberutoku-si-v-patek-lide-nevyridi-prukazy-322689",
-      "published_utc": "2026-12-11T05:23:42Z",
-      "title_raw": "Kvůli odstávce webů vnitra po kyberútoku si v pátek lidé nevyřídí průkazy",
-      "lead_raw": "Po čtvrtečním útoku na systémy ministerstva vnitra si v pátek lidé nevyřídí doklady, nedostupný je i web policie a resortu. Ten své systémy dočasně odstavil.",
-      "fingerprint": "450ee4df13701e86684ff4c2f6f4b43b0966a71e264b6f51e30af7baeace3590",
-      "id": "450ee4df13701e86684ff4c2f6f4b43b0966a71e264b6f51e30af7baeace3590",
-      "title_en": "Because of the web shutdown after the cyberattack, people won't get their IDs on Friday.",
-      "lead_en": "After Thursday's attack on the Interior Department's systems on Friday, people won't be able to get their paperwork, the police and the resort's website won't be available, so they temporarily shut down their systems.",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 1,
-        "security": 3,
-        "foreign_affairs": 0
-      },
-      "topics": [
-        "security"
-      ],
-      "primary_topic": "security",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "iROZHLAS (Domestic)",
-      "url": "https://www.irozhlas.cz/zpravy-domov/neni-mozne-vyridit-si-pasy-ridicske-nebo-obcanske-prukazy-po-kyberutoku-vnitro_2612110618_cen",
-      "published_utc": "2026-12-11T05:18:00Z",
-      "title_raw": "Není možné vyřídit si pasy, řidičské nebo občanské průkazy. Po kyberútoku vnitro odpojilo své systémy",
-      "lead_raw": "Kvůli odstávce webů vnitra po kybernetickém útoku si lidé nevyřídí průkazy a další záležitosti. Ministerstvo pracuje na obnově, zasedá krizový štáb vnitra.",
-      "fingerprint": "81c215253aeca950b62e50107f1cc82c85f66b3b26b376dcfdec4d0a361d148d",
-      "id": "81c215253aeca950b62e50107f1cc82c85f66b3b26b376dcfdec4d0a361d148d",
-      "title_en": "There's no way to get your passport, driver's license or citizenship.",
-      "lead_en": "Because of the shutdown of the internal sites after the cyber attack, people don't get their IDs and other things done.",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 1,
-        "security": 4,
-        "foreign_affairs": 0
-      },
-      "topics": [
-        "security"
-      ],
-      "primary_topic": "security",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "iROZHLAS (Domestic)",
-      "url": "https://www.irozhlas.cz/zpravy-domov/vysetrovali-ho-kvuli-vice-pripadum-psalo-o-generalovi-ministerstvo-obrany_2612110500_hrk",
-      "published_utc": "2026-12-11T04:00:00Z",
-      "title_raw": "Vyšetřovali ho kvůli více případům, psalo o generálovi ministerstvo obrany. Výsledek? Další trest už nedostal",
-      "lead_raw": "Bývalý velitel informačních a kybernetických sil, brigádní generál Radek Haratek, se tento měsíc stal poradcem náčelníka generálního štábu Miroslava Hlaváče. Jeho odvolání z velitelské pozice provázelo prohlášení ministerstva obrany, že se v souvislosti s jeho velením vedlo šetření kvůli „více případům“.",
-      "fingerprint": "1edaa720f7cb646c88207e0f583b45b9f98e85ad5ae4104968f0b2e87ea18d37",
-      "id": "1edaa720f7cb646c88207e0f583b45b9f98e85ad5ae4104968f0b2e87ea18d37",
-      "title_en": "He's been investigated for multiple cases, the Defense Department wrote about the general.",
-      "lead_en": "The former commander of the information and cyber forces, Brigadier General Radek Haratek, this month became an adviser to the Chief of the General Staff Miroslav Glaváče.",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 4,
-        "security": 8,
-        "foreign_affairs": 0
-      },
-      "topics": [
-        "security",
-        "politics"
-      ],
-      "primary_topic": "security",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "iROZHLAS (Domestic)",
-      "url": "https://www.irozhlas.cz/zpravy-domov/stranky-ministerstva-vnitra-celi-kybernetickemu-utoku-nefunguji-ani-weby-policie_2612101812_bod",
-      "published_utc": "2026-12-10T17:12:00Z",
-      "title_raw": "Stránky ministerstva vnitra čelí kybernetickému útoku. Nefungují ani weby policie a hasičů",
-      "lead_raw": "Na weby ministerstva vnitra někdo zaútočil, ministerstvo přijalo bezpečnostní opatření a dočasně odpojilo své systémy, uvedlo ve čtvrtek večer. Informace bude postupně upřesňovat, dodalo.",
-      "fingerprint": "5e9ab30d5e282eca8eb2c97d1dfc57880e3a955e5b68fce4f31cb501ed3de72f",
-      "id": "5e9ab30d5e282eca8eb2c97d1dfc57880e3a955e5b68fce4f31cb501ed3de72f",
-      "title_en": "The Interior Department's website is facing a cyber attack.",
-      "lead_en": "The interior ministry's website was hacked, the ministry took security measures and temporarily disconnected its systems, it said Thursday night.",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 4,
-        "security": 5,
-        "foreign_affairs": 0
-      },
-      "topics": [
-        "security",
-        "politics"
       ],
       "primary_topic": "security",
       "czech_related": true,

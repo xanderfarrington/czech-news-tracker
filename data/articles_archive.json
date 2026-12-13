@@ -1,7 +1,132 @@
 {
-  "updated_at_utc": "2026-12-12T14:54:55Z",
-  "count": 394,
+  "updated_at_utc": "2026-12-13T06:30:21Z",
+  "count": 399,
   "articles": [
+    {
+      "source": "iROZHLAS (Domestic)",
+      "url": "https://www.irozhlas.cz/zpravy-domov/protikorupcni-organizace-ho-oznacily-za-rizikovy-krajska-opozice-zada-informace_2612130600_pik",
+      "published_utc": "2026-12-13T05:00:00Z",
+      "title_raw": "Protikorupční organizace ho označily za rizikový. Krajská opozice žádá informace o tendru na tisíce počítačů",
+      "lead_raw": "Opozice v moravskoslezském zastupitelstvu chce na pondělním jednání otevřít otázku tendru na dodávku tisíců počítačů pro krajské organizace za 230 milionů korun. Jde o reakci na článek webu iROZHLAS.cz, pro který zakázku za její parametry zkritizovali právníci dvou protikorupčních organizací.",
+      "fingerprint": "6ae769cdf34a10d4910165e3842add1810aa843a29ed41d9e439978570d4d816",
+      "id": "6ae769cdf34a10d4910165e3842add1810aa843a29ed41d9e439978570d4d816",
+      "title_en": "Anti-corruption organizations have labeled him a risky candidate, and the provincial opposition is seeking information on a tender for thousands of computers.",
+      "lead_en": "The opposition in the Moravian-Silesian parliament wants to open a tender on Monday for the supply of thousands of computers to regional organizations for 230 million crowns, in response to an article on the website iROZHLAS.cz, which was criticized by lawyers of two anti-corruption organizations for its parameters.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 4,
+        "security": 0,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "CT24",
+      "url": "https://ct24.ceskatelevize.cz/clanek/domaci/starsi-duchodci-penize-navic-od-ledna-nejspis-nedostanou-zakon-ma-zpozdeni-380423",
+      "published_utc": "2026-12-12T19:32:51Z",
+      "title_raw": "Starší důchodci peníze navíc od ledna nejspíš nedostanou, zákon má zpoždění",
+      "lead_raw": "Důchodci nad 80 let od ledna pět set korun k důchodu navíc velmi pravděpodobně nedostanou, ačkoliv to koalice plánovala, zjistila Česká televize. Důchodová novela, která s výhodami pro starší penzisty počítá, má totiž velké zpoždění.",
+      "fingerprint": "0ac8722e1b91f44bc352e734d986ee4190937db8fe3f1d4278916059419247c3",
+      "id": "0ac8722e1b91f44bc352e734d986ee4190937db8fe3f1d4278916059419247c3",
+      "title_en": "Older retirees are not likely to get the extra money since January, the law is delayed.",
+      "lead_en": "In addition, pensioners over the age of 80 will most likely not receive 500 crowns from January, although the coalition had planned this, Czech TV found.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 4,
+        "security": 0,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "Seznam Zpravy",
+      "url": "https://www.seznamzpravy.cz/clanek/domaci-zivot-v-cesku-po-kyberutoku-se-zpristupnuji-portaly-obcana-verejne-spravy-ci-edoklady-322789",
+      "published_utc": "2026-12-12T18:46:01Z",
+      "title_raw": "Po kyberútoku se zpřístupňují portály občana, veřejné správy či eDoklady",
+      "lead_raw": "Systémy byly v odstávce z preventivních důvodů kvůli ochraně dat a zabránění škodám. Digitální a informační agentura je nyní postupně zpřístupňuje.",
+      "fingerprint": "e91c8f5dd98feba2e7cd62aa1c80fcf7abc74ee16f70d73d1487806efd2e72b5",
+      "id": "e91c8f5dd98feba2e7cd62aa1c80fcf7abc74ee16f70d73d1487806efd2e72b5",
+      "title_en": "After a cyberattack, citizens' portals, public administrations or e-Documents are made available",
+      "lead_en": "The systems have been discontinued for data protection and damage prevention reasons and are now gradually being made available by the Digital and Information Agency.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 0,
+        "security": 3,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "security"
+      ],
+      "primary_topic": "security",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "Aktualne.cz",
+      "url": "https://zpravy.aktualne.cz/domaci/problemy-prazskeho-systemu-parkovani-podle-metnara-s-kyberutoky-na-vnitru-nesouvisi/r~aaa292cc8e0b3496d1bb9d2b45ba7eb7",
+      "published_utc": "2026-12-12T17:31:00Z",
+      "title_raw": "Problémy pražského systému parkování podle Metnara s kyberútoky na vnitru nesouvisí",
+      "lead_raw": "Odstávka pražského systému zón placeného parkování nesouvisí s kybernetickými útoky, které postihly systém ministerstva vnitra. Novinářům to po jednání krizového štábu svého úřadu řekl ministr vnitra Lubomír Metnar (ANO).",
+      "fingerprint": "917d8c6726b2d8ffc02e5e50b327b81fd4a8b30ed74ede5eb45d53b6aac15ce7",
+      "id": "917d8c6726b2d8ffc02e5e50b327b81fd4a8b30ed74ede5eb45d53b6aac15ce7",
+      "title_en": "The problems of the Metnar parking system in Prague are not related to cyberattacks on the inside",
+      "lead_en": "The dismantling of Prague's paid parking system is not related to the cyber attacks that affected the interior ministry's system, Interior Minister Lubomír Metnar (ANO) told reporters after a meeting with his office's crisis staff.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 2,
+        "security": 4,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "security"
+      ],
+      "primary_topic": "security",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "Seznam Zpravy",
+      "url": "https://www.seznamzpravy.cz/clanek/domaci-kauzy-kyberuradu-jsme-pridali-tvrdi-metnar-i-babis-realne-mu-rozpocet-klesne-322774",
+      "published_utc": "2026-12-12T15:01:43Z",
+      "title_raw": "Kyberúřadu jsme přidali, tvrdí Metnar i Babiš. Reálně mu rozpočet klesne",
+      "lead_raw": "Kyberbezpečnostní úřad už na začátku listopadu varoval, že faktické snížení rozpočtu na rok 2027 může dopadnout na jeho schopnost bránit Česko před hackery. Premiér Andrej Babiš přesto nyní tvrdí, že vláda peníze přidává.",
+      "fingerprint": "3325e1a45db9a336c9b784093ddfaf0cbb598a67a1caa8e66bd3b40021f57cc3",
+      "id": "3325e1a45db9a336c9b784093ddfaf0cbb598a67a1caa8e66bd3b40021f57cc3",
+      "title_en": "We've added cybersecurity, says Metnar and Babiš.",
+      "lead_en": "The Office of Cybersecurity warned in early November that the actual budget cuts for 2027 could affect its ability to protect the Czech Republic from hackers, but Prime Minister Andrej Babiš now claims that the government is adding money.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 3,
+        "security": 0,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
     {
       "source": "CT24",
       "url": "https://ct24.ceskatelevize.cz/clanek/svet/od-technologickeho-pokroku-po-bezpecnostni-rizika-hoste-devadesatky-hodnotili-rok-ai-380413",
@@ -161,7 +286,7 @@
       "url": "https://ct24.ceskatelevize.cz/clanek/domaci/vnitro-po-kyberutoku-obnovilo-systemy-evidence-obyvatel-a-vydavani-dokladu-380419",
       "published_utc": "2026-12-12T09:48:23Z",
       "title_raw": "Vnitro po kyberútoku obnovilo systémy evidence obyvatel a vydávání dokladů",
-      "lead_raw": "Ministerstvo vnitra po čtvrtečním kyberútoku obnovilo systémy evidence obyvatel, vydávání občanských průkazů, cestovních dokladů a řidičských průkazů. Funkční jsou i Czech Pointy a justiční systémy, oznámil ministr Lubomír Metnar (ANO).",
+      "lead_raw": "Ministerstvo vnitra po čtvrtečním kyberútoku obnovilo systémy evidence obyvatel, vydávání občanských průkazů, cestovních dokladů a řidičských průkazů. Funkční jsou i Czech Pointy a justiční systémy, oznámil v sobotu dopoledne ministr Lubomír Metnar (ANO).",
       "fingerprint": "d956079c88e9c255e790ce3602a393925d6c3c1e6c75db187b71d4a936c3e0ea",
       "id": "d956079c88e9c255e790ce3602a393925d6c3c1e6c75db187b71d4a936c3e0ea",
       "title_en": "After the cyberattack, the interior restored the systems of population registration and documentation.",
@@ -311,7 +436,7 @@
       "url": "https://ct24.ceskatelevize.cz/clanek/domaci/sukl-kvuli-podezreni-na-kyberutok-odstavil-erecept-a-dalsi-sluzby-380418",
       "published_utc": "2026-12-12T07:12:47Z",
       "title_raw": "eRecept je po odstávce kvůli podezření na kyberútok opět funkční",
-      "lead_raw": "Státní ústav pro kontrolu léčiv (SÚKL) kvůli podezření na kybernetický útok dočasně odstavil v pátek večer systém eRecept. V sobotu po poledni informoval, že aplikace pro elektronické recepty je opět plně funkční.",
+      "lead_raw": "Státní ústav pro kontrolu léčiv (SÚKL) kvůli podezření na kybernetický útok dočasně odstavil v pátek večer systém eRecept a další služby. Během dne se většina jeho odstavených služeb vrátila do běžného provozu, včetně aplikace pro elektronické recepty.",
       "fingerprint": "eb286345ee02fda9b07aac01f8d5c39c417ae23fb229a3e29e1ee32acdc93509",
       "id": "eb286345ee02fda9b07aac01f8d5c39c417ae23fb229a3e29e1ee32acdc93509",
       "title_en": "eRecept is back on the air after being shut down due to a suspected cyberattack.",
