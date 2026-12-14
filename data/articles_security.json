@@ -1,8 +1,211 @@
 {
-  "updated_at_utc": "2026-12-13T23:53:50Z",
+  "updated_at_utc": "2026-12-14T14:22:44Z",
   "topic": "security",
-  "count": 22,
+  "count": 19,
   "articles": [
+    {
+      "source": "iROZHLAS (Domestic)",
+      "url": "https://www.irozhlas.cz/zpravy-domov/babis-ke-kyberutoku-na-ministerstvo-je-zasadni-ohrozeni-naseho-statu-problem_2612141414_lhv",
+      "published_utc": "2026-12-14T13:14:00Z",
+      "title_raw": "Babiš ke kyberútoku na ministerstvo: Je to zásadní ohrožení našeho státu. Problém trvá od roku 2023",
+      "lead_raw": "Kybernetický útok na ministerstvo vnitra označil premiér Andrej Babiš (ANO) za zásadní ohrožení státu. Problém trvá od roku 2023, útočník se pohyboval v systému a připravoval si útok, řekl na pondělní tiskové konferenci po jednání vlády.",
+      "fingerprint": "aaddeee82729e7cfc6c2e1f33bd7a7d987a3ded7e520e4ce08349c8b4c3f15ea",
+      "id": "aaddeee82729e7cfc6c2e1f33bd7a7d987a3ded7e520e4ce08349c8b4c3f15ea",
+      "title_en": "Grandma to the cyberattack on the ministry: It's a major threat to our state.",
+      "lead_en": "Prime Minister Andrej Babiš (ANO) has described a cyber attack on the Interior Ministry as a major threat to the state.The problem has been ongoing since 2023, the attacker was moving through the system and preparing to attack, he said at a press conference after the government meeting on Monday.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 6,
+        "security": 4,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics",
+        "security"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "Aktualne.cz",
+      "url": "https://zpravy.aktualne.cz/domaci/stat-byl-jen-krucek-od-paralyzace-babis-oznacil-kyberutok-za-zasadni-ohrozeni/r~aaa291c8459023be41548b207adf7ea3",
+      "published_utc": "2026-12-14T12:48:00Z",
+      "title_raw": "„Stát byl jen krůček od paralyzace.“ Babiš označil kyberútok za zásadní ohrožení",
+      "lead_raw": "Kybernetický útok na ministerstvo vnitra označil premiér Andrej Babiš (ANO) za zásadní ohrožení státu. Problém trvá od roku 2023, útočník se pohyboval v systému a připravoval si útok, řekl na pondělní tiskové konferenci po jednání vlády.",
+      "fingerprint": "a80cf557533cbea81f609b77a0a41234fd8c7b9dbed5a1a363db2b6a5ea8f89e",
+      "id": "a80cf557533cbea81f609b77a0a41234fd8c7b9dbed5a1a363db2b6a5ea8f89e",
+      "title_en": "The state was just one step away from paralysis.",
+      "lead_en": "Prime Minister Andrej Babiš (ANO) has described a cyber attack on the Interior Ministry as a major threat to the state.The problem has been ongoing since 2023, the attacker was moving through the system and preparing to attack, he said at a press conference after the government meeting on Monday.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 3,
+        "security": 4,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "security",
+        "politics"
+      ],
+      "primary_topic": "security",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "iROZHLAS (Domestic)",
+      "url": "https://www.irozhlas.cz/zpravy-domov/z-turnova-do-chersonske-oblasti-mesto-daruje-vyrazenou-hasicskou-cisternu_2612141343_aha",
+      "published_utc": "2026-12-14T12:43:00Z",
+      "title_raw": "Z Turnova do Chersonské oblasti. Město daruje vyřazenou hasičskou cisternu vojenským hasičům",
+      "lead_raw": "Turnov daruje vyřazenou, ale plně funkční hasičskou cisternu vojenským hasičům v Chersonské oblasti na jihu Ukrajiny. Převoz na jaře příštího roku zajistí podle místostarosty Tomáše Špinky (ODS) nezisková společnost Post Bellum.",
+      "fingerprint": "c7266ff0e704644af8bf3057f03c9449b86c679ae5b7bfdfa57cd9b4912592a3",
+      "id": "c7266ff0e704644af8bf3057f03c9449b86c679ae5b7bfdfa57cd9b4912592a3",
+      "title_en": "From Turnova to Cherson, the city is donating a decommissioned fire tank to military firefighters.",
+      "lead_en": "Turnov is donating a decommissioned but fully functional fire tank to military firefighters in the Cherson region of southern Ukraine.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 0,
+        "security": 4,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "security"
+      ],
+      "primary_topic": "security",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "iROZHLAS (Domestic)",
+      "url": "https://www.irozhlas.cz/zpravy-domov/cibulka-nukib-dohlizi-na-pravidla-kyberbezpecnosti-zabezpeceni-systemu-je_2612141335_lhv",
+      "published_utc": "2026-12-14T12:35:00Z",
+      "title_raw": "Cibulka: NÚKIB dohlíží na pravidla kyberbezpečnosti. Zabezpečení systémů je odpovědností provozovatelů",
+      "lead_raw": "Kdo stál za kyberútokem na systémy ministerstva vnitra, stále není jasné. V provozu už jsou eDoklady i Portál občana, v Praze opět funguje systém zón placeného stání.",
+      "fingerprint": "1e5a0073d90964702210689a1d8a23407c1614a4d6f781145cbd9d44bfd42c50",
+      "id": "1e5a0073d90964702210689a1d8a23407c1614a4d6f781145cbd9d44bfd42c50",
+      "title_en": "NÚKIB oversees the rules on cybersecurity.",
+      "lead_en": "It is still unclear who was behind the cyberattack on the systems of the Ministry of the Interior.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 1,
+        "security": 4,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "security"
+      ],
+      "primary_topic": "security",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "iROZHLAS (Domestic)",
+      "url": "https://www.irozhlas.cz/zpravy-domov/system-placeneho-stani-v-praze-je-opet-v-provozu-od-patku-byl-vypnuty-kvuli_2612141251_raf",
+      "published_utc": "2026-12-14T11:51:00Z",
+      "title_raw": "Systém placeného stání v Praze je opět v provozu. Od pátku byl vypnutý kvůli kybernetickým útokům",
+      "lead_raw": "V Praze opět funguje systém zón placeného stání, který byl od pátku vypnutý kvůli pokusům o kybernetické útoky. V pondělí to sdělila Barbora Lišková, mluvčí Technické správy komunikací (TSK).",
+      "fingerprint": "3a31bdaf43d1210eebf3c5eee2af316a3fb6232627cb4ce99d746ce229a2f004",
+      "id": "3a31bdaf43d1210eebf3c5eee2af316a3fb6232627cb4ce99d746ce229a2f004",
+      "title_en": "Prague's pay-per-view system is back up and running, shut down on Friday due to cyber attacks.",
+      "lead_en": "In Prague, the pay-per-view zone system, which has been shut down since Friday due to attempted cyberattacks, is once again functioning, said Barbora Lišková, spokeswoman for the Technical Communications Administration (TSK).",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 0,
+        "security": 4,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "security"
+      ],
+      "primary_topic": "security",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "iROZHLAS (Domestic)",
+      "url": "https://www.irozhlas.cz/zpravy-domov/digitalni-sluzby-ministerstva-vnitra-jsou-po-kyberutoku-obnoveny-patecni-klienti_2612141012_aha",
+      "published_utc": "2026-12-14T09:12:00Z",
+      "title_raw": "Digitální služby ministerstva vnitra jsou po kyberútoku obnoveny. Páteční klienti mají přednost",
+      "lead_raw": "Digitální služby ministerstva vnitra by od pondělí měly už fungovat naplno. Kvůli kybernetickému útoku minulý čtvrtek omezilo ministerstvo například provoz dokladových pracovišť, matriky a evidence obyvatel.",
+      "fingerprint": "0f1b25bb4be674928933bc4c189a211dbe43895d7ad1dd3a8da8f52975b00bd2",
+      "id": "0f1b25bb4be674928933bc4c189a211dbe43895d7ad1dd3a8da8f52975b00bd2",
+      "title_en": "The Department of the Interior's digital services are being restored after the cyberattack.",
+      "lead_en": "The Department of the Interior's digital services should be fully operational by Monday, as a result of a cyber attack last Thursday, the Department of Homeland Security, for example, restricted the operation of document workplaces, registration plates and population records.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 4,
+        "security": 4,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics",
+        "security"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "iROZHLAS (Domestic)",
+      "url": "https://www.irozhlas.cz/zpravy-domov/podobna-vyjadreni-znevazuji-praci-mych-kolegu-reditel-nukib-povazuje-babisovu_2612140947_lhv",
+      "published_utc": "2026-12-14T08:47:00Z",
+      "title_raw": "‚Podobná vyjádření znevažují práci mých kolegů.‘ Ředitel NÚKIB považuje Babišovu kritiku za zavádějící",
+      "lead_raw": "Ředitel Národního úřadu pro kybernetickou a informační bezpečnost (NÚKIB) Lukáš Kintr se v pondělí ohradil proti kritice svého úřadu po čtvrtečním kybernetickém útoku na systémy ministerstva vnitra. NÚKIB v neděli kritizoval premiér Andrej Babiš (ANO).",
+      "fingerprint": "ae5633f6c2e12ab6fb885fba426f8e1debd827c86670d56c7a6e05897f365383",
+      "id": "ae5633f6c2e12ab6fb885fba426f8e1debd827c86670d56c7a6e05897f365383",
+      "title_en": "Similar statements denigrate the work of my colleagues. The Director of the NUKIB considers Babiš's criticism misleading",
+      "lead_en": "Lukáš Kintr, director of the National Office for Cyber and Information Security (NÚKIB), responded on Monday to criticism of his office following Thursday's cyberattack on the interior ministry's systems.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 2,
+        "security": 6,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "security"
+      ],
+      "primary_topic": "security",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "CT24",
+      "url": "https://ct24.ceskatelevize.cz/clanek/domaci/zavadejici-a-nepresne-reagoval-sef-nukib-na-babisovy-vyroky-o-uradu-380458",
+      "published_utc": "2026-12-14T08:25:08Z",
+      "title_raw": "Zavádějící a nepřesné, reagoval šéf NÚKIBu na Babišovy výroky o úřadu",
+      "lead_raw": "Ředitel Národního úřadu pro kybernetickou a informační bezpečnost (NÚKIB) Lukáš Kintr se ohradil proti kritice svého úřadu od premiéra Andreje Babiše (ANO). Ten v neděli uvedl, že úřad dostatečně nepomáhá s bojem proti kybernetickým útokům, je to byrokratický orgán a sám ředitel je „úplně mimo mísu a vůbec neplní svoji roli“.",
+      "fingerprint": "d4a3199550df78ad96e662f12c8595660ecaac8e03ec775c0f78631ef64f186c",
+      "id": "d4a3199550df78ad96e662f12c8595660ecaac8e03ec775c0f78631ef64f186c",
+      "title_en": "misleading and inaccurate, the head of the NUKIB responded to Babiš's statements about the office",
+      "lead_en": "Lukáš Kintr, Director of the National Office for Cyber and Information Security (NÚKIB), responded to criticism from Prime Minister Andrey Babiš (ANO), who said on Sunday that the office is not helping enough with the fight against cyberattacks, it is a bureaucratic body and the director himself is completely out of bounds and not fulfilling his role at all.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 1,
+        "security": 6,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "security"
+      ],
+      "primary_topic": "security",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
     {
       "source": "CT24",
       "url": "https://ct24.ceskatelevize.cz/clanek/domaci/sluzby-omezene-kvuli-kyberutoku-budou-od-pondeli-fungovat-normalne-sdelilo-vnitro-380450",
@@ -272,283 +475,6 @@
       "translation_status": "translated",
       "topic_scores": {
         "politics": 2,
-        "security": 4,
-        "foreign_affairs": 0
-      },
-      "topics": [
-        "security"
-      ],
-      "primary_topic": "security",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "CT24",
-      "url": "https://ct24.ceskatelevize.cz/clanek/svet/od-technologickeho-pokroku-po-bezpecnostni-rizika-hoste-devadesatky-hodnotili-rok-ai-380413",
-      "published_utc": "2026-12-12T13:33:25Z",
-      "title_raw": "Od technologického pokroku po bezpečnostní rizika. Hosté Devadesátky hodnotili rok AI",
-      "lead_raw": "Výrazný technologický pokrok, proměna informačního prostředí i nová bezpečnostní rizika provázely letošní vývoj umělé inteligence (AI). O dopadech jejího rozvoje na společnost, ekonomiku i bezpečnost debatovali v pořadu Devadesátka ČT24 odborník na kyberbezpečnost Jan Kopřiva ze společnosti Nettles Consulting, student, vývojář a výzkumník Jonáš Doležal z Imperial College London, Jan Šedivý z Českého institutu informatiky, robotiky a kybernetiky ČVUT v Praze a bývalá místopředsedkyně Evropské komise Věra Jourová.",
-      "fingerprint": "81a86722d8d09d5269b555605f2f2a5f3b4b129b9275e5899b24bf5c80099592",
-      "id": "81a86722d8d09d5269b555605f2f2a5f3b4b129b9275e5899b24bf5c80099592",
-      "title_en": "From technological advancements to security risks.",
-      "lead_en": "This year's development of artificial intelligence (AI) was accompanied by significant technological progress, changes in the information environment and new security risks. The impact of its development on society, the economy and security was discussed at the Nineteenth ČT24 by cybersecurity expert Jan Kopřiva of Nettles Consulting, student, developer and researcher Jonas Doležal of Imperial College London, Jan Šedivý of the Czech Institute of Informatics, Robotics and Cybernetics of ČVUT in Prague and former European Commission President Věra Jourová.",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 0,
-        "security": 8,
-        "foreign_affairs": 0
-      },
-      "topics": [
-        "security"
-      ],
-      "primary_topic": "security",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "iROZHLAS (Domestic)",
-      "url": "https://www.irozhlas.cz/zpravy-domov/expert-ke-kyberutokum-kroky-vlady-nebyly-vzdy-optimalni-spoluprace-s-odborniky_2612121416_vaa",
-      "published_utc": "2026-12-12T13:16:00Z",
-      "title_raw": "Expert ke kyberútokům: Kroky vlády nebyly vždy optimální. Spolupráce s odborníky by mohla být lepší",
-      "lead_raw": "Ministerstvo vnitra po čtvrtečním kybernetickém útoku obnovilo systém evidence obyvatel a vydávání dokladů. Funkční jsou i Czech Pointy a justiční systémy.",
-      "fingerprint": "80f9ead329053fa5ff7ad087cecf9c493b5bc0fdb3751ad7e3818bb2cc785e6d",
-      "id": "80f9ead329053fa5ff7ad087cecf9c493b5bc0fdb3751ad7e3818bb2cc785e6d",
-      "title_en": "Cyber-attack expert: The government's actions have not always been optimal.",
-      "lead_en": "After Thursday's cyberattack, the Interior Ministry has restored the system of registering residents and issuing documents, including Czech Points and judicial systems.",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 4,
-        "security": 4,
-        "foreign_affairs": 0
-      },
-      "topics": [
-        "politics",
-        "security"
-      ],
-      "primary_topic": "politics",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "Seznam Zpravy",
-      "url": "https://www.seznamzpravy.cz/clanek/domaci-zivot-v-cesku-vnitro-po-kyberutoku-obnovilo-systemy-evidence-obyvatel-ci-vydavani-dokladu-322778",
-      "published_utc": "2026-12-12T11:05:47Z",
-      "title_raw": "Vnitro po kyberútoku obnovilo systémy evidence obyvatel či vydávání dokladů",
-      "lead_raw": "V Česku opět fungují některé systémy, které po čtvrtečním kybernetickém útoku stát dočasně odpojil.",
-      "fingerprint": "9af6d13b4be682391f9ae8ac6caf13596d9e6ebe644533c6e4d5cf17eb57a7c8",
-      "id": "9af6d13b4be682391f9ae8ac6caf13596d9e6ebe644533c6e4d5cf17eb57a7c8",
-      "title_en": "Inside the cyberattack restored the systems for recording residents or issuing documents",
-      "lead_en": "In the Czech Republic, some of the systems that were temporarily disconnected by the state after Thursday's cyberattack are back in operation.",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 0,
-        "security": 4,
-        "foreign_affairs": 0
-      },
-      "topics": [
-        "security"
-      ],
-      "primary_topic": "security",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "iROZHLAS (Domestic)",
-      "url": "https://www.irozhlas.cz/zpravy-domov/ministerstvo-vnitra-po-kyberutoku-obnovuje-systemy-funkcni-je-evidence-obyvatel_2612121104_vaa",
-      "published_utc": "2026-12-12T10:04:00Z",
-      "title_raw": "Ministerstvo vnitra po kyberútoku obnovuje systémy. Funkční je evidence obyvatel i vydávání dokladů",
-      "lead_raw": "Ministerstvo vnitra po čtvrtečním kybernetickém útoku obnovilo systémy evidence obyvatel, vydávání občanských průkazů, cestovních dokladů a řidičských průkazů. Funkční jsou i Czech Pointy a justiční systémy.",
-      "fingerprint": "c491d120b836b4f12763002447649b1bbb6d5cc35d84a1ba69c485cef958c078",
-      "id": "c491d120b836b4f12763002447649b1bbb6d5cc35d84a1ba69c485cef958c078",
-      "title_en": "The Department of the Interior is restoring systems after a cyberattack.",
-      "lead_en": "After Thursday's cyber attack, the Interior Ministry has restored the systems of resident registration, issuance of citizens' passports, travel documents and driver's licenses.",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 4,
-        "security": 4,
-        "foreign_affairs": 0
-      },
-      "topics": [
-        "politics",
-        "security"
-      ],
-      "primary_topic": "politics",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "CT24",
-      "url": "https://ct24.ceskatelevize.cz/clanek/domaci/vnitro-po-kyberutoku-obnovilo-systemy-evidence-obyvatel-a-vydavani-dokladu-380419",
-      "published_utc": "2026-12-12T09:48:23Z",
-      "title_raw": "Vnitro po kyberútoku obnovilo systémy evidence obyvatel a vydávání dokladů",
-      "lead_raw": "Ministerstvo vnitra po čtvrtečním kyberútoku obnovilo systémy evidence obyvatel, vydávání občanských průkazů, cestovních dokladů a řidičských průkazů. Funkční jsou i Czech Pointy a justiční systémy, oznámil v sobotu dopoledne ministr Lubomír Metnar (ANO).",
-      "fingerprint": "d956079c88e9c255e790ce3602a393925d6c3c1e6c75db187b71d4a936c3e0ea",
-      "id": "d956079c88e9c255e790ce3602a393925d6c3c1e6c75db187b71d4a936c3e0ea",
-      "title_en": "After the cyberattack, the interior restored the systems of population registration and documentation.",
-      "lead_en": "Following Thursday's cyberattack, the Ministry of Interior has restored the systems for registering residents, issuing citizens' passports, travel documents and driving licenses.",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 2,
-        "security": 4,
-        "foreign_affairs": 0
-      },
-      "topics": [
-        "security"
-      ],
-      "primary_topic": "security",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "Seznam Zpravy",
-      "url": "https://www.seznamzpravy.cz/clanek/domaci-zivot-v-cesku-bylo-to-planovane-nikoliv-divoky-odsun-rika-o-povalecnych-masakrech-groman-321077",
-      "published_utc": "2026-12-12T09:30:37Z",
-      "title_raw": "Po válce vraždila zejména armáda, žádný divoký odsun, říká historik Groman",
-      "lead_raw": "U Postoloprt našli během výstavby domů lidskou nohu. Vypadá to, že patří oběti masové vraždy, již se po válce dopustili českoslovenští vojáci.",
-      "fingerprint": "14dbfe471feebd03e452a8a37426819dbff08c3d8c08e3af1db43a9bc0e53ad0",
-      "id": "14dbfe471feebd03e452a8a37426819dbff08c3d8c08e3af1db43a9bc0e53ad0",
-      "title_en": "After the war, the army killed in particular, no savage retreat, says historian Groman",
-      "lead_en": "At Postoloprt, a human leg was found during the construction of houses, apparently belonging to victims of mass murder committed by Czechoslovak soldiers after the war.",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 0,
-        "security": 3,
-        "foreign_affairs": 0
-      },
-      "topics": [
-        "security"
-      ],
-      "primary_topic": "security",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "iROZHLAS (Domestic)",
-      "url": "https://www.irozhlas.cz/zpravy-domov/vypadek-ereceptu-statni-ustav-pro-kontrolu-leciv-system-docasne-odstavil-kvuli_2612120907_vaa",
-      "published_utc": "2026-12-12T08:07:00Z",
-      "title_raw": "Výpadek eReceptu. Státní ústav pro kontrolu léčiv systém dočasně odstavil kvůli podezření na kyberútok",
-      "lead_raw": "Státní ústav pro kontrolu léčiv (SÚKL) kvůli podezření na kybernetický útok v pátek večer dočasně odstavil systém eRecept. Při průběžném bezpečnostním monitoringu zjistil provozní odchylky, které podezření na kybernetický útok vyvolaly, uvedl v sobotu SÚKL v tiskové zprávě.",
-      "fingerprint": "b04a6f2860d27a717d79bd25ef4273134f657c8f040dfc27ea2cbd5d402ae22e",
-      "id": "b04a6f2860d27a717d79bd25ef4273134f657c8f040dfc27ea2cbd5d402ae22e",
-      "title_en": "The State Drug Enforcement Administration temporarily suspended the system on suspicion of a cyberattack.",
-      "lead_en": "The State Agency for Drug Control (SUKL) temporarily suspended eRecept on Friday evening over suspicions of a cyberattack, and during ongoing security monitoring it found operational anomalies that triggered the suspicions of a cyberattack, the SUKL said in a press release on Saturday.",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 0,
-        "security": 6,
-        "foreign_affairs": 0
-      },
-      "topics": [
-        "security"
-      ],
-      "primary_topic": "security",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "Seznam Zpravy",
-      "url": "https://www.seznamzpravy.cz/clanek/domaci-zivot-v-cesku-ustav-kvuli-podezreni-na-kyberutok-na-noc-odstavil-erecept-a-dalsi-sluzby-322771",
-      "published_utc": "2026-12-12T07:52:22Z",
-      "title_raw": "Ústav kvůli podezření na kyberútok na noc odstavil eRecept a další služby",
-      "lead_raw": "V noci na sobotu Státní ústav pro kontrolu léčiv dočasně odstavil systém elektronických receptů kvůli podezření na kybernetický útok. O víkendu tak mohou být omezeny i další související zdravotnické služby.",
-      "fingerprint": "79283ac89d14529f04705fe2ac9cc1e2c0d18279526fec10a1b4b18c38f287d5",
-      "id": "79283ac89d14529f04705fe2ac9cc1e2c0d18279526fec10a1b4b18c38f287d5",
-      "title_en": "The institute suspended eRecept and other services on suspicion of cyberattacks overnight.",
-      "lead_en": "On Saturday night, the State Drug Enforcement Administration temporarily suspended its electronic prescription system on suspicion of a cyberattack.",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 0,
-        "security": 4,
-        "foreign_affairs": 0
-      },
-      "topics": [
-        "security"
-      ],
-      "primary_topic": "security",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "CT24",
-      "url": "https://ct24.ceskatelevize.cz/clanek/domaci/sukl-kvuli-podezreni-na-kyberutok-odstavil-erecept-a-dalsi-sluzby-380418",
-      "published_utc": "2026-12-12T07:12:47Z",
-      "title_raw": "eRecept je po odstávce kvůli podezření na kyberútok opět funkční",
-      "lead_raw": "Státní ústav pro kontrolu léčiv (SÚKL) kvůli podezření na kybernetický útok dočasně odstavil v pátek večer systém eRecept a další služby. Během dne se většina jeho odstavených služeb vrátila do běžného provozu, včetně aplikace pro elektronické recepty.",
-      "fingerprint": "eb286345ee02fda9b07aac01f8d5c39c417ae23fb229a3e29e1ee32acdc93509",
-      "id": "eb286345ee02fda9b07aac01f8d5c39c417ae23fb229a3e29e1ee32acdc93509",
-      "title_en": "eRecept is back on the air after being shut down due to a suspected cyberattack.",
-      "lead_en": "The National Institute for Drug Control (NRI) temporarily suspended eRecept on Friday evening due to suspicions of a cyberattack.",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 0,
-        "security": 4,
-        "foreign_affairs": 0
-      },
-      "topics": [
-        "security"
-      ],
-      "primary_topic": "security",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "Aktualne.cz",
-      "url": "https://zpravy.aktualne.cz/domaci/erecept-a-dalsi-sluzby-sukl-jsou-omezene-kvuli-podezreni-na-kyberutok/r~aaa29d42f5f44c87ae452b9edacea1de",
-      "published_utc": "2026-12-12T07:04:00Z",
-      "title_raw": "Státní zdravotní ústav hlásí kyberútok, pozastavil službu eRecept",
-      "lead_raw": "Státní ústav pro kontrolu léčiv (SÚKL) kvůli podezření na kybernetický útok v pátek večer dočasně odstavil systém eRecept. Při průběžném bezpečnostním monitoringu zjistil provozní odchylky, které podezření na kybernetický útok vyvolaly, uvedl v sobotu SÚKL v tiskové zprávě.",
-      "fingerprint": "b301fbc0612e6546a930ff7ec29e0dad9a5ff5e39f290ad6f6db37435395a919",
-      "id": "b301fbc0612e6546a930ff7ec29e0dad9a5ff5e39f290ad6f6db37435395a919",
-      "title_en": "The state health agency reports a cyberattack, suspended eRecept.",
-      "lead_en": "The State Agency for Drug Control (SUKL) temporarily suspended eRecept on Friday evening over suspicions of a cyberattack, and during ongoing security monitoring it found operational anomalies that triggered the suspicions of a cyberattack, the SUKL said in a press release on Saturday.",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 0,
-        "security": 6,
-        "foreign_affairs": 0
-      },
-      "topics": [
-        "security"
-      ],
-      "primary_topic": "security",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "iROZHLAS (Domestic)",
-      "url": "https://www.irozhlas.cz/zpravy-domov/neni-od-koho-se-ucit-rizeni-letoveho-provozu-zacne-na-jare-testovat-u-sokolova_2612120600_vsn",
-      "published_utc": "2026-12-12T06:42:00Z",
-      "title_raw": "‚Není od koho se učit.‘ Řízení letového provozu začne na jaře testovat u Sokolova provoz dronů a letadel",
-      "lead_raw": "Řízení letového provozu (ŘLP) začne už na jaře testovat scénáře společného provozu leteckých dronů a běžného letového provozu na testovacím polygonu u lomu Jiří na Sokolovsku. Do projektu se zapojí i Letiště Karlovy Vary, které bude od ledna provozovat státní společnost LOM Praha, i Letiště Toužim.",
-      "fingerprint": "925d05870d474db5257889391ab3871910bcdbbf22bdb19cbf84b246c21a2db7",
-      "id": "925d05870d474db5257889391ab3871910bcdbbf22bdb19cbf84b246c21a2db7",
-      "title_en": "There's no one to learn from. Flight management will begin testing drone and aircraft operations at Sokol in the spring.",
-      "lead_en": "In the spring, the Air Traffic Management will start testing scenarios of joint operation of air drones and regular flight operations at the test polygon at the Jiří mine in Sokolovsk.",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 0,
         "security": 4,
         "foreign_affairs": 0
       },
