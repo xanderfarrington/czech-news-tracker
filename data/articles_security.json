@@ -1,8 +1,109 @@
 {
-  "updated_at_utc": "2026-12-14T14:22:44Z",
+  "updated_at_utc": "2026-12-15T12:47:21Z",
   "topic": "security",
-  "count": 19,
+  "count": 17,
   "articles": [
+    {
+      "source": "Aktualne.cz",
+      "url": "https://zpravy.aktualne.cz/domaci/kyberutok-na-vnitro-vedl-pres-server-policejniho-odboroveho-svazu-uvedl-metnar/r~aaa297444013a1e47be702c2a22fb187",
+      "published_utc": "2026-12-15T11:42:00Z",
+      "title_raw": "Kyberútok na vnitro vedl podle Metnara přes server odborů. Ty se záhy ohradily",
+      "lead_raw": "Kybernetický útok na ministerstvo vnitra směřoval podle ministra Lubomíra Metnara (ANO) na jeho úřad přes Nezávislý odborový svaz Policie ČR (NOS PČR). Metnar to uvedl po pondělním jednání Bezpečnostní rady státu.",
+      "fingerprint": "4c3c6ab8cd9d3706fb8989026e304932c6265ca48bc9b8f1fe2f305498b5002e",
+      "id": "4c3c6ab8cd9d3706fb8989026e304932c6265ca48bc9b8f1fe2f305498b5002e",
+      "title_en": "According to Metnar, the cyberattack went inland through the syndicate's server.",
+      "lead_en": "According to Interior Minister Lubomir Metnar (ANO), the cyberattack on the Ministry of Interior was directed to its office through the Independent Police Union of the Czech Republic (NOS PČR), Metnar said after Monday's meeting of the State Security Council.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 2,
+        "security": 6,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "security"
+      ],
+      "primary_topic": "security",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "Aktualne.cz",
+      "url": "https://zpravy.aktualne.cz/domaci/babis-vcasne-odpojeni-systemu-vnitra-zabranilo-paralyze-statu/r~aaa29f28a4e927ffc885e14395782530",
+      "published_utc": "2026-12-15T10:54:00Z",
+      "title_raw": "Babiš: Včasné odpojení systémů vnitra zabránilo paralýze státu",
+      "lead_raw": "Premiér Andrej Babiš (ANO) v úterý po zasedání Bezpečnostní rady státu ocenil tým ministerstva vnitra, že minulý týden odstavil systémy úřadu kvůli kybernetickému útoku. Zabránil podle něj paralýze státu včetně dopadů na bankovní sektor.",
+      "fingerprint": "a2873639701a6058985e9a7e3e05cde14367755bbca17d7641dba82fa3234b38",
+      "id": "a2873639701a6058985e9a7e3e05cde14367755bbca17d7641dba82fa3234b38",
+      "title_en": "Grandmother: Timely disconnection of internal systems prevented paralysis of the state",
+      "lead_en": "Prime Minister Andrej Babiš (ANO) on Tuesday, after the State Security Council meeting, praised the Interior Ministry team for shutting down the Office's systems last week due to a cyberattack, which he said prevented paralysis of the state, including impacts on the banking sector.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 2,
+        "security": 3,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "security"
+      ],
+      "primary_topic": "security",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "CT24",
+      "url": "https://ct24.ceskatelevize.cz/clanek/domaci/bezpecnostni-rada-statu-projedna-okolnosti-kyberutoku-na-ministerstvo-vnitra-380482",
+      "published_utc": "2026-12-15T04:43:58Z",
+      "title_raw": "Není jasné, kdo stojí za kyberútokem na vnitro, ale lze to tušit, řekl Babiš",
+      "lead_raw": "Premiér Andrej Babiš (ANO) po jednání Bezpečnostní rady státu poděkoval týmu ministerstva vnitra (MV), že minulý týden odstavil systémy kvůli kyberútoku na resort. Ministr vnitra Lubomír Metnar (ANO) oznámil, že útok byl veden skrze Nezávislý odborový svaz Policie ČR.",
+      "fingerprint": "fa67e1d91edafc0b069dfa3ec6a594dd5779288a4d4e1e712fbd61f6a80bf76d",
+      "id": "fa67e1d91edafc0b069dfa3ec6a594dd5779288a4d4e1e712fbd61f6a80bf76d",
+      "title_en": "It's not clear who's behind the cyberattack on the inside, but you can tell, Grandma said.",
+      "lead_en": "Prime Minister Andrej Babiš (ANO) thanked the Ministry of Interior (MV) team after the meeting of the State Security Council for shutting down the systems last week due to a cyber attack on the resort.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 3,
+        "security": 6,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "security",
+        "politics"
+      ],
+      "primary_topic": "security",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "CT24",
+      "url": "https://ct24.ceskatelevize.cz/clanek/regiony/drony-by-mohly-odhalovat-ridice-kteri-nedodrzuji-bezpecnou-vzdalenost-380476",
+      "published_utc": "2026-12-14T21:25:15Z",
+      "title_raw": "Drony by mohly odhalovat řidiče, kteří nedodržují bezpečnou vzdálenost",
+      "lead_raw": "Novou technologii na měření bezpečné vzdálenosti mezi vozidly testují ve spolupráci s Policií ČR odborníci z Brna. Podle dopravního průzkumu pojišťoven byl loni nedostatečný odstup sedmou nejčastější příčinou nehod.",
+      "fingerprint": "91b7307246ab84f43f19776f975797350aaba039ce9803d04de1c70820fe6df0",
+      "id": "91b7307246ab84f43f19776f975797350aaba039ce9803d04de1c70820fe6df0",
+      "title_en": "Drones could detect drivers who don't keep a safe distance",
+      "lead_en": "A new technology for measuring safe distance between vehicles is being tested by experts from Brno in cooperation with the Czech Police.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 0,
+        "security": 3,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "security"
+      ],
+      "primary_topic": "security",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
     {
       "source": "iROZHLAS (Domestic)",
       "url": "https://www.irozhlas.cz/zpravy-domov/babis-ke-kyberutoku-na-ministerstvo-je-zasadni-ohrozeni-naseho-statu-problem_2612141414_lhv",
@@ -329,159 +430,6 @@
         "security"
       ],
       "primary_topic": "politics",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "CT24",
-      "url": "https://ct24.ceskatelevize.cz/clanek/domaci/babis-obvinil-nukib-z-toho-ze-pry-dost-nepomaha-proti-kyberutokum-380440",
-      "published_utc": "2026-12-13T12:02:55Z",
-      "title_raw": "Babiš obvinil NÚKIB z toho, že prý „dost nepomáhá proti kyberútokům“",
-      "lead_raw": "Premiér Andrej Babiš (ANO) tvrdí, že Národní úřad pro kybernetickou a informační bezpečnost (NÚKIB) „dostatečně nepomáhá s bojem proti kybernetickým útokům“, jde podle něj o byrokratický orgán. Předseda vlády to uvedl na televizi CNN Prima News v pořadu Partie Terezy Tománkové.",
-      "fingerprint": "ca7bcc3e59cb8443d6d0aeec36c3b48e5ec5bf4a6199213e395d9be5376b0448",
-      "id": "ca7bcc3e59cb8443d6d0aeec36c3b48e5ec5bf4a6199213e395d9be5376b0448",
-      "title_en": "Grandmother accused NUKIB of not helping with cyberattacks.",
-      "lead_en": "Prime Minister Andrej Babiš (ANO) claims that the National Office for Cyber and Information Security (NÚKIB) \"does not provide sufficient assistance in the fight against cyberattacks\", he says, \"it is a bureaucratic body\".",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 3,
-        "security": 9,
-        "foreign_affairs": 0
-      },
-      "topics": [
-        "security",
-        "politics"
-      ],
-      "primary_topic": "security",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "iROZHLAS (Domestic)",
-      "url": "https://www.irozhlas.cz/zpravy-domov/babis-zkritizoval-nukib-o-jeho-sefovi-kintrovi-rekl-ze-je-uplne-mimo-misu-a_2612131245_cen",
-      "published_utc": "2026-12-13T11:45:00Z",
-      "title_raw": "Babiš zkritizoval NÚKIB. O jeho šéfovi Kintrovi řekl, že je ‚úplně mimo mísu a neplní svoji roli‘",
-      "lead_raw": "Národní úřad pro kybernetickou a informační bezpečnost (NÚKIB) dostatečně nepomáhá s bojem proti kybernetickým útokům, je to byrokratický orgán. Premiér Andrej Babiš (ANO) to v neděli prohlásil v CNN Prima News v pořadu Partie Terezy Tománkové.",
-      "fingerprint": "1fc521b4a38e1c3e226c76f598677a0ae71f311f88fe50eb348f7a20cd3afa7d",
-      "id": "1fc521b4a38e1c3e226c76f598677a0ae71f311f88fe50eb348f7a20cd3afa7d",
-      "title_en": "Your grandmother criticized the NUKIB, told his boss, Kintr, that he was completely out of the bowl and not doing his job.",
-      "lead_en": "The National Office for Cybersecurity and Information Security (NÚKIB) is not helping enough with the fight against cyberattacks, it is a bureaucratic body.",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 1,
-        "security": 6,
-        "foreign_affairs": 0
-      },
-      "topics": [
-        "security"
-      ],
-      "primary_topic": "security",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "Seznam Zpravy",
-      "url": "https://www.seznamzpravy.cz/clanek/domaci-politika-babis-se-oprel-do-sefa-nukib-je-uplne-mimo-misu-jeho-urad-nam-nepomaha-rekl-322809",
-      "published_utc": "2026-12-13T11:30:22Z",
-      "title_raw": "Babiš se opřel do šéfa NÚKIB. Je úplně mimo mísu, jeho úřad nám nepomáhá, řekl",
-      "lead_raw": "Premiér Andrej Babiš se v reakci na nedávný kybernetický útok proti ministerstvu vnitra během nedělní debaty kriticky ohradil vůči NÚKIB a jeho šéfovi Lukáši Kintrovi. Úřad vzkázal, že se k politickým výrokům vyjadřovat nebude.",
-      "fingerprint": "3fbc6a3607b6776d73d9264eabf6e07364c541666514cd4d776692ffc495d61b",
-      "id": "3fbc6a3607b6776d73d9264eabf6e07364c541666514cd4d776692ffc495d61b",
-      "title_en": "Your grandmother leaned on the chief of the NUKIB.",
-      "lead_en": "Prime Minister Andrej Babiš, in response to a recent cyber attack on the Interior Ministry during Sunday's debate, criticized the NÚKIB and its chief Lukáš Kintrov, saying he would not comment on political statements.",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 3,
-        "security": 5,
-        "foreign_affairs": 0
-      },
-      "topics": [
-        "security",
-        "politics"
-      ],
-      "primary_topic": "security",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "iROZHLAS (Domestic)",
-      "url": "https://www.irozhlas.cz/zpravy-domov/babis-chce-poslat-do-bezpecnostni-rady-statu-dalsiho-cloveka-nove-v-ni-ma_2612131200_hrk",
-      "published_utc": "2026-12-13T11:00:00Z",
-      "title_raw": "Babiš chce poslat do Bezpečnostní rady státu dalšího člověka, nově v ní má usednout ministr zemědělství",
-      "lead_raw": "Na pondělním zasedání vlády Andreje Babiše (ANO) se bude mimo jiné rozhodovat o rozšíření nejdůležitějšího poradního orgánu kabinetu, Bezpečnostní rady státu. Ministerský předseda chce, aby se novým stálým členem rady stal ministr zemědělství.",
-      "fingerprint": "2eceb59ab457f775e53207185f38e3426b8bb00e56cb24253ed412b084829172",
-      "id": "2eceb59ab457f775e53207185f38e3426b8bb00e56cb24253ed412b084829172",
-      "title_en": "Grandmother wants to send another man to the State Security Council, new Secretary of Agriculture.",
-      "lead_en": "The Prime Minister wants the Minister of Agriculture to become the new permanent member of the Council.",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 6,
-        "security": 8,
-        "foreign_affairs": 0
-      },
-      "topics": [
-        "security",
-        "politics"
-      ],
-      "primary_topic": "security",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "Seznam Zpravy",
-      "url": "https://www.seznamzpravy.cz/clanek/domaci-zivot-v-cesku-po-kyberutoku-se-zpristupnuji-portaly-obcana-verejne-spravy-ci-edoklady-322789",
-      "published_utc": "2026-12-12T18:46:01Z",
-      "title_raw": "Po kyberútoku se zpřístupňují portály občana, veřejné správy či eDoklady",
-      "lead_raw": "Systémy byly v odstávce z preventivních důvodů kvůli ochraně dat a zabránění škodám. Digitální a informační agentura je nyní postupně zpřístupňuje.",
-      "fingerprint": "e91c8f5dd98feba2e7cd62aa1c80fcf7abc74ee16f70d73d1487806efd2e72b5",
-      "id": "e91c8f5dd98feba2e7cd62aa1c80fcf7abc74ee16f70d73d1487806efd2e72b5",
-      "title_en": "After a cyberattack, citizens' portals, public administrations or e-Documents are made available",
-      "lead_en": "The systems have been discontinued for data protection and damage prevention reasons and are now gradually being made available by the Digital and Information Agency.",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 0,
-        "security": 3,
-        "foreign_affairs": 0
-      },
-      "topics": [
-        "security"
-      ],
-      "primary_topic": "security",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "Aktualne.cz",
-      "url": "https://zpravy.aktualne.cz/domaci/problemy-prazskeho-systemu-parkovani-podle-metnara-s-kyberutoky-na-vnitru-nesouvisi/r~aaa292cc8e0b3496d1bb9d2b45ba7eb7",
-      "published_utc": "2026-12-12T17:31:00Z",
-      "title_raw": "Problémy pražského systému parkování podle Metnara s kyberútoky na vnitru nesouvisí",
-      "lead_raw": "Odstávka pražského systému zón placeného parkování nesouvisí s kybernetickými útoky, které postihly systém ministerstva vnitra. Novinářům to po jednání krizového štábu svého úřadu řekl ministr vnitra Lubomír Metnar (ANO).",
-      "fingerprint": "917d8c6726b2d8ffc02e5e50b327b81fd4a8b30ed74ede5eb45d53b6aac15ce7",
-      "id": "917d8c6726b2d8ffc02e5e50b327b81fd4a8b30ed74ede5eb45d53b6aac15ce7",
-      "title_en": "The problems of the Metnar parking system in Prague are not related to cyberattacks on the inside",
-      "lead_en": "The dismantling of Prague's paid parking system is not related to the cyber attacks that affected the interior ministry's system, Interior Minister Lubomír Metnar (ANO) told reporters after a meeting with his office's crisis staff.",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 2,
-        "security": 4,
-        "foreign_affairs": 0
-      },
-      "topics": [
-        "security"
-      ],
-      "primary_topic": "security",
       "czech_related": true,
       "classification_version": "v3",
       "translation_provider": "nllb200",

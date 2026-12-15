@@ -1,8 +1,284 @@
 {
-  "updated_at_utc": "2026-12-14T14:22:44Z",
+  "updated_at_utc": "2026-12-15T12:47:21Z",
   "keep_hours": 48,
-  "count": 40,
+  "count": 38,
   "articles": [
+    {
+      "source": "Seznam Zpravy",
+      "url": "https://www.seznamzpravy.cz/clanek/audio-podcast-ptam-se-ja-cesko-po-kyberutoku-kdo-dalsi-je-v-ohrozeni-sef-svazu-prumyslu-odpovida-322965",
+      "published_utc": "2026-12-15T12:06:01Z",
+      "title_raw": "Česku by se postoj vlády nemusel vyplatit, říká Rafaj k vyjednávání v EU",
+      "lead_raw": "Vláda schválila další opatření na podporu průmyslu. Na kompenzace za drahou elektřinu pro energeticky náročné firmy stát vydá několik miliard korun.",
+      "fingerprint": "4c09d9390891fcc6a66a58906e7dc2e408ac4c58c5a45963b3ae536d1f8da550",
+      "id": "4c09d9390891fcc6a66a58906e7dc2e408ac4c58c5a45963b3ae536d1f8da550",
+      "title_en": "The Czech government's stance should not have paid off, says Rafaj for EU negotiations",
+      "lead_en": "The government has approved further measures to boost the industry, and the state will spend several billion crowns to offset the high cost of electricity for energy-intensive companies.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 4,
+        "security": 0,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "Aktualne.cz",
+      "url": "https://zpravy.aktualne.cz/domaci/kyberutok-na-vnitro-vedl-pres-server-policejniho-odboroveho-svazu-uvedl-metnar/r~aaa297444013a1e47be702c2a22fb187",
+      "published_utc": "2026-12-15T11:42:00Z",
+      "title_raw": "Kyberútok na vnitro vedl podle Metnara přes server odborů. Ty se záhy ohradily",
+      "lead_raw": "Kybernetický útok na ministerstvo vnitra směřoval podle ministra Lubomíra Metnara (ANO) na jeho úřad přes Nezávislý odborový svaz Policie ČR (NOS PČR). Metnar to uvedl po pondělním jednání Bezpečnostní rady státu.",
+      "fingerprint": "4c3c6ab8cd9d3706fb8989026e304932c6265ca48bc9b8f1fe2f305498b5002e",
+      "id": "4c3c6ab8cd9d3706fb8989026e304932c6265ca48bc9b8f1fe2f305498b5002e",
+      "title_en": "According to Metnar, the cyberattack went inland through the syndicate's server.",
+      "lead_en": "According to Interior Minister Lubomir Metnar (ANO), the cyberattack on the Ministry of Interior was directed to its office through the Independent Police Union of the Czech Republic (NOS PČR), Metnar said after Monday's meeting of the State Security Council.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 2,
+        "security": 6,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "security"
+      ],
+      "primary_topic": "security",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "Aktualne.cz",
+      "url": "https://zpravy.aktualne.cz/domaci/babis-vcasne-odpojeni-systemu-vnitra-zabranilo-paralyze-statu/r~aaa29f28a4e927ffc885e14395782530",
+      "published_utc": "2026-12-15T10:54:00Z",
+      "title_raw": "Babiš: Včasné odpojení systémů vnitra zabránilo paralýze státu",
+      "lead_raw": "Premiér Andrej Babiš (ANO) v úterý po zasedání Bezpečnostní rady státu ocenil tým ministerstva vnitra, že minulý týden odstavil systémy úřadu kvůli kybernetickému útoku. Zabránil podle něj paralýze státu včetně dopadů na bankovní sektor.",
+      "fingerprint": "a2873639701a6058985e9a7e3e05cde14367755bbca17d7641dba82fa3234b38",
+      "id": "a2873639701a6058985e9a7e3e05cde14367755bbca17d7641dba82fa3234b38",
+      "title_en": "Grandmother: Timely disconnection of internal systems prevented paralysis of the state",
+      "lead_en": "Prime Minister Andrej Babiš (ANO) on Tuesday, after the State Security Council meeting, praised the Interior Ministry team for shutting down the Office's systems last week due to a cyberattack, which he said prevented paralysis of the state, including impacts on the banking sector.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 2,
+        "security": 3,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "security"
+      ],
+      "primary_topic": "security",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "Aktualne.cz",
+      "url": "https://zpravy.aktualne.cz/domaci/pul-milionu-na-projekt-byvaleho-ministra-jeho-neaktivni-fond-si-rekl-o-mastnou-dotaci/r~aaa29240cbbe6969f5494e667038b378",
+      "published_utc": "2026-12-15T10:08:00Z",
+      "title_raw": "Půl milionu na projekt bývalého ministra. Jeho „neaktivní fond“ si řekl o mastnou dotaci",
+      "lead_raw": "Patří mezi nejznámější české kožní lékaře a krátce působil jako ministr zdravotnictví, než odstoupil kvůli svým kauzám. Nyní se jméno profesora Petra Arenbergera skloňuje v souvislosti se zvláštní žádostí o půlmilionovou dotaci.",
+      "fingerprint": "618db37b9d0daa78ab83ebfc501f70d19f4ae94c700039c910f0809f8ad5f771",
+      "id": "618db37b9d0daa78ab83ebfc501f70d19f4ae94c700039c910f0809f8ad5f771",
+      "title_en": "Half a million for the former minister's project.",
+      "lead_en": "He is one of the most famous Czech dermatologists and briefly served as Minister of Health before resigning due to his reasons.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 4,
+        "security": 0,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "Seznam Zpravy",
+      "url": "https://www.seznamzpravy.cz/clanek/domaci-zivot-v-cesku-stiznost-kramneho-kvuli-klicovemu-znaleckemu-posudku-ustavni-soud-odmitl-322962",
+      "published_utc": "2026-12-15T09:24:22Z",
+      "title_raw": "Stížnost Kramného kvůli klíčovému znaleckému posudku Ústavní soud odmítl",
+      "lead_raw": "Stížnost Petra Kramného, který dostal trest 28 let vězení za vraždu své ženy a dcery, Ústavní soud zamítl. Muž si stěžoval na klíčový posudek českobudějovické nemocnice.",
+      "fingerprint": "bda06d7dec796b1eb096889645d7b92cccbe37439d2f7574d83c03a69aa2e22a",
+      "id": "bda06d7dec796b1eb096889645d7b92cccbe37439d2f7574d83c03a69aa2e22a",
+      "title_en": "Kramn's complaint on the basis of a key expert opinion was rejected by the Constitutional Court.",
+      "lead_en": "The complaint of Peter Kramny, who was sentenced to 28 years in prison for the murder of his wife and daughter, was rejected by the Constitutional Court.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 8,
+        "security": 0,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "Aktualne.cz",
+      "url": "https://magazin.aktualne.cz/kultura/to-by-od-nas-cekal-malokdo-matej-homola-natocil-dokument-wohnout-tricet-svicek-na-dortu/r~aaa29ab498204915bd9325276b5e89ed",
+      "published_utc": "2026-12-15T08:58:00Z",
+      "title_raw": "\"To by od nás čekal málokdo.\" Matěj Homola natočil dokument Wohnout - Třicet svíček na dortu",
+      "lead_raw": "V Praze se v úterý 15.prosince uskuteční premiéra dokumentu Wohnout - Třicet svíček na dortu, který nabízí retrospektivní pohled do historie skupiny Wohnout. Snímek přinese zásadní milníky v třicetileté historii kapely i pohledy do zákulisí.",
+      "fingerprint": "94743a3b67e2e94543f576f266a6958a5b5a94c24e7fdd84d982d999c2a49469",
+      "id": "94743a3b67e2e94543f576f266a6958a5b5a94c24e7fdd84d982d999c2a49469",
+      "title_en": "\"Few would expect that from us\". Mattei Homola filmed the documentary Wohnout - Thirty Candles on a Cake",
+      "lead_en": "The premiere of the documentary Wohnout - Thirty candles on a cake will take place in Prague on Tuesday 15 December, offering a retrospective look at the history of the Wohnout group.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 1,
+        "security": 0,
+        "foreign_affairs": 3
+      },
+      "topics": [
+        "foreign_affairs"
+      ],
+      "primary_topic": "foreign_affairs",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "Seznam Zpravy",
+      "url": "https://www.seznamzpravy.cz/clanek/zahranicni-venezuelska-prezidentka-dala-milost-vic-nez-tisicovce-veznu-322948",
+      "published_utc": "2026-12-15T06:34:28Z",
+      "title_raw": "Venezuelská prezidentka dala milost více než tisícovce vězňů",
+      "lead_raw": "Udělení milosti prozatímní prezidentkou Venezuely se týká vězňů stíhaných nebo odsouzených kvůli politickému násilí. Podle prezidentky jde o největší milost v historii.",
+      "fingerprint": "bebc8292cea4403f54deace64f0e604ff4d8164a0e909dddd8bb1630d72273d1",
+      "id": "bebc8292cea4403f54deace64f0e604ff4d8164a0e909dddd8bb1630d72273d1",
+      "title_en": "The Venezuelan president has pardoned more than a thousand prisoners",
+      "lead_en": "The temporary pardon granted by the president of Venezuela to prisoners prosecuted or convicted of political violence is the largest such pardon in history.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 5,
+        "security": 0,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "CT24",
+      "url": "https://ct24.ceskatelevize.cz/clanek/domaci/bezpecnostni-rada-statu-projedna-okolnosti-kyberutoku-na-ministerstvo-vnitra-380482",
+      "published_utc": "2026-12-15T04:43:58Z",
+      "title_raw": "Není jasné, kdo stojí za kyberútokem na vnitro, ale lze to tušit, řekl Babiš",
+      "lead_raw": "Premiér Andrej Babiš (ANO) po jednání Bezpečnostní rady státu poděkoval týmu ministerstva vnitra (MV), že minulý týden odstavil systémy kvůli kyberútoku na resort. Ministr vnitra Lubomír Metnar (ANO) oznámil, že útok byl veden skrze Nezávislý odborový svaz Policie ČR.",
+      "fingerprint": "fa67e1d91edafc0b069dfa3ec6a594dd5779288a4d4e1e712fbd61f6a80bf76d",
+      "id": "fa67e1d91edafc0b069dfa3ec6a594dd5779288a4d4e1e712fbd61f6a80bf76d",
+      "title_en": "It's not clear who's behind the cyberattack on the inside, but you can tell, Grandma said.",
+      "lead_en": "Prime Minister Andrej Babiš (ANO) thanked the Ministry of Interior (MV) team after the meeting of the State Security Council for shutting down the systems last week due to a cyber attack on the resort.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 3,
+        "security": 6,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "security",
+        "politics"
+      ],
+      "primary_topic": "security",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "CT24",
+      "url": "https://ct24.ceskatelevize.cz/clanek/svet/venezuelska-prezidentka-oznamila-milost-pro-vice-nez-tisicovku-lidi-380483",
+      "published_utc": "2026-12-15T04:02:42Z",
+      "title_raw": "Venezuelská prezidentka oznámila milost pro více než tisícovku lidí",
+      "lead_raw": "Prozatímní venezuelská prezidentka Delcy Rodríguezová oznámila omilostnění více než tisícovky lidí, které označila za stíhané, případně odsouzené kvůli politickému násilí a destabilizaci. V noci na úterý o tom informovala agentura Reuters.",
+      "fingerprint": "8529f97b5fe8c539d84e7477986839e022d53762007ec1f566d251c231aeb835",
+      "id": "8529f97b5fe8c539d84e7477986839e022d53762007ec1f566d251c231aeb835",
+      "title_en": "The Venezuelan president has declared grace for more than a thousand people",
+      "lead_en": "Interim Venezuelan President Delcy Rodríguez has announced the pardon of more than a thousand people she described as being prosecuted or convicted for political violence and destabilization, Reuters reported on Tuesday night.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 5,
+        "security": 0,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "iROZHLAS (Domestic)",
+      "url": "https://www.irozhlas.cz/zpravy-domov/kdo-jsou-vladni-hvezdy-pesaci-a-ohrozeni-ministri-vysvedceni-clenu-babisova_2612150500_jgr",
+      "published_utc": "2026-12-15T04:00:00Z",
+      "title_raw": "Kdo jsou vládní hvězdy, pěšáci a ohrožení ministři? Vysvědčení členů Babišova kabinetu po roce u moci",
+      "lead_raw": "Ministři třetí vlády Andreje Babiše (ANO) se ujali úřadů přesně před rokem. Z hlediska toho, kolik se jich zatím vyměnilo, je nynější kabinet etalonem stability.",
+      "fingerprint": "62de59ea6856ce5918a50ee8af93cdf27c0d280370876941c55899f7cf08e4fa",
+      "id": "62de59ea6856ce5918a50ee8af93cdf27c0d280370876941c55899f7cf08e4fa",
+      "title_en": "Who are the government stars, the infantry and the threatening ministers?",
+      "lead_en": "Ministers of the third government of Andrei Babiš (ANO) took office exactly a year ago, and in terms of the number of exchanges so far, the current cabinet is a benchmark for stability.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 12,
+        "security": 0,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "CT24",
+      "url": "https://ct24.ceskatelevize.cz/clanek/regiony/drony-by-mohly-odhalovat-ridice-kteri-nedodrzuji-bezpecnou-vzdalenost-380476",
+      "published_utc": "2026-12-14T21:25:15Z",
+      "title_raw": "Drony by mohly odhalovat řidiče, kteří nedodržují bezpečnou vzdálenost",
+      "lead_raw": "Novou technologii na měření bezpečné vzdálenosti mezi vozidly testují ve spolupráci s Policií ČR odborníci z Brna. Podle dopravního průzkumu pojišťoven byl loni nedostatečný odstup sedmou nejčastější příčinou nehod.",
+      "fingerprint": "91b7307246ab84f43f19776f975797350aaba039ce9803d04de1c70820fe6df0",
+      "id": "91b7307246ab84f43f19776f975797350aaba039ce9803d04de1c70820fe6df0",
+      "title_en": "Drones could detect drivers who don't keep a safe distance",
+      "lead_en": "A new technology for measuring safe distance between vehicles is being tested by experts from Brno in cooperation with the Czech Police.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 0,
+        "security": 3,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "security"
+      ],
+      "primary_topic": "security",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
     {
       "source": "Seznam Zpravy",
       "url": "https://www.seznamzpravy.cz/clanek/domaci-kauzy-kvuli-stretu-zajmu-ma-cesko-vratit-412-milionu-korun-ministerstvo-poda-zalobu-322906",
@@ -669,334 +945,6 @@
       "id": "d8f08260ad011cb9d2823da3b4c7dc00e84d19196c324609dcd8354a6136f2dd",
       "title_en": "Kantar: Support for the ANO movement has dropped to 29 percent, while STAN is strengthening with 24.5 percent of the vote",
       "lead_en": "According to the November election model of the agency Kantar CZ, which was published by Czech Television (ČT) on Sunday, the ANO would now win the parliamentary elections with 29 percent of the vote ahead of STAN with 24.5 percent.",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 3,
-        "security": 0,
-        "foreign_affairs": 0
-      },
-      "topics": [
-        "politics"
-      ],
-      "primary_topic": "politics",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "Seznam Zpravy",
-      "url": "https://www.seznamzpravy.cz/clanek/domaci-zivot-v-cesku-mene-penez-pro-hendikepovane-juchelka-otocil-az-kvuli-mediim-a-babisovi-322739",
-      "published_utc": "2026-12-13T12:31:05Z",
-      "title_raw": "Jezdí sem pacienti z celého Česka. Domovu dotace škrtli, ministr nakonec otočil",
-      "lead_raw": "Domov pro lidi s roztroušenou sklerózou varoval před omezením péče. Stát mu totiž škrtl dotace.",
-      "fingerprint": "5e6ca324c74a4bc2a19075ad173b34de3af2f52d2aca00be2c5db61c27efa29a",
-      "id": "5e6ca324c74a4bc2a19075ad173b34de3af2f52d2aca00be2c5db61c27efa29a",
-      "title_en": "Patients are coming here from all over the Czech Republic.",
-      "lead_en": "A home for people with multiple sclerosis warned against restricting care because the state cut its subsidies.",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 3,
-        "security": 0,
-        "foreign_affairs": 0
-      },
-      "topics": [
-        "politics"
-      ],
-      "primary_topic": "politics",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "CT24",
-      "url": "https://ct24.ceskatelevize.cz/clanek/domaci/babis-obvinil-nukib-z-toho-ze-pry-dost-nepomaha-proti-kyberutokum-380440",
-      "published_utc": "2026-12-13T12:02:55Z",
-      "title_raw": "Babiš obvinil NÚKIB z toho, že prý „dost nepomáhá proti kyberútokům“",
-      "lead_raw": "Premiér Andrej Babiš (ANO) tvrdí, že Národní úřad pro kybernetickou a informační bezpečnost (NÚKIB) „dostatečně nepomáhá s bojem proti kybernetickým útokům“, jde podle něj o byrokratický orgán. Předseda vlády to uvedl na televizi CNN Prima News v pořadu Partie Terezy Tománkové.",
-      "fingerprint": "ca7bcc3e59cb8443d6d0aeec36c3b48e5ec5bf4a6199213e395d9be5376b0448",
-      "id": "ca7bcc3e59cb8443d6d0aeec36c3b48e5ec5bf4a6199213e395d9be5376b0448",
-      "title_en": "Grandmother accused NUKIB of not helping with cyberattacks.",
-      "lead_en": "Prime Minister Andrej Babiš (ANO) claims that the National Office for Cyber and Information Security (NÚKIB) \"does not provide sufficient assistance in the fight against cyberattacks\", he says, \"it is a bureaucratic body\".",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 3,
-        "security": 9,
-        "foreign_affairs": 0
-      },
-      "topics": [
-        "security",
-        "politics"
-      ],
-      "primary_topic": "security",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "iROZHLAS (Domestic)",
-      "url": "https://www.irozhlas.cz/zpravy-domov/babis-zkritizoval-nukib-o-jeho-sefovi-kintrovi-rekl-ze-je-uplne-mimo-misu-a_2612131245_cen",
-      "published_utc": "2026-12-13T11:45:00Z",
-      "title_raw": "Babiš zkritizoval NÚKIB. O jeho šéfovi Kintrovi řekl, že je ‚úplně mimo mísu a neplní svoji roli‘",
-      "lead_raw": "Národní úřad pro kybernetickou a informační bezpečnost (NÚKIB) dostatečně nepomáhá s bojem proti kybernetickým útokům, je to byrokratický orgán. Premiér Andrej Babiš (ANO) to v neděli prohlásil v CNN Prima News v pořadu Partie Terezy Tománkové.",
-      "fingerprint": "1fc521b4a38e1c3e226c76f598677a0ae71f311f88fe50eb348f7a20cd3afa7d",
-      "id": "1fc521b4a38e1c3e226c76f598677a0ae71f311f88fe50eb348f7a20cd3afa7d",
-      "title_en": "Your grandmother criticized the NUKIB, told his boss, Kintr, that he was completely out of the bowl and not doing his job.",
-      "lead_en": "The National Office for Cybersecurity and Information Security (NÚKIB) is not helping enough with the fight against cyberattacks, it is a bureaucratic body.",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 1,
-        "security": 6,
-        "foreign_affairs": 0
-      },
-      "topics": [
-        "security"
-      ],
-      "primary_topic": "security",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "Seznam Zpravy",
-      "url": "https://www.seznamzpravy.cz/clanek/domaci-politika-babis-se-oprel-do-sefa-nukib-je-uplne-mimo-misu-jeho-urad-nam-nepomaha-rekl-322809",
-      "published_utc": "2026-12-13T11:30:22Z",
-      "title_raw": "Babiš se opřel do šéfa NÚKIB. Je úplně mimo mísu, jeho úřad nám nepomáhá, řekl",
-      "lead_raw": "Premiér Andrej Babiš se v reakci na nedávný kybernetický útok proti ministerstvu vnitra během nedělní debaty kriticky ohradil vůči NÚKIB a jeho šéfovi Lukáši Kintrovi. Úřad vzkázal, že se k politickým výrokům vyjadřovat nebude.",
-      "fingerprint": "3fbc6a3607b6776d73d9264eabf6e07364c541666514cd4d776692ffc495d61b",
-      "id": "3fbc6a3607b6776d73d9264eabf6e07364c541666514cd4d776692ffc495d61b",
-      "title_en": "Your grandmother leaned on the chief of the NUKIB.",
-      "lead_en": "Prime Minister Andrej Babiš, in response to a recent cyber attack on the Interior Ministry during Sunday's debate, criticized the NÚKIB and its chief Lukáš Kintrov, saying he would not comment on political statements.",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 3,
-        "security": 5,
-        "foreign_affairs": 0
-      },
-      "topics": [
-        "security",
-        "politics"
-      ],
-      "primary_topic": "security",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "iROZHLAS (Domestic)",
-      "url": "https://www.irozhlas.cz/zpravy-domov/babis-chce-poslat-do-bezpecnostni-rady-statu-dalsiho-cloveka-nove-v-ni-ma_2612131200_hrk",
-      "published_utc": "2026-12-13T11:00:00Z",
-      "title_raw": "Babiš chce poslat do Bezpečnostní rady státu dalšího člověka, nově v ní má usednout ministr zemědělství",
-      "lead_raw": "Na pondělním zasedání vlády Andreje Babiše (ANO) se bude mimo jiné rozhodovat o rozšíření nejdůležitějšího poradního orgánu kabinetu, Bezpečnostní rady státu. Ministerský předseda chce, aby se novým stálým členem rady stal ministr zemědělství.",
-      "fingerprint": "2eceb59ab457f775e53207185f38e3426b8bb00e56cb24253ed412b084829172",
-      "id": "2eceb59ab457f775e53207185f38e3426b8bb00e56cb24253ed412b084829172",
-      "title_en": "Grandmother wants to send another man to the State Security Council, new Secretary of Agriculture.",
-      "lead_en": "The Prime Minister wants the Minister of Agriculture to become the new permanent member of the Council.",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 6,
-        "security": 8,
-        "foreign_affairs": 0
-      },
-      "topics": [
-        "security",
-        "politics"
-      ],
-      "primary_topic": "security",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "iROZHLAS (Domestic)",
-      "url": "https://www.irozhlas.cz/zpravy-domov/jak-lide-hodnoti-ministry-nejvic-podpory-ztratili-za-uplynuly-rok-klempir-a-zuna_2612131156_adn",
-      "published_utc": "2026-12-13T10:56:00Z",
-      "title_raw": "Jak lidé hodnotí ministry? Nejvíc podpory ztratili za uplynulý rok Klempíř a Zůna, ukazuje průzkum",
-      "lead_raw": "Z členů vlády Andreje Babiše (ANO) lidé nejhůře hodnotí ministra kultury Otu Klempíře (za Motoristy), následují ministr zahraničí Petr Macinka a ministr životního prostředí Igor Červený (oba Motoristé). Nejlépe z hodnocení vyšli ministři průmyslu a obchodu Karel Havlíček (ANO) a zdravotnictví Adam Vojtěch (za ANO), vyplynulo z průzkumu agentury NMS pro server Novinky.cz.",
-      "fingerprint": "18a86d9da5edbe12c6e60e5f4b9224e9eb4669ab6a58fc0926556924f02108dc",
-      "id": "18a86d9da5edbe12c6e60e5f4b9224e9eb4669ab6a58fc0926556924f02108dc",
-      "title_en": "How do people rate ministers? The biggest loss of support in the past year has been in Klempyrr and the Zone, according to a survey",
-      "lead_en": "Of the members of the government of Andreje Babiš (ANO), the worst ratings are given to Minister of Culture Oto Klempíře (for Motoristi), followed by Minister of Foreign Affairs Petr Macinka and Minister of Environment Igor Červený (both Motoristi).",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 5,
-        "security": 0,
-        "foreign_affairs": 0
-      },
-      "topics": [
-        "politics"
-      ],
-      "primary_topic": "politics",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "iROZHLAS (Domestic)",
-      "url": "https://www.irozhlas.cz/zpravy-domov/porodnice-podle-premiera-babise-nelze-rusit-od-stolu-bez-debaty-s-hejtmany_2612131046_cen",
-      "published_utc": "2026-12-13T09:46:00Z",
-      "title_raw": "Porodnice podle premiéra Babiše nelze rušit od stolu bez debaty s hejtmany",
-      "lead_raw": "Porodnice podle premiéra Andreje Babiše (ANO) nelze rušit od stolu bez debaty s hejtmany. Postup ministerstva zdravotnictví, které podle vyjádření hejtmana Jihočeského kraje Martina Kuby (Naše Česko) oznámilo krajům plán na zrušení 27 z 83 porodnic, nepovažuje předseda vlády za ideální, řekl ve svém videu na sociálních sítích.",
-      "fingerprint": "6ca6bca9a4397a243f6f47cbf2afe403668d65324bebefa9816ec567ce3186bd",
-      "id": "6ca6bca9a4397a243f6f47cbf2afe403668d65324bebefa9816ec567ce3186bd",
-      "title_en": "According to the Prime Minister 's grandmother , family can 't be removed from the table without a debate with the heightmen .",
-      "lead_en": "According to Prime Minister Andrey Babiš (ANO), maternity leave cannot be removed from the table without a debate with the heightmen.",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 7,
-        "security": 0,
-        "foreign_affairs": 0
-      },
-      "topics": [
-        "politics"
-      ],
-      "primary_topic": "politics",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "CT24",
-      "url": "https://ct24.ceskatelevize.cz/clanek/domaci/porodnice-podle-premiera-babise-nelze-rusit-od-stolu-bez-debaty-s-hejtman-380438",
-      "published_utc": "2026-12-13T09:33:00Z",
-      "title_raw": "Porodnice podle Babiše nelze rušit bez debaty s hejtmany",
-      "lead_raw": "Porodnice podle premiéra Andreje Babiše (ANO) nelze rušit od stolu bez debaty s hejtmany. Postup ministerstva zdravotnictví, které dle vyjádření hejtmana Jihočeského kraje Martina Kuby (Naše Česko) oznámilo krajům plán na zrušení 27 z 83 porodnic, nepovažuje předseda vlády za ideální.",
-      "fingerprint": "c4492c84bae95027aa29541f44775c35d1de91c0dd6d440112ce1e77ea96e8c8",
-      "id": "c4492c84bae95027aa29541f44775c35d1de91c0dd6d440112ce1e77ea96e8c8",
-      "title_en": "According to Grandma, family can't be interrupted without a debate with the heightans.",
-      "lead_en": "According to Prime Minister Andrey Babiš (ANO), maternity leave cannot be removed from the table without a debate with the health authorities.",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 4,
-        "security": 0,
-        "foreign_affairs": 0
-      },
-      "topics": [
-        "politics"
-      ],
-      "primary_topic": "politics",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "iROZHLAS (Domestic)",
-      "url": "https://www.irozhlas.cz/zpravy-domov/protikorupcni-organizace-ho-oznacily-za-rizikovy-krajska-opozice-zada-informace_2612130600_pik",
-      "published_utc": "2026-12-13T05:00:00Z",
-      "title_raw": "Protikorupční organizace ho označily za rizikový. Krajská opozice žádá informace o tendru na tisíce počítačů",
-      "lead_raw": "Opozice v moravskoslezském zastupitelstvu chce na pondělním jednání otevřít otázku tendru na dodávku tisíců počítačů pro krajské organizace za 230 milionů korun. Jde o reakci na článek webu iROZHLAS.cz, pro který zakázku za její parametry zkritizovali právníci dvou protikorupčních organizací.",
-      "fingerprint": "6ae769cdf34a10d4910165e3842add1810aa843a29ed41d9e439978570d4d816",
-      "id": "6ae769cdf34a10d4910165e3842add1810aa843a29ed41d9e439978570d4d816",
-      "title_en": "Anti-corruption organizations have labeled him a risky candidate, and the provincial opposition is seeking information on a tender for thousands of computers.",
-      "lead_en": "The opposition in the Moravian-Silesian parliament wants to open a tender on Monday for the supply of thousands of computers to regional organizations for 230 million crowns, in response to an article on the website iROZHLAS.cz, which was criticized by lawyers of two anti-corruption organizations for its parameters.",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 4,
-        "security": 0,
-        "foreign_affairs": 0
-      },
-      "topics": [
-        "politics"
-      ],
-      "primary_topic": "politics",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "CT24",
-      "url": "https://ct24.ceskatelevize.cz/clanek/domaci/starsi-duchodci-penize-navic-od-ledna-nejspis-nedostanou-zakon-ma-zpozdeni-380423",
-      "published_utc": "2026-12-12T19:32:51Z",
-      "title_raw": "Starší důchodci peníze navíc od ledna nejspíš nedostanou, zákon má zpoždění",
-      "lead_raw": "Důchodci nad 80 let od ledna pět set korun k důchodu navíc velmi pravděpodobně nedostanou, ačkoliv to koalice plánovala, zjistila Česká televize. Důchodová novela, která s výhodami pro starší penzisty počítá, má totiž velké zpoždění.",
-      "fingerprint": "0ac8722e1b91f44bc352e734d986ee4190937db8fe3f1d4278916059419247c3",
-      "id": "0ac8722e1b91f44bc352e734d986ee4190937db8fe3f1d4278916059419247c3",
-      "title_en": "Older retirees are not likely to get the extra money since January, the law is delayed.",
-      "lead_en": "In addition, pensioners over the age of 80 will most likely not receive 500 crowns from January, although the coalition had planned this, Czech TV found.",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 4,
-        "security": 0,
-        "foreign_affairs": 0
-      },
-      "topics": [
-        "politics"
-      ],
-      "primary_topic": "politics",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "Seznam Zpravy",
-      "url": "https://www.seznamzpravy.cz/clanek/domaci-zivot-v-cesku-po-kyberutoku-se-zpristupnuji-portaly-obcana-verejne-spravy-ci-edoklady-322789",
-      "published_utc": "2026-12-12T18:46:01Z",
-      "title_raw": "Po kyberútoku se zpřístupňují portály občana, veřejné správy či eDoklady",
-      "lead_raw": "Systémy byly v odstávce z preventivních důvodů kvůli ochraně dat a zabránění škodám. Digitální a informační agentura je nyní postupně zpřístupňuje.",
-      "fingerprint": "e91c8f5dd98feba2e7cd62aa1c80fcf7abc74ee16f70d73d1487806efd2e72b5",
-      "id": "e91c8f5dd98feba2e7cd62aa1c80fcf7abc74ee16f70d73d1487806efd2e72b5",
-      "title_en": "After a cyberattack, citizens' portals, public administrations or e-Documents are made available",
-      "lead_en": "The systems have been discontinued for data protection and damage prevention reasons and are now gradually being made available by the Digital and Information Agency.",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 0,
-        "security": 3,
-        "foreign_affairs": 0
-      },
-      "topics": [
-        "security"
-      ],
-      "primary_topic": "security",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "Aktualne.cz",
-      "url": "https://zpravy.aktualne.cz/domaci/problemy-prazskeho-systemu-parkovani-podle-metnara-s-kyberutoky-na-vnitru-nesouvisi/r~aaa292cc8e0b3496d1bb9d2b45ba7eb7",
-      "published_utc": "2026-12-12T17:31:00Z",
-      "title_raw": "Problémy pražského systému parkování podle Metnara s kyberútoky na vnitru nesouvisí",
-      "lead_raw": "Odstávka pražského systému zón placeného parkování nesouvisí s kybernetickými útoky, které postihly systém ministerstva vnitra. Novinářům to po jednání krizového štábu svého úřadu řekl ministr vnitra Lubomír Metnar (ANO).",
-      "fingerprint": "917d8c6726b2d8ffc02e5e50b327b81fd4a8b30ed74ede5eb45d53b6aac15ce7",
-      "id": "917d8c6726b2d8ffc02e5e50b327b81fd4a8b30ed74ede5eb45d53b6aac15ce7",
-      "title_en": "The problems of the Metnar parking system in Prague are not related to cyberattacks on the inside",
-      "lead_en": "The dismantling of Prague's paid parking system is not related to the cyber attacks that affected the interior ministry's system, Interior Minister Lubomír Metnar (ANO) told reporters after a meeting with his office's crisis staff.",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 2,
-        "security": 4,
-        "foreign_affairs": 0
-      },
-      "topics": [
-        "security"
-      ],
-      "primary_topic": "security",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "Seznam Zpravy",
-      "url": "https://www.seznamzpravy.cz/clanek/domaci-kauzy-kyberuradu-jsme-pridali-tvrdi-metnar-i-babis-realne-mu-rozpocet-klesne-322774",
-      "published_utc": "2026-12-12T15:01:43Z",
-      "title_raw": "Kyberúřadu jsme přidali, tvrdí Metnar i Babiš. Reálně mu rozpočet klesne",
-      "lead_raw": "Kyberbezpečnostní úřad už na začátku listopadu varoval, že faktické snížení rozpočtu na rok 2027 může dopadnout na jeho schopnost bránit Česko před hackery. Premiér Andrej Babiš přesto nyní tvrdí, že vláda peníze přidává.",
-      "fingerprint": "3325e1a45db9a336c9b784093ddfaf0cbb598a67a1caa8e66bd3b40021f57cc3",
-      "id": "3325e1a45db9a336c9b784093ddfaf0cbb598a67a1caa8e66bd3b40021f57cc3",
-      "title_en": "We've added cybersecurity, says Metnar and Babiš.",
-      "lead_en": "The Office of Cybersecurity warned in early November that the actual budget cuts for 2027 could affect its ability to protect the Czech Republic from hackers, but Prime Minister Andrej Babiš now claims that the government is adding money.",
       "translation_status": "translated",
       "topic_scores": {
         "politics": 3,

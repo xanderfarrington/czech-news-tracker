@@ -1,6 +1,32 @@
 {
-  "updated_at_utc": "2026-12-14T14:22:44Z",
+  "updated_at_utc": "2026-12-15T12:47:21Z",
   "topic": "foreign_affairs",
-  "count": 0,
-  "articles": []
+  "count": 1,
+  "articles": [
+    {
+      "source": "Aktualne.cz",
+      "url": "https://magazin.aktualne.cz/kultura/to-by-od-nas-cekal-malokdo-matej-homola-natocil-dokument-wohnout-tricet-svicek-na-dortu/r~aaa29ab498204915bd9325276b5e89ed",
+      "published_utc": "2026-12-15T08:58:00Z",
+      "title_raw": "\"To by od nás čekal málokdo.\" Matěj Homola natočil dokument Wohnout - Třicet svíček na dortu",
+      "lead_raw": "V Praze se v úterý 15.prosince uskuteční premiéra dokumentu Wohnout - Třicet svíček na dortu, který nabízí retrospektivní pohled do historie skupiny Wohnout. Snímek přinese zásadní milníky v třicetileté historii kapely i pohledy do zákulisí.",
+      "fingerprint": "94743a3b67e2e94543f576f266a6958a5b5a94c24e7fdd84d982d999c2a49469",
+      "id": "94743a3b67e2e94543f576f266a6958a5b5a94c24e7fdd84d982d999c2a49469",
+      "title_en": "\"Few would expect that from us\". Mattei Homola filmed the documentary Wohnout - Thirty Candles on a Cake",
+      "lead_en": "The premiere of the documentary Wohnout - Thirty candles on a cake will take place in Prague on Tuesday 15 December, offering a retrospective look at the history of the Wohnout group.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 1,
+        "security": 0,
+        "foreign_affairs": 3
+      },
+      "topics": [
+        "foreign_affairs"
+      ],
+      "primary_topic": "foreign_affairs",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    }
+  ]
 }

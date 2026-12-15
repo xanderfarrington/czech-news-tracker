@@ -1,7 +1,283 @@
 {
-  "updated_at_utc": "2026-12-14T14:22:44Z",
-  "count": 434,
+  "updated_at_utc": "2026-12-15T12:47:21Z",
+  "count": 445,
   "articles": [
+    {
+      "source": "Seznam Zpravy",
+      "url": "https://www.seznamzpravy.cz/clanek/audio-podcast-ptam-se-ja-cesko-po-kyberutoku-kdo-dalsi-je-v-ohrozeni-sef-svazu-prumyslu-odpovida-322965",
+      "published_utc": "2026-12-15T12:06:01Z",
+      "title_raw": "Česku by se postoj vlády nemusel vyplatit, říká Rafaj k vyjednávání v EU",
+      "lead_raw": "Vláda schválila další opatření na podporu průmyslu. Na kompenzace za drahou elektřinu pro energeticky náročné firmy stát vydá několik miliard korun.",
+      "fingerprint": "4c09d9390891fcc6a66a58906e7dc2e408ac4c58c5a45963b3ae536d1f8da550",
+      "id": "4c09d9390891fcc6a66a58906e7dc2e408ac4c58c5a45963b3ae536d1f8da550",
+      "title_en": "The Czech government's stance should not have paid off, says Rafaj for EU negotiations",
+      "lead_en": "The government has approved further measures to boost the industry, and the state will spend several billion crowns to offset the high cost of electricity for energy-intensive companies.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 4,
+        "security": 0,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "Aktualne.cz",
+      "url": "https://zpravy.aktualne.cz/domaci/kyberutok-na-vnitro-vedl-pres-server-policejniho-odboroveho-svazu-uvedl-metnar/r~aaa297444013a1e47be702c2a22fb187",
+      "published_utc": "2026-12-15T11:42:00Z",
+      "title_raw": "Kyberútok na vnitro vedl podle Metnara přes server odborů. Ty se záhy ohradily",
+      "lead_raw": "Kybernetický útok na ministerstvo vnitra směřoval podle ministra Lubomíra Metnara (ANO) na jeho úřad přes Nezávislý odborový svaz Policie ČR (NOS PČR). Metnar to uvedl po pondělním jednání Bezpečnostní rady státu.",
+      "fingerprint": "4c3c6ab8cd9d3706fb8989026e304932c6265ca48bc9b8f1fe2f305498b5002e",
+      "id": "4c3c6ab8cd9d3706fb8989026e304932c6265ca48bc9b8f1fe2f305498b5002e",
+      "title_en": "According to Metnar, the cyberattack went inland through the syndicate's server.",
+      "lead_en": "According to Interior Minister Lubomir Metnar (ANO), the cyberattack on the Ministry of Interior was directed to its office through the Independent Police Union of the Czech Republic (NOS PČR), Metnar said after Monday's meeting of the State Security Council.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 2,
+        "security": 6,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "security"
+      ],
+      "primary_topic": "security",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "Aktualne.cz",
+      "url": "https://zpravy.aktualne.cz/domaci/babis-vcasne-odpojeni-systemu-vnitra-zabranilo-paralyze-statu/r~aaa29f28a4e927ffc885e14395782530",
+      "published_utc": "2026-12-15T10:54:00Z",
+      "title_raw": "Babiš: Včasné odpojení systémů vnitra zabránilo paralýze státu",
+      "lead_raw": "Premiér Andrej Babiš (ANO) v úterý po zasedání Bezpečnostní rady státu ocenil tým ministerstva vnitra, že minulý týden odstavil systémy úřadu kvůli kybernetickému útoku. Zabránil podle něj paralýze státu včetně dopadů na bankovní sektor.",
+      "fingerprint": "a2873639701a6058985e9a7e3e05cde14367755bbca17d7641dba82fa3234b38",
+      "id": "a2873639701a6058985e9a7e3e05cde14367755bbca17d7641dba82fa3234b38",
+      "title_en": "Grandmother: Timely disconnection of internal systems prevented paralysis of the state",
+      "lead_en": "Prime Minister Andrej Babiš (ANO) on Tuesday, after the State Security Council meeting, praised the Interior Ministry team for shutting down the Office's systems last week due to a cyberattack, which he said prevented paralysis of the state, including impacts on the banking sector.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 2,
+        "security": 3,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "security"
+      ],
+      "primary_topic": "security",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "Aktualne.cz",
+      "url": "https://zpravy.aktualne.cz/domaci/pul-milionu-na-projekt-byvaleho-ministra-jeho-neaktivni-fond-si-rekl-o-mastnou-dotaci/r~aaa29240cbbe6969f5494e667038b378",
+      "published_utc": "2026-12-15T10:08:00Z",
+      "title_raw": "Půl milionu na projekt bývalého ministra. Jeho „neaktivní fond“ si řekl o mastnou dotaci",
+      "lead_raw": "Patří mezi nejznámější české kožní lékaře a krátce působil jako ministr zdravotnictví, než odstoupil kvůli svým kauzám. Nyní se jméno profesora Petra Arenbergera skloňuje v souvislosti se zvláštní žádostí o půlmilionovou dotaci.",
+      "fingerprint": "618db37b9d0daa78ab83ebfc501f70d19f4ae94c700039c910f0809f8ad5f771",
+      "id": "618db37b9d0daa78ab83ebfc501f70d19f4ae94c700039c910f0809f8ad5f771",
+      "title_en": "Half a million for the former minister's project.",
+      "lead_en": "He is one of the most famous Czech dermatologists and briefly served as Minister of Health before resigning due to his reasons.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 4,
+        "security": 0,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "Seznam Zpravy",
+      "url": "https://www.seznamzpravy.cz/clanek/domaci-zivot-v-cesku-stiznost-kramneho-kvuli-klicovemu-znaleckemu-posudku-ustavni-soud-odmitl-322962",
+      "published_utc": "2026-12-15T09:24:22Z",
+      "title_raw": "Stížnost Kramného kvůli klíčovému znaleckému posudku Ústavní soud odmítl",
+      "lead_raw": "Stížnost Petra Kramného, který dostal trest 28 let vězení za vraždu své ženy a dcery, Ústavní soud zamítl. Muž si stěžoval na klíčový posudek českobudějovické nemocnice.",
+      "fingerprint": "bda06d7dec796b1eb096889645d7b92cccbe37439d2f7574d83c03a69aa2e22a",
+      "id": "bda06d7dec796b1eb096889645d7b92cccbe37439d2f7574d83c03a69aa2e22a",
+      "title_en": "Kramn's complaint on the basis of a key expert opinion was rejected by the Constitutional Court.",
+      "lead_en": "The complaint of Peter Kramny, who was sentenced to 28 years in prison for the murder of his wife and daughter, was rejected by the Constitutional Court.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 8,
+        "security": 0,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "Aktualne.cz",
+      "url": "https://magazin.aktualne.cz/kultura/to-by-od-nas-cekal-malokdo-matej-homola-natocil-dokument-wohnout-tricet-svicek-na-dortu/r~aaa29ab498204915bd9325276b5e89ed",
+      "published_utc": "2026-12-15T08:58:00Z",
+      "title_raw": "\"To by od nás čekal málokdo.\" Matěj Homola natočil dokument Wohnout - Třicet svíček na dortu",
+      "lead_raw": "V Praze se v úterý 15.prosince uskuteční premiéra dokumentu Wohnout - Třicet svíček na dortu, který nabízí retrospektivní pohled do historie skupiny Wohnout. Snímek přinese zásadní milníky v třicetileté historii kapely i pohledy do zákulisí.",
+      "fingerprint": "94743a3b67e2e94543f576f266a6958a5b5a94c24e7fdd84d982d999c2a49469",
+      "id": "94743a3b67e2e94543f576f266a6958a5b5a94c24e7fdd84d982d999c2a49469",
+      "title_en": "\"Few would expect that from us\". Mattei Homola filmed the documentary Wohnout - Thirty Candles on a Cake",
+      "lead_en": "The premiere of the documentary Wohnout - Thirty candles on a cake will take place in Prague on Tuesday 15 December, offering a retrospective look at the history of the Wohnout group.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 1,
+        "security": 0,
+        "foreign_affairs": 3
+      },
+      "topics": [
+        "foreign_affairs"
+      ],
+      "primary_topic": "foreign_affairs",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "Seznam Zpravy",
+      "url": "https://www.seznamzpravy.cz/clanek/zahranicni-venezuelska-prezidentka-dala-milost-vic-nez-tisicovce-veznu-322948",
+      "published_utc": "2026-12-15T06:34:28Z",
+      "title_raw": "Venezuelská prezidentka dala milost více než tisícovce vězňů",
+      "lead_raw": "Udělení milosti prozatímní prezidentkou Venezuely se týká vězňů stíhaných nebo odsouzených kvůli politickému násilí. Podle prezidentky jde o největší milost v historii.",
+      "fingerprint": "bebc8292cea4403f54deace64f0e604ff4d8164a0e909dddd8bb1630d72273d1",
+      "id": "bebc8292cea4403f54deace64f0e604ff4d8164a0e909dddd8bb1630d72273d1",
+      "title_en": "The Venezuelan president has pardoned more than a thousand prisoners",
+      "lead_en": "The temporary pardon granted by the president of Venezuela to prisoners prosecuted or convicted of political violence is the largest such pardon in history.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 5,
+        "security": 0,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "CT24",
+      "url": "https://ct24.ceskatelevize.cz/clanek/domaci/bezpecnostni-rada-statu-projedna-okolnosti-kyberutoku-na-ministerstvo-vnitra-380482",
+      "published_utc": "2026-12-15T04:43:58Z",
+      "title_raw": "Není jasné, kdo stojí za kyberútokem na vnitro, ale lze to tušit, řekl Babiš",
+      "lead_raw": "Premiér Andrej Babiš (ANO) po jednání Bezpečnostní rady státu poděkoval týmu ministerstva vnitra (MV), že minulý týden odstavil systémy kvůli kyberútoku na resort. Ministr vnitra Lubomír Metnar (ANO) oznámil, že útok byl veden skrze Nezávislý odborový svaz Policie ČR.",
+      "fingerprint": "fa67e1d91edafc0b069dfa3ec6a594dd5779288a4d4e1e712fbd61f6a80bf76d",
+      "id": "fa67e1d91edafc0b069dfa3ec6a594dd5779288a4d4e1e712fbd61f6a80bf76d",
+      "title_en": "It's not clear who's behind the cyberattack on the inside, but you can tell, Grandma said.",
+      "lead_en": "Prime Minister Andrej Babiš (ANO) thanked the Ministry of Interior (MV) team after the meeting of the State Security Council for shutting down the systems last week due to a cyber attack on the resort.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 3,
+        "security": 6,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "security",
+        "politics"
+      ],
+      "primary_topic": "security",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "CT24",
+      "url": "https://ct24.ceskatelevize.cz/clanek/svet/venezuelska-prezidentka-oznamila-milost-pro-vice-nez-tisicovku-lidi-380483",
+      "published_utc": "2026-12-15T04:02:42Z",
+      "title_raw": "Venezuelská prezidentka oznámila milost pro více než tisícovku lidí",
+      "lead_raw": "Prozatímní venezuelská prezidentka Delcy Rodríguezová oznámila omilostnění více než tisícovky lidí, které označila za stíhané, případně odsouzené kvůli politickému násilí a destabilizaci. V noci na úterý o tom informovala agentura Reuters.",
+      "fingerprint": "8529f97b5fe8c539d84e7477986839e022d53762007ec1f566d251c231aeb835",
+      "id": "8529f97b5fe8c539d84e7477986839e022d53762007ec1f566d251c231aeb835",
+      "title_en": "The Venezuelan president has declared grace for more than a thousand people",
+      "lead_en": "Interim Venezuelan President Delcy Rodríguez has announced the pardon of more than a thousand people she described as being prosecuted or convicted for political violence and destabilization, Reuters reported on Tuesday night.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 5,
+        "security": 0,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "iROZHLAS (Domestic)",
+      "url": "https://www.irozhlas.cz/zpravy-domov/kdo-jsou-vladni-hvezdy-pesaci-a-ohrozeni-ministri-vysvedceni-clenu-babisova_2612150500_jgr",
+      "published_utc": "2026-12-15T04:00:00Z",
+      "title_raw": "Kdo jsou vládní hvězdy, pěšáci a ohrožení ministři? Vysvědčení členů Babišova kabinetu po roce u moci",
+      "lead_raw": "Ministři třetí vlády Andreje Babiše (ANO) se ujali úřadů přesně před rokem. Z hlediska toho, kolik se jich zatím vyměnilo, je nynější kabinet etalonem stability.",
+      "fingerprint": "62de59ea6856ce5918a50ee8af93cdf27c0d280370876941c55899f7cf08e4fa",
+      "id": "62de59ea6856ce5918a50ee8af93cdf27c0d280370876941c55899f7cf08e4fa",
+      "title_en": "Who are the government stars, the infantry and the threatening ministers?",
+      "lead_en": "Ministers of the third government of Andrei Babiš (ANO) took office exactly a year ago, and in terms of the number of exchanges so far, the current cabinet is a benchmark for stability.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 12,
+        "security": 0,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "CT24",
+      "url": "https://ct24.ceskatelevize.cz/clanek/regiony/drony-by-mohly-odhalovat-ridice-kteri-nedodrzuji-bezpecnou-vzdalenost-380476",
+      "published_utc": "2026-12-14T21:25:15Z",
+      "title_raw": "Drony by mohly odhalovat řidiče, kteří nedodržují bezpečnou vzdálenost",
+      "lead_raw": "Novou technologii na měření bezpečné vzdálenosti mezi vozidly testují ve spolupráci s Policií ČR odborníci z Brna. Podle dopravního průzkumu pojišťoven byl loni nedostatečný odstup sedmou nejčastější příčinou nehod.",
+      "fingerprint": "91b7307246ab84f43f19776f975797350aaba039ce9803d04de1c70820fe6df0",
+      "id": "91b7307246ab84f43f19776f975797350aaba039ce9803d04de1c70820fe6df0",
+      "title_en": "Drones could detect drivers who don't keep a safe distance",
+      "lead_en": "A new technology for measuring safe distance between vehicles is being tested by experts from Brno in cooperation with the Czech Police.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 0,
+        "security": 3,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "security"
+      ],
+      "primary_topic": "security",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
     {
       "source": "Seznam Zpravy",
       "url": "https://www.seznamzpravy.cz/clanek/domaci-kauzy-kvuli-stretu-zajmu-ma-cesko-vratit-412-milionu-korun-ministerstvo-poda-zalobu-322906",
