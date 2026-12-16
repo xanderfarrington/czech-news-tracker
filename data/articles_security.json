@@ -1,8 +1,163 @@
 {
-  "updated_at_utc": "2026-12-15T12:47:21Z",
+  "updated_at_utc": "2026-12-16T07:01:44Z",
   "topic": "security",
-  "count": 17,
+  "count": 18,
   "articles": [
+    {
+      "source": "iROZHLAS (Domestic)",
+      "url": "https://www.irozhlas.cz/zpravy-domov/sabotaz-spionaz-expertka-analyzuje-kyberutok-na-cesko-i-jak-se-stava-ai_2612160600_cen",
+      "published_utc": "2026-12-16T05:00:00Z",
+      "title_raw": "Sabotáž, špionáž...? Expertka analyzuje kyberútok na Česko i to, jak se stává AI komplicem hackerů",
+      "lead_raw": "Hodiny od totální paralýzy – slova premiéra Babiše. Česku zavařili hackeři.",
+      "fingerprint": "2bdaac7d4f4405e2843ed06641784ddea11aaf16db2bfc5258f3078d2cd54fb4",
+      "id": "2bdaac7d4f4405e2843ed06641784ddea11aaf16db2bfc5258f3078d2cd54fb4",
+      "title_en": "Sabotage, espionage... an expert analyzes a cyberattack on the Czech Republic and how AI becomes an accomplice to hackers",
+      "lead_en": "Hours of total paralysis from the words of Prime Minister Babiš, the Czech Republic was seized by hackers.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 1,
+        "security": 9,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "security"
+      ],
+      "primary_topic": "security",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "Seznam Zpravy",
+      "url": "https://www.seznamzpravy.cz/clanek/audio-podcast-5-59-babis-nechce-nest-odpovednost-ale-vladne-uz-rok-rika-novinar-ke-kyberutoku-323016",
+      "published_utc": "2026-12-16T04:59:00Z",
+      "title_raw": "Česko vs. kyberútoky. Z bezpečnostních kruhů znějí varování před průšvihem",
+      "lead_raw": "Rozsáhlý kybernetický útok na ministerstvo vnitra odhalil zranitelnost klíčových systémů českého státu. Kdo nese za zjevně nedostatečné zabezpečení odpovědnost?",
+      "fingerprint": "8cb62f680c936068d938f5e9cb6354153b031f58aef190bed0b66c91bf7698e5",
+      "id": "8cb62f680c936068d938f5e9cb6354153b031f58aef190bed0b66c91bf7698e5",
+      "title_en": "Czech Republic vs. cyberattacks.",
+      "lead_en": "A large-scale cyberattack on the Interior Ministry has exposed the vulnerability of the Czech state's key systems.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 1,
+        "security": 10,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "security"
+      ],
+      "primary_topic": "security",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "Aktualne.cz",
+      "url": "https://magazin.aktualne.cz/mesto-na-sudu-se-strelnym-prachem-pribeh-srbskeho-barice-za-plotem-municky/r~aaa290077a9880c08a993487f1b7597a",
+      "published_utc": "2026-12-16T04:59:00Z",
+      "title_raw": "Město na sudu se střelným prachem. Příběh srbského Bariče za plotem muničky",
+      "lead_raw": "Než srbským Baričem minulou sobotu otřásla ničivá exploze, býval symbolem poklidného života u řeky Sávy. Poválečná roztržka mezi Titem a Stalinem ale všechno změnila – strach ze sovětské invaze odstartoval masivní zbrojení a proměnil někdejší vinařskou obec v obří muniční továrnu.",
+      "fingerprint": "eed222b27a6cb462fe7c5d79303750f53686bbff7e342529e58500bbd37279e3",
+      "id": "eed222b27a6cb462fe7c5d79303750f53686bbff7e342529e58500bbd37279e3",
+      "title_en": "A city on a barrel of gunpowder.",
+      "lead_en": "Before a devastating explosion shook the Serbian Baric last Saturday, he was a symbol of peaceful life on the Sava River.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 0,
+        "security": 8,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "security"
+      ],
+      "primary_topic": "security",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "iROZHLAS (Domestic)",
+      "url": "https://www.irozhlas.cz/zpravy-domov/snemovna-schvalila-plan-zahranicnich-misi-pocet-vojaku-na-obranu-vychodniho_2612152014_elv",
+      "published_utc": "2026-12-15T19:14:00Z",
+      "title_raw": "Sněmovna schválila plán zahraničních misí. Počet vojáků na obranu východního křídla NATO klesne",
+      "lead_raw": "Na obranu východního křídla NATO bude moci Česko nasadit v následujících dvou letech nejvýše 1600 vojáků místo dosavadních až 2000. Vládní plán zahraničních misí české armády v úterý po odkladu schválila Sněmovna i hlasy opozičních poslanců navzdory jejich výhradám.",
+      "fingerprint": "24abecbc0476fc1ca8fe228e9a771002880b98cdcd25611215af6c7918e677f5",
+      "id": "24abecbc0476fc1ca8fe228e9a771002880b98cdcd25611215af6c7918e677f5",
+      "title_en": "The House has approved a plan for foreign missions, and the number of troops deployed to defend NATO's eastern wing is falling.",
+      "lead_en": "In the next two years, the Czech Republic will be able to deploy up to 1,600 troops to defend NATO's eastern flank, instead of the Czech army's foreign missions government plan, which was approved by the House of Representatives on Tuesday, despite reservations.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 7,
+        "security": 9,
+        "foreign_affairs": 4
+      },
+      "topics": [
+        "security",
+        "politics",
+        "foreign_affairs"
+      ],
+      "primary_topic": "security",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "Seznam Zpravy",
+      "url": "https://www.seznamzpravy.cz/clanek/domaci-politika-pocet-ceskych-vojaku-vyclenenych-k-obrane-vychodniho-kridla-nato-klesne-323032",
+      "published_utc": "2026-12-15T18:34:58Z",
+      "title_raw": "Počet českých vojáků vyčleněných k obraně východního křídla NATO klesne",
+      "lead_raw": "Sněmovna schválila zahraniční mise armády se snížením počtu vojáků pro východní křídlo NATO. V plánu už není mise vojenské policie na Ukrajině.",
+      "fingerprint": "3ab617e285c3c3c8ed6cd91c8d1fe9042678b0bfde7991b51ec509e0b5dc8da6",
+      "id": "3ab617e285c3c3c8ed6cd91c8d1fe9042678b0bfde7991b51ec509e0b5dc8da6",
+      "title_en": "The number of Czech troops deployed to defend NATO's eastern flank is falling",
+      "lead_en": "The House has approved a foreign military mission to reduce the number of troops for NATO's eastern wing.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 1,
+        "security": 9,
+        "foreign_affairs": 4
+      },
+      "topics": [
+        "security",
+        "foreign_affairs"
+      ],
+      "primary_topic": "security",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "CT24",
+      "url": "https://ct24.ceskatelevize.cz/clanek/domaci/snemovna-ma-na-programu-zahranicni-mise-armady-380494",
+      "published_utc": "2026-12-15T13:02:35Z",
+      "title_raw": "Sněmovna schválila snížení počtu vojáků pro východní křídlo NATO",
+      "lead_raw": "Na obranu východního křídla NATO bude moci Česko nasadit v následujících dvou letech nejvýše 1600 vojáků místo dosavadních až 2000. Vládní plán zahraničních misí tuzemské armády v úterý po odkladu schválila sněmovna i hlasy opozičních poslanců navzdory jejich výhradám.",
+      "fingerprint": "0d83af3252db36ae6d8e5e1078bba45705e7465a1bcb2987d87921387dc9fb77",
+      "id": "0d83af3252db36ae6d8e5e1078bba45705e7465a1bcb2987d87921387dc9fb77",
+      "title_en": "Parliament approved a reduction in the number of troops for NATO's eastern wing",
+      "lead_en": "In the next two years, the Czech Republic will be able to deploy up to 1,600 troops to defend NATO's eastern flank, instead of up to 2000 troops. The government's plan for foreign military missions was approved by both the House and the opposition MPs on Tuesday, despite their reservations.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 7,
+        "security": 6,
+        "foreign_affairs": 4
+      },
+      "topics": [
+        "politics",
+        "security",
+        "foreign_affairs"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
     {
       "source": "Aktualne.cz",
       "url": "https://zpravy.aktualne.cz/domaci/kyberutok-na-vnitro-vedl-pres-server-policejniho-odboroveho-svazu-uvedl-metnar/r~aaa297444013a1e47be702c2a22fb187",
@@ -302,134 +457,6 @@
         "security"
       ],
       "primary_topic": "security",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "CT24",
-      "url": "https://ct24.ceskatelevize.cz/clanek/domaci/sluzby-omezene-kvuli-kyberutoku-budou-od-pondeli-fungovat-normalne-sdelilo-vnitro-380450",
-      "published_utc": "2026-12-13T20:38:58Z",
-      "title_raw": "Služby omezené kvůli kyberútoku budou od pondělí fungovat normálně, sdělilo vnitro",
-      "lead_raw": "Služby, které ministerstvo vnitra od čtvrtka omezilo kvůli kybernetickému útoku, by měly od pondělí fungovat bez problémů. Po nedělním jednání krizového štábu to České televizi potvrdila mluvčí úřadu Adéla Dittmannová.",
-      "fingerprint": "09acac504ab70c29646f76551d3bf4ac197e20c2074cf6bb613eb2f29d9b1446",
-      "id": "09acac504ab70c29646f76551d3bf4ac197e20c2074cf6bb613eb2f29d9b1446",
-      "title_en": "Services restricted by the cyberattack will operate normally from Monday, Interior said.",
-      "lead_en": "The services that the Ministry of Interior has restricted since Thursday due to the cyber attack should operate smoothly from Monday, according to Czech TV spokeswoman Adele Dittmann.",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 1,
-        "security": 4,
-        "foreign_affairs": 0
-      },
-      "topics": [
-        "security"
-      ],
-      "primary_topic": "security",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "iROZHLAS (Domestic)",
-      "url": "https://www.irozhlas.cz/zpravy-domov/sluzby-omezene-kvuli-kyberutoku-mely-od-pondeli-fungovat-bez-problemu-uvedlo_2612132131_elv",
-      "published_utc": "2026-12-13T20:31:00Z",
-      "title_raw": "Služby omezené kvůli kyberútoku by měly od pondělí fungovat bez problémů, uvedlo ministerstvo vnitra",
-      "lead_raw": "Služby, které ministerstvo vnitra od čtvrtka omezilo kvůli kybernetickému útoku, by měly od pondělí fungovat bez problémů. Po nedělním jednání krizového štábu to České televizi potvrdila mluvčí úřadu Adéla Dittmannová.",
-      "fingerprint": "174feeb280b0b1291c517e3ea750ea7190c4f07e80c72e71d66d4e88490af181",
-      "id": "174feeb280b0b1291c517e3ea750ea7190c4f07e80c72e71d66d4e88490af181",
-      "title_en": "Services restricted by the cyberattack should operate smoothly from Monday, Interior Ministry said",
-      "lead_en": "The services that the Ministry of Interior has restricted since Thursday due to the cyber attack should operate smoothly from Monday, according to Czech TV spokeswoman Adele Dittmann.",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 4,
-        "security": 4,
-        "foreign_affairs": 0
-      },
-      "topics": [
-        "politics",
-        "security"
-      ],
-      "primary_topic": "politics",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "Seznam Zpravy",
-      "url": "https://www.seznamzpravy.cz/clanek/domaci-zivot-v-cesku-sluzby-odstavene-kvuli-kyberutoku-maji-od-pondeli-fungovat-bez-problemu-322829",
-      "published_utc": "2026-12-13T20:24:39Z",
-      "title_raw": "Služby odstavené kvůli kyberútoku mají od pondělí fungovat bez problémů",
-      "lead_raw": "Mluvčí ministerstva vnitra Adéla Dittmannová České televizi potvrdila, že služby omezené kvůli kyberútoku by měly od pondělí opět plně fungovat. Nadále zůstává odstavená cizinecká agenda.",
-      "fingerprint": "de1eb5b5e4c252e5a554e254870a6e35e439d97fca066d0f2a5140ee6e324f5c",
-      "id": "de1eb5b5e4c252e5a554e254870a6e35e439d97fca066d0f2a5140ee6e324f5c",
-      "title_en": "The services suspended due to the cyberattack will operate smoothly from Monday.",
-      "lead_en": "Interior Ministry spokeswoman Adele Dittmann confirmed that services restricted by the cyberattack should be fully operational again from Monday.",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 1,
-        "security": 4,
-        "foreign_affairs": 0
-      },
-      "topics": [
-        "security"
-      ],
-      "primary_topic": "security",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "CT24",
-      "url": "https://ct24.ceskatelevize.cz/clanek/domaci/pospisil-vytyka-vlade-posouvani-dulezitych-projektu-v-obrane-gregor-argumentuje-vydaji-nad-dve-380448",
-      "published_utc": "2026-12-13T18:32:36Z",
-      "title_raw": "Pospíšil vytýká vládě posouvání důležitých projektů v obraně. Gregor argumentuje výdaji nad dvě procenta HDP",
-      "lead_raw": "„Jsme první vládou v historii České republiky, která dala výdaje na obranu nad dvě procenta HDP,“ uvedl v Duelu ČT24 místopředseda poslaneckého klubu Motoristů Matěj Gregor. Podle opozičního poslance a místopředsedy TOP 09 Jiřího Pospíšila vláda nebere dostatečně vážně bezpečnostní hrozby.",
-      "fingerprint": "158e2f99a1f9ffaea96c4de88515f8fd8001e9b95fe73972fdb1d804bfe1f7fe",
-      "id": "158e2f99a1f9ffaea96c4de88515f8fd8001e9b95fe73972fdb1d804bfe1f7fe",
-      "title_en": "He accused the government of accelerating the shift in important defense projects.",
-      "lead_en": "We are the first government in the history of the Czech Republic to spend more than 2% of GDP on defence, said Matěj Gregor, deputy chairman of the Parliamentary Motorists' Club in Duel ČT24.",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 6,
-        "security": 6,
-        "foreign_affairs": 0
-      },
-      "topics": [
-        "politics",
-        "security"
-      ],
-      "primary_topic": "politics",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "iROZHLAS (Domestic)",
-      "url": "https://www.irozhlas.cz/zpravy-domov/digitalni-fiasko-vlady-nebo-neschopnost-zaplatit-odborniky-opozice-kritizuje_2612131506_elv",
-      "published_utc": "2026-12-13T14:06:00Z",
-      "title_raw": "Digitální fiasko vlády nebo neschopnost zaplatit odborníky. Opozice kritizuje Babišovy útoky na NÚKIB",
-      "lead_raw": "Opoziční ODS či Starostové a nezávislí (STAN) kritizují nedělní útoky premiéra Andreje Babiše (ANO) na Národní úřad pro kybernetickou a informační bezpečnost (NÚKIB). Babiš v neděli řekl, že úřad dostatečně nepomáhá s bojem proti kyberútokům a je to byrokratický orgán.",
-      "fingerprint": "eacb6960902672e2820eea06a5f2d1feb8b83c6b7d26250c4b195434a24cf5fb",
-      "id": "eacb6960902672e2820eea06a5f2d1feb8b83c6b7d26250c4b195434a24cf5fb",
-      "title_en": "Digital fiasco of the government or inability to pay experts.",
-      "lead_en": "Opposition ODS or the Stations and Independent (STAN) criticize Prime Minister Andrey Babiš's (ANO) Sunday attacks on the National Cyber and Information Security Office (NÚKIB).",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 8,
-        "security": 7,
-        "foreign_affairs": 0
-      },
-      "topics": [
-        "politics",
-        "security"
-      ],
-      "primary_topic": "politics",
       "czech_related": true,
       "classification_version": "v3",
       "translation_provider": "nllb200",

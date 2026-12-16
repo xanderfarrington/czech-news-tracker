@@ -1,8 +1,139 @@
 {
-  "updated_at_utc": "2026-12-15T12:47:21Z",
+  "updated_at_utc": "2026-12-16T07:01:44Z",
   "topic": "foreign_affairs",
-  "count": 1,
+  "count": 6,
   "articles": [
+    {
+      "source": "CT24",
+      "url": "https://ct24.ceskatelevize.cz/clanek/svet/usa-zaluji-muze-ze-pomohl-ruske-bance-ovladnout-ceskou-ocelarnu-a-obejit-sankce-380512",
+      "published_utc": "2026-12-15T19:20:29Z",
+      "title_raw": "USA žalují muže, že pomohl ruské bance ovládnout českou ocelárnu a obejít sankce",
+      "lead_raw": "Americká velká porota obžalovala ruského a amerického občana Antona Zalesova, který podle ní pomáhal ruské státní bance VEB skrytě ovládnout českou ocelářskou firmu. Oznámilo to v pondělí americké ministerstvo spravedlnosti, českou společnost ve zprávě nejmenovalo.",
+      "fingerprint": "385f370ff51dcaeaf21d9646324b4fd4163b01e2df43d8cdbd908ee23f974501",
+      "id": "385f370ff51dcaeaf21d9646324b4fd4163b01e2df43d8cdbd908ee23f974501",
+      "title_en": "The U.S. is suing a man for helping a Russian bank take control of a Czech steel plant and circumvent sanctions.",
+      "lead_en": "A U.S. grand jury indicted Russian and U.S. citizen Anton Zalesov, who she said helped Russian state bank VEB secretly control a Czech steel company, the U.S. Justice Department said Monday, not naming the Czech company in the report.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 1,
+        "security": 0,
+        "foreign_affairs": 3
+      },
+      "topics": [
+        "foreign_affairs"
+      ],
+      "primary_topic": "foreign_affairs",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "iROZHLAS (Domestic)",
+      "url": "https://www.irozhlas.cz/zpravy-domov/snemovna-schvalila-plan-zahranicnich-misi-pocet-vojaku-na-obranu-vychodniho_2612152014_elv",
+      "published_utc": "2026-12-15T19:14:00Z",
+      "title_raw": "Sněmovna schválila plán zahraničních misí. Počet vojáků na obranu východního křídla NATO klesne",
+      "lead_raw": "Na obranu východního křídla NATO bude moci Česko nasadit v následujících dvou letech nejvýše 1600 vojáků místo dosavadních až 2000. Vládní plán zahraničních misí české armády v úterý po odkladu schválila Sněmovna i hlasy opozičních poslanců navzdory jejich výhradám.",
+      "fingerprint": "24abecbc0476fc1ca8fe228e9a771002880b98cdcd25611215af6c7918e677f5",
+      "id": "24abecbc0476fc1ca8fe228e9a771002880b98cdcd25611215af6c7918e677f5",
+      "title_en": "The House has approved a plan for foreign missions, and the number of troops deployed to defend NATO's eastern wing is falling.",
+      "lead_en": "In the next two years, the Czech Republic will be able to deploy up to 1,600 troops to defend NATO's eastern flank, instead of the Czech army's foreign missions government plan, which was approved by the House of Representatives on Tuesday, despite reservations.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 7,
+        "security": 9,
+        "foreign_affairs": 4
+      },
+      "topics": [
+        "security",
+        "politics",
+        "foreign_affairs"
+      ],
+      "primary_topic": "security",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "Seznam Zpravy",
+      "url": "https://www.seznamzpravy.cz/clanek/domaci-politika-pocet-ceskych-vojaku-vyclenenych-k-obrane-vychodniho-kridla-nato-klesne-323032",
+      "published_utc": "2026-12-15T18:34:58Z",
+      "title_raw": "Počet českých vojáků vyčleněných k obraně východního křídla NATO klesne",
+      "lead_raw": "Sněmovna schválila zahraniční mise armády se snížením počtu vojáků pro východní křídlo NATO. V plánu už není mise vojenské policie na Ukrajině.",
+      "fingerprint": "3ab617e285c3c3c8ed6cd91c8d1fe9042678b0bfde7991b51ec509e0b5dc8da6",
+      "id": "3ab617e285c3c3c8ed6cd91c8d1fe9042678b0bfde7991b51ec509e0b5dc8da6",
+      "title_en": "The number of Czech troops deployed to defend NATO's eastern flank is falling",
+      "lead_en": "The House has approved a foreign military mission to reduce the number of troops for NATO's eastern wing.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 1,
+        "security": 9,
+        "foreign_affairs": 4
+      },
+      "topics": [
+        "security",
+        "foreign_affairs"
+      ],
+      "primary_topic": "security",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "iROZHLAS (World)",
+      "url": "https://www.irozhlas.cz/zpravy-svet/slovensko-nakonec-nezrusi-korupcni-trestny-cin-snemovna-neprolomila-veto_2612151855_elv",
+      "published_utc": "2026-12-15T17:55:00Z",
+      "title_raw": "Slovensko nakonec nezruší korupční trestný čin. Sněmovna neprolomila veto prezidenta Pellegriniho",
+      "lead_raw": "Slovensko nezruší jeden z korupčních trestných činů, jak o tom na začátku prosince rozhodla sněmovna. Ta v této záležitosti podle očekávání neprolomila veto prezidenta Pellegriniho.",
+      "fingerprint": "b51b78c38164986be34f5b380a9b2781cab0e125e4c9ae546d19f82cda1ec5c0",
+      "id": "b51b78c38164986be34f5b380a9b2781cab0e125e4c9ae546d19f82cda1ec5c0",
+      "title_en": "Slovakia will ultimately not abolish corruption.",
+      "lead_en": "Slovakia will not abolish one of the corruption offences, as decided by the House at the beginning of December, which did not violate President Pellegrini's veto in this matter.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 8,
+        "security": 0,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics",
+        "foreign_affairs"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "CT24",
+      "url": "https://ct24.ceskatelevize.cz/clanek/domaci/snemovna-ma-na-programu-zahranicni-mise-armady-380494",
+      "published_utc": "2026-12-15T13:02:35Z",
+      "title_raw": "Sněmovna schválila snížení počtu vojáků pro východní křídlo NATO",
+      "lead_raw": "Na obranu východního křídla NATO bude moci Česko nasadit v následujících dvou letech nejvýše 1600 vojáků místo dosavadních až 2000. Vládní plán zahraničních misí tuzemské armády v úterý po odkladu schválila sněmovna i hlasy opozičních poslanců navzdory jejich výhradám.",
+      "fingerprint": "0d83af3252db36ae6d8e5e1078bba45705e7465a1bcb2987d87921387dc9fb77",
+      "id": "0d83af3252db36ae6d8e5e1078bba45705e7465a1bcb2987d87921387dc9fb77",
+      "title_en": "Parliament approved a reduction in the number of troops for NATO's eastern wing",
+      "lead_en": "In the next two years, the Czech Republic will be able to deploy up to 1,600 troops to defend NATO's eastern flank, instead of up to 2000 troops. The government's plan for foreign military missions was approved by both the House and the opposition MPs on Tuesday, despite their reservations.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 7,
+        "security": 6,
+        "foreign_affairs": 4
+      },
+      "topics": [
+        "politics",
+        "security",
+        "foreign_affairs"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
     {
       "source": "Aktualne.cz",
       "url": "https://magazin.aktualne.cz/kultura/to-by-od-nas-cekal-malokdo-matej-homola-natocil-dokument-wohnout-tricet-svicek-na-dortu/r~aaa29ab498204915bd9325276b5e89ed",

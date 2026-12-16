@@ -1,7 +1,488 @@
 {
-  "updated_at_utc": "2026-12-15T12:47:21Z",
-  "count": 445,
+  "updated_at_utc": "2026-12-16T07:01:44Z",
+  "count": 465,
   "articles": [
+    {
+      "source": "iROZHLAS (Domestic)",
+      "url": "https://www.irozhlas.cz/zpravy-domov/mame-jine-cesty-ale-spolecne-cile-jaka-je-budoucnost-cernozelene-aliance-piratu_2612160700_kvr",
+      "published_utc": "2026-12-16T06:00:00Z",
+      "title_raw": "‚Máme jiné cesty, ale společné cíle.‘ Jaká je budoucnost černozelené aliance Pirátů a Zelených?",
+      "lead_raw": "V loňských sněmovních volbách zaujali Piráti a Zelení společně 9 procent voličů. Kromě liberálních hodnot a programových průniků tak už rok sdílí společný poslanecký klub.",
+      "fingerprint": "33c3f18a2722b1006ba24d7e212079a99f484145ce4bbbe62d684cf7ca3e137b",
+      "id": "33c3f18a2722b1006ba24d7e212079a99f484145ce4bbbe62d684cf7ca3e137b",
+      "title_en": "We have different paths, but common goals. What is the future of the Black and Green Pirate Alliance?",
+      "lead_en": "In last year's parliamentary elections, Pirates and Greens collectively won 9 percent of the vote.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 3,
+        "security": 0,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "Seznam Zpravy",
+      "url": "https://www.seznamzpravy.cz/clanek/audio-podcast-vlevo-dole-rok-babisovy-vlady-vitezkou-je-alena-schillerova-322999",
+      "published_utc": "2026-12-16T05:20:00Z",
+      "title_raw": "Rok Babišovy vlády: Vítězkou je Alena Schillerová",
+      "lead_raw": "Když premiér Andrej Babiš v pondělí po roce vládnutí hodnotil svůj kabinet, skoro to vypadalo, jako by už Česko bylo jím slibovaná „nejlepší země na planetě“.",
+      "fingerprint": "9c55ec31a0f426e0a927a410d983d448ed9f57697a05e186e28c5233e3215407",
+      "id": "9c55ec31a0f426e0a927a410d983d448ed9f57697a05e186e28c5233e3215407",
+      "title_en": "The year of Babis ' reign: winner is Alena Schiller",
+      "lead_en": "When Prime Minister Andrej Babiš reviewed his cabinet on Monday after a year in office, it almost looked as if the Czech Republic had already been promised the best country on the planet.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 6,
+        "security": 0,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "Seznam Zpravy",
+      "url": "https://www.seznamzpravy.cz/clanek/zahranicni-putin-chce-mir-zelenskyj-nikoli-mel-by-odstoupit-rekl-trump-323043",
+      "published_utc": "2026-12-16T05:19:26Z",
+      "title_raw": "Putin chce mír, Zelenskyj nikoli, měl by odstoupit, řekl Trump",
+      "lead_raw": "Americký prezident po summitu G20 prohlásil, že Vladimir Putin usiluje o mírovou dohodu, zatímco Volodymyr Zelenskyj nikoli. Zároveň vyzval ukrajinského prezidenta, aby ještě během války vypsal volby a odstoupil z funkce.",
+      "fingerprint": "a689a2dab11a659bc374e3bf3cb67520f7d015d7824384b8d862f22dde671c09",
+      "id": "a689a2dab11a659bc374e3bf3cb67520f7d015d7824384b8d862f22dde671c09",
+      "title_en": "Putin wants peace, Zelensky doesn't, he should step down, Trump said",
+      "lead_en": "After the G20 summit, the U.S. president said that Vladimir Putin was seeking a peace deal, while Volodymyr Zelenskyy was not. He also urged the Ukrainian president to hold elections and resign during the war.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 3,
+        "security": 0,
+        "foreign_affairs": 1
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "iROZHLAS (Domestic)",
+      "url": "https://www.irozhlas.cz/zpravy-domov/sabotaz-spionaz-expertka-analyzuje-kyberutok-na-cesko-i-jak-se-stava-ai_2612160600_cen",
+      "published_utc": "2026-12-16T05:00:00Z",
+      "title_raw": "Sabotáž, špionáž...? Expertka analyzuje kyberútok na Česko i to, jak se stává AI komplicem hackerů",
+      "lead_raw": "Hodiny od totální paralýzy – slova premiéra Babiše. Česku zavařili hackeři.",
+      "fingerprint": "2bdaac7d4f4405e2843ed06641784ddea11aaf16db2bfc5258f3078d2cd54fb4",
+      "id": "2bdaac7d4f4405e2843ed06641784ddea11aaf16db2bfc5258f3078d2cd54fb4",
+      "title_en": "Sabotage, espionage... an expert analyzes a cyberattack on the Czech Republic and how AI becomes an accomplice to hackers",
+      "lead_en": "Hours of total paralysis from the words of Prime Minister Babiš, the Czech Republic was seized by hackers.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 1,
+        "security": 9,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "security"
+      ],
+      "primary_topic": "security",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "Seznam Zpravy",
+      "url": "https://www.seznamzpravy.cz/clanek/audio-podcast-5-59-babis-nechce-nest-odpovednost-ale-vladne-uz-rok-rika-novinar-ke-kyberutoku-323016",
+      "published_utc": "2026-12-16T04:59:00Z",
+      "title_raw": "Česko vs. kyberútoky. Z bezpečnostních kruhů znějí varování před průšvihem",
+      "lead_raw": "Rozsáhlý kybernetický útok na ministerstvo vnitra odhalil zranitelnost klíčových systémů českého státu. Kdo nese za zjevně nedostatečné zabezpečení odpovědnost?",
+      "fingerprint": "8cb62f680c936068d938f5e9cb6354153b031f58aef190bed0b66c91bf7698e5",
+      "id": "8cb62f680c936068d938f5e9cb6354153b031f58aef190bed0b66c91bf7698e5",
+      "title_en": "Czech Republic vs. cyberattacks.",
+      "lead_en": "A large-scale cyberattack on the Interior Ministry has exposed the vulnerability of the Czech state's key systems.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 1,
+        "security": 10,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "security"
+      ],
+      "primary_topic": "security",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "Aktualne.cz",
+      "url": "https://magazin.aktualne.cz/mesto-na-sudu-se-strelnym-prachem-pribeh-srbskeho-barice-za-plotem-municky/r~aaa290077a9880c08a993487f1b7597a",
+      "published_utc": "2026-12-16T04:59:00Z",
+      "title_raw": "Město na sudu se střelným prachem. Příběh srbského Bariče za plotem muničky",
+      "lead_raw": "Než srbským Baričem minulou sobotu otřásla ničivá exploze, býval symbolem poklidného života u řeky Sávy. Poválečná roztržka mezi Titem a Stalinem ale všechno změnila – strach ze sovětské invaze odstartoval masivní zbrojení a proměnil někdejší vinařskou obec v obří muniční továrnu.",
+      "fingerprint": "eed222b27a6cb462fe7c5d79303750f53686bbff7e342529e58500bbd37279e3",
+      "id": "eed222b27a6cb462fe7c5d79303750f53686bbff7e342529e58500bbd37279e3",
+      "title_en": "A city on a barrel of gunpowder.",
+      "lead_en": "Before a devastating explosion shook the Serbian Baric last Saturday, he was a symbol of peaceful life on the Sava River.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 0,
+        "security": 8,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "security"
+      ],
+      "primary_topic": "security",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "iROZHLAS (Domestic)",
+      "url": "https://www.irozhlas.cz/zpravy-domov/kuba-narusil-duveru-mezi-hejtmany-a-vladou-debatu-o-ruseni-porodnic-vazne_2612160500_mst",
+      "published_utc": "2026-12-16T04:00:00Z",
+      "title_raw": "Kuba narušil důvěru mezi hejtmany a vládou. Debatu o rušení porodnic vážně poškodil, říká Holiš",
+      "lead_raw": "Debata o možném rušení části porodnic vyvolala napětí mezi hejtmany a vládou. Předseda Asociace krajů a hejtman Zlínského kraje Radim Holiš (ANO) kritizuje především postup jihočeského hejtmana Martina Kuby (Naše Česko).",
+      "fingerprint": "fdfe819071a5170e629e23faea566d87d39c0c4161b8cbe3bf5678ea4bfb30a8",
+      "id": "fdfe819071a5170e629e23faea566d87d39c0c4161b8cbe3bf5678ea4bfb30a8",
+      "title_en": "Cuba has disrupted trust between the authorities and the government, severely damaging the debate on abortion, Holich says.",
+      "lead_en": "The debate over the possible cancellation of part of the maternity ward has raised tensions between the authorities and the government.The President of the Association of Regions and the Zlín County Hejtman Radim Holiš (ANO) criticizes mainly the actions of the South Czech Hejtman Martin Kuby (Our Czech Republic).",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 4,
+        "security": 0,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "iROZHLAS (Domestic)",
+      "url": "https://www.irozhlas.cz/zpravy-domov/ruseni-tretiny-porodnic-jsem-rad-ze-ministerstvo-zaradilo-zpatecku-rika-senator_2612160010_elv",
+      "published_utc": "2026-12-15T23:10:00Z",
+      "title_raw": "Rušení třetiny porodnic? Jsem rád, že ministerstvo zařadilo zpátečku, říká senátor Ondřej Šimetka",
+      "lead_raw": "„Data jsou na stole. Víme, že se demografie nevyvíjí dobře, a víme, že s tou sítí a celkově s organizací péče se něco bude muset udělat.",
+      "fingerprint": "e037b884e2f0db7b91faed34d185d39abea977eba401e4aaf6ee9a73539926b9",
+      "id": "e037b884e2f0db7b91faed34d185d39abea977eba401e4aaf6ee9a73539926b9",
+      "title_en": "I'm pleased the Department has made a comeback, says Senator Ondrej Šimetka.",
+      "lead_en": "We know the demographics aren't doing well, and we know that something has to be done about the network and the healthcare system as a whole.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 9,
+        "security": 0,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "CT24",
+      "url": "https://ct24.ceskatelevize.cz/clanek/domaci/opozice-si-me-vybrala-k-destabilizaci-vlady-mini-klempir-rezignaci-odmita-380513",
+      "published_utc": "2026-12-15T20:47:05Z",
+      "title_raw": "Opozice si mě vybrala k destabilizaci vlády, míní Klempíř. Rezignaci odmítá",
+      "lead_raw": "Ministr kultury Oto Klempíř (za Motoristy) odmítá tlak kulturních organizací, které žádají jeho odvolání. Ve čtvrtek se má k situaci sejít s jejich zástupci a premiérem Andrejem Babišem (ANO).",
+      "fingerprint": "90b5cc303c4e94f32bd0891ff15f033fefe75d6e02c2c9f1711b796e7953619f",
+      "id": "90b5cc303c4e94f32bd0891ff15f033fefe75d6e02c2c9f1711b796e7953619f",
+      "title_en": "The opposition has elected me to destabilize the government, says Klempyr.",
+      "lead_en": "Minister of Culture Oto Klempíř (for Motorists) rejects the pressure from the cultural organizations requesting his resignation.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 8,
+        "security": 0,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "iROZHLAS (Domestic)",
+      "url": "https://www.irozhlas.cz/zpravy-domov/politolog-petr-just-prvni-rok-koalice-ano-spd-a-motoristu-navenek-funguje-babis_2612152109_cen",
+      "published_utc": "2026-12-15T20:09:00Z",
+      "title_raw": "Politolog Petr Just: První rok koalice ANO, SPD a Motoristů? Navenek funguje, Babiš je ale opět mikromanažerem",
+      "lead_raw": "„Z toho, že Andrej Babiš zatím neplánuje personální změny nebo přeskupení zodpovědnosti stran za jednotlivá ministerstva, se aspoň navenek zdá, že to považuje za fungující koalici. Určitě bych si ale vsadil, že uvnitř určité neshody – jako u každé vlády – jsou,“ komentuje pro Český rozhlas Dvojka politolog z Metropolitní univerzity Praha Petr Just.",
+      "fingerprint": "04d0ad62c2b7bed03fc3f0667884ecf2cf814add53d5b7289ecd84c963913b1a",
+      "id": "04d0ad62c2b7bed03fc3f0667884ecf2cf814add53d5b7289ecd84c963913b1a",
+      "title_en": "Political scientist Petr Just: The first year of the coalition of ANO, SPD and Motorists?",
+      "lead_en": "Since Andrej Babiš has not yet planned personnel changes or the grouping of party responsibilities for individual ministries, at least on the outside he seems to consider it a functioning coalition.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 6,
+        "security": 0,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "CT24",
+      "url": "https://ct24.ceskatelevize.cz/clanek/svet/usa-zaluji-muze-ze-pomohl-ruske-bance-ovladnout-ceskou-ocelarnu-a-obejit-sankce-380512",
+      "published_utc": "2026-12-15T19:20:29Z",
+      "title_raw": "USA žalují muže, že pomohl ruské bance ovládnout českou ocelárnu a obejít sankce",
+      "lead_raw": "Americká velká porota obžalovala ruského a amerického občana Antona Zalesova, který podle ní pomáhal ruské státní bance VEB skrytě ovládnout českou ocelářskou firmu. Oznámilo to v pondělí americké ministerstvo spravedlnosti, českou společnost ve zprávě nejmenovalo.",
+      "fingerprint": "385f370ff51dcaeaf21d9646324b4fd4163b01e2df43d8cdbd908ee23f974501",
+      "id": "385f370ff51dcaeaf21d9646324b4fd4163b01e2df43d8cdbd908ee23f974501",
+      "title_en": "The U.S. is suing a man for helping a Russian bank take control of a Czech steel plant and circumvent sanctions.",
+      "lead_en": "A U.S. grand jury indicted Russian and U.S. citizen Anton Zalesov, who she said helped Russian state bank VEB secretly control a Czech steel company, the U.S. Justice Department said Monday, not naming the Czech company in the report.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 1,
+        "security": 0,
+        "foreign_affairs": 3
+      },
+      "topics": [
+        "foreign_affairs"
+      ],
+      "primary_topic": "foreign_affairs",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "iROZHLAS (Domestic)",
+      "url": "https://www.irozhlas.cz/zpravy-domov/snemovna-schvalila-plan-zahranicnich-misi-pocet-vojaku-na-obranu-vychodniho_2612152014_elv",
+      "published_utc": "2026-12-15T19:14:00Z",
+      "title_raw": "Sněmovna schválila plán zahraničních misí. Počet vojáků na obranu východního křídla NATO klesne",
+      "lead_raw": "Na obranu východního křídla NATO bude moci Česko nasadit v následujících dvou letech nejvýše 1600 vojáků místo dosavadních až 2000. Vládní plán zahraničních misí české armády v úterý po odkladu schválila Sněmovna i hlasy opozičních poslanců navzdory jejich výhradám.",
+      "fingerprint": "24abecbc0476fc1ca8fe228e9a771002880b98cdcd25611215af6c7918e677f5",
+      "id": "24abecbc0476fc1ca8fe228e9a771002880b98cdcd25611215af6c7918e677f5",
+      "title_en": "The House has approved a plan for foreign missions, and the number of troops deployed to defend NATO's eastern wing is falling.",
+      "lead_en": "In the next two years, the Czech Republic will be able to deploy up to 1,600 troops to defend NATO's eastern flank, instead of the Czech army's foreign missions government plan, which was approved by the House of Representatives on Tuesday, despite reservations.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 7,
+        "security": 9,
+        "foreign_affairs": 4
+      },
+      "topics": [
+        "security",
+        "politics",
+        "foreign_affairs"
+      ],
+      "primary_topic": "security",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "Seznam Zpravy",
+      "url": "https://www.seznamzpravy.cz/clanek/domaci-politika-pavel-oznami-zda-bude-znovu-kandidovat-na-prezidenta-v-polovine-pristiho-roku-323034",
+      "published_utc": "2026-12-15T18:41:00Z",
+      "title_raw": "Pavel oznámí, zda bude znovu kandidovat na prezidenta, v polovině příštího roku",
+      "lead_raw": "„Předpokládám, že někde polovina příštího roku by mohla být realistickým termínem,“ odpověděl prezident Petr Pavel na otázku, kdy oznámí případnou obhajobu mandátu. Rozhodnou dle něj rodinné a zdravotní podmínky a podpora občanů.",
+      "fingerprint": "77576e714e9ce419525134a0d058d2f616321ecb060307d8c286581e18f7eff0",
+      "id": "77576e714e9ce419525134a0d058d2f616321ecb060307d8c286581e18f7eff0",
+      "title_en": "Paul will announce whether he'll run for president again midway through next year.",
+      "lead_en": "\"I suppose that sometime in the middle of next year could be a realistic deadline\", President Petr Pavel replied when asked when he would announce a possible defence of the mandate.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 4,
+        "security": 0,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "Seznam Zpravy",
+      "url": "https://www.seznamzpravy.cz/clanek/domaci-politika-pocet-ceskych-vojaku-vyclenenych-k-obrane-vychodniho-kridla-nato-klesne-323032",
+      "published_utc": "2026-12-15T18:34:58Z",
+      "title_raw": "Počet českých vojáků vyčleněných k obraně východního křídla NATO klesne",
+      "lead_raw": "Sněmovna schválila zahraniční mise armády se snížením počtu vojáků pro východní křídlo NATO. V plánu už není mise vojenské policie na Ukrajině.",
+      "fingerprint": "3ab617e285c3c3c8ed6cd91c8d1fe9042678b0bfde7991b51ec509e0b5dc8da6",
+      "id": "3ab617e285c3c3c8ed6cd91c8d1fe9042678b0bfde7991b51ec509e0b5dc8da6",
+      "title_en": "The number of Czech troops deployed to defend NATO's eastern flank is falling",
+      "lead_en": "The House has approved a foreign military mission to reduce the number of troops for NATO's eastern wing.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 1,
+        "security": 9,
+        "foreign_affairs": 4
+      },
+      "topics": [
+        "security",
+        "foreign_affairs"
+      ],
+      "primary_topic": "security",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "iROZHLAS (World)",
+      "url": "https://www.irozhlas.cz/zpravy-svet/slovensko-nakonec-nezrusi-korupcni-trestny-cin-snemovna-neprolomila-veto_2612151855_elv",
+      "published_utc": "2026-12-15T17:55:00Z",
+      "title_raw": "Slovensko nakonec nezruší korupční trestný čin. Sněmovna neprolomila veto prezidenta Pellegriniho",
+      "lead_raw": "Slovensko nezruší jeden z korupčních trestných činů, jak o tom na začátku prosince rozhodla sněmovna. Ta v této záležitosti podle očekávání neprolomila veto prezidenta Pellegriniho.",
+      "fingerprint": "b51b78c38164986be34f5b380a9b2781cab0e125e4c9ae546d19f82cda1ec5c0",
+      "id": "b51b78c38164986be34f5b380a9b2781cab0e125e4c9ae546d19f82cda1ec5c0",
+      "title_en": "Slovakia will ultimately not abolish corruption.",
+      "lead_en": "Slovakia will not abolish one of the corruption offences, as decided by the House at the beginning of December, which did not violate President Pellegrini's veto in this matter.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 8,
+        "security": 0,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics",
+        "foreign_affairs"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "iROZHLAS (Domestic)",
+      "url": "https://www.irozhlas.cz/zpravy-domov/novym-hejtmanem-libereckeho-kraje-je-jan-svitak-ze-starostu-pro-liberecky-kraj_2612151721_vaa",
+      "published_utc": "2026-12-15T16:21:00Z",
+      "title_raw": "Novým hejtmanem Libereckého kraje je Jan Sviták ze Starostů pro Liberecký kraj. Mandát poslance složí",
+      "lead_raw": "Novým hejtmanem Libereckého kraje byl v úterý zvolen Jan Sviták ze Starostů pro Liberecký kraj. Sviták nahradí ve funkci svého stranického kolegu Martina Půtu.",
+      "fingerprint": "ae96357f52a35fe57293ac8fff287adafe89ccc9dc40264b598151c3a1edcf7d",
+      "id": "ae96357f52a35fe57293ac8fff287adafe89ccc9dc40264b598151c3a1edcf7d",
+      "title_en": "The new Lieutenant Governor of Liberia is Jan Svitak of the Lieutenant Governors of Liberia.",
+      "lead_en": "On Tuesday, Jan Svitak was elected as the new head of the Liberec Region, replacing his party colleague Martin Pot.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 3,
+        "security": 0,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "CT24",
+      "url": "https://ct24.ceskatelevize.cz/clanek/regiony/putu-vystrida-v-cele-kraje-svitak-podporili-ho-i-opozicni-zastupitele-380501",
+      "published_utc": "2026-12-15T15:48:01Z",
+      "title_raw": "Půtu vystřídá v čele kraje Sviták, podpořili ho i opoziční zastupitelé",
+      "lead_raw": "Martina Půtu ze Starostů pro Liberecký kraj (SLK) vystřídá od Nového roku na postu hejtmana Libereckého kraje stranický kolega a poslanec Jan Sviták, mandátu ve sněmovně se vzdá. Půta byl zvolen do Senátu a už při oznámení své kandidatury loni řekl, že v případě zvolení místo hejtmana opustí.",
+      "fingerprint": "99c4db61e520d9af4e6ee695d933b82fed006189932168e194757e59d9ca2f86",
+      "id": "99c4db61e520d9af4e6ee695d933b82fed006189932168e194757e59d9ca2f86",
+      "title_en": "Půtu takes over the leadership of Sviták county, supported by opposition representatives",
+      "lead_en": "Martina Půtu of the Municipalities for the Liberec Region (SLK) takes over from the new year as the head of the Liberec Region party colleague and MP Jan Sviták, the mandate in the House of Representatives is resigning.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 6,
+        "security": 0,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "CT24",
+      "url": "https://ct24.ceskatelevize.cz/clanek/domaci/snemovna-ma-na-programu-zahranicni-mise-armady-380494",
+      "published_utc": "2026-12-15T13:02:35Z",
+      "title_raw": "Sněmovna schválila snížení počtu vojáků pro východní křídlo NATO",
+      "lead_raw": "Na obranu východního křídla NATO bude moci Česko nasadit v následujících dvou letech nejvýše 1600 vojáků místo dosavadních až 2000. Vládní plán zahraničních misí tuzemské armády v úterý po odkladu schválila sněmovna i hlasy opozičních poslanců navzdory jejich výhradám.",
+      "fingerprint": "0d83af3252db36ae6d8e5e1078bba45705e7465a1bcb2987d87921387dc9fb77",
+      "id": "0d83af3252db36ae6d8e5e1078bba45705e7465a1bcb2987d87921387dc9fb77",
+      "title_en": "Parliament approved a reduction in the number of troops for NATO's eastern wing",
+      "lead_en": "In the next two years, the Czech Republic will be able to deploy up to 1,600 troops to defend NATO's eastern flank, instead of up to 2000 troops. The government's plan for foreign military missions was approved by both the House and the opposition MPs on Tuesday, despite their reservations.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 7,
+        "security": 6,
+        "foreign_affairs": 4
+      },
+      "topics": [
+        "politics",
+        "security",
+        "foreign_affairs"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "Seznam Zpravy",
+      "url": "https://www.seznamzpravy.cz/clanek/domaci-politika-bude-cyril-svoboda-nadale-lidovcem-kdu-csl-bude-hlasovat-o-jeho-vylouceni-322998",
+      "published_utc": "2026-12-15T12:14:22Z",
+      "title_raw": "Lidovci budou hlasovat o vyloučení Svobody, podle nich míří do voleb na Hrad",
+      "lead_raw": "O setrvání Cyrila Svobody v KDU-ČSL rozhodne celostátní výbor strany 26.ledna. Svoboda odmítl ze strany vystoupit po výzvě předsedy Jana Grolicha poté, co se zúčastnil zasedání rady pro migraci jako zástupce vlády.",
+      "fingerprint": "0f61dfbc8e3d9d69d90888b5d57b3afe5cbf4a339d780201cf0cb959e87bd1c2",
+      "id": "0f61dfbc8e3d9d69d90888b5d57b3afe5cbf4a339d780201cf0cb959e87bd1c2",
+      "title_en": "The people will vote for the abolition of Freedom, they say they're headed to the castle election.",
+      "lead_en": "On 26 January, the National Committee of the KDU-ČSL will decide on Cyril Svoboda's stay.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 4,
+        "security": 0,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
     {
       "source": "Seznam Zpravy",
       "url": "https://www.seznamzpravy.cz/clanek/audio-podcast-ptam-se-ja-cesko-po-kyberutoku-kdo-dalsi-je-v-ohrozeni-sef-svazu-prumyslu-odpovida-322965",
@@ -11176,6 +11657,31 @@
       "topics": [
         "politics",
         "security"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "Aktualne.cz",
+      "url": "https://zpravy.aktualne.cz/zahranici/prezident-pavel-i-premier-babis-uz-jsou-v-ankare-na-veceri-pujdou-oba/r~aaa2955328822cb90e067f9f9feafb83",
+      "published_utc": "2026-07-07T11:54:00Z",
+      "title_raw": "Putin chce podle Trumpa mírovou dohodu, na rozdíl od Zelenského",
+      "lead_raw": "Ruský vůdce Vladimir Putin usiluje o mírovou dohodu, zatímco ukrajinský prezident Volodymyr Zelenskyj nikoli, prohlásil americký prezident Donald Trump na tiskové konferenci po skončení summitu hospodářsky vyspělých zemí G20. Uvedl také, že Zelenskyj by měl vypsat volby a odstoupit.",
+      "fingerprint": "fadbca2ca851141c7f908eb94925882101f2f122450f465c39a1ab445b40d55d",
+      "id": "fadbca2ca851141c7f908eb94925882101f2f122450f465c39a1ab445b40d55d",
+      "title_en": "According to Trump, Putin wants a peace deal, unlike Zelensky.",
+      "lead_en": "Russian leader Vladimir Putin is seeking a peace deal, while Ukrainian President Volodymyr Zelensky is not, US President Donald Trump said at a press conference after the G20 summit.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 3,
+        "security": 0,
+        "foreign_affairs": 1
+      },
+      "topics": [
+        "politics"
       ],
       "primary_topic": "politics",
       "czech_related": true,
