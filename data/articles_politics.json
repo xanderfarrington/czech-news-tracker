@@ -1,8 +1,233 @@
 {
-  "updated_at_utc": "2026-12-16T07:01:44Z",
+  "updated_at_utc": "2026-12-16T19:00:13Z",
   "topic": "politics",
-  "count": 35,
+  "count": 30,
   "articles": [
+    {
+      "source": "Seznam Zpravy",
+      "url": "https://www.seznamzpravy.cz/clanek/domaci-politika-snemovna-schvalila-trestnost-pridani-omamne-latky-do-napoje-nebo-jidla-323150",
+      "published_utc": "2026-12-16T18:51:19Z",
+      "title_raw": "Sněmovna schválila trestnost přidání omamné látky do nápoje nebo jídla",
+      "lead_raw": "Drink spiking, neboli podání drogy do pití nebo jídla bez vědomí člověka, bude nejspíš nový trestný čin. Sněmovna novelu zákona schválila 127 hlasy.",
+      "fingerprint": "8b1c7996cd807df2aa27d09472d63259326b958ca8a8d32c94bb73ff44676865",
+      "id": "8b1c7996cd807df2aa27d09472d63259326b958ca8a8d32c94bb73ff44676865",
+      "title_en": "The House has approved the punishment of adding a intoxicant to a drink or a meal.",
+      "lead_en": "Drinking spiking, or giving drugs into a drink or a meal without a person's knowledge, is likely to be a new offence.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 5,
+        "security": 0,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "Seznam Zpravy",
+      "url": "https://www.seznamzpravy.cz/clanek/domaci-politika-senat-vratil-snemovne-dan-pro-rafinerie-chce-zmenit-jeji-vypocet-323149",
+      "published_utc": "2026-12-16T18:21:11Z",
+      "title_raw": "Senát vrátil Sněmovně daň pro rafinerie. Chce změnit její výpočet",
+      "lead_raw": "Senát vrátil novelu o mimořádné dani pro rafinerie do Sněmovny. Horní komora navrhla změnit výpočet daně a zavést nezdanitelné pásmo, což by odvod zmírnilo.",
+      "fingerprint": "f14170b519a8b016f0fce136460912b5be2b64f7b57ce30aeb9050b35351f759",
+      "id": "f14170b519a8b016f0fce136460912b5be2b64f7b57ce30aeb9050b35351f759",
+      "title_en": "The Senate has returned the refinery tax to the House.",
+      "lead_en": "The Senate has returned the extraordinary tax bill for refineries to the House, and the upper chamber has proposed changing the tax calculation and introducing a tax-free zone, which would ease the deduction.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 8,
+        "security": 0,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "iROZHLAS (Domestic)",
+      "url": "https://www.irozhlas.cz/zpravy-domov/vedecka-rada-konci-podle-cerveneho-ministerstvo-rozsiruje-sve-pole-kritici-vidi_2612161714_brz",
+      "published_utc": "2026-12-16T16:14:00Z",
+      "title_raw": "Vědecká rada končí. Podle Červeného ministerstvo rozšiřuje své pole, kritici vidí ohrožení nezávislosti",
+      "lead_raw": "Vědeckou radu ministra životního prostředí, kterou ke konci roku zruší Igor Červený z Motoristů, nahradí Rada pro výzkum, vývoj a inovace. Ta bude mít vícero členů, kteří dorazí také ze soukromého sektoru.",
+      "fingerprint": "081bf7004f3e40e7470c30a46c38b28ad4cd83b5334df1c754aaf88b9b62e987",
+      "id": "081bf7004f3e40e7470c30a46c38b28ad4cd83b5334df1c754aaf88b9b62e987",
+      "title_en": "According to the Red Ministry, it is expanding its field, critics see the threat of independence",
+      "lead_en": "The Scientific Council of the Minister of the Environment, which is to be abolished by the end of the year by Igor Redvený of Motorists, will be replaced by the Research, Development and Innovation Council, which will have several members from the private sector as well.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 4,
+        "security": 0,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "Seznam Zpravy",
+      "url": "https://www.seznamzpravy.cz/clanek/domaci-politika-snemovna-schvalila-zakaz-lovu-lisek-norovanim-323138",
+      "published_utc": "2026-12-16T16:12:07Z",
+      "title_raw": "Sněmovna schválila zákaz lovu lišek norováním",
+      "lead_raw": "Zvýšení pokut za týrání zvířat, zákaz myslivcům lovit lišky norováním a úpravu kastrace koček schválila Sněmovna v poslanecké novele, která vzešla z koalice. Opozice se snažila rozšířit zákaz lovu norováním, ale neuspěla.",
+      "fingerprint": "58d2ba414e4300c7af4ea2e2a82e155b0e21b17e6741517724015e518ea6b026",
+      "id": "58d2ba414e4300c7af4ea2e2a82e155b0e21b17e6741517724015e518ea6b026",
+      "title_en": "Parliament approved a ban on fox hunting by Norway lobster",
+      "lead_en": "Increasing fines for animal cruelty, banning thinkers from hunting foxes by Norwegian and modifying the castration of cats was approved by the House in a parliamentary news release that originated from the coalition.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 7,
+        "security": 0,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "Seznam Zpravy",
+      "url": "https://www.seznamzpravy.cz/clanek/domaci-politika-na-ministerstvu-skolstvi-skoncil-namestek-za-motoristy-zajicek-323135",
+      "published_utc": "2026-12-16T15:56:02Z",
+      "title_raw": "Na ministerstvu školství skončil náměstek za Motoristy Zajíček",
+      "lead_raw": "Náměstek ministra školství za Motoristy Jiří Zajíček skončil ve funkci, odešel na vlastní žádost ze zdravotních důvodů. Šéf strany Petr Macinka chce nyní obsadit posty politických náměstků jinde, mimo jiné na resortu obrany.",
+      "fingerprint": "3026acc8bfc1e4b2f13308ff0b5552c912f0617f1ba22c0c59578174dc7041ca",
+      "id": "3026acc8bfc1e4b2f13308ff0b5552c912f0617f1ba22c0c59578174dc7041ca",
+      "title_en": "The Department of Education has dropped out of Vice President of Motorcyclists Rabbit",
+      "lead_en": "Deputy Minister of Education for Motorists Jiří Rabíček has left office, he left at his own request for health reasons.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 5,
+        "security": 1,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "Aktualne.cz",
+      "url": "https://zpravy.aktualne.cz/domaci/namestek-od-motoristu-skoncil-ministerstvu-skolstvi-ze-zdravotnich-duvodu/r~aaa29ac4a1bd85e76aa811890cb021bb",
+      "published_utc": "2026-12-16T15:32:00Z",
+      "title_raw": "Náměstek od Motoristů skončil na ministerstvu školství. \"Ze zdravotních důvodů\"",
+      "lead_raw": "Náměstek ministra školství za Motoristy Jiří Zajíček skončil ve funkci. Informoval o tom server iROZHLAS.cz, kterému to potvrdil vicepremiér Petr Macinka.",
+      "fingerprint": "57030ac80267506031f73c216378f087ac56e91b547824abaf2727cbfb656710",
+      "id": "57030ac80267506031f73c216378f087ac56e91b547824abaf2727cbfb656710",
+      "title_en": "A motorcyclist's deputy ended up at the Ministry of Education.",
+      "lead_en": "Deputy Minister of Education for Motorists Jiří Rabíček has resigned.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 4,
+        "security": 0,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "iROZHLAS (Domestic)",
+      "url": "https://www.irozhlas.cz/zpravy-domov/pamatniky-terezin-a-lidice-se-neslouci-rozhodlo-nakonec-klempirovo-ministerstvo_2612161443_ako",
+      "published_utc": "2026-12-16T13:43:00Z",
+      "title_raw": "Památníky Terezín a Lidice se nesloučí, rozhodlo nakonec Klempířovo ministerstvo",
+      "lead_raw": "Památníky Terezín a Lidice ministerstvo kultury nesloučí. Památník Lidice povede Jana Chourová Plachá, zástupkyně odvolaného ředitele Eduarda Stehlíka.",
+      "fingerprint": "984c606587f3bc5934b01f0192cd86acce05d7a8840f188955963db2a65eb382",
+      "id": "984c606587f3bc5934b01f0192cd86acce05d7a8840f188955963db2a65eb382",
+      "title_en": "The monuments of Terezín and Lidice do not meet, finally decided the Ministry of Klempyr",
+      "lead_en": "The Lidice Monument will be led by Jan Chourová Plachá, deputy of the dismissed director Eduard Stehlík.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 4,
+        "security": 0,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "iROZHLAS (Domestic)",
+      "url": "https://www.irozhlas.cz/zpravy-domov/zastupitele-jednali-o-rozpoctu-na-pristi-rok-nebo-poplatcich-za-svoz-odpadu-od_2612161146_eml",
+      "published_utc": "2026-12-16T10:46:00Z",
+      "title_raw": "Zastupitelé jednali o rozpočtu na příští rok nebo poplatcích za svoz odpadu, od ledna se v Hradci zvýší",
+      "lead_raw": "Zastupitelé Hradce Králové jednali v úterý o rozpočtu města na příští rok, o změně poplatků za odpad a také o dalších investicích.",
+      "fingerprint": "ebab333872a03094c3d49429187922b0c39c06766507b35a02e49a840dc6a6a4",
+      "id": "ebab333872a03094c3d49429187922b0c39c06766507b35a02e49a840dc6a6a4",
+      "title_en": "MEPs discussed next year's budget or waste collection fees.",
+      "lead_en": "Representatives of the Royal Castle discussed the city's budget for next year on Tuesday, changes in waste taxes and other investments.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 4,
+        "security": 0,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "CT24",
+      "url": "https://ct24.ceskatelevize.cz/clanek/svet/putin-chce-mir-zelenskyj-nikoli-mel-by-odstoupit-tvrdi-trump-380525",
+      "published_utc": "2026-12-16T08:03:15Z",
+      "title_raw": "Podle Trumpa Zelenskyj na rozdíl od Putina nechce mír a měl by odstoupit",
+      "lead_raw": "Ruský vůdce Vladimir Putin usiluje o mírovou dohodu, zatímco ukrajinský prezident Volodymyr Zelenskyj nikoli, prohlásil americký prezident Donald Trump na tiskové konferenci po skončení summitu hospodářsky vyspělých zemí G20. Uvedl také, že Zelenskyj by „měl vypsat volby a odstoupit“.",
+      "fingerprint": "219059d4579253ddef726eb14a60b34e17e0ed349e483e964e9b54e75da79cec",
+      "id": "219059d4579253ddef726eb14a60b34e17e0ed349e483e964e9b54e75da79cec",
+      "title_en": "According to Trump Zelensky, unlike Putin, he doesn't want peace and should step down.",
+      "lead_en": "Russian leader Vladimir Putin is seeking a peace deal, while Ukrainian President Volodymyr Zelensky is not, US President Donald Trump said at a press conference after the G20 summit.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 3,
+        "security": 0,
+        "foreign_affairs": 1
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
     {
       "source": "iROZHLAS (Domestic)",
       "url": "https://www.irozhlas.cz/zpravy-domov/mame-jine-cesty-ale-spolecne-cile-jaka-je-budoucnost-cernozelene-aliance-piratu_2612160700_kvr",
@@ -522,359 +747,6 @@
       "translation_status": "translated",
       "topic_scores": {
         "politics": 12,
-        "security": 0,
-        "foreign_affairs": 0
-      },
-      "topics": [
-        "politics"
-      ],
-      "primary_topic": "politics",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "Seznam Zpravy",
-      "url": "https://www.seznamzpravy.cz/clanek/domaci-kauzy-kvuli-stretu-zajmu-ma-cesko-vratit-412-milionu-korun-ministerstvo-poda-zalobu-322906",
-      "published_utc": "2026-12-14T14:18:40Z",
-      "title_raw": "Kvůli střetu zájmů má Česko vrátit 412 milionů korun. Ministerstvo podá žalobu",
-      "lead_raw": "Evropský úřad OLAF doporučil vrátit téměř 412 milionů korun z českého Národního plánu obnovy kvůli možným střetům zájmů. Podle vlády se věc týká projektů ministerstva zemědělství, které kvůli tomu zažaluje Evropskou komisi.",
-      "fingerprint": "1f3bdf7e52fbbadacc49a4ebe61bbf5f18486f7b8fac7e8a2464c1ce09d5ba99",
-      "id": "1f3bdf7e52fbbadacc49a4ebe61bbf5f18486f7b8fac7e8a2464c1ce09d5ba99",
-      "title_en": "Because of the conflict of interest, the Czech Republic has to pay back 412 million crowns.",
-      "lead_en": "The European Office of OLAF has recommended the return of almost 412 million CZK from the Czech National Recovery Plan due to possible conflicts of interest.",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 5,
-        "security": 0,
-        "foreign_affairs": 0
-      },
-      "topics": [
-        "politics"
-      ],
-      "primary_topic": "politics",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "iROZHLAS (Domestic)",
-      "url": "https://www.irozhlas.cz/zpravy-domov/babis-ke-kyberutoku-na-ministerstvo-je-zasadni-ohrozeni-naseho-statu-problem_2612141414_lhv",
-      "published_utc": "2026-12-14T13:14:00Z",
-      "title_raw": "Babiš ke kyberútoku na ministerstvo: Je to zásadní ohrožení našeho státu. Problém trvá od roku 2023",
-      "lead_raw": "Kybernetický útok na ministerstvo vnitra označil premiér Andrej Babiš (ANO) za zásadní ohrožení státu. Problém trvá od roku 2023, útočník se pohyboval v systému a připravoval si útok, řekl na pondělní tiskové konferenci po jednání vlády.",
-      "fingerprint": "aaddeee82729e7cfc6c2e1f33bd7a7d987a3ded7e520e4ce08349c8b4c3f15ea",
-      "id": "aaddeee82729e7cfc6c2e1f33bd7a7d987a3ded7e520e4ce08349c8b4c3f15ea",
-      "title_en": "Grandma to the cyberattack on the ministry: It's a major threat to our state.",
-      "lead_en": "Prime Minister Andrej Babiš (ANO) has described a cyber attack on the Interior Ministry as a major threat to the state.The problem has been ongoing since 2023, the attacker was moving through the system and preparing to attack, he said at a press conference after the government meeting on Monday.",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 6,
-        "security": 4,
-        "foreign_affairs": 0
-      },
-      "topics": [
-        "politics",
-        "security"
-      ],
-      "primary_topic": "politics",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "Aktualne.cz",
-      "url": "https://zpravy.aktualne.cz/domaci/stat-byl-jen-krucek-od-paralyzace-babis-oznacil-kyberutok-za-zasadni-ohrozeni/r~aaa291c8459023be41548b207adf7ea3",
-      "published_utc": "2026-12-14T12:48:00Z",
-      "title_raw": "„Stát byl jen krůček od paralyzace.“ Babiš označil kyberútok za zásadní ohrožení",
-      "lead_raw": "Kybernetický útok na ministerstvo vnitra označil premiér Andrej Babiš (ANO) za zásadní ohrožení státu. Problém trvá od roku 2023, útočník se pohyboval v systému a připravoval si útok, řekl na pondělní tiskové konferenci po jednání vlády.",
-      "fingerprint": "a80cf557533cbea81f609b77a0a41234fd8c7b9dbed5a1a363db2b6a5ea8f89e",
-      "id": "a80cf557533cbea81f609b77a0a41234fd8c7b9dbed5a1a363db2b6a5ea8f89e",
-      "title_en": "The state was just one step away from paralysis.",
-      "lead_en": "Prime Minister Andrej Babiš (ANO) has described a cyber attack on the Interior Ministry as a major threat to the state.The problem has been ongoing since 2023, the attacker was moving through the system and preparing to attack, he said at a press conference after the government meeting on Monday.",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 3,
-        "security": 4,
-        "foreign_affairs": 0
-      },
-      "topics": [
-        "security",
-        "politics"
-      ],
-      "primary_topic": "security",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "Seznam Zpravy",
-      "url": "https://www.seznamzpravy.cz/clanek/domaci-zivot-v-cesku-ministerstvo-podalo-trestni-oznameni-kvuli-postupu-inspekce-u-hermanicke-haldy-322890",
-      "published_utc": "2026-12-14T12:38:56Z",
-      "title_raw": "Ministerstvo podalo trestní oznámení kvůli postupu inspekce u heřmanické haldy",
-      "lead_raw": "Podle ministerstva životního prostředí měli inspektoři z České inspekce životního prostředí během přestupkového řízení v kauze heřmanické haldy zatajovat svědecké výpovědi, které jim předala policie. Resort podal trestní oznámení.",
-      "fingerprint": "d23e2c67baa977b9709da34940ef6f5a2bc642ff54fa55ef9dfa4c91680449dd",
-      "id": "d23e2c67baa977b9709da34940ef6f5a2bc642ff54fa55ef9dfa4c91680449dd",
-      "title_en": "The Ministry has filed a criminal complaint about the inspection procedure at the Hermanian Hall.",
-      "lead_en": "According to the Ministry of the Environment, the inspectors of the Czech Environmental Inspectorate had to conceal witness statements given to them by the police.",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 4,
-        "security": 0,
-        "foreign_affairs": 0
-      },
-      "topics": [
-        "politics"
-      ],
-      "primary_topic": "politics",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "Aktualne.cz",
-      "url": "https://zpravy.aktualne.cz/domaci/vlada-zakaze-prodej-kratomu-meni-se-i-pravidla-jeho-uziti-oznamil-babis/r~aaa298f29b9e9f5080232318c10c4e63",
-      "published_utc": "2026-12-14T12:28:00Z",
-      "title_raw": "Vláda zakáže prodej kratomu. Mění se i pravidla jeho užívání, oznámil Babiš",
-      "lead_raw": "Prodej kratomu bude zakázán, podle návrhu ministerstva zdravotnictví od července příštího roku. Vláda látku zařadila mezi psychoaktivní látky podle zákona o návykových látkách.",
-      "fingerprint": "f1dc52e366fa1b07bb896a56ac152ba00567586cf6565ce38043174f4715002a",
-      "id": "f1dc52e366fa1b07bb896a56ac152ba00567586cf6565ce38043174f4715002a",
-      "title_en": "The government is banning the sale of kratom, and the rules for its use are changing.",
-      "lead_en": "The sale of kratom will be prohibited, as proposed by the Ministry of Health from July next year, as the government has classified it as a psychoactive substance under the Narcotics Act.",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 6,
-        "security": 0,
-        "foreign_affairs": 0
-      },
-      "topics": [
-        "politics"
-      ],
-      "primary_topic": "politics",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "iROZHLAS (Domestic)",
-      "url": "https://www.irozhlas.cz/zpravy-domov/prodej-kratomu-bude-zakazan-od-1-cervence-2027-vlada-ho-vztahla-k-zakonu-o_2612141324_cen",
-      "published_utc": "2026-12-14T12:24:00Z",
-      "title_raw": "Prodej kratomu bude zakázán od 1. července 2027, vláda ho vztáhla k zákonu o návykových látkách",
-      "lead_raw": "Prodej kratomu bude zakázán, dle návrhu ministerstva zdravotnictví, od července příštího roku. Vláda látku zařadila mezi psychoaktivní látky podle zákona o návykových látkách.",
-      "fingerprint": "ed05b45f65afd0c405f50b3f7de7e117b84ba9be0652fec2de249c67b4885fbe",
-      "id": "ed05b45f65afd0c405f50b3f7de7e117b84ba9be0652fec2de249c67b4885fbe",
-      "title_en": "The sale of kratom will be banned from July 1, 2027, the government has signed it into law.",
-      "lead_en": "The sale of kratom will be prohibited, as proposed by the Ministry of Health, from July next year.",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 9,
-        "security": 0,
-        "foreign_affairs": 0
-      },
-      "topics": [
-        "politics"
-      ],
-      "primary_topic": "politics",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "Seznam Zpravy",
-      "url": "https://www.seznamzpravy.cz/clanek/domaci-politika-vlada-schvalila-kompenzace-za-drahou-elektrinu-pro-energeticky-narocne-firmy-322874",
-      "published_utc": "2026-12-14T11:55:20Z",
-      "title_raw": "Vláda schválila kompenzace za drahou elektřinu pro energeticky náročné firmy",
-      "lead_raw": "Energeticky náročné firmy v Česku budou moci čerpat kompenzace za vysoké ceny elektřiny. Opatření schválila vláda, k jeho zavedení se inspirovala v Německu.",
-      "fingerprint": "c9daf547d0db4994eeb143283c2633a5708f4823204d7a3c6a9af0977dd2b65a",
-      "id": "c9daf547d0db4994eeb143283c2633a5708f4823204d7a3c6a9af0977dd2b65a",
-      "title_en": "The government has approved compensation for expensive electricity for energy-intensive companies",
-      "lead_en": "Energy-intensive companies in the Czech Republic will be able to recover compensation for high electricity prices.",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 4,
-        "security": 0,
-        "foreign_affairs": 0
-      },
-      "topics": [
-        "politics"
-      ],
-      "primary_topic": "politics",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "Aktualne.cz",
-      "url": "https://zpravy.aktualne.cz/domaci/policejnim-prezidentem-bude-kubik-metnar-prijal-vondraskovu-rezignaci/r~aaa29cd9902cadf384f26e6dce3dddee",
-      "published_utc": "2026-12-14T11:34:00Z",
-      "title_raw": "Policejním prezidentem bude Kubík. Metnar přijal Vondráškovu rezignaci",
-      "lead_raw": "Ministr vnitra Lubomír Metnar (ANO) přijal pondělní žádost policejního prezidenta Martina Vondráška o propuštění ze služebního poměru. K 1.",
-      "fingerprint": "6db14f5c0f72313cb6ba2e65c5bc113d0e8a61bfdaf2d920ad5ffe806f0f785e",
-      "id": "6db14f5c0f72313cb6ba2e65c5bc113d0e8a61bfdaf2d920ad5ffe806f0f785e",
-      "title_en": "Metnar has accepted Vondrask's resignation.",
-      "lead_en": "Interior Minister Lubomír Metnar (ANO) accepted Monday's request from Police President Martin Vondrask for his release from service.",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 5,
-        "security": 0,
-        "foreign_affairs": 0
-      },
-      "topics": [
-        "politics"
-      ],
-      "primary_topic": "politics",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "iROZHLAS (Domestic)",
-      "url": "https://www.irozhlas.cz/zpravy-domov/policejni-prezident-vondrasek-rezignoval-odejit-ma-ke-konci-roku-nahradi-ho_2612141033_lhv",
-      "published_utc": "2026-12-14T09:33:00Z",
-      "title_raw": "Policejní prezident Vondrášek rezignoval. Odejít má ke konci roku, nahradí ho jeho náměstek",
-      "lead_raw": "Policejní prezident Martin Vondrášek v pondělí podepsal svou rezignaci. Českému rozhlasu to potvrdil v SMS zprávě.",
-      "fingerprint": "b3a582656a0b563a2d9c381241693a74f2f86945ad8758380f272c67e219c45f",
-      "id": "b3a582656a0b563a2d9c381241693a74f2f86945ad8758380f272c67e219c45f",
-      "title_en": "Police President Vondrášek has resigned and is due to step down at the end of the year.",
-      "lead_en": "Police President Martin Vondrášek signed his resignation on Monday, confirming it in a text message to Czech Radio.",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 4,
-        "security": 0,
-        "foreign_affairs": 0
-      },
-      "topics": [
-        "politics"
-      ],
-      "primary_topic": "politics",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "iROZHLAS (Domestic)",
-      "url": "https://www.irozhlas.cz/zpravy-domov/digitalni-sluzby-ministerstva-vnitra-jsou-po-kyberutoku-obnoveny-patecni-klienti_2612141012_aha",
-      "published_utc": "2026-12-14T09:12:00Z",
-      "title_raw": "Digitální služby ministerstva vnitra jsou po kyberútoku obnoveny. Páteční klienti mají přednost",
-      "lead_raw": "Digitální služby ministerstva vnitra by od pondělí měly už fungovat naplno. Kvůli kybernetickému útoku minulý čtvrtek omezilo ministerstvo například provoz dokladových pracovišť, matriky a evidence obyvatel.",
-      "fingerprint": "0f1b25bb4be674928933bc4c189a211dbe43895d7ad1dd3a8da8f52975b00bd2",
-      "id": "0f1b25bb4be674928933bc4c189a211dbe43895d7ad1dd3a8da8f52975b00bd2",
-      "title_en": "The Department of the Interior's digital services are being restored after the cyberattack.",
-      "lead_en": "The Department of the Interior's digital services should be fully operational by Monday, as a result of a cyber attack last Thursday, the Department of Homeland Security, for example, restricted the operation of document workplaces, registration plates and population records.",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 4,
-        "security": 4,
-        "foreign_affairs": 0
-      },
-      "topics": [
-        "politics",
-        "security"
-      ],
-      "primary_topic": "politics",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "CT24",
-      "url": "https://ct24.ceskatelevize.cz/clanek/domaci/policejni-prezident-vondrasek-rezignoval-pise-denik-n-380460",
-      "published_utc": "2026-12-14T09:10:02Z",
-      "title_raw": "Policejní prezident Vondrášek rezignoval, od ledna ho nahradí Kubík",
-      "lead_raw": "Policejní prezident Martin Vondrášek rezignoval, potvrdil pro ČT. Ministr vnitra Lubomír Metnar (ANO) na tiskové konferenci oznámil, že Vondráškově žádosti o propuštění ze služebního poměru vyhoví a že od ledna místo něj do funkce jmenuje dosavadního náměstka pro službu kriminální policie a vyšetřování Tomáše Kubíka.",
-      "fingerprint": "df620ca8b7020f9c10510b7df54819d121635882b100787d7634b1ab2151610a",
-      "id": "df620ca8b7020f9c10510b7df54819d121635882b100787d7634b1ab2151610a",
-      "title_en": "Police President Vondrášek resigned, from January he will be replaced by Kubík",
-      "lead_en": "Minister of Interior Lubomír Metnar (ANO) announced at a press conference that Vondráškov's request for discharge from the service will be granted and that he will appoint the current Deputy for Criminal Police and Investigation Tomáš Kubík in his place from January.",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 5,
-        "security": 0,
-        "foreign_affairs": 0
-      },
-      "topics": [
-        "politics"
-      ],
-      "primary_topic": "politics",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "iROZHLAS (Domestic)",
-      "url": "https://www.irozhlas.cz/zpravy-domov/usti-nad-labem-bude-hlasovat-o-zruseni-mestskych-obvodu-ty-jsou-proti-obyvatele_2612140920_mkm",
-      "published_utc": "2026-12-14T08:20:00Z",
-      "title_raw": "Ústí nad Labem bude hlasovat o zrušení městských obvodů. Ty jsou proti, obyvatelé chystají referendum",
-      "lead_raw": "Zastupitelé Ústí nad Labem budou v pondělí hlasovat o záměru zrušit všechny čtyři městské obvody - Severní Terasu, Neštěmice, Střekov a centrální obvod. Vedení města v čele s primátorem Tomášem Vohryzkou z koalice Jedno Ústí chce jejich správu převést pod magistrát.",
-      "fingerprint": "4bd5f2a7a975faf947270c15693412354c0c05f437fadd88a922ee11b6f59c6b",
-      "id": "4bd5f2a7a975faf947270c15693412354c0c05f437fadd88a922ee11b6f59c6b",
-      "title_en": "The mouth of the Lab will vote to abolish city districts.",
-      "lead_en": "The representatives of the Ustí nad Lab will vote on Monday on the intention to abolish all four city districts - North Terrace, Neštěmice, Střekov and Central District.",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 4,
-        "security": 0,
-        "foreign_affairs": 0
-      },
-      "topics": [
-        "politics"
-      ],
-      "primary_topic": "politics",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "Seznam Zpravy",
-      "url": "https://www.seznamzpravy.cz/clanek/domaci-politika-klempir-vidi-za-vyzvami-k-jeho-odvolani-snahu-poskodit-jeho-i-vladu-322843",
-      "published_utc": "2026-12-14T07:41:34Z",
-      "title_raw": "Klempíř vidí za výzvami ke svému odvolání snahu poškodit jeho i vládu",
-      "lead_raw": "Ministr kultury Oto Klempíř vidí za výzvami ke svému odvolání snahu poškodit jeho i vládu. Kulturní organizace vyzvaly premiéra Andreje Babiše, aby Klempíře odvolal.",
-      "fingerprint": "e1b0fde38ac51862cd3284bb513450a6991640e6b2899a262dbd355a980f09b4",
-      "id": "e1b0fde38ac51862cd3284bb513450a6991640e6b2899a262dbd355a980f09b4",
-      "title_en": "The clerk sees the challenges to his appeal as an attempt to harm him and his government.",
-      "lead_en": "Culture Minister Oto Klempyr sees the challenges to his appeal as an attempt to harm him and his government, and cultural organizations have urged Prime Minister Andrey Babiš to remove Klempyr.",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 6,
-        "security": 0,
-        "foreign_affairs": 0
-      },
-      "topics": [
-        "politics"
-      ],
-      "primary_topic": "politics",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "iROZHLAS (Domestic)",
-      "url": "https://www.irozhlas.cz/zpravy-domov/70-organizaci-chce-odvolani-klempire-chteji-poskodit-me-a-rozkyvat-vladu_2612140831_vdv",
-      "published_utc": "2026-12-14T07:31:00Z",
-      "title_raw": "70 organizací chce odvolání Klempíře. ‚Chtějí poškodit mě a rozkývat vládu,‘ reagoval ministr",
-      "lead_raw": "Ministr kultury Oto Klempíř (za Motoristy) vidí za výzvami k svému odvolání snahu poškodit ho a také rozvrátit vládu. Na nenávistníky reagovat nebude, řekl novinářům při příchodu na jednání kabinetu, který v pondělí bude hodnotit rok ve Strakově akademii.",
-      "fingerprint": "25eb2913319b975a84aba3aa88dd708148e66a6b3936bab1b18435dfa795f4b7",
-      "id": "25eb2913319b975a84aba3aa88dd708148e66a6b3936bab1b18435dfa795f4b7",
-      "title_en": "\"They want to hurt me and overthrow the government\", the minister responded.",
-      "lead_en": "Minister of Culture Oto Klempíř (for Motorists) sees behind the challenges to his appeal an attempt to harm him and also to overthrow the government.",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 9,
         "security": 0,
         "foreign_affairs": 0
       },

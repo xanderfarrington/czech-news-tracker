@@ -1,8 +1,59 @@
 {
-  "updated_at_utc": "2026-12-16T07:01:44Z",
+  "updated_at_utc": "2026-12-16T19:00:13Z",
   "topic": "security",
-  "count": 18,
+  "count": 12,
   "articles": [
+    {
+      "source": "iROZHLAS (World)",
+      "url": "https://www.irozhlas.cz/zpravy-svet/izraelska-armada-zasahla-vojaky-mise-osn-na-jihu-syrie-tvrdi-ze-slo-o_2612161650_jor",
+      "published_utc": "2026-12-16T15:50:00Z",
+      "title_raw": "Izraelská armáda zasáhla vojáky mise OSN na jihu Sýrie. Tvrdí, že šlo o nedopatření",
+      "lead_raw": "Izraelská armáda ve středu odpoledne uvedla, že její dělostřelectvo nedopatřením zasáhlo zařízení vojáků z mise OSN na jihu Sýrie. Incident následně potvrdila i Sýrie, která jej odsoudila.",
+      "fingerprint": "e06657c61105897adb172db3f93e8b10503e9ec94d8637c7fe9653bf679bf7b2",
+      "id": "e06657c61105897adb172db3f93e8b10503e9ec94d8637c7fe9653bf679bf7b2",
+      "title_en": "The Israeli army attacked UN mission troops in southern Syria.",
+      "lead_en": "The Israeli army said on Wednesday afternoon that its artillery had inadvertently struck UN troop facilities in southern Syria, and Syria later confirmed the incident, condemning it.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 0,
+        "security": 8,
+        "foreign_affairs": 4
+      },
+      "topics": [
+        "security",
+        "foreign_affairs"
+      ],
+      "primary_topic": "security",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "iROZHLAS (Domestic)",
+      "url": "https://www.irozhlas.cz/zpravy-domov/macinka-zacal-s-obmenou-motoristickych-namestku-jako-prvni-odneslo-skolstvi_2612161513_jgr",
+      "published_utc": "2026-12-16T14:13:00Z",
+      "title_raw": "Macinka začal s obměnou motoristických náměstků. Jako první to ‚odneslo‘ školství, chystá se na obranu",
+      "lead_raw": "Vicepremiér Petr Macinka (Motoristé) chce občerstvit sestavu náměstků, které má strana na ministerstvech, a doplnit je i tam, kde nejsou. Velký důraz klade na obsazení postu na resortu obrany, kde dosud motoristický náměstek nebyl.",
+      "fingerprint": "72bd354b3434a365c016b8c02511f76edb9c0fc65245063c22bd9514e1176fcd",
+      "id": "72bd354b3434a365c016b8c02511f76edb9c0fc65245063c22bd9514e1176fcd",
+      "title_en": "The machine started with the change of motorcycle assistants.",
+      "lead_en": "Deputy Prime Minister Petr Macinka (Motorists) wants to refresh the party's ministerial staff and fill in where they are not.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 1,
+        "security": 4,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "security"
+      ],
+      "primary_topic": "security",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
     {
       "source": "iROZHLAS (Domestic)",
       "url": "https://www.irozhlas.cz/zpravy-domov/sabotaz-spionaz-expertka-analyzuje-kyberutok-na-cesko-i-jak-se-stava-ai_2612160600_cen",
@@ -248,209 +299,6 @@
       "topic_scores": {
         "politics": 0,
         "security": 3,
-        "foreign_affairs": 0
-      },
-      "topics": [
-        "security"
-      ],
-      "primary_topic": "security",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "iROZHLAS (Domestic)",
-      "url": "https://www.irozhlas.cz/zpravy-domov/babis-ke-kyberutoku-na-ministerstvo-je-zasadni-ohrozeni-naseho-statu-problem_2612141414_lhv",
-      "published_utc": "2026-12-14T13:14:00Z",
-      "title_raw": "Babiš ke kyberútoku na ministerstvo: Je to zásadní ohrožení našeho státu. Problém trvá od roku 2023",
-      "lead_raw": "Kybernetický útok na ministerstvo vnitra označil premiér Andrej Babiš (ANO) za zásadní ohrožení státu. Problém trvá od roku 2023, útočník se pohyboval v systému a připravoval si útok, řekl na pondělní tiskové konferenci po jednání vlády.",
-      "fingerprint": "aaddeee82729e7cfc6c2e1f33bd7a7d987a3ded7e520e4ce08349c8b4c3f15ea",
-      "id": "aaddeee82729e7cfc6c2e1f33bd7a7d987a3ded7e520e4ce08349c8b4c3f15ea",
-      "title_en": "Grandma to the cyberattack on the ministry: It's a major threat to our state.",
-      "lead_en": "Prime Minister Andrej Babiš (ANO) has described a cyber attack on the Interior Ministry as a major threat to the state.The problem has been ongoing since 2023, the attacker was moving through the system and preparing to attack, he said at a press conference after the government meeting on Monday.",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 6,
-        "security": 4,
-        "foreign_affairs": 0
-      },
-      "topics": [
-        "politics",
-        "security"
-      ],
-      "primary_topic": "politics",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "Aktualne.cz",
-      "url": "https://zpravy.aktualne.cz/domaci/stat-byl-jen-krucek-od-paralyzace-babis-oznacil-kyberutok-za-zasadni-ohrozeni/r~aaa291c8459023be41548b207adf7ea3",
-      "published_utc": "2026-12-14T12:48:00Z",
-      "title_raw": "„Stát byl jen krůček od paralyzace.“ Babiš označil kyberútok za zásadní ohrožení",
-      "lead_raw": "Kybernetický útok na ministerstvo vnitra označil premiér Andrej Babiš (ANO) za zásadní ohrožení státu. Problém trvá od roku 2023, útočník se pohyboval v systému a připravoval si útok, řekl na pondělní tiskové konferenci po jednání vlády.",
-      "fingerprint": "a80cf557533cbea81f609b77a0a41234fd8c7b9dbed5a1a363db2b6a5ea8f89e",
-      "id": "a80cf557533cbea81f609b77a0a41234fd8c7b9dbed5a1a363db2b6a5ea8f89e",
-      "title_en": "The state was just one step away from paralysis.",
-      "lead_en": "Prime Minister Andrej Babiš (ANO) has described a cyber attack on the Interior Ministry as a major threat to the state.The problem has been ongoing since 2023, the attacker was moving through the system and preparing to attack, he said at a press conference after the government meeting on Monday.",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 3,
-        "security": 4,
-        "foreign_affairs": 0
-      },
-      "topics": [
-        "security",
-        "politics"
-      ],
-      "primary_topic": "security",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "iROZHLAS (Domestic)",
-      "url": "https://www.irozhlas.cz/zpravy-domov/z-turnova-do-chersonske-oblasti-mesto-daruje-vyrazenou-hasicskou-cisternu_2612141343_aha",
-      "published_utc": "2026-12-14T12:43:00Z",
-      "title_raw": "Z Turnova do Chersonské oblasti. Město daruje vyřazenou hasičskou cisternu vojenským hasičům",
-      "lead_raw": "Turnov daruje vyřazenou, ale plně funkční hasičskou cisternu vojenským hasičům v Chersonské oblasti na jihu Ukrajiny. Převoz na jaře příštího roku zajistí podle místostarosty Tomáše Špinky (ODS) nezisková společnost Post Bellum.",
-      "fingerprint": "c7266ff0e704644af8bf3057f03c9449b86c679ae5b7bfdfa57cd9b4912592a3",
-      "id": "c7266ff0e704644af8bf3057f03c9449b86c679ae5b7bfdfa57cd9b4912592a3",
-      "title_en": "From Turnova to Cherson, the city is donating a decommissioned fire tank to military firefighters.",
-      "lead_en": "Turnov is donating a decommissioned but fully functional fire tank to military firefighters in the Cherson region of southern Ukraine.",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 0,
-        "security": 4,
-        "foreign_affairs": 0
-      },
-      "topics": [
-        "security"
-      ],
-      "primary_topic": "security",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "iROZHLAS (Domestic)",
-      "url": "https://www.irozhlas.cz/zpravy-domov/cibulka-nukib-dohlizi-na-pravidla-kyberbezpecnosti-zabezpeceni-systemu-je_2612141335_lhv",
-      "published_utc": "2026-12-14T12:35:00Z",
-      "title_raw": "Cibulka: NÚKIB dohlíží na pravidla kyberbezpečnosti. Zabezpečení systémů je odpovědností provozovatelů",
-      "lead_raw": "Kdo stál za kyberútokem na systémy ministerstva vnitra, stále není jasné. V provozu už jsou eDoklady i Portál občana, v Praze opět funguje systém zón placeného stání.",
-      "fingerprint": "1e5a0073d90964702210689a1d8a23407c1614a4d6f781145cbd9d44bfd42c50",
-      "id": "1e5a0073d90964702210689a1d8a23407c1614a4d6f781145cbd9d44bfd42c50",
-      "title_en": "NÚKIB oversees the rules on cybersecurity.",
-      "lead_en": "It is still unclear who was behind the cyberattack on the systems of the Ministry of the Interior.",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 1,
-        "security": 4,
-        "foreign_affairs": 0
-      },
-      "topics": [
-        "security"
-      ],
-      "primary_topic": "security",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "iROZHLAS (Domestic)",
-      "url": "https://www.irozhlas.cz/zpravy-domov/system-placeneho-stani-v-praze-je-opet-v-provozu-od-patku-byl-vypnuty-kvuli_2612141251_raf",
-      "published_utc": "2026-12-14T11:51:00Z",
-      "title_raw": "Systém placeného stání v Praze je opět v provozu. Od pátku byl vypnutý kvůli kybernetickým útokům",
-      "lead_raw": "V Praze opět funguje systém zón placeného stání, který byl od pátku vypnutý kvůli pokusům o kybernetické útoky. V pondělí to sdělila Barbora Lišková, mluvčí Technické správy komunikací (TSK).",
-      "fingerprint": "3a31bdaf43d1210eebf3c5eee2af316a3fb6232627cb4ce99d746ce229a2f004",
-      "id": "3a31bdaf43d1210eebf3c5eee2af316a3fb6232627cb4ce99d746ce229a2f004",
-      "title_en": "Prague's pay-per-view system is back up and running, shut down on Friday due to cyber attacks.",
-      "lead_en": "In Prague, the pay-per-view zone system, which has been shut down since Friday due to attempted cyberattacks, is once again functioning, said Barbora Lišková, spokeswoman for the Technical Communications Administration (TSK).",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 0,
-        "security": 4,
-        "foreign_affairs": 0
-      },
-      "topics": [
-        "security"
-      ],
-      "primary_topic": "security",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "iROZHLAS (Domestic)",
-      "url": "https://www.irozhlas.cz/zpravy-domov/digitalni-sluzby-ministerstva-vnitra-jsou-po-kyberutoku-obnoveny-patecni-klienti_2612141012_aha",
-      "published_utc": "2026-12-14T09:12:00Z",
-      "title_raw": "Digitální služby ministerstva vnitra jsou po kyberútoku obnoveny. Páteční klienti mají přednost",
-      "lead_raw": "Digitální služby ministerstva vnitra by od pondělí měly už fungovat naplno. Kvůli kybernetickému útoku minulý čtvrtek omezilo ministerstvo například provoz dokladových pracovišť, matriky a evidence obyvatel.",
-      "fingerprint": "0f1b25bb4be674928933bc4c189a211dbe43895d7ad1dd3a8da8f52975b00bd2",
-      "id": "0f1b25bb4be674928933bc4c189a211dbe43895d7ad1dd3a8da8f52975b00bd2",
-      "title_en": "The Department of the Interior's digital services are being restored after the cyberattack.",
-      "lead_en": "The Department of the Interior's digital services should be fully operational by Monday, as a result of a cyber attack last Thursday, the Department of Homeland Security, for example, restricted the operation of document workplaces, registration plates and population records.",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 4,
-        "security": 4,
-        "foreign_affairs": 0
-      },
-      "topics": [
-        "politics",
-        "security"
-      ],
-      "primary_topic": "politics",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "iROZHLAS (Domestic)",
-      "url": "https://www.irozhlas.cz/zpravy-domov/podobna-vyjadreni-znevazuji-praci-mych-kolegu-reditel-nukib-povazuje-babisovu_2612140947_lhv",
-      "published_utc": "2026-12-14T08:47:00Z",
-      "title_raw": "‚Podobná vyjádření znevažují práci mých kolegů.‘ Ředitel NÚKIB považuje Babišovu kritiku za zavádějící",
-      "lead_raw": "Ředitel Národního úřadu pro kybernetickou a informační bezpečnost (NÚKIB) Lukáš Kintr se v pondělí ohradil proti kritice svého úřadu po čtvrtečním kybernetickém útoku na systémy ministerstva vnitra. NÚKIB v neděli kritizoval premiér Andrej Babiš (ANO).",
-      "fingerprint": "ae5633f6c2e12ab6fb885fba426f8e1debd827c86670d56c7a6e05897f365383",
-      "id": "ae5633f6c2e12ab6fb885fba426f8e1debd827c86670d56c7a6e05897f365383",
-      "title_en": "Similar statements denigrate the work of my colleagues. The Director of the NUKIB considers Babiš's criticism misleading",
-      "lead_en": "Lukáš Kintr, director of the National Office for Cyber and Information Security (NÚKIB), responded on Monday to criticism of his office following Thursday's cyberattack on the interior ministry's systems.",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 2,
-        "security": 6,
-        "foreign_affairs": 0
-      },
-      "topics": [
-        "security"
-      ],
-      "primary_topic": "security",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "CT24",
-      "url": "https://ct24.ceskatelevize.cz/clanek/domaci/zavadejici-a-nepresne-reagoval-sef-nukib-na-babisovy-vyroky-o-uradu-380458",
-      "published_utc": "2026-12-14T08:25:08Z",
-      "title_raw": "Zavádějící a nepřesné, reagoval šéf NÚKIBu na Babišovy výroky o úřadu",
-      "lead_raw": "Ředitel Národního úřadu pro kybernetickou a informační bezpečnost (NÚKIB) Lukáš Kintr se ohradil proti kritice svého úřadu od premiéra Andreje Babiše (ANO). Ten v neděli uvedl, že úřad dostatečně nepomáhá s bojem proti kybernetickým útokům, je to byrokratický orgán a sám ředitel je „úplně mimo mísu a vůbec neplní svoji roli“.",
-      "fingerprint": "d4a3199550df78ad96e662f12c8595660ecaac8e03ec775c0f78631ef64f186c",
-      "id": "d4a3199550df78ad96e662f12c8595660ecaac8e03ec775c0f78631ef64f186c",
-      "title_en": "misleading and inaccurate, the head of the NUKIB responded to Babiš's statements about the office",
-      "lead_en": "Lukáš Kintr, Director of the National Office for Cyber and Information Security (NÚKIB), responded to criticism from Prime Minister Andrey Babiš (ANO), who said on Sunday that the office is not helping enough with the fight against cyberattacks, it is a bureaucratic body and the director himself is completely out of bounds and not fulfilling his role at all.",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 1,
-        "security": 6,
         "foreign_affairs": 0
       },
       "topics": [

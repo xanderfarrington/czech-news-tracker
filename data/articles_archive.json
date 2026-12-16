@@ -1,7 +1,333 @@
 {
-  "updated_at_utc": "2026-12-16T07:01:44Z",
-  "count": 465,
+  "updated_at_utc": "2026-12-16T19:00:13Z",
+  "count": 478,
   "articles": [
+    {
+      "source": "Seznam Zpravy",
+      "url": "https://www.seznamzpravy.cz/clanek/domaci-politika-snemovna-schvalila-trestnost-pridani-omamne-latky-do-napoje-nebo-jidla-323150",
+      "published_utc": "2026-12-16T18:51:19Z",
+      "title_raw": "Sněmovna schválila trestnost přidání omamné látky do nápoje nebo jídla",
+      "lead_raw": "Drink spiking, neboli podání drogy do pití nebo jídla bez vědomí člověka, bude nejspíš nový trestný čin. Sněmovna novelu zákona schválila 127 hlasy.",
+      "fingerprint": "8b1c7996cd807df2aa27d09472d63259326b958ca8a8d32c94bb73ff44676865",
+      "id": "8b1c7996cd807df2aa27d09472d63259326b958ca8a8d32c94bb73ff44676865",
+      "title_en": "The House has approved the punishment of adding a intoxicant to a drink or a meal.",
+      "lead_en": "Drinking spiking, or giving drugs into a drink or a meal without a person's knowledge, is likely to be a new offence.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 5,
+        "security": 0,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "CT24",
+      "url": "https://ct24.ceskatelevize.cz/clanek/svet/cesko-bude-letos-nejhorsi-v-nato-napsal-rutte-babisovi-380540",
+      "published_utc": "2026-12-16T18:36:38Z",
+      "title_raw": "Česko bude letos nejhorší v NATO, napsal Rutte Babišovi",
+      "lead_raw": "Česko podle šéfa Severoatlantické aliance (NATO) Marka Rutteho ani letos nesplní závazek dávat na obranu aspoň dvě procenta HDP a s očekávaným výsledkem 1,86 procenta bude nejhorší v rámci Aliance. Rutte na to podle týdeníku Respekt upozornil v polovině prosince dopisem premiéra Andreje Babiše (ANO).",
+      "fingerprint": "665df222e01e53750000ff1c2996d8e6975a53491af79eaa1463daf70da577d6",
+      "id": "665df222e01e53750000ff1c2996d8e6975a53491af79eaa1463daf70da577d6",
+      "title_en": "The Czech Republic will be the worst in NATO this year, wrote Rutte Babiš",
+      "lead_en": "According to NATO chief Mark Rutte, even this year the Czech Republic will not fulfill its commitment to spend at least 2% of GDP on defence, and with an expected outcome of 1.86%, it will be the worst in the Alliance.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 1,
+        "security": 1,
+        "foreign_affairs": 5
+      },
+      "topics": [
+        "foreign_affairs"
+      ],
+      "primary_topic": "foreign_affairs",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "Seznam Zpravy",
+      "url": "https://www.seznamzpravy.cz/clanek/domaci-politika-senat-vratil-snemovne-dan-pro-rafinerie-chce-zmenit-jeji-vypocet-323149",
+      "published_utc": "2026-12-16T18:21:11Z",
+      "title_raw": "Senát vrátil Sněmovně daň pro rafinerie. Chce změnit její výpočet",
+      "lead_raw": "Senát vrátil novelu o mimořádné dani pro rafinerie do Sněmovny. Horní komora navrhla změnit výpočet daně a zavést nezdanitelné pásmo, což by odvod zmírnilo.",
+      "fingerprint": "f14170b519a8b016f0fce136460912b5be2b64f7b57ce30aeb9050b35351f759",
+      "id": "f14170b519a8b016f0fce136460912b5be2b64f7b57ce30aeb9050b35351f759",
+      "title_en": "The Senate has returned the refinery tax to the House.",
+      "lead_en": "The Senate has returned the extraordinary tax bill for refineries to the House, and the upper chamber has proposed changing the tax calculation and introducing a tax-free zone, which would ease the deduction.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 8,
+        "security": 0,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "iROZHLAS (Domestic)",
+      "url": "https://www.irozhlas.cz/zpravy-domov/vedecka-rada-konci-podle-cerveneho-ministerstvo-rozsiruje-sve-pole-kritici-vidi_2612161714_brz",
+      "published_utc": "2026-12-16T16:14:00Z",
+      "title_raw": "Vědecká rada končí. Podle Červeného ministerstvo rozšiřuje své pole, kritici vidí ohrožení nezávislosti",
+      "lead_raw": "Vědeckou radu ministra životního prostředí, kterou ke konci roku zruší Igor Červený z Motoristů, nahradí Rada pro výzkum, vývoj a inovace. Ta bude mít vícero členů, kteří dorazí také ze soukromého sektoru.",
+      "fingerprint": "081bf7004f3e40e7470c30a46c38b28ad4cd83b5334df1c754aaf88b9b62e987",
+      "id": "081bf7004f3e40e7470c30a46c38b28ad4cd83b5334df1c754aaf88b9b62e987",
+      "title_en": "According to the Red Ministry, it is expanding its field, critics see the threat of independence",
+      "lead_en": "The Scientific Council of the Minister of the Environment, which is to be abolished by the end of the year by Igor Redvený of Motorists, will be replaced by the Research, Development and Innovation Council, which will have several members from the private sector as well.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 4,
+        "security": 0,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "Seznam Zpravy",
+      "url": "https://www.seznamzpravy.cz/clanek/domaci-politika-snemovna-schvalila-zakaz-lovu-lisek-norovanim-323138",
+      "published_utc": "2026-12-16T16:12:07Z",
+      "title_raw": "Sněmovna schválila zákaz lovu lišek norováním",
+      "lead_raw": "Zvýšení pokut za týrání zvířat, zákaz myslivcům lovit lišky norováním a úpravu kastrace koček schválila Sněmovna v poslanecké novele, která vzešla z koalice. Opozice se snažila rozšířit zákaz lovu norováním, ale neuspěla.",
+      "fingerprint": "58d2ba414e4300c7af4ea2e2a82e155b0e21b17e6741517724015e518ea6b026",
+      "id": "58d2ba414e4300c7af4ea2e2a82e155b0e21b17e6741517724015e518ea6b026",
+      "title_en": "Parliament approved a ban on fox hunting by Norway lobster",
+      "lead_en": "Increasing fines for animal cruelty, banning thinkers from hunting foxes by Norwegian and modifying the castration of cats was approved by the House in a parliamentary news release that originated from the coalition.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 7,
+        "security": 0,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "Seznam Zpravy",
+      "url": "https://www.seznamzpravy.cz/clanek/domaci-politika-na-ministerstvu-skolstvi-skoncil-namestek-za-motoristy-zajicek-323135",
+      "published_utc": "2026-12-16T15:56:02Z",
+      "title_raw": "Na ministerstvu školství skončil náměstek za Motoristy Zajíček",
+      "lead_raw": "Náměstek ministra školství za Motoristy Jiří Zajíček skončil ve funkci, odešel na vlastní žádost ze zdravotních důvodů. Šéf strany Petr Macinka chce nyní obsadit posty politických náměstků jinde, mimo jiné na resortu obrany.",
+      "fingerprint": "3026acc8bfc1e4b2f13308ff0b5552c912f0617f1ba22c0c59578174dc7041ca",
+      "id": "3026acc8bfc1e4b2f13308ff0b5552c912f0617f1ba22c0c59578174dc7041ca",
+      "title_en": "The Department of Education has dropped out of Vice President of Motorcyclists Rabbit",
+      "lead_en": "Deputy Minister of Education for Motorists Jiří Rabíček has left office, he left at his own request for health reasons.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 5,
+        "security": 1,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "iROZHLAS (World)",
+      "url": "https://www.irozhlas.cz/zpravy-svet/izraelska-armada-zasahla-vojaky-mise-osn-na-jihu-syrie-tvrdi-ze-slo-o_2612161650_jor",
+      "published_utc": "2026-12-16T15:50:00Z",
+      "title_raw": "Izraelská armáda zasáhla vojáky mise OSN na jihu Sýrie. Tvrdí, že šlo o nedopatření",
+      "lead_raw": "Izraelská armáda ve středu odpoledne uvedla, že její dělostřelectvo nedopatřením zasáhlo zařízení vojáků z mise OSN na jihu Sýrie. Incident následně potvrdila i Sýrie, která jej odsoudila.",
+      "fingerprint": "e06657c61105897adb172db3f93e8b10503e9ec94d8637c7fe9653bf679bf7b2",
+      "id": "e06657c61105897adb172db3f93e8b10503e9ec94d8637c7fe9653bf679bf7b2",
+      "title_en": "The Israeli army attacked UN mission troops in southern Syria.",
+      "lead_en": "The Israeli army said on Wednesday afternoon that its artillery had inadvertently struck UN troop facilities in southern Syria, and Syria later confirmed the incident, condemning it.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 0,
+        "security": 8,
+        "foreign_affairs": 4
+      },
+      "topics": [
+        "security",
+        "foreign_affairs"
+      ],
+      "primary_topic": "security",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "Aktualne.cz",
+      "url": "https://zpravy.aktualne.cz/domaci/namestek-od-motoristu-skoncil-ministerstvu-skolstvi-ze-zdravotnich-duvodu/r~aaa29ac4a1bd85e76aa811890cb021bb",
+      "published_utc": "2026-12-16T15:32:00Z",
+      "title_raw": "Náměstek od Motoristů skončil na ministerstvu školství. \"Ze zdravotních důvodů\"",
+      "lead_raw": "Náměstek ministra školství za Motoristy Jiří Zajíček skončil ve funkci. Informoval o tom server iROZHLAS.cz, kterému to potvrdil vicepremiér Petr Macinka.",
+      "fingerprint": "57030ac80267506031f73c216378f087ac56e91b547824abaf2727cbfb656710",
+      "id": "57030ac80267506031f73c216378f087ac56e91b547824abaf2727cbfb656710",
+      "title_en": "A motorcyclist's deputy ended up at the Ministry of Education.",
+      "lead_en": "Deputy Minister of Education for Motorists Jiří Rabíček has resigned.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 4,
+        "security": 0,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "iROZHLAS (Domestic)",
+      "url": "https://www.irozhlas.cz/zpravy-domov/macinka-zacal-s-obmenou-motoristickych-namestku-jako-prvni-odneslo-skolstvi_2612161513_jgr",
+      "published_utc": "2026-12-16T14:13:00Z",
+      "title_raw": "Macinka začal s obměnou motoristických náměstků. Jako první to ‚odneslo‘ školství, chystá se na obranu",
+      "lead_raw": "Vicepremiér Petr Macinka (Motoristé) chce občerstvit sestavu náměstků, které má strana na ministerstvech, a doplnit je i tam, kde nejsou. Velký důraz klade na obsazení postu na resortu obrany, kde dosud motoristický náměstek nebyl.",
+      "fingerprint": "72bd354b3434a365c016b8c02511f76edb9c0fc65245063c22bd9514e1176fcd",
+      "id": "72bd354b3434a365c016b8c02511f76edb9c0fc65245063c22bd9514e1176fcd",
+      "title_en": "The machine started with the change of motorcycle assistants.",
+      "lead_en": "Deputy Prime Minister Petr Macinka (Motorists) wants to refresh the party's ministerial staff and fill in where they are not.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 1,
+        "security": 4,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "security"
+      ],
+      "primary_topic": "security",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "iROZHLAS (Domestic)",
+      "url": "https://www.irozhlas.cz/zpravy-domov/pamatniky-terezin-a-lidice-se-neslouci-rozhodlo-nakonec-klempirovo-ministerstvo_2612161443_ako",
+      "published_utc": "2026-12-16T13:43:00Z",
+      "title_raw": "Památníky Terezín a Lidice se nesloučí, rozhodlo nakonec Klempířovo ministerstvo",
+      "lead_raw": "Památníky Terezín a Lidice ministerstvo kultury nesloučí. Památník Lidice povede Jana Chourová Plachá, zástupkyně odvolaného ředitele Eduarda Stehlíka.",
+      "fingerprint": "984c606587f3bc5934b01f0192cd86acce05d7a8840f188955963db2a65eb382",
+      "id": "984c606587f3bc5934b01f0192cd86acce05d7a8840f188955963db2a65eb382",
+      "title_en": "The monuments of Terezín and Lidice do not meet, finally decided the Ministry of Klempyr",
+      "lead_en": "The Lidice Monument will be led by Jan Chourová Plachá, deputy of the dismissed director Eduard Stehlík.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 4,
+        "security": 0,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "iROZHLAS (World)",
+      "url": "https://www.irozhlas.cz/zpravy-svet/trump-hazi-odpovednost-za-pokracovani-valky-na-zelenskeho-rusko-si-mezitim_2612160821_elev",
+      "published_utc": "2026-12-16T12:21:00Z",
+      "title_raw": "Trump hází odpovědnost za pokračování války na Zelenského. Rusko si mezitím upevňuje pozici",
+      "lead_raw": "Podle amerického prezidenta Donalda Trumpa usiluje ruský vůdce Vladimir Putin o mírovou dohodu, zatímco ukrajinský prezident Volodymyr Zelenskyj nikoli a měl by odstoupit. Šéf Bílého domu to prohlásil na závěr summitu skupiny G20 v Miami.",
+      "fingerprint": "bbf3dffeed4db433fd6d1cbbc94c5dde626ac9afba0be11000e5ed67a71e5f4a",
+      "id": "bbf3dffeed4db433fd6d1cbbc94c5dde626ac9afba0be11000e5ed67a71e5f4a",
+      "title_en": "Trump is throwing responsibility for the continuation of the war on Zelensky.",
+      "lead_en": "According to US President Donald Trump, Russian leader Vladimir Putin is seeking a peace deal, while Ukrainian President Volodymyr Zelenskyy is not and should step down, the White House chief said at the end of the G20 summit in Miami.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 2,
+        "security": 0,
+        "foreign_affairs": 1
+      },
+      "topics": [
+        "foreign_affairs"
+      ],
+      "primary_topic": "foreign_affairs",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "iROZHLAS (Domestic)",
+      "url": "https://www.irozhlas.cz/zpravy-domov/zastupitele-jednali-o-rozpoctu-na-pristi-rok-nebo-poplatcich-za-svoz-odpadu-od_2612161146_eml",
+      "published_utc": "2026-12-16T10:46:00Z",
+      "title_raw": "Zastupitelé jednali o rozpočtu na příští rok nebo poplatcích za svoz odpadu, od ledna se v Hradci zvýší",
+      "lead_raw": "Zastupitelé Hradce Králové jednali v úterý o rozpočtu města na příští rok, o změně poplatků za odpad a také o dalších investicích.",
+      "fingerprint": "ebab333872a03094c3d49429187922b0c39c06766507b35a02e49a840dc6a6a4",
+      "id": "ebab333872a03094c3d49429187922b0c39c06766507b35a02e49a840dc6a6a4",
+      "title_en": "MEPs discussed next year's budget or waste collection fees.",
+      "lead_en": "Representatives of the Royal Castle discussed the city's budget for next year on Tuesday, changes in waste taxes and other investments.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 4,
+        "security": 0,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "CT24",
+      "url": "https://ct24.ceskatelevize.cz/clanek/svet/putin-chce-mir-zelenskyj-nikoli-mel-by-odstoupit-tvrdi-trump-380525",
+      "published_utc": "2026-12-16T08:03:15Z",
+      "title_raw": "Podle Trumpa Zelenskyj na rozdíl od Putina nechce mír a měl by odstoupit",
+      "lead_raw": "Ruský vůdce Vladimir Putin usiluje o mírovou dohodu, zatímco ukrajinský prezident Volodymyr Zelenskyj nikoli, prohlásil americký prezident Donald Trump na tiskové konferenci po skončení summitu hospodářsky vyspělých zemí G20. Uvedl také, že Zelenskyj by „měl vypsat volby a odstoupit“.",
+      "fingerprint": "219059d4579253ddef726eb14a60b34e17e0ed349e483e964e9b54e75da79cec",
+      "id": "219059d4579253ddef726eb14a60b34e17e0ed349e483e964e9b54e75da79cec",
+      "title_en": "According to Trump Zelensky, unlike Putin, he doesn't want peace and should step down.",
+      "lead_en": "Russian leader Vladimir Putin is seeking a peace deal, while Ukrainian President Volodymyr Zelensky is not, US President Donald Trump said at a press conference after the G20 summit.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 3,
+        "security": 0,
+        "foreign_affairs": 1
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
     {
       "source": "iROZHLAS (Domestic)",
       "url": "https://www.irozhlas.cz/zpravy-domov/mame-jine-cesty-ale-spolecne-cile-jaka-je-budoucnost-cernozelene-aliance-piratu_2612160700_kvr",

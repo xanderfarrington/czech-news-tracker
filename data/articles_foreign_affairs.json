@@ -1,8 +1,84 @@
 {
-  "updated_at_utc": "2026-12-16T07:01:44Z",
+  "updated_at_utc": "2026-12-16T19:00:13Z",
   "topic": "foreign_affairs",
-  "count": 6,
+  "count": 9,
   "articles": [
+    {
+      "source": "CT24",
+      "url": "https://ct24.ceskatelevize.cz/clanek/svet/cesko-bude-letos-nejhorsi-v-nato-napsal-rutte-babisovi-380540",
+      "published_utc": "2026-12-16T18:36:38Z",
+      "title_raw": "Česko bude letos nejhorší v NATO, napsal Rutte Babišovi",
+      "lead_raw": "Česko podle šéfa Severoatlantické aliance (NATO) Marka Rutteho ani letos nesplní závazek dávat na obranu aspoň dvě procenta HDP a s očekávaným výsledkem 1,86 procenta bude nejhorší v rámci Aliance. Rutte na to podle týdeníku Respekt upozornil v polovině prosince dopisem premiéra Andreje Babiše (ANO).",
+      "fingerprint": "665df222e01e53750000ff1c2996d8e6975a53491af79eaa1463daf70da577d6",
+      "id": "665df222e01e53750000ff1c2996d8e6975a53491af79eaa1463daf70da577d6",
+      "title_en": "The Czech Republic will be the worst in NATO this year, wrote Rutte Babiš",
+      "lead_en": "According to NATO chief Mark Rutte, even this year the Czech Republic will not fulfill its commitment to spend at least 2% of GDP on defence, and with an expected outcome of 1.86%, it will be the worst in the Alliance.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 1,
+        "security": 1,
+        "foreign_affairs": 5
+      },
+      "topics": [
+        "foreign_affairs"
+      ],
+      "primary_topic": "foreign_affairs",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "iROZHLAS (World)",
+      "url": "https://www.irozhlas.cz/zpravy-svet/izraelska-armada-zasahla-vojaky-mise-osn-na-jihu-syrie-tvrdi-ze-slo-o_2612161650_jor",
+      "published_utc": "2026-12-16T15:50:00Z",
+      "title_raw": "Izraelská armáda zasáhla vojáky mise OSN na jihu Sýrie. Tvrdí, že šlo o nedopatření",
+      "lead_raw": "Izraelská armáda ve středu odpoledne uvedla, že její dělostřelectvo nedopatřením zasáhlo zařízení vojáků z mise OSN na jihu Sýrie. Incident následně potvrdila i Sýrie, která jej odsoudila.",
+      "fingerprint": "e06657c61105897adb172db3f93e8b10503e9ec94d8637c7fe9653bf679bf7b2",
+      "id": "e06657c61105897adb172db3f93e8b10503e9ec94d8637c7fe9653bf679bf7b2",
+      "title_en": "The Israeli army attacked UN mission troops in southern Syria.",
+      "lead_en": "The Israeli army said on Wednesday afternoon that its artillery had inadvertently struck UN troop facilities in southern Syria, and Syria later confirmed the incident, condemning it.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 0,
+        "security": 8,
+        "foreign_affairs": 4
+      },
+      "topics": [
+        "security",
+        "foreign_affairs"
+      ],
+      "primary_topic": "security",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "iROZHLAS (World)",
+      "url": "https://www.irozhlas.cz/zpravy-svet/trump-hazi-odpovednost-za-pokracovani-valky-na-zelenskeho-rusko-si-mezitim_2612160821_elev",
+      "published_utc": "2026-12-16T12:21:00Z",
+      "title_raw": "Trump hází odpovědnost za pokračování války na Zelenského. Rusko si mezitím upevňuje pozici",
+      "lead_raw": "Podle amerického prezidenta Donalda Trumpa usiluje ruský vůdce Vladimir Putin o mírovou dohodu, zatímco ukrajinský prezident Volodymyr Zelenskyj nikoli a měl by odstoupit. Šéf Bílého domu to prohlásil na závěr summitu skupiny G20 v Miami.",
+      "fingerprint": "bbf3dffeed4db433fd6d1cbbc94c5dde626ac9afba0be11000e5ed67a71e5f4a",
+      "id": "bbf3dffeed4db433fd6d1cbbc94c5dde626ac9afba0be11000e5ed67a71e5f4a",
+      "title_en": "Trump is throwing responsibility for the continuation of the war on Zelensky.",
+      "lead_en": "According to US President Donald Trump, Russian leader Vladimir Putin is seeking a peace deal, while Ukrainian President Volodymyr Zelenskyy is not and should step down, the White House chief said at the end of the G20 summit in Miami.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 2,
+        "security": 0,
+        "foreign_affairs": 1
+      },
+      "topics": [
+        "foreign_affairs"
+      ],
+      "primary_topic": "foreign_affairs",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
     {
       "source": "CT24",
       "url": "https://ct24.ceskatelevize.cz/clanek/svet/usa-zaluji-muze-ze-pomohl-ruske-bance-ovladnout-ceskou-ocelarnu-a-obejit-sankce-380512",
