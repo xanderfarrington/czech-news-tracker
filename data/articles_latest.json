@@ -1,8 +1,410 @@
 {
-  "updated_at_utc": "2026-12-17T08:33:37Z",
+  "updated_at_utc": "2026-12-17T16:41:08Z",
   "keep_hours": 48,
-  "count": 51,
+  "count": 57,
   "articles": [
+    {
+      "source": "Aktualne.cz",
+      "url": "https://zpravy.aktualne.cz/ekonomika/o-vsem-rozhodne-babis-klempir-komentoval-budouci-financovani-verejnopravnich-medii/r~aaa2973a3beccd081db9445de0036a7f",
+      "published_utc": "2026-12-17T16:28:00Z",
+      "title_raw": "„O všem rozhodne Babiš.“ Klempíř komentoval budoucí financování veřejnoprávních médií",
+      "lead_raw": "Ministerstvo kultury se podle ministra Oty Klempíře (Motoristé) nyní nepodílí na vyjednávání o změně financování veřejnoprávní televize a rozhlasu. Kolik Česká televize (ČT) a Český rozhlas (ČRo) po plánovaném zrušení jejich příjmů z poplatků dostanou, určí premiér Andrej Babiš (ANO), uvedl ve čtvrtek Klempíř ve Sněmovně.",
+      "fingerprint": "839bb74c1e8186a5272b94986fe516de7f22e99f884043adca08201994c4dee3",
+      "id": "839bb74c1e8186a5272b94986fe516de7f22e99f884043adca08201994c4dee3",
+      "title_en": "\"Everything will be decided by Babiš. \" Klempiř commented on the future financing of public media",
+      "lead_en": "According to Minister of Culture Ota Klempíra (Motoristé), the Ministry of Culture will not now participate in negotiations to change the financing of public television and radio.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 4,
+        "security": 0,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "iROZHLAS (Domestic)",
+      "url": "https://www.irozhlas.cz/zpravy-domov/prezident-pavel-i-pres-vyhrady-podepsal-rozpocet-vlada-podle-nej-zvysuje-dluh-v_2612171711_zfr",
+      "published_utc": "2026-12-17T16:11:00Z",
+      "title_raw": "Prezident Pavel i přes výhrady podepsal rozpočet. Vláda podle něj zvyšuje dluh v době, kdy se ekonomice daří",
+      "lead_raw": "Prezident Petr Pavel ve čtvrtek podepsal státní rozpočet na příští rok se schodkem 386 miliard korun. Informoval o tom Hrad.",
+      "fingerprint": "3d3741fe204461ce2aa22f6d6addc60fc032dd901faeeec3caeb1969d668aa67",
+      "id": "3d3741fe204461ce2aa22f6d6addc60fc032dd901faeeec3caeb1969d668aa67",
+      "title_en": "President Paul, despite his reservations, has signed the budget.",
+      "lead_en": "President Petr Pavel on Thursday signed the state budget for next year with a deficit of 386 billion crowns.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 7,
+        "security": 0,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "Aktualne.cz",
+      "url": "https://zpravy.aktualne.cz/domaci/cesta-generala-hlavace-na-ukrajinu-ma-zelenou-pojede-s-macinkou-oznamil-babis/r~aaa29277eafaf16190ce58fa9399795c",
+      "published_utc": "2026-12-17T16:03:00Z",
+      "title_raw": "Cesta generála Hlaváče na Ukrajinu má zelenou. Pojede s Macinkou, oznámil Babiš",
+      "lead_raw": "Náčelník generálního štábu Miroslav Hlaváč navštíví Ukrajinu jako člen delegace v čele s ministrem zahraničí Petrem Macinkou (Motoristé). Oznámil to ve čtvrtek při interpelacích ve Sněmovně premiér Andrej Babiš (ANO).",
+      "fingerprint": "2194cad847227c67a533de87a1f7d376349ebf5238ed96571876050e098ffd6c",
+      "id": "2194cad847227c67a533de87a1f7d376349ebf5238ed96571876050e098ffd6c",
+      "title_en": "General Head's road to Ukraine is green.",
+      "lead_en": "The Chief of the General Staff, Miroslav Glaváč, will visit Ukraine as a member of a delegation led by Minister of Foreign Affairs Petr Macinka (Motorists), Prime Minister Andrej Babiš (ANO) announced this on Thursday during interpellations in the Chamber of Deputies.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 3,
+        "security": 0,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics",
+        "foreign_affairs"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "Seznam Zpravy",
+      "url": "https://www.seznamzpravy.cz/clanek/domaci-politika-macinka-navrhne-na-namestkyni-obrany-diplomatku-ktera-pusobila-v-nato-323249",
+      "published_utc": "2026-12-17T15:55:18Z",
+      "title_raw": "Macinka navrhne na náměstkyni obrany diplomatku, která působila v NATO",
+      "lead_raw": "Novou náměstkyní ministra obrany se má stát diplomatka se zkušenostmi z NATO Tatjana Jakšičová. Na rozdíl od současných politických náměstků má bezpečnostní prověrku.",
+      "fingerprint": "773970668f73eca592697dc071dad5f410e4e0567eb24c4b81f36eba7771f9a7",
+      "id": "773970668f73eca592697dc071dad5f410e4e0567eb24c4b81f36eba7771f9a7",
+      "title_en": "Macinka proposes a deputy defense diplomat who served in NATO",
+      "lead_en": "The new deputy defense minister, Tatyana Jaksicova, is a NATO diplomat with experience.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 2,
+        "security": 6,
+        "foreign_affairs": 8
+      },
+      "topics": [
+        "foreign_affairs",
+        "security"
+      ],
+      "primary_topic": "foreign_affairs",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "iROZHLAS (Domestic)",
+      "url": "https://www.irozhlas.cz/zpravy-domov/zive-hostem-radiozurnalu-je-premier-andrej-babis_2612171633_mst",
+      "published_utc": "2026-12-17T15:33:00Z",
+      "title_raw": "‚Poprvé jsem ve většinové vládě.‘ Hostem Radiožurnálu byl premiér Andrej Babiš",
+      "lead_raw": "Premiér Andrej Babiš (ANO) se dopoledne setkal s odpůrci ministra kultury Oty Klempíře (za Motoristy), čekaly ho i interpelace poslanců a soud navíc rozhodl, že se musí omluvit firmě Seznam.cz. Co nejen tomu říká, popisoval v rozhovoru pro Radiožurnál.",
+      "fingerprint": "9f84fb22f1797d417fecee3d62e16685853d9edacd787c246f354ac3309d5503",
+      "id": "9f84fb22f1797d417fecee3d62e16685853d9edacd787c246f354ac3309d5503",
+      "title_en": "I'm in the majority government for the first time. Prime Minister Andrej Babiš hosted RadioJurnal.",
+      "lead_en": "Prime Minister Andrej Babiš (ANO) met this morning with the opponents of the Minister of Culture Ota Klempíř (for Motoristi), he was also expected to be interviewed by the deputies and the court also decided that he must apologize to Seznam.cz.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 9,
+        "security": 0,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "Seznam Zpravy",
+      "url": "https://www.seznamzpravy.cz/clanek/domaci-politika-ano-pry-nikdy-nebylo-proruske-tak-proc-nas-doksansky-presvedcuje-o-opaku-323152",
+      "published_utc": "2026-12-17T15:30:00Z",
+      "title_raw": "ANO prý nikdy nebylo proruské. Tak proč nás Doksanský přesvědčuje o opaku",
+      "lead_raw": "Ruské vidění světa ve Sněmovně dávno nedistribuuje už jen SPD. Fact-check výroků Denise Doksanského ukazuje, jak exponovaný poslanec vládního hegemona ANO umně překrucuje realitu přesně podle kremelského gusta.",
+      "fingerprint": "739da257e2076f8ba4677c96f9252fd3af79f5b259935e076ef4343d3392d78d",
+      "id": "739da257e2076f8ba4677c96f9252fd3af79f5b259935e076ef4343d3392d78d",
+      "title_en": "They say YES has never been pro-Russian, so why is Doxanski convincing us to do the opposite?",
+      "lead_en": "A fact-check of the statements of Denise Doksanskiy shows how the exposed MP of the government hegemon ANO artificially twists reality exactly according to the Kremlin's taste.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 3,
+        "security": 0,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "Seznam Zpravy",
+      "url": "https://www.seznamzpravy.cz/clanek/domaci-politika-ve-snemovne-se-tajne-sesla-vlada-nanecisto-ji-vedl-rakusan-323232",
+      "published_utc": "2026-12-17T15:21:36Z",
+      "title_raw": "Ve Sněmovně se tajně sešla „vláda“. Nanečisto ji vedl Rakušan",
+      "lead_raw": "Starostové sestavili alternativní rozpočet - měl by menší schodek, ale bylo by v něm méně dárků pro voliče a vyšší daně pro bohaté.",
+      "fingerprint": "7c97c04331aaca400cdab1f97640a038f83877cef92677418d6ab2f27b404157",
+      "id": "7c97c04331aaca400cdab1f97640a038f83877cef92677418d6ab2f27b404157",
+      "title_en": "In the Chamber, the government met secretly, not secretly led by an Austrian",
+      "lead_en": "The city council put together an alternative budget - it would have a smaller deficit, but it would have fewer gifts for voters and higher taxes for the wealthy.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 6,
+        "security": 0,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "Seznam Zpravy",
+      "url": "https://www.seznamzpravy.cz/clanek/domaci-politika-prezident-podepsal-rozpocet-na-pristi-rok-za-dobry-ho-ale-nepovazuje-323248",
+      "published_utc": "2026-12-17T15:20:48Z",
+      "title_raw": "Prezident podepsal rozpočet na příští rok. Za dobrý ho ale nepovažuje",
+      "lead_raw": "Česko má státní rozpočet na příští rok, prezident Petr Pavel se ho rozhodl nevetovat, ačkoliv k němu má výhrady.",
+      "fingerprint": "82a8256e914c2d887ace49e6da60f8ccdabfd06ee44f675ae80160df6815692e",
+      "id": "82a8256e914c2d887ace49e6da60f8ccdabfd06ee44f675ae80160df6815692e",
+      "title_en": "The president signed the budget for next year, but he doesn't think it's good.",
+      "lead_en": "The Czech Republic has a state budget for next year, President Petr Pavel has decided not to veto it, although he has reservations.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 4,
+        "security": 0,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "CT24",
+      "url": "https://ct24.ceskatelevize.cz/clanek/domaci/prezident-podepsal-statni-rozpocet-na-rok-2027-380570",
+      "published_utc": "2026-12-17T15:10:12Z",
+      "title_raw": "Prezident podepsal státní rozpočet na rok 2027",
+      "lead_raw": "Prezident Petr Pavel podepsal státní rozpočet na rok 2027, oznámil. Schodek se proti letošku zvýší o 76 miliard korun na 386 miliard korun.",
+      "fingerprint": "e82dacd10e06ddbbd2099a36e98ecd067358738ffdb9893de0fcda2abbe31693",
+      "id": "e82dacd10e06ddbbd2099a36e98ecd067358738ffdb9893de0fcda2abbe31693",
+      "title_en": "The President signed the state budget for 2027",
+      "lead_en": "President Petr Pavel signed the state budget for 2027, announcing that the deficit will increase by 76 billion to 386 billion crowns by this year.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 4,
+        "security": 0,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "Aktualne.cz",
+      "url": "https://magazin.aktualne.cz/kultura/kulturni-organizace-po-schuzce-na-uradu-vlady-dale-trvaji-na-klempirove-odchodu/r~aaa290c35513c1f8cda9b5963b83f80c",
+      "published_utc": "2026-12-17T14:42:00Z",
+      "title_raw": "Kulturní organizace po schůzce na úřadu vlády dále trvají na Klempířově odchodu",
+      "lead_raw": "Zástupci přibližně 130 kulturních organizací trvají po schůzce na úřadu vlády na konci ministra kultury Oty Klempíře (za Motoristy). Premiér Andrej Babiš (ANO) jim to přislíbil probrat na koaliční radě.",
+      "fingerprint": "96769c3b1d99f1d0ef3d119f2285c7e82c8a606b1719143d700fa756bfd739b9",
+      "id": "96769c3b1d99f1d0ef3d119f2285c7e82c8a606b1719143d700fa756bfd739b9",
+      "title_en": "Cultural organizations continue to insist on Klempíř's departure after a meeting at the government office",
+      "lead_en": "Representatives of some 130 cultural organizations are meeting at the government office at the end of the Minister of Culture Otto Klempyr (behind the Motorists).",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 7,
+        "security": 0,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "Seznam Zpravy",
+      "url": "https://www.seznamzpravy.cz/clanek/zahranicni-britsky-premier-chce-nahradit-snemovnu-lordu-zvolenym-senatem-323227",
+      "published_utc": "2026-12-17T13:20:00Z",
+      "title_raw": "Britský premiér chce nahradit Sněmovnu lordů zvoleným Senátem",
+      "lead_raw": "Britský premiér chce nevolenou horní komoru parlamentu nahradit zvolenými zástupci. Nově vzniklý Senát by mohl vzejít z příštích voleb.",
+      "fingerprint": "2f946a162f3dac9a24ca848c395a47db7efe447fd8b2c941665607b11a062b8e",
+      "id": "2f946a162f3dac9a24ca848c395a47db7efe447fd8b2c941665607b11a062b8e",
+      "title_en": "The British Prime Minister wants to replace the House of Lords with an elected Senate.",
+      "lead_en": "The British prime minister wants to replace the unelected upper house of parliament with elected representatives.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 13,
+        "security": 0,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "Seznam Zpravy",
+      "url": "https://www.seznamzpravy.cz/clanek/zahranicni-z-vynosu-emisnich-povolenek-miri-do-ceska-523-milionu-eur-uvedla-evropska-komise-323226",
+      "published_utc": "2026-12-17T13:00:10Z",
+      "title_raw": "Z výnosů emisních povolenek míří do Česka 523 milionů eur, uvedla Evropská komise",
+      "lead_raw": "Díky podpoře energetických projektů v členských zemích EU míří do Česka 523 milionů eur, což je čtvrtá nejvyšší částka. Peníze pochází z Modernizačního fondu, který financují výnosy systému emisních povolenek EU ETS.",
+      "fingerprint": "4a57272396e31840369fe1a7f84f5b2e7ce5b42e39f1605e2a6c5ed6d53e5942",
+      "id": "4a57272396e31840369fe1a7f84f5b2e7ce5b42e39f1605e2a6c5ed6d53e5942",
+      "title_en": "Out of the proceeds of emission allowances, €523 million goes to the Czech Republic, the European Commission said.",
+      "lead_en": "Support for energy projects in EU Member States brings €523 million to the Czech Republic, the fourth highest amount.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 0,
+        "security": 0,
+        "foreign_affairs": 3
+      },
+      "topics": [
+        "foreign_affairs"
+      ],
+      "primary_topic": "foreign_affairs",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "iROZHLAS (Domestic)",
+      "url": "https://www.irozhlas.cz/zpravy-domov/dvoutisicovy-prispevek-pro-seniory-neni-populismus-ze-ho-senat-odmitl-me-mrzi_2612171400_mst",
+      "published_utc": "2026-12-17T13:00:00Z",
+      "title_raw": "Dvoutisícový příspěvek pro seniory není populismus. Že ho Senát odmítl, mě mrzí, říká poslankyně",
+      "lead_raw": "Senát se postavil proti plošnému vyplacení jednorázového příspěvku důchodcům. Doporučil upravit vládní důchodovou novelu, která má také valorizovat některé penze podle věku.",
+      "fingerprint": "8e50de0445b3cb8a12e4f746a8c2ab1be760b39edac00e9e38b627032742cd65",
+      "id": "8e50de0445b3cb8a12e4f746a8c2ab1be760b39edac00e9e38b627032742cd65",
+      "title_en": "The $2,000 donation to seniors is not populism.",
+      "lead_en": "The Senate opposed the widespread payment of a one-time pension to pensioners, recommending an amendment to the government's pension bill, which also aims to value some pensions by age.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 8,
+        "security": 0,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "Seznam Zpravy",
+      "url": "https://www.seznamzpravy.cz/clanek/domaci-zivot-v-cesku-babis-se-ma-omluvit-seznam-cz-za-nektere-nepravdive-vyroky-323223",
+      "published_utc": "2026-12-17T12:15:13Z",
+      "title_raw": "Babiš se má omluvit Seznam.cz za lži o daních. Premiér i Seznam se odvolají",
+      "lead_raw": "Premiér Andrej Babiš se má omluvit Seznam.cz za některé nepravdivé výroky, například o krácení daní, rozhodl nepravomocně soud. Babiš se proti rozsudku odvolá.",
+      "fingerprint": "4f0cc9a7bafd577433ef6996d1c42fa5fdecc80b5ffeba7f16c8706765c7d376",
+      "id": "4f0cc9a7bafd577433ef6996d1c42fa5fdecc80b5ffeba7f16c8706765c7d376",
+      "title_en": "Grandma's going to apologize to List.cz for the tax lies.",
+      "lead_en": "Prime Minister Andrej Babiš apologizes to Seznam.cz for some false statements, for example about tax cuts.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 4,
+        "security": 0,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "iROZHLAS (Domestic)",
+      "url": "https://www.irozhlas.cz/zpravy-domov/vyhostovani-cizincu-nebo-vezeni-pro-neukaznene-sportovni-fanousky-tejc-pripravil_2612171230_mst",
+      "published_utc": "2026-12-17T11:30:00Z",
+      "title_raw": "Vyhošťování cizinců nebo vězení pro neukázněné sportovní fanoušky. Tejc připravil změnu zákoníku",
+      "lead_raw": "Ministr spravedlnosti Jeroným Tejc (za ANO) navrhuje rozšíření mezí nutné obrany při ochraně obydlí, možností vyhošťovat pachatele z řad cizinců nebo ochrany zdravotníků a dalších zachraňujících profesí proti násilí. Návrh novely trestního zákoníku odeslalo ministerstvo do připomínkového řízení.",
+      "fingerprint": "4cbd831c69011a622b21eff0e298aa9758f715cd363a7945f9465c9115449aab",
+      "id": "4cbd831c69011a622b21eff0e298aa9758f715cd363a7945f9465c9115449aab",
+      "title_en": "Expulsion of strangers or imprisonment for unpunished sports fans.",
+      "lead_en": "Minister of Justice Jeroným Tejc (for the ANO) proposes expanding the boundaries of the necessary defence in the protection of housing, the possibility of expelling offenders from the ranks of foreigners or protecting doctors and other rescuers from violence.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 6,
+        "security": 1,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "CT24",
+      "url": "https://ct24.ceskatelevize.cz/clanek/kultura/kulturni-organizace-budou-mluvit-s-babisem-o-klempirovi-380559",
+      "published_utc": "2026-12-17T09:07:39Z",
+      "title_raw": "Zástupci kultury trvají na odvolání Klempíře i po schůzce s premiérem",
+      "lead_raw": "Zhruba deset zástupců kultury dorazilo na Úřad vlády na jednání s premiérem Andrejem Babišem (ANO) a s ministrem kultury Otou Klempířem (za Motoristy). Chtěli Klempířovo odvolání.",
+      "fingerprint": "9f15ccb50848c67062914530f28a2fa6772bb1d68b7aca97a362548978a0a41a",
+      "id": "9f15ccb50848c67062914530f28a2fa6772bb1d68b7aca97a362548978a0a41a",
+      "title_en": "Cultural representatives are insisting on the removal of Klempir even after meeting with the Prime Minister",
+      "lead_en": "About ten representatives of culture arrived at the Government Office for a meeting with Prime Minister Andrey Babis (ANO) and Minister of Culture Ota Klempiř (for Motorists).",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 6,
+        "security": 0,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
     {
       "source": "Seznam Zpravy",
       "url": "https://www.seznamzpravy.cz/clanek/audio-podcast-ptam-se-ja-jsme-opet-cernym-pasazerem-nato-fiala-odpovida-323156",
@@ -1032,258 +1434,6 @@
         "foreign_affairs"
       ],
       "primary_topic": "politics",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "iROZHLAS (Domestic)",
-      "url": "https://www.irozhlas.cz/zpravy-domov/novym-hejtmanem-libereckeho-kraje-je-jan-svitak-ze-starostu-pro-liberecky-kraj_2612151721_vaa",
-      "published_utc": "2026-12-15T16:21:00Z",
-      "title_raw": "Novým hejtmanem Libereckého kraje je Jan Sviták ze Starostů pro Liberecký kraj. Mandát poslance složí",
-      "lead_raw": "Novým hejtmanem Libereckého kraje byl v úterý zvolen Jan Sviták ze Starostů pro Liberecký kraj. Sviták nahradí ve funkci svého stranického kolegu Martina Půtu.",
-      "fingerprint": "ae96357f52a35fe57293ac8fff287adafe89ccc9dc40264b598151c3a1edcf7d",
-      "id": "ae96357f52a35fe57293ac8fff287adafe89ccc9dc40264b598151c3a1edcf7d",
-      "title_en": "The new Lieutenant Governor of Liberia is Jan Svitak of the Lieutenant Governors of Liberia.",
-      "lead_en": "On Tuesday, Jan Svitak was elected as the new head of the Liberec Region, replacing his party colleague Martin Pot.",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 3,
-        "security": 0,
-        "foreign_affairs": 0
-      },
-      "topics": [
-        "politics"
-      ],
-      "primary_topic": "politics",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "CT24",
-      "url": "https://ct24.ceskatelevize.cz/clanek/regiony/putu-vystrida-v-cele-kraje-svitak-podporili-ho-i-opozicni-zastupitele-380501",
-      "published_utc": "2026-12-15T15:48:01Z",
-      "title_raw": "Půtu vystřídá v čele kraje Sviták, podpořili ho i opoziční zastupitelé",
-      "lead_raw": "Martina Půtu ze Starostů pro Liberecký kraj (SLK) vystřídá od Nového roku na postu hejtmana Libereckého kraje stranický kolega a poslanec Jan Sviták, mandátu ve sněmovně se vzdá. Půta byl zvolen do Senátu a už při oznámení své kandidatury loni řekl, že v případě zvolení místo hejtmana opustí.",
-      "fingerprint": "99c4db61e520d9af4e6ee695d933b82fed006189932168e194757e59d9ca2f86",
-      "id": "99c4db61e520d9af4e6ee695d933b82fed006189932168e194757e59d9ca2f86",
-      "title_en": "Půtu takes over the leadership of Sviták county, supported by opposition representatives",
-      "lead_en": "Martina Půtu of the Municipalities for the Liberec Region (SLK) takes over from the new year as the head of the Liberec Region party colleague and MP Jan Sviták, the mandate in the House of Representatives is resigning.",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 6,
-        "security": 0,
-        "foreign_affairs": 0
-      },
-      "topics": [
-        "politics"
-      ],
-      "primary_topic": "politics",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "CT24",
-      "url": "https://ct24.ceskatelevize.cz/clanek/domaci/snemovna-ma-na-programu-zahranicni-mise-armady-380494",
-      "published_utc": "2026-12-15T13:02:35Z",
-      "title_raw": "Sněmovna schválila snížení počtu vojáků pro východní křídlo NATO",
-      "lead_raw": "Na obranu východního křídla NATO bude moci Česko nasadit v následujících dvou letech nejvýše 1600 vojáků místo dosavadních až 2000. Vládní plán zahraničních misí tuzemské armády v úterý po odkladu schválila sněmovna i hlasy opozičních poslanců navzdory jejich výhradám.",
-      "fingerprint": "0d83af3252db36ae6d8e5e1078bba45705e7465a1bcb2987d87921387dc9fb77",
-      "id": "0d83af3252db36ae6d8e5e1078bba45705e7465a1bcb2987d87921387dc9fb77",
-      "title_en": "Parliament approved a reduction in the number of troops for NATO's eastern wing",
-      "lead_en": "In the next two years, the Czech Republic will be able to deploy up to 1,600 troops to defend NATO's eastern flank, instead of up to 2000 troops. The government's plan for foreign military missions was approved by both the House and the opposition MPs on Tuesday, despite their reservations.",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 7,
-        "security": 6,
-        "foreign_affairs": 4
-      },
-      "topics": [
-        "politics",
-        "security",
-        "foreign_affairs"
-      ],
-      "primary_topic": "politics",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "Seznam Zpravy",
-      "url": "https://www.seznamzpravy.cz/clanek/domaci-politika-bude-cyril-svoboda-nadale-lidovcem-kdu-csl-bude-hlasovat-o-jeho-vylouceni-322998",
-      "published_utc": "2026-12-15T12:14:22Z",
-      "title_raw": "Lidovci budou hlasovat o vyloučení Svobody, podle nich míří do voleb na Hrad",
-      "lead_raw": "O setrvání Cyrila Svobody v KDU-ČSL rozhodne celostátní výbor strany 26.ledna. Svoboda odmítl ze strany vystoupit po výzvě předsedy Jana Grolicha poté, co se zúčastnil zasedání rady pro migraci jako zástupce vlády.",
-      "fingerprint": "0f61dfbc8e3d9d69d90888b5d57b3afe5cbf4a339d780201cf0cb959e87bd1c2",
-      "id": "0f61dfbc8e3d9d69d90888b5d57b3afe5cbf4a339d780201cf0cb959e87bd1c2",
-      "title_en": "The people will vote for the abolition of Freedom, they say they're headed to the castle election.",
-      "lead_en": "On 26 January, the National Committee of the KDU-ČSL will decide on Cyril Svoboda's stay.",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 4,
-        "security": 0,
-        "foreign_affairs": 0
-      },
-      "topics": [
-        "politics"
-      ],
-      "primary_topic": "politics",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "Seznam Zpravy",
-      "url": "https://www.seznamzpravy.cz/clanek/audio-podcast-ptam-se-ja-cesko-po-kyberutoku-kdo-dalsi-je-v-ohrozeni-sef-svazu-prumyslu-odpovida-322965",
-      "published_utc": "2026-12-15T12:06:01Z",
-      "title_raw": "Česku by se postoj vlády nemusel vyplatit, říká Rafaj k vyjednávání v EU",
-      "lead_raw": "Vláda schválila další opatření na podporu průmyslu. Na kompenzace za drahou elektřinu pro energeticky náročné firmy stát vydá několik miliard korun.",
-      "fingerprint": "4c09d9390891fcc6a66a58906e7dc2e408ac4c58c5a45963b3ae536d1f8da550",
-      "id": "4c09d9390891fcc6a66a58906e7dc2e408ac4c58c5a45963b3ae536d1f8da550",
-      "title_en": "The Czech government's stance should not have paid off, says Rafaj for EU negotiations",
-      "lead_en": "The government has approved further measures to boost the industry, and the state will spend several billion crowns to offset the high cost of electricity for energy-intensive companies.",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 4,
-        "security": 0,
-        "foreign_affairs": 0
-      },
-      "topics": [
-        "politics"
-      ],
-      "primary_topic": "politics",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "Aktualne.cz",
-      "url": "https://zpravy.aktualne.cz/domaci/kyberutok-na-vnitro-vedl-pres-server-policejniho-odboroveho-svazu-uvedl-metnar/r~aaa297444013a1e47be702c2a22fb187",
-      "published_utc": "2026-12-15T11:42:00Z",
-      "title_raw": "Kyberútok na vnitro vedl podle Metnara přes server odborů. Ty se záhy ohradily",
-      "lead_raw": "Kybernetický útok na ministerstvo vnitra směřoval podle ministra Lubomíra Metnara (ANO) na jeho úřad přes Nezávislý odborový svaz Policie ČR (NOS PČR). Metnar to uvedl po pondělním jednání Bezpečnostní rady státu.",
-      "fingerprint": "4c3c6ab8cd9d3706fb8989026e304932c6265ca48bc9b8f1fe2f305498b5002e",
-      "id": "4c3c6ab8cd9d3706fb8989026e304932c6265ca48bc9b8f1fe2f305498b5002e",
-      "title_en": "According to Metnar, the cyberattack went inland through the syndicate's server.",
-      "lead_en": "According to Interior Minister Lubomir Metnar (ANO), the cyberattack on the Ministry of Interior was directed to its office through the Independent Police Union of the Czech Republic (NOS PČR), Metnar said after Monday's meeting of the State Security Council.",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 2,
-        "security": 6,
-        "foreign_affairs": 0
-      },
-      "topics": [
-        "security"
-      ],
-      "primary_topic": "security",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "Aktualne.cz",
-      "url": "https://zpravy.aktualne.cz/domaci/babis-vcasne-odpojeni-systemu-vnitra-zabranilo-paralyze-statu/r~aaa29f28a4e927ffc885e14395782530",
-      "published_utc": "2026-12-15T10:54:00Z",
-      "title_raw": "Babiš: Včasné odpojení systémů vnitra zabránilo paralýze státu",
-      "lead_raw": "Premiér Andrej Babiš (ANO) v úterý po zasedání Bezpečnostní rady státu ocenil tým ministerstva vnitra, že minulý týden odstavil systémy úřadu kvůli kybernetickému útoku. Zabránil podle něj paralýze státu včetně dopadů na bankovní sektor.",
-      "fingerprint": "a2873639701a6058985e9a7e3e05cde14367755bbca17d7641dba82fa3234b38",
-      "id": "a2873639701a6058985e9a7e3e05cde14367755bbca17d7641dba82fa3234b38",
-      "title_en": "Grandmother: Timely disconnection of internal systems prevented paralysis of the state",
-      "lead_en": "Prime Minister Andrej Babiš (ANO) on Tuesday, after the State Security Council meeting, praised the Interior Ministry team for shutting down the Office's systems last week due to a cyberattack, which he said prevented paralysis of the state, including impacts on the banking sector.",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 2,
-        "security": 3,
-        "foreign_affairs": 0
-      },
-      "topics": [
-        "security"
-      ],
-      "primary_topic": "security",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "Aktualne.cz",
-      "url": "https://zpravy.aktualne.cz/domaci/pul-milionu-na-projekt-byvaleho-ministra-jeho-neaktivni-fond-si-rekl-o-mastnou-dotaci/r~aaa29240cbbe6969f5494e667038b378",
-      "published_utc": "2026-12-15T10:08:00Z",
-      "title_raw": "Půl milionu na projekt bývalého ministra. Jeho „neaktivní fond“ si řekl o mastnou dotaci",
-      "lead_raw": "Patří mezi nejznámější české kožní lékaře a krátce působil jako ministr zdravotnictví, než odstoupil kvůli svým kauzám. Nyní se jméno profesora Petra Arenbergera skloňuje v souvislosti se zvláštní žádostí o půlmilionovou dotaci.",
-      "fingerprint": "618db37b9d0daa78ab83ebfc501f70d19f4ae94c700039c910f0809f8ad5f771",
-      "id": "618db37b9d0daa78ab83ebfc501f70d19f4ae94c700039c910f0809f8ad5f771",
-      "title_en": "Half a million for the former minister's project.",
-      "lead_en": "He is one of the most famous Czech dermatologists and briefly served as Minister of Health before resigning due to his reasons.",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 4,
-        "security": 0,
-        "foreign_affairs": 0
-      },
-      "topics": [
-        "politics"
-      ],
-      "primary_topic": "politics",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "Seznam Zpravy",
-      "url": "https://www.seznamzpravy.cz/clanek/domaci-zivot-v-cesku-stiznost-kramneho-kvuli-klicovemu-znaleckemu-posudku-ustavni-soud-odmitl-322962",
-      "published_utc": "2026-12-15T09:24:22Z",
-      "title_raw": "Stížnost Kramného kvůli klíčovému znaleckému posudku Ústavní soud odmítl",
-      "lead_raw": "Stížnost Petra Kramného, který dostal trest 28 let vězení za vraždu své ženy a dcery, Ústavní soud zamítl. Muž si stěžoval na klíčový posudek českobudějovické nemocnice.",
-      "fingerprint": "bda06d7dec796b1eb096889645d7b92cccbe37439d2f7574d83c03a69aa2e22a",
-      "id": "bda06d7dec796b1eb096889645d7b92cccbe37439d2f7574d83c03a69aa2e22a",
-      "title_en": "Kramn's complaint on the basis of a key expert opinion was rejected by the Constitutional Court.",
-      "lead_en": "The complaint of Peter Kramny, who was sentenced to 28 years in prison for the murder of his wife and daughter, was rejected by the Constitutional Court.",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 8,
-        "security": 0,
-        "foreign_affairs": 0
-      },
-      "topics": [
-        "politics"
-      ],
-      "primary_topic": "politics",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "Aktualne.cz",
-      "url": "https://magazin.aktualne.cz/kultura/to-by-od-nas-cekal-malokdo-matej-homola-natocil-dokument-wohnout-tricet-svicek-na-dortu/r~aaa29ab498204915bd9325276b5e89ed",
-      "published_utc": "2026-12-15T08:58:00Z",
-      "title_raw": "\"To by od nás čekal málokdo.\" Matěj Homola natočil dokument Wohnout - Třicet svíček na dortu",
-      "lead_raw": "V Praze se v úterý 15.prosince uskuteční premiéra dokumentu Wohnout - Třicet svíček na dortu, který nabízí retrospektivní pohled do historie skupiny Wohnout. Snímek přinese zásadní milníky v třicetileté historii kapely i pohledy do zákulisí.",
-      "fingerprint": "94743a3b67e2e94543f576f266a6958a5b5a94c24e7fdd84d982d999c2a49469",
-      "id": "94743a3b67e2e94543f576f266a6958a5b5a94c24e7fdd84d982d999c2a49469",
-      "title_en": "\"Few would expect that from us\". Mattei Homola filmed the documentary Wohnout - Thirty Candles on a Cake",
-      "lead_en": "The premiere of the documentary Wohnout - Thirty candles on a cake will take place in Prague on Tuesday 15 December, offering a retrospective look at the history of the Wohnout group.",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 1,
-        "security": 0,
-        "foreign_affairs": 3
-      },
-      "topics": [
-        "foreign_affairs"
-      ],
-      "primary_topic": "foreign_affairs",
       "czech_related": true,
       "classification_version": "v3",
       "translation_provider": "nllb200",

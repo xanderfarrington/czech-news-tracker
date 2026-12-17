@@ -1,8 +1,85 @@
 {
-  "updated_at_utc": "2026-12-17T08:33:37Z",
+  "updated_at_utc": "2026-12-17T16:41:08Z",
   "topic": "foreign_affairs",
-  "count": 10,
+  "count": 11,
   "articles": [
+    {
+      "source": "Aktualne.cz",
+      "url": "https://zpravy.aktualne.cz/domaci/cesta-generala-hlavace-na-ukrajinu-ma-zelenou-pojede-s-macinkou-oznamil-babis/r~aaa29277eafaf16190ce58fa9399795c",
+      "published_utc": "2026-12-17T16:03:00Z",
+      "title_raw": "Cesta generála Hlaváče na Ukrajinu má zelenou. Pojede s Macinkou, oznámil Babiš",
+      "lead_raw": "Náčelník generálního štábu Miroslav Hlaváč navštíví Ukrajinu jako člen delegace v čele s ministrem zahraničí Petrem Macinkou (Motoristé). Oznámil to ve čtvrtek při interpelacích ve Sněmovně premiér Andrej Babiš (ANO).",
+      "fingerprint": "2194cad847227c67a533de87a1f7d376349ebf5238ed96571876050e098ffd6c",
+      "id": "2194cad847227c67a533de87a1f7d376349ebf5238ed96571876050e098ffd6c",
+      "title_en": "General Head's road to Ukraine is green.",
+      "lead_en": "The Chief of the General Staff, Miroslav Glaváč, will visit Ukraine as a member of a delegation led by Minister of Foreign Affairs Petr Macinka (Motorists), Prime Minister Andrej Babiš (ANO) announced this on Thursday during interpellations in the Chamber of Deputies.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 3,
+        "security": 0,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics",
+        "foreign_affairs"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "Seznam Zpravy",
+      "url": "https://www.seznamzpravy.cz/clanek/domaci-politika-macinka-navrhne-na-namestkyni-obrany-diplomatku-ktera-pusobila-v-nato-323249",
+      "published_utc": "2026-12-17T15:55:18Z",
+      "title_raw": "Macinka navrhne na náměstkyni obrany diplomatku, která působila v NATO",
+      "lead_raw": "Novou náměstkyní ministra obrany se má stát diplomatka se zkušenostmi z NATO Tatjana Jakšičová. Na rozdíl od současných politických náměstků má bezpečnostní prověrku.",
+      "fingerprint": "773970668f73eca592697dc071dad5f410e4e0567eb24c4b81f36eba7771f9a7",
+      "id": "773970668f73eca592697dc071dad5f410e4e0567eb24c4b81f36eba7771f9a7",
+      "title_en": "Macinka proposes a deputy defense diplomat who served in NATO",
+      "lead_en": "The new deputy defense minister, Tatyana Jaksicova, is a NATO diplomat with experience.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 2,
+        "security": 6,
+        "foreign_affairs": 8
+      },
+      "topics": [
+        "foreign_affairs",
+        "security"
+      ],
+      "primary_topic": "foreign_affairs",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "Seznam Zpravy",
+      "url": "https://www.seznamzpravy.cz/clanek/zahranicni-z-vynosu-emisnich-povolenek-miri-do-ceska-523-milionu-eur-uvedla-evropska-komise-323226",
+      "published_utc": "2026-12-17T13:00:10Z",
+      "title_raw": "Z výnosů emisních povolenek míří do Česka 523 milionů eur, uvedla Evropská komise",
+      "lead_raw": "Díky podpoře energetických projektů v členských zemích EU míří do Česka 523 milionů eur, což je čtvrtá nejvyšší částka. Peníze pochází z Modernizačního fondu, který financují výnosy systému emisních povolenek EU ETS.",
+      "fingerprint": "4a57272396e31840369fe1a7f84f5b2e7ce5b42e39f1605e2a6c5ed6d53e5942",
+      "id": "4a57272396e31840369fe1a7f84f5b2e7ce5b42e39f1605e2a6c5ed6d53e5942",
+      "title_en": "Out of the proceeds of emission allowances, €523 million goes to the Czech Republic, the European Commission said.",
+      "lead_en": "Support for energy projects in EU Member States brings €523 million to the Czech Republic, the fourth highest amount.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 0,
+        "security": 0,
+        "foreign_affairs": 3
+      },
+      "topics": [
+        "foreign_affairs"
+      ],
+      "primary_topic": "foreign_affairs",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
     {
       "source": "Seznam Zpravy",
       "url": "https://www.seznamzpravy.cz/clanek/audio-podcast-ptam-se-ja-jsme-opet-cernym-pasazerem-nato-fiala-odpovida-323156",
@@ -204,58 +281,6 @@
         "foreign_affairs"
       ],
       "primary_topic": "politics",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "CT24",
-      "url": "https://ct24.ceskatelevize.cz/clanek/domaci/snemovna-ma-na-programu-zahranicni-mise-armady-380494",
-      "published_utc": "2026-12-15T13:02:35Z",
-      "title_raw": "Sněmovna schválila snížení počtu vojáků pro východní křídlo NATO",
-      "lead_raw": "Na obranu východního křídla NATO bude moci Česko nasadit v následujících dvou letech nejvýše 1600 vojáků místo dosavadních až 2000. Vládní plán zahraničních misí tuzemské armády v úterý po odkladu schválila sněmovna i hlasy opozičních poslanců navzdory jejich výhradám.",
-      "fingerprint": "0d83af3252db36ae6d8e5e1078bba45705e7465a1bcb2987d87921387dc9fb77",
-      "id": "0d83af3252db36ae6d8e5e1078bba45705e7465a1bcb2987d87921387dc9fb77",
-      "title_en": "Parliament approved a reduction in the number of troops for NATO's eastern wing",
-      "lead_en": "In the next two years, the Czech Republic will be able to deploy up to 1,600 troops to defend NATO's eastern flank, instead of up to 2000 troops. The government's plan for foreign military missions was approved by both the House and the opposition MPs on Tuesday, despite their reservations.",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 7,
-        "security": 6,
-        "foreign_affairs": 4
-      },
-      "topics": [
-        "politics",
-        "security",
-        "foreign_affairs"
-      ],
-      "primary_topic": "politics",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "Aktualne.cz",
-      "url": "https://magazin.aktualne.cz/kultura/to-by-od-nas-cekal-malokdo-matej-homola-natocil-dokument-wohnout-tricet-svicek-na-dortu/r~aaa29ab498204915bd9325276b5e89ed",
-      "published_utc": "2026-12-15T08:58:00Z",
-      "title_raw": "\"To by od nás čekal málokdo.\" Matěj Homola natočil dokument Wohnout - Třicet svíček na dortu",
-      "lead_raw": "V Praze se v úterý 15.prosince uskuteční premiéra dokumentu Wohnout - Třicet svíček na dortu, který nabízí retrospektivní pohled do historie skupiny Wohnout. Snímek přinese zásadní milníky v třicetileté historii kapely i pohledy do zákulisí.",
-      "fingerprint": "94743a3b67e2e94543f576f266a6958a5b5a94c24e7fdd84d982d999c2a49469",
-      "id": "94743a3b67e2e94543f576f266a6958a5b5a94c24e7fdd84d982d999c2a49469",
-      "title_en": "\"Few would expect that from us\". Mattei Homola filmed the documentary Wohnout - Thirty Candles on a Cake",
-      "lead_en": "The premiere of the documentary Wohnout - Thirty candles on a cake will take place in Prague on Tuesday 15 December, offering a retrospective look at the history of the Wohnout group.",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 1,
-        "security": 0,
-        "foreign_affairs": 3
-      },
-      "topics": [
-        "foreign_affairs"
-      ],
-      "primary_topic": "foreign_affairs",
       "czech_related": true,
       "classification_version": "v3",
       "translation_provider": "nllb200",

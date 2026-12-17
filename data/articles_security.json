@@ -1,8 +1,34 @@
 {
-  "updated_at_utc": "2026-12-17T08:33:37Z",
+  "updated_at_utc": "2026-12-17T16:41:08Z",
   "topic": "security",
-  "count": 13,
+  "count": 11,
   "articles": [
+    {
+      "source": "Seznam Zpravy",
+      "url": "https://www.seznamzpravy.cz/clanek/domaci-politika-macinka-navrhne-na-namestkyni-obrany-diplomatku-ktera-pusobila-v-nato-323249",
+      "published_utc": "2026-12-17T15:55:18Z",
+      "title_raw": "Macinka navrhne na náměstkyni obrany diplomatku, která působila v NATO",
+      "lead_raw": "Novou náměstkyní ministra obrany se má stát diplomatka se zkušenostmi z NATO Tatjana Jakšičová. Na rozdíl od současných politických náměstků má bezpečnostní prověrku.",
+      "fingerprint": "773970668f73eca592697dc071dad5f410e4e0567eb24c4b81f36eba7771f9a7",
+      "id": "773970668f73eca592697dc071dad5f410e4e0567eb24c4b81f36eba7771f9a7",
+      "title_en": "Macinka proposes a deputy defense diplomat who served in NATO",
+      "lead_en": "The new deputy defense minister, Tatyana Jaksicova, is a NATO diplomat with experience.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 2,
+        "security": 6,
+        "foreign_affairs": 8
+      },
+      "topics": [
+        "foreign_affairs",
+        "security"
+      ],
+      "primary_topic": "foreign_affairs",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
     {
       "source": "CT24",
       "url": "https://ct24.ceskatelevize.cz/clanek/svet/snemovna-usa-zamitla-navrh-zakona-o-obrane-hrozi-ze-poprve-kongresem-neprojde-380557",
@@ -254,83 +280,6 @@
       "topics": [
         "security",
         "foreign_affairs"
-      ],
-      "primary_topic": "security",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "CT24",
-      "url": "https://ct24.ceskatelevize.cz/clanek/domaci/snemovna-ma-na-programu-zahranicni-mise-armady-380494",
-      "published_utc": "2026-12-15T13:02:35Z",
-      "title_raw": "Sněmovna schválila snížení počtu vojáků pro východní křídlo NATO",
-      "lead_raw": "Na obranu východního křídla NATO bude moci Česko nasadit v následujících dvou letech nejvýše 1600 vojáků místo dosavadních až 2000. Vládní plán zahraničních misí tuzemské armády v úterý po odkladu schválila sněmovna i hlasy opozičních poslanců navzdory jejich výhradám.",
-      "fingerprint": "0d83af3252db36ae6d8e5e1078bba45705e7465a1bcb2987d87921387dc9fb77",
-      "id": "0d83af3252db36ae6d8e5e1078bba45705e7465a1bcb2987d87921387dc9fb77",
-      "title_en": "Parliament approved a reduction in the number of troops for NATO's eastern wing",
-      "lead_en": "In the next two years, the Czech Republic will be able to deploy up to 1,600 troops to defend NATO's eastern flank, instead of up to 2000 troops. The government's plan for foreign military missions was approved by both the House and the opposition MPs on Tuesday, despite their reservations.",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 7,
-        "security": 6,
-        "foreign_affairs": 4
-      },
-      "topics": [
-        "politics",
-        "security",
-        "foreign_affairs"
-      ],
-      "primary_topic": "politics",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "Aktualne.cz",
-      "url": "https://zpravy.aktualne.cz/domaci/kyberutok-na-vnitro-vedl-pres-server-policejniho-odboroveho-svazu-uvedl-metnar/r~aaa297444013a1e47be702c2a22fb187",
-      "published_utc": "2026-12-15T11:42:00Z",
-      "title_raw": "Kyberútok na vnitro vedl podle Metnara přes server odborů. Ty se záhy ohradily",
-      "lead_raw": "Kybernetický útok na ministerstvo vnitra směřoval podle ministra Lubomíra Metnara (ANO) na jeho úřad přes Nezávislý odborový svaz Policie ČR (NOS PČR). Metnar to uvedl po pondělním jednání Bezpečnostní rady státu.",
-      "fingerprint": "4c3c6ab8cd9d3706fb8989026e304932c6265ca48bc9b8f1fe2f305498b5002e",
-      "id": "4c3c6ab8cd9d3706fb8989026e304932c6265ca48bc9b8f1fe2f305498b5002e",
-      "title_en": "According to Metnar, the cyberattack went inland through the syndicate's server.",
-      "lead_en": "According to Interior Minister Lubomir Metnar (ANO), the cyberattack on the Ministry of Interior was directed to its office through the Independent Police Union of the Czech Republic (NOS PČR), Metnar said after Monday's meeting of the State Security Council.",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 2,
-        "security": 6,
-        "foreign_affairs": 0
-      },
-      "topics": [
-        "security"
-      ],
-      "primary_topic": "security",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "Aktualne.cz",
-      "url": "https://zpravy.aktualne.cz/domaci/babis-vcasne-odpojeni-systemu-vnitra-zabranilo-paralyze-statu/r~aaa29f28a4e927ffc885e14395782530",
-      "published_utc": "2026-12-15T10:54:00Z",
-      "title_raw": "Babiš: Včasné odpojení systémů vnitra zabránilo paralýze státu",
-      "lead_raw": "Premiér Andrej Babiš (ANO) v úterý po zasedání Bezpečnostní rady státu ocenil tým ministerstva vnitra, že minulý týden odstavil systémy úřadu kvůli kybernetickému útoku. Zabránil podle něj paralýze státu včetně dopadů na bankovní sektor.",
-      "fingerprint": "a2873639701a6058985e9a7e3e05cde14367755bbca17d7641dba82fa3234b38",
-      "id": "a2873639701a6058985e9a7e3e05cde14367755bbca17d7641dba82fa3234b38",
-      "title_en": "Grandmother: Timely disconnection of internal systems prevented paralysis of the state",
-      "lead_en": "Prime Minister Andrej Babiš (ANO) on Tuesday, after the State Security Council meeting, praised the Interior Ministry team for shutting down the Office's systems last week due to a cyberattack, which he said prevented paralysis of the state, including impacts on the banking sector.",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 2,
-        "security": 3,
-        "foreign_affairs": 0
-      },
-      "topics": [
-        "security"
       ],
       "primary_topic": "security",
       "czech_related": true,
