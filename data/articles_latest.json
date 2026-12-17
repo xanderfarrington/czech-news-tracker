@@ -1,8 +1,235 @@
 {
-  "updated_at_utc": "2026-12-17T01:28:06Z",
+  "updated_at_utc": "2026-12-17T08:33:37Z",
   "keep_hours": 48,
-  "count": 46,
+  "count": 51,
   "articles": [
+    {
+      "source": "Seznam Zpravy",
+      "url": "https://www.seznamzpravy.cz/clanek/audio-podcast-ptam-se-ja-jsme-opet-cernym-pasazerem-nato-fiala-odpovida-323156",
+      "published_utc": "2026-12-17T08:31:49Z",
+      "title_raw": "Jsme opět černým pasažérem NATO? Fiala odpovídá",
+      "lead_raw": "„Jste nejhorší v NATO,“ vzkázal generální tajemník Severoatlantické aliance Rutte premiérovi Babišovi v dopise, ve kterém ho kritizuje za nedostatečné výdaje na obranu. Co to pro Česko znamená?",
+      "fingerprint": "57deb5ada346aafcc73faeb58cc4f74f1cc644e63677e6257cde2c869b57c48f",
+      "id": "57deb5ada346aafcc73faeb58cc4f74f1cc644e63677e6257cde2c869b57c48f",
+      "title_en": "Are we a NATO black passenger again?",
+      "lead_en": "\"You're the worst in NATO\", NATO Secretary General Rutte told Prime Minister Babiš in a letter criticizing him for not spending enough on defense.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 1,
+        "security": 1,
+        "foreign_affairs": 5
+      },
+      "topics": [
+        "foreign_affairs"
+      ],
+      "primary_topic": "foreign_affairs",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "CT24",
+      "url": "https://ct24.ceskatelevize.cz/clanek/svet/snemovna-usa-zamitla-navrh-zakona-o-obrane-hrozi-ze-poprve-kongresem-neprojde-380557",
+      "published_utc": "2026-12-17T08:06:34Z",
+      "title_raw": "Sněmovna USA zamítla návrh zákona o obraně. Hrozí, že poprvé Kongresem neprojde",
+      "lead_raw": "Sněmovna reprezentantů USA v noci na čtvrtek zamítla návrh zákona o obraně, což vyvolává obavy, že by poprvé od roku 1961, kdy byl zaveden, mohl tento rozsáhlý návrh neprojít Kongresem, informovala agentura Reuters. V dolní komoře Kongresu, kde mají těsnou většinu republikáni, hlasovalo proti návrhu tohoto zákona v objemu 1,15 bilionu dolarů (téměř 26,4 bilionu korun) 216 zákonodárců, pro něj 205.",
+      "fingerprint": "71ce1b2db4665ef9c9df5788fe66c614186612eec85fc034b88a771c118d10e9",
+      "id": "71ce1b2db4665ef9c9df5788fe66c614186612eec85fc034b88a771c118d10e9",
+      "title_en": "The U.S. House of Representatives has rejected a defense bill that threatens to pass Congress for the first time.",
+      "lead_en": "The U.S. House of Representatives on Thursday night rejected a defense bill, raising concerns that for the first time since it was introduced in 1961, this sweeping bill could not pass Congress, Reuters reported.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 8,
+        "security": 4,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics",
+        "security"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "Seznam Zpravy",
+      "url": "https://www.seznamzpravy.cz/clanek/zahranicni-snemovna-usa-neschvalila-navrh-zakona-o-obrane-mozna-neprojde-kongresem-323167",
+      "published_utc": "2026-12-17T07:38:17Z",
+      "title_raw": "Sněmovna USA neschválila návrh zákona o obraně, možná neprojde Kongresem",
+      "lead_raw": "Návrh zákona o obraně by nemusel projít Kongresem. Demokratům vadí výdaje na válku.",
+      "fingerprint": "d47786949eece023118efac724e69c25f98f288ad50f05e543c78dc065929400",
+      "id": "d47786949eece023118efac724e69c25f98f288ad50f05e543c78dc065929400",
+      "title_en": "The U.S. House of Representatives has not passed the Defense Bill, it may not pass Congress.",
+      "lead_en": "A defense bill shouldn't have to pass Congress.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 7,
+        "security": 4,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics",
+        "security"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "iROZHLAS (World)",
+      "url": "https://www.irozhlas.cz/zpravy-svet/nepodepisu-zakon-ktery-tresta-svedky-trump-vetoval-zverejneni-dalsi-varky_2612170820_kvr",
+      "published_utc": "2026-12-17T07:20:00Z",
+      "title_raw": "‚Nepodepíšu zákon, který trestá svědky.‘ Trump vetoval zveřejnění další várky Epsteinových spisů",
+      "lead_raw": "Americký prezident Donald Trump ve středu v noci místního času vetoval zákon, kterým by bylo ministerstvo spravedlnosti nuceno zveřejnit další dokumenty týkající se odsouzeného sexuálního delikventa Jeffreyho Epsteina, napsala agentura Reuters. Učinil tak několik minut před půlnocí, přičemž zákon měl vstoupit v platnost ve čtvrtek, dodala agentura AFP.",
+      "fingerprint": "b008d8f4822a36d825a79b14c3107d728339356b31efc42e89dfda110165b001",
+      "id": "b008d8f4822a36d825a79b14c3107d728339356b31efc42e89dfda110165b001",
+      "title_en": "I'm not signing a law that punishes witnesses. Trump vetoed the release of another batch of Epstein files.",
+      "lead_en": "U.S. President Donald Trump vetoed a bill Wednesday night to force the Justice Department to release additional documents related to convicted sex offender Jeffrey Epstein, Reuters reported, minutes before midnight, with the law set to go into effect on Thursday, AFP added.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 6,
+        "security": 0,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "Aktualne.cz",
+      "url": "https://zpravy.aktualne.cz/ekonomika/rozpoctove-triky-2-0-babis-si-na-pristi-rok-pujci-penize-z-roku-2028/r~aaa29489342ef46d89bade8840009ad5",
+      "published_utc": "2026-12-17T07:12:00Z",
+      "title_raw": "Rozpočtové triky 2.0. Babiš si na příští rok půjčí peníze z roku 2028",
+      "lead_raw": "Stanjurovo waterloo, rozpočtový armagedon. Zástupci současné vládní koalice ještě v roli opozice podrobovali rozpočty minulého kabinetu Petra Fialy zdrcující kritice.",
+      "fingerprint": "5c497af72ed75b3325f733ebd78b229ca97ab06a096f70ea1c6f116e3ed24ac3",
+      "id": "5c497af72ed75b3325f733ebd78b229ca97ab06a096f70ea1c6f116e3ed24ac3",
+      "title_en": "Next year, Grandma's gonna borrow money from 2028.",
+      "lead_en": "Representatives of the current government coalition, still in opposition role, have subjected the budgets of Peter Fialy's previous cabinet to overwhelming criticism.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 8,
+        "security": 0,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "Seznam Zpravy",
+      "url": "https://www.seznamzpravy.cz/clanek/domaci-politika-cerveny-hadr-pro-vladu-spokojenost-s-babisem-a-spol-klesa-i-u-priznivcu-323013",
+      "published_utc": "2026-12-17T06:45:00Z",
+      "title_raw": "„Červený hadr pro vládu.“ Spokojenost s Babišem a spol. klesá i u příznivců",
+      "lead_raw": "Jen půlka voličů si myslí, že vláda naplňuje jejich očekávání. Spokojenost klesla i u jejich příznivců.",
+      "fingerprint": "4e6c0118b5e17183a61a4f789b570ba15138d9bfcc92c7bc8569c76a75d7972c",
+      "id": "4e6c0118b5e17183a61a4f789b570ba15138d9bfcc92c7bc8569c76a75d7972c",
+      "title_en": "Red cloth for the government. Satisfaction with Babis and his allies is falling among supporters.",
+      "lead_en": "Only half of the voters think the government is living up to their expectations.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 4,
+        "security": 0,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "Aktualne.cz",
+      "url": "https://zpravy.aktualne.cz/zahranici/trump-vetoval-zakon-o-zverejneni-dalsich-dokumentu-k-pripadu-jeffreyho-epsteina/r~aaa29caef75d0eed50d788e43e225a57",
+      "published_utc": "2026-12-17T06:30:00Z",
+      "title_raw": "Trump vetoval zákon o zveřejnění dalších dokumentů k případu Jeffreyho Epsteina",
+      "lead_raw": "Americký prezident Donald Trump ve středu v noci místního času vetoval zákon, kterým by bylo ministerstvo spravedlnosti nuceno zveřejnit další dokumenty týkající se odsouzeného sexuálního delikventa Jeffreyho Epsteina, napsala agentura Reuters. Učinil tak několik minut před půlnocí, přičemž zákon měl vstoupit v platnost ve čtvrtek, dodala agentura AFP.",
+      "fingerprint": "51e19482bd5237a9b68f19c5ea913c1369ac3c0ec2a924a5319f358e574b1074",
+      "id": "51e19482bd5237a9b68f19c5ea913c1369ac3c0ec2a924a5319f358e574b1074",
+      "title_en": "Trump vetoed a bill to release more documents on the Jeffrey Epstein case.",
+      "lead_en": "U.S. President Donald Trump vetoed a bill Wednesday night to force the Justice Department to release additional documents related to convicted sex offender Jeffrey Epstein, Reuters reported, minutes before midnight, with the law set to go into effect on Thursday, AFP added.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 6,
+        "security": 0,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "iROZHLAS (Domestic)",
+      "url": "https://www.irozhlas.cz/zpravy-domov/median-ano-kleslo-na-30-procent-a-stan-se-drzi-na-druhe-pricce-motoriste-se-do_2612170729_kvr",
+      "published_utc": "2026-12-17T06:29:00Z",
+      "title_raw": "Median: ANO kleslo na 30 procent a STAN se drží na druhé příčce. Motoristé by se do Sněmovny nedostali",
+      "lead_raw": "Sněmovní volby by v listopadu podle volebního modelu agentury Median vyhrálo hnutí ANO se ziskem 30 procent hlasů, oproti říjnu si pohoršilo. Druhé by skončilo hnutí STAN, které by volilo 18,5 procenta lidí, pro třetí ODS by hlasovalo deset procent voličů.",
+      "fingerprint": "e25bfd4a87dbd0a59e5bcd2fa4ed4b20243c86be3324e6a1332827f733e6cac6",
+      "id": "e25bfd4a87dbd0a59e5bcd2fa4ed4b20243c86be3324e6a1332827f733e6cac6",
+      "title_en": "Median: Yes has dropped to 30 percent and STAN is holding on to second place.",
+      "lead_en": "The November parliamentary elections, according to the Median election model, would be won by the ANO with 30% of the vote, compared to October, the second would end with the STAN, which would have 18.5% of the vote, and the third ODS would have 10% of the vote.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 6,
+        "security": 0,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "CT24",
+      "url": "https://ct24.ceskatelevize.cz/clanek/svet/trump-vetoval-zakon-ktery-narizoval-zverejnit-dalsi-dokumenty-v-pripadu-epstein-380553",
+      "published_utc": "2026-12-17T06:10:26Z",
+      "title_raw": "Trump vetoval zákon, který nařizoval zveřejnit další dokumenty v případu Epstein",
+      "lead_raw": "Americký prezident Donald Trump ve středu v noci místního času (ve čtvrtek brzy ráno SEČ) vetoval zákon, kterým by bylo ministerstvo spravedlnosti USA nuceno zveřejnit další dokumenty týkající se odsouzeného sexuálního delikventa Jeffreyho Epsteina, napsala agentura Reuters či portál CNN. Učinil tak několik minut před půlnocí, přičemž zákon měl vstoupit v platnost ve čtvrtek, dodala agentura AFP.",
+      "fingerprint": "f11d21c28a230790e70cb4e8fa51a7e69169c9f2a8ec6e82be5b39f9e3bde94c",
+      "id": "f11d21c28a230790e70cb4e8fa51a7e69169c9f2a8ec6e82be5b39f9e3bde94c",
+      "title_en": "Trump vetoed a bill that ordered the release of additional documents in the Epstein case.",
+      "lead_en": "U.S. President Donald Trump vetoed a bill on Wednesday night to force the U.S. Department of Justice to release additional documents related to convicted sex offender Jeffrey Epstein, Reuters or CNN reported.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 6,
+        "security": 0,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
     {
       "source": "Seznam Zpravy",
       "url": "https://www.seznamzpravy.cz/clanek/domaci-politika-senat-odmitl-dvoutisicovy-prispevek-k-penzim-penize-chce-pouzit-adresneji-323158",
@@ -33,7 +260,7 @@
       "url": "https://www.seznamzpravy.cz/clanek/domaci-politika-jste-nejhorsi-v-nato-vycinil-rutte-babisove-vlade-nizke-vydaje-na-obranu-323154",
       "published_utc": "2026-12-16T21:29:50Z",
       "title_raw": "Jste nejhorší v NATO, vyčinil Rutte Babišově vládě nízké výdaje na obranu",
-      "lead_raw": "Česko ani letos nedodrží minimální závazek dávat na obranu dvě procenta HDP. Generální tajemník NATO proto napsal českému premiérovi Andreji Babišovi dopis, kde ho na nedostatečné výdaje v době ruské agrese upozorňuje.",
+      "lead_raw": "Česko ani letos nedodrží minimální závazek dávat na obranu dvě procenta HDP. Generální tajemník NATO proto napsal českému premiérovi Andreji Babišovi dopis, v němž ho na nedostatečné výdaje v době ruské agrese upozorňuje.",
       "fingerprint": "e704322f32be98c31196c433f191aa777237c6b205ed8a15d309be22103b9525",
       "id": "e704322f32be98c31196c433f191aa777237c6b205ed8a15d309be22103b9525",
       "title_en": "You're the worst in NATO. You've made the Rutte Babiš government spend low on defense.",
@@ -1057,107 +1284,6 @@
         "foreign_affairs"
       ],
       "primary_topic": "foreign_affairs",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "Seznam Zpravy",
-      "url": "https://www.seznamzpravy.cz/clanek/zahranicni-venezuelska-prezidentka-dala-milost-vic-nez-tisicovce-veznu-322948",
-      "published_utc": "2026-12-15T06:34:28Z",
-      "title_raw": "Venezuelská prezidentka dala milost více než tisícovce vězňů",
-      "lead_raw": "Udělení milosti prozatímní prezidentkou Venezuely se týká vězňů stíhaných nebo odsouzených kvůli politickému násilí. Podle prezidentky jde o největší milost v historii.",
-      "fingerprint": "bebc8292cea4403f54deace64f0e604ff4d8164a0e909dddd8bb1630d72273d1",
-      "id": "bebc8292cea4403f54deace64f0e604ff4d8164a0e909dddd8bb1630d72273d1",
-      "title_en": "The Venezuelan president has pardoned more than a thousand prisoners",
-      "lead_en": "The temporary pardon granted by the president of Venezuela to prisoners prosecuted or convicted of political violence is the largest such pardon in history.",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 5,
-        "security": 0,
-        "foreign_affairs": 0
-      },
-      "topics": [
-        "politics"
-      ],
-      "primary_topic": "politics",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "CT24",
-      "url": "https://ct24.ceskatelevize.cz/clanek/domaci/bezpecnostni-rada-statu-projedna-okolnosti-kyberutoku-na-ministerstvo-vnitra-380482",
-      "published_utc": "2026-12-15T04:43:58Z",
-      "title_raw": "Není jasné, kdo stojí za kyberútokem na vnitro, ale lze to tušit, řekl Babiš",
-      "lead_raw": "Premiér Andrej Babiš (ANO) po jednání Bezpečnostní rady státu poděkoval týmu ministerstva vnitra (MV), že minulý týden odstavil systémy kvůli kyberútoku na resort. Ministr vnitra Lubomír Metnar (ANO) oznámil, že útok byl veden skrze Nezávislý odborový svaz Policie ČR.",
-      "fingerprint": "fa67e1d91edafc0b069dfa3ec6a594dd5779288a4d4e1e712fbd61f6a80bf76d",
-      "id": "fa67e1d91edafc0b069dfa3ec6a594dd5779288a4d4e1e712fbd61f6a80bf76d",
-      "title_en": "It's not clear who's behind the cyberattack on the inside, but you can tell, Grandma said.",
-      "lead_en": "Prime Minister Andrej Babiš (ANO) thanked the Ministry of Interior (MV) team after the meeting of the State Security Council for shutting down the systems last week due to a cyber attack on the resort.",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 3,
-        "security": 6,
-        "foreign_affairs": 0
-      },
-      "topics": [
-        "security",
-        "politics"
-      ],
-      "primary_topic": "security",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "CT24",
-      "url": "https://ct24.ceskatelevize.cz/clanek/svet/venezuelska-prezidentka-oznamila-milost-pro-vice-nez-tisicovku-lidi-380483",
-      "published_utc": "2026-12-15T04:02:42Z",
-      "title_raw": "Venezuelská prezidentka oznámila milost pro více než tisícovku lidí",
-      "lead_raw": "Prozatímní venezuelská prezidentka Delcy Rodríguezová oznámila omilostnění více než tisícovky lidí, které označila za stíhané, případně odsouzené kvůli politickému násilí a destabilizaci. V noci na úterý o tom informovala agentura Reuters.",
-      "fingerprint": "8529f97b5fe8c539d84e7477986839e022d53762007ec1f566d251c231aeb835",
-      "id": "8529f97b5fe8c539d84e7477986839e022d53762007ec1f566d251c231aeb835",
-      "title_en": "The Venezuelan president has declared grace for more than a thousand people",
-      "lead_en": "Interim Venezuelan President Delcy Rodríguez has announced the pardon of more than a thousand people she described as being prosecuted or convicted for political violence and destabilization, Reuters reported on Tuesday night.",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 5,
-        "security": 0,
-        "foreign_affairs": 0
-      },
-      "topics": [
-        "politics"
-      ],
-      "primary_topic": "politics",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "iROZHLAS (Domestic)",
-      "url": "https://www.irozhlas.cz/zpravy-domov/kdo-jsou-vladni-hvezdy-pesaci-a-ohrozeni-ministri-vysvedceni-clenu-babisova_2612150500_jgr",
-      "published_utc": "2026-12-15T04:00:00Z",
-      "title_raw": "Kdo jsou vládní hvězdy, pěšáci a ohrožení ministři? Vysvědčení členů Babišova kabinetu po roce u moci",
-      "lead_raw": "Ministři třetí vlády Andreje Babiše (ANO) se ujali úřadů přesně před rokem. Z hlediska toho, kolik se jich zatím vyměnilo, je nynější kabinet etalonem stability.",
-      "fingerprint": "62de59ea6856ce5918a50ee8af93cdf27c0d280370876941c55899f7cf08e4fa",
-      "id": "62de59ea6856ce5918a50ee8af93cdf27c0d280370876941c55899f7cf08e4fa",
-      "title_en": "Who are the government stars, the infantry and the threatening ministers?",
-      "lead_en": "Ministers of the third government of Andrei Babiš (ANO) took office exactly a year ago, and in terms of the number of exchanges so far, the current cabinet is a benchmark for stability.",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 12,
-        "security": 0,
-        "foreign_affairs": 0
-      },
-      "topics": [
-        "politics"
-      ],
-      "primary_topic": "politics",
       "czech_related": true,
       "classification_version": "v3",
       "translation_provider": "nllb200",

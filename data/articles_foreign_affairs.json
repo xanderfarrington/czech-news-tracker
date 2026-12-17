@@ -1,14 +1,39 @@
 {
-  "updated_at_utc": "2026-12-17T01:28:07Z",
+  "updated_at_utc": "2026-12-17T08:33:37Z",
   "topic": "foreign_affairs",
-  "count": 9,
+  "count": 10,
   "articles": [
+    {
+      "source": "Seznam Zpravy",
+      "url": "https://www.seznamzpravy.cz/clanek/audio-podcast-ptam-se-ja-jsme-opet-cernym-pasazerem-nato-fiala-odpovida-323156",
+      "published_utc": "2026-12-17T08:31:49Z",
+      "title_raw": "Jsme opět černým pasažérem NATO? Fiala odpovídá",
+      "lead_raw": "„Jste nejhorší v NATO,“ vzkázal generální tajemník Severoatlantické aliance Rutte premiérovi Babišovi v dopise, ve kterém ho kritizuje za nedostatečné výdaje na obranu. Co to pro Česko znamená?",
+      "fingerprint": "57deb5ada346aafcc73faeb58cc4f74f1cc644e63677e6257cde2c869b57c48f",
+      "id": "57deb5ada346aafcc73faeb58cc4f74f1cc644e63677e6257cde2c869b57c48f",
+      "title_en": "Are we a NATO black passenger again?",
+      "lead_en": "\"You're the worst in NATO\", NATO Secretary General Rutte told Prime Minister Babiš in a letter criticizing him for not spending enough on defense.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 1,
+        "security": 1,
+        "foreign_affairs": 5
+      },
+      "topics": [
+        "foreign_affairs"
+      ],
+      "primary_topic": "foreign_affairs",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
     {
       "source": "Seznam Zpravy",
       "url": "https://www.seznamzpravy.cz/clanek/domaci-politika-jste-nejhorsi-v-nato-vycinil-rutte-babisove-vlade-nizke-vydaje-na-obranu-323154",
       "published_utc": "2026-12-16T21:29:50Z",
       "title_raw": "Jste nejhorší v NATO, vyčinil Rutte Babišově vládě nízké výdaje na obranu",
-      "lead_raw": "Česko ani letos nedodrží minimální závazek dávat na obranu dvě procenta HDP. Generální tajemník NATO proto napsal českému premiérovi Andreji Babišovi dopis, kde ho na nedostatečné výdaje v době ruské agrese upozorňuje.",
+      "lead_raw": "Česko ani letos nedodrží minimální závazek dávat na obranu dvě procenta HDP. Generální tajemník NATO proto napsal českému premiérovi Andreji Babišovi dopis, v němž ho na nedostatečné výdaje v době ruské agrese upozorňuje.",
       "fingerprint": "e704322f32be98c31196c433f191aa777237c6b205ed8a15d309be22103b9525",
       "id": "e704322f32be98c31196c433f191aa777237c6b205ed8a15d309be22103b9525",
       "title_en": "You're the worst in NATO. You've made the Rutte Babiš government spend low on defense.",

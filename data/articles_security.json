@@ -1,14 +1,66 @@
 {
-  "updated_at_utc": "2026-12-17T01:28:07Z",
+  "updated_at_utc": "2026-12-17T08:33:37Z",
   "topic": "security",
-  "count": 12,
+  "count": 13,
   "articles": [
+    {
+      "source": "CT24",
+      "url": "https://ct24.ceskatelevize.cz/clanek/svet/snemovna-usa-zamitla-navrh-zakona-o-obrane-hrozi-ze-poprve-kongresem-neprojde-380557",
+      "published_utc": "2026-12-17T08:06:34Z",
+      "title_raw": "Sněmovna USA zamítla návrh zákona o obraně. Hrozí, že poprvé Kongresem neprojde",
+      "lead_raw": "Sněmovna reprezentantů USA v noci na čtvrtek zamítla návrh zákona o obraně, což vyvolává obavy, že by poprvé od roku 1961, kdy byl zaveden, mohl tento rozsáhlý návrh neprojít Kongresem, informovala agentura Reuters. V dolní komoře Kongresu, kde mají těsnou většinu republikáni, hlasovalo proti návrhu tohoto zákona v objemu 1,15 bilionu dolarů (téměř 26,4 bilionu korun) 216 zákonodárců, pro něj 205.",
+      "fingerprint": "71ce1b2db4665ef9c9df5788fe66c614186612eec85fc034b88a771c118d10e9",
+      "id": "71ce1b2db4665ef9c9df5788fe66c614186612eec85fc034b88a771c118d10e9",
+      "title_en": "The U.S. House of Representatives has rejected a defense bill that threatens to pass Congress for the first time.",
+      "lead_en": "The U.S. House of Representatives on Thursday night rejected a defense bill, raising concerns that for the first time since it was introduced in 1961, this sweeping bill could not pass Congress, Reuters reported.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 8,
+        "security": 4,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics",
+        "security"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "Seznam Zpravy",
+      "url": "https://www.seznamzpravy.cz/clanek/zahranicni-snemovna-usa-neschvalila-navrh-zakona-o-obrane-mozna-neprojde-kongresem-323167",
+      "published_utc": "2026-12-17T07:38:17Z",
+      "title_raw": "Sněmovna USA neschválila návrh zákona o obraně, možná neprojde Kongresem",
+      "lead_raw": "Návrh zákona o obraně by nemusel projít Kongresem. Demokratům vadí výdaje na válku.",
+      "fingerprint": "d47786949eece023118efac724e69c25f98f288ad50f05e543c78dc065929400",
+      "id": "d47786949eece023118efac724e69c25f98f288ad50f05e543c78dc065929400",
+      "title_en": "The U.S. House of Representatives has not passed the Defense Bill, it may not pass Congress.",
+      "lead_en": "A defense bill shouldn't have to pass Congress.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 7,
+        "security": 4,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics",
+        "security"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
     {
       "source": "Seznam Zpravy",
       "url": "https://www.seznamzpravy.cz/clanek/domaci-politika-jste-nejhorsi-v-nato-vycinil-rutte-babisove-vlade-nizke-vydaje-na-obranu-323154",
       "published_utc": "2026-12-16T21:29:50Z",
       "title_raw": "Jste nejhorší v NATO, vyčinil Rutte Babišově vládě nízké výdaje na obranu",
-      "lead_raw": "Česko ani letos nedodrží minimální závazek dávat na obranu dvě procenta HDP. Generální tajemník NATO proto napsal českému premiérovi Andreji Babišovi dopis, kde ho na nedostatečné výdaje v době ruské agrese upozorňuje.",
+      "lead_raw": "Česko ani letos nedodrží minimální závazek dávat na obranu dvě procenta HDP. Generální tajemník NATO proto napsal českému premiérovi Andreji Babišovi dopis, v němž ho na nedostatečné výdaje v době ruské agrese upozorňuje.",
       "fingerprint": "e704322f32be98c31196c433f191aa777237c6b205ed8a15d309be22103b9525",
       "id": "e704322f32be98c31196c433f191aa777237c6b205ed8a15d309be22103b9525",
       "title_en": "You're the worst in NATO. You've made the Rutte Babiš government spend low on defense.",
@@ -279,32 +331,6 @@
       },
       "topics": [
         "security"
-      ],
-      "primary_topic": "security",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "CT24",
-      "url": "https://ct24.ceskatelevize.cz/clanek/domaci/bezpecnostni-rada-statu-projedna-okolnosti-kyberutoku-na-ministerstvo-vnitra-380482",
-      "published_utc": "2026-12-15T04:43:58Z",
-      "title_raw": "Není jasné, kdo stojí za kyberútokem na vnitro, ale lze to tušit, řekl Babiš",
-      "lead_raw": "Premiér Andrej Babiš (ANO) po jednání Bezpečnostní rady státu poděkoval týmu ministerstva vnitra (MV), že minulý týden odstavil systémy kvůli kyberútoku na resort. Ministr vnitra Lubomír Metnar (ANO) oznámil, že útok byl veden skrze Nezávislý odborový svaz Policie ČR.",
-      "fingerprint": "fa67e1d91edafc0b069dfa3ec6a594dd5779288a4d4e1e712fbd61f6a80bf76d",
-      "id": "fa67e1d91edafc0b069dfa3ec6a594dd5779288a4d4e1e712fbd61f6a80bf76d",
-      "title_en": "It's not clear who's behind the cyberattack on the inside, but you can tell, Grandma said.",
-      "lead_en": "Prime Minister Andrej Babiš (ANO) thanked the Ministry of Interior (MV) team after the meeting of the State Security Council for shutting down the systems last week due to a cyber attack on the resort.",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 3,
-        "security": 6,
-        "foreign_affairs": 0
-      },
-      "topics": [
-        "security",
-        "politics"
       ],
       "primary_topic": "security",
       "czech_related": true,
