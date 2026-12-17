@@ -1,8 +1,33 @@
 {
-  "updated_at_utc": "2026-12-17T16:41:08Z",
+  "updated_at_utc": "2026-12-17T22:11:32Z",
   "topic": "security",
-  "count": 11,
+  "count": 10,
   "articles": [
+    {
+      "source": "iROZHLAS (World)",
+      "url": "https://www.irozhlas.cz/zpravy-svet/kyberutok-na-orlen-je-zavazny-zasah-do-rizeni-vyroby-zatim-nic-nenasvedcuje-rika_2612172004_zfr",
+      "published_utc": "2026-12-17T19:04:00Z",
+      "title_raw": "Kyberútok na Orlen je závažný. Zásahu do řízení výroby zatím nic nenasvědčuje, říká Pitner",
+      "lead_raw": "Polská skupina Orlen, která v Česku vlastní Orlen Unipetrol, po kybernetickém útoku dočasně omezila služby pro velkoobchodní zákazníky. Na českých čerpacích stanicích je podle firmy paliva dostatek, na Slovensku musel Orlen stanice dočasně uzavřít.",
+      "fingerprint": "44b174db91fae67c750bc60f3807f4db4fe648d964d9ea26c110c63124dcfc8a",
+      "id": "44b174db91fae67c750bc60f3807f4db4fe648d964d9ea26c110c63124dcfc8a",
+      "title_en": "The cyberattack on Orlen is serious, and there's no evidence of production control interference yet, Pitner says.",
+      "lead_en": "The Polish group Orlen, which owns Orlen Unipetrol in the Czech Republic, temporarily restricted services to wholesale customers following the cyber attack.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 0,
+        "security": 4,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "security"
+      ],
+      "primary_topic": "security",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
     {
       "source": "Seznam Zpravy",
       "url": "https://www.seznamzpravy.cz/clanek/domaci-politika-macinka-navrhne-na-namestkyni-obrany-diplomatku-ktera-pusobila-v-nato-323249",
@@ -227,59 +252,6 @@
       },
       "topics": [
         "security"
-      ],
-      "primary_topic": "security",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "iROZHLAS (Domestic)",
-      "url": "https://www.irozhlas.cz/zpravy-domov/snemovna-schvalila-plan-zahranicnich-misi-pocet-vojaku-na-obranu-vychodniho_2612152014_elv",
-      "published_utc": "2026-12-15T19:14:00Z",
-      "title_raw": "Sněmovna schválila plán zahraničních misí. Počet vojáků na obranu východního křídla NATO klesne",
-      "lead_raw": "Na obranu východního křídla NATO bude moci Česko nasadit v následujících dvou letech nejvýše 1600 vojáků místo dosavadních až 2000. Vládní plán zahraničních misí české armády v úterý po odkladu schválila Sněmovna i hlasy opozičních poslanců navzdory jejich výhradám.",
-      "fingerprint": "24abecbc0476fc1ca8fe228e9a771002880b98cdcd25611215af6c7918e677f5",
-      "id": "24abecbc0476fc1ca8fe228e9a771002880b98cdcd25611215af6c7918e677f5",
-      "title_en": "The House has approved a plan for foreign missions, and the number of troops deployed to defend NATO's eastern wing is falling.",
-      "lead_en": "In the next two years, the Czech Republic will be able to deploy up to 1,600 troops to defend NATO's eastern flank, instead of the Czech army's foreign missions government plan, which was approved by the House of Representatives on Tuesday, despite reservations.",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 7,
-        "security": 9,
-        "foreign_affairs": 4
-      },
-      "topics": [
-        "security",
-        "politics",
-        "foreign_affairs"
-      ],
-      "primary_topic": "security",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "Seznam Zpravy",
-      "url": "https://www.seznamzpravy.cz/clanek/domaci-politika-pocet-ceskych-vojaku-vyclenenych-k-obrane-vychodniho-kridla-nato-klesne-323032",
-      "published_utc": "2026-12-15T18:34:58Z",
-      "title_raw": "Počet českých vojáků vyčleněných k obraně východního křídla NATO klesne",
-      "lead_raw": "Sněmovna schválila zahraniční mise armády se snížením počtu vojáků pro východní křídlo NATO. V plánu už není mise vojenské policie na Ukrajině.",
-      "fingerprint": "3ab617e285c3c3c8ed6cd91c8d1fe9042678b0bfde7991b51ec509e0b5dc8da6",
-      "id": "3ab617e285c3c3c8ed6cd91c8d1fe9042678b0bfde7991b51ec509e0b5dc8da6",
-      "title_en": "The number of Czech troops deployed to defend NATO's eastern flank is falling",
-      "lead_en": "The House has approved a foreign military mission to reduce the number of troops for NATO's eastern wing.",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 1,
-        "security": 9,
-        "foreign_affairs": 4
-      },
-      "topics": [
-        "security",
-        "foreign_affairs"
       ],
       "primary_topic": "security",
       "czech_related": true,

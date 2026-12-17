@@ -1,8 +1,158 @@
 {
-  "updated_at_utc": "2026-12-17T16:41:08Z",
+  "updated_at_utc": "2026-12-17T22:11:32Z",
   "topic": "politics",
-  "count": 46,
+  "count": 48,
   "articles": [
+    {
+      "source": "Aktualne.cz",
+      "url": "https://zpravy.aktualne.cz/domaci/snemovna-bude-hlasovat-o-navrzich-ke-sporne-novele-trestniho-radu-v-patek-ve-4-36/r~aaa296316c836113ba332606098da33a",
+      "published_utc": "2026-12-17T21:26:00Z",
+      "title_raw": "Sněmovna bude hlasovat o návrzích ke sporné novele trestního řádu v pátek ve 4:36",
+      "lead_raw": "Sněmovna by měla hlasovat o návrzích k novele se zúžením pravomocí odvolacích soudů v pátek ve 04:36. Koalice původně chtěla dřívější hodinu.",
+      "fingerprint": "2f7b0e4774361c8eb4343b893e045588872952de2767f20643e8a8ac6dd6f86e",
+      "id": "2f7b0e4774361c8eb4343b893e045588872952de2767f20643e8a8ac6dd6f86e",
+      "title_en": "The House will vote on proposals for a controversial new criminal code on Friday at 4:36 a.m.",
+      "lead_en": "The House is scheduled to vote on proposals for a new narrowing of appellate courts Friday at 4:36 a.m. The coalition originally wanted an hour earlier.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 5,
+        "security": 0,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "Seznam Zpravy",
+      "url": "https://www.seznamzpravy.cz/clanek/domaci-politika-snemovna-ma-opet-hlasovat-ve-4-36-rano-tentokrat-o-pravomoci-odvolacich-soudu-323267",
+      "published_utc": "2026-12-17T20:55:29Z",
+      "title_raw": "Sněmovna má opět hlasovat ve 4:36 ráno. Tentokrát o „soudní výhodě“ pro Babiše",
+      "lead_raw": "Poslanci budou znovu hlasovat ve 4:36 ráno. Tedy ve stejný čas, kdy Poslanecká sněmovna v říjnu v úvodním čtení schválila změnu financování veřejnoprávních médií.",
+      "fingerprint": "9adb8a00ee39f3b2aa4325523c664d920a76d9775250bc32d4a94274d9ed57fb",
+      "id": "9adb8a00ee39f3b2aa4325523c664d920a76d9775250bc32d4a94274d9ed57fb",
+      "title_en": "The House is due to vote again at 4:36 a.m. this time on a court benefit for Grandma.",
+      "lead_en": "Members will vote again at 4:36 a.m. at the same time as the House of Representatives in October passed an amendment to the funding of public broadcasting in an initial reading.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 5,
+        "security": 0,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "iROZHLAS (World)",
+      "url": "https://www.irozhlas.cz/zpravy-svet/americky-kongres-podporil-zakaz-prodeje-cinskych-vozidel-nepolitizujte-obchod_2612172150_bod",
+      "published_utc": "2026-12-17T20:50:00Z",
+      "title_raw": "Americký Kongres podpořil zákaz prodeje čínských vozidel. Nepolitizujte obchod, reaguje Peking",
+      "lead_raw": "Americká Sněmovna reprezentantů den po Senátu schválila legislativu, která může zakázat prodej čínských vozidel ve Spojených státech až do roku 2042. Ministerstvo obchodu by zároveň mělo pravomoc tento zákaz prodloužit z důvodů spojených s národní bezpečností.",
+      "fingerprint": "5b08393b29a9bab8577a8659c900a3821e33f5ea7a54912e8bf777e3f910e5d8",
+      "id": "5b08393b29a9bab8577a8659c900a3821e33f5ea7a54912e8bf777e3f910e5d8",
+      "title_en": "The U.S. Congress has backed a ban on the sale of Chinese vehicles.",
+      "lead_en": "The U.S. House of Representatives passed legislation the day after the Senate passed legislation that could ban the sale of Chinese vehicles in the United States until 2042.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 4,
+        "security": 1,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "Aktualne.cz",
+      "url": "https://zpravy.aktualne.cz/zahranici/britsky-premier-chysta-revoluci-chce-zrusit-nevolenou-snemovnu-lordu/r~aaa299752c86d0f134e5dec5c42368ac",
+      "published_utc": "2026-12-17T17:45:00Z",
+      "title_raw": "Britský premiér chystá revoluci. Chce zrušit nevolenou Sněmovnu lordů",
+      "lead_raw": "Labouristický premiér Andy Burnham uvedl, že chce nevolenou horní komoru britského parlamentu nahradit komorou složenou ze zástupců zemí a regionů Spojeného království. Informuje o tom agentura Reuters.",
+      "fingerprint": "a1ea08f2ee138b9eddf991fbea4682089cb0245c2f3d0268c8c002507e442555",
+      "id": "a1ea08f2ee138b9eddf991fbea4682089cb0245c2f3d0268c8c002507e442555",
+      "title_en": "The British Prime Minister is preparing for a revolution to abolish the unelected House of Lords.",
+      "lead_en": "Labour Prime Minister Andy Burnham has said he wants to replace the unelected upper house of the UK Parliament with a chamber made up of representatives from the UK's countries and regions, Reuters reports.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 8,
+        "security": 0,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "Aktualne.cz",
+      "url": "https://zpravy.aktualne.cz/domaci/zuna-si-ho-protlacil-do-cela-ministerstva-ani-po-deviti-mesicich-nema-nutnou-proverku/r~aaa29a92b0c9230cfeb794ec7d0b34a7",
+      "published_utc": "2026-12-17T17:16:00Z",
+      "title_raw": "Zůna si ho protlačil do čela ministerstva. Ani po devíti měsících nemá nutnou prověrku",
+      "lead_raw": "Ministra Jaromíra Zůnu s jeho vrchním zbrojířem Jánem Gurníkem pojí řada věcí. Oba odstartovali svou kariéru v normalizační Československé lidové armádě, oba vstoupili do totalitní KSČ.",
+      "fingerprint": "b2a5b5f3c55b5942b7e2625cbb0ee11c92aa8ed9abd80a66addd770e2641d33c",
+      "id": "b2a5b5f3c55b5942b7e2625cbb0ee11c92aa8ed9abd80a66addd770e2641d33c",
+      "title_en": "Zuna has pushed him to the head of the ministry.",
+      "lead_en": "Minister Jaromir Zonu and his top artillery officer Jan Gurnik share a number of things, both started their careers in the normalizing Czechoslovak People's Army, both joined the totalitarian CCP.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 4,
+        "security": 1,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "iROZHLAS (World)",
+      "url": "https://www.irozhlas.cz/zpravy-svet/snemovna-prehlasovala-trumpa-pokud-se-prida-senat-musi-ministr-zverejnit_2612171744_zfr",
+      "published_utc": "2026-12-17T16:44:00Z",
+      "title_raw": "Kongres přehlasoval Trumpa. Ministerstvo by mělo zveřejnit další dokumenty z Epstienovy kauzy",
+      "lead_raw": "Americký Kongres ve čtvrtek přehlasoval středeční veto prezidenta Donalda Trumpa. Ten ho uplatnil vůči zákonu, podle kterého by ministerstvo spravedlnosti muselo zveřejnit další dokumenty týkající se odsouzeného sexuálního delikventa Jeffreyho Epsteina.",
+      "fingerprint": "4cb1210a90b8900628c38df77fb187b552f3324518250d9f0b411e00eb85e1cd",
+      "id": "4cb1210a90b8900628c38df77fb187b552f3324518250d9f0b411e00eb85e1cd",
+      "title_en": "Congress has rescinded Trump, and the Department should release further documents on the Epstien case.",
+      "lead_en": "The U.S. Congress on Thursday rescinded President Donald Trump's veto on a bill that would require the Justice Department to release additional documents related to convicted sex offender Jeffrey Epstein.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 6,
+        "security": 0,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
     {
       "source": "Aktualne.cz",
       "url": "https://zpravy.aktualne.cz/ekonomika/o-vsem-rozhodne-babis-klempir-komentoval-budouci-financovani-verejnopravnich-medii/r~aaa2973a3beccd081db9445de0036a7f",
@@ -557,6 +707,31 @@
       "translation_version": "nllb200-v1"
     },
     {
+      "source": "Aktualne.cz",
+      "url": "https://zpravy.aktualne.cz/zahranici/usa-miri-k-omezeni-prodeje-cinskych-aut-senat-schvalil-klicovy-zakon/r~aaa2933e43837780bfde3cc5721bb3b3",
+      "published_utc": "2026-12-17T05:53:00Z",
+      "title_raw": "USA míří k omezení prodeje čínských aut, Kongres schválil klíčový zákon",
+      "lead_raw": "Americká Sněmovna reprezentantů ve čtvrtek den po Senátu schválila legislativu, která může zakázat prodej čínských vozidel ve Spojených státech až do roku 2042. Podle agentury Reuters se jedná o nejvýznamnější legislativu v odvětví automobilového průmyslu za posledních několik desítek let.",
+      "fingerprint": "81eea5dcc185557e67ff9a1b9f9152028ad6e6612666bb8ff50379690778affd",
+      "id": "81eea5dcc185557e67ff9a1b9f9152028ad6e6612666bb8ff50379690778affd",
+      "title_en": "The U.S. is aiming to restrict the sale of Chinese cars, Congress has passed a key law",
+      "lead_en": "The U.S. House of Representatives on Thursday passed legislation that could ban the sale of Chinese vehicles in the United States until 2042, the most significant legislation in the automotive industry in decades, according to Reuters.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 6,
+        "security": 0,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
       "source": "Seznam Zpravy",
       "url": "https://www.seznamzpravy.cz/clanek/domaci-politika-senat-odmitl-dvoutisicovy-prispevek-k-penzim-penize-chce-pouzit-adresneji-323158",
       "published_utc": "2026-12-16T22:43:29Z",
@@ -1027,134 +1202,6 @@
       },
       "topics": [
         "politics"
-      ],
-      "primary_topic": "politics",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "CT24",
-      "url": "https://ct24.ceskatelevize.cz/clanek/domaci/opozice-si-me-vybrala-k-destabilizaci-vlady-mini-klempir-rezignaci-odmita-380513",
-      "published_utc": "2026-12-15T20:47:05Z",
-      "title_raw": "Opozice si mě vybrala k destabilizaci vlády, míní Klempíř. Rezignaci odmítá",
-      "lead_raw": "Ministr kultury Oto Klempíř (za Motoristy) odmítá tlak kulturních organizací, které žádají jeho odvolání. Ve čtvrtek se má k situaci sejít s jejich zástupci a premiérem Andrejem Babišem (ANO).",
-      "fingerprint": "90b5cc303c4e94f32bd0891ff15f033fefe75d6e02c2c9f1711b796e7953619f",
-      "id": "90b5cc303c4e94f32bd0891ff15f033fefe75d6e02c2c9f1711b796e7953619f",
-      "title_en": "The opposition has elected me to destabilize the government, says Klempyr.",
-      "lead_en": "Minister of Culture Oto Klempíř (for Motorists) rejects the pressure from the cultural organizations requesting his resignation.",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 8,
-        "security": 0,
-        "foreign_affairs": 0
-      },
-      "topics": [
-        "politics"
-      ],
-      "primary_topic": "politics",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "iROZHLAS (Domestic)",
-      "url": "https://www.irozhlas.cz/zpravy-domov/politolog-petr-just-prvni-rok-koalice-ano-spd-a-motoristu-navenek-funguje-babis_2612152109_cen",
-      "published_utc": "2026-12-15T20:09:00Z",
-      "title_raw": "Politolog Petr Just: První rok koalice ANO, SPD a Motoristů? Navenek funguje, Babiš je ale opět mikromanažerem",
-      "lead_raw": "„Z toho, že Andrej Babiš zatím neplánuje personální změny nebo přeskupení zodpovědnosti stran za jednotlivá ministerstva, se aspoň navenek zdá, že to považuje za fungující koalici. Určitě bych si ale vsadil, že uvnitř určité neshody – jako u každé vlády – jsou,“ komentuje pro Český rozhlas Dvojka politolog z Metropolitní univerzity Praha Petr Just.",
-      "fingerprint": "04d0ad62c2b7bed03fc3f0667884ecf2cf814add53d5b7289ecd84c963913b1a",
-      "id": "04d0ad62c2b7bed03fc3f0667884ecf2cf814add53d5b7289ecd84c963913b1a",
-      "title_en": "Political scientist Petr Just: The first year of the coalition of ANO, SPD and Motorists?",
-      "lead_en": "Since Andrej Babiš has not yet planned personnel changes or the grouping of party responsibilities for individual ministries, at least on the outside he seems to consider it a functioning coalition.",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 6,
-        "security": 0,
-        "foreign_affairs": 0
-      },
-      "topics": [
-        "politics"
-      ],
-      "primary_topic": "politics",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "iROZHLAS (Domestic)",
-      "url": "https://www.irozhlas.cz/zpravy-domov/snemovna-schvalila-plan-zahranicnich-misi-pocet-vojaku-na-obranu-vychodniho_2612152014_elv",
-      "published_utc": "2026-12-15T19:14:00Z",
-      "title_raw": "Sněmovna schválila plán zahraničních misí. Počet vojáků na obranu východního křídla NATO klesne",
-      "lead_raw": "Na obranu východního křídla NATO bude moci Česko nasadit v následujících dvou letech nejvýše 1600 vojáků místo dosavadních až 2000. Vládní plán zahraničních misí české armády v úterý po odkladu schválila Sněmovna i hlasy opozičních poslanců navzdory jejich výhradám.",
-      "fingerprint": "24abecbc0476fc1ca8fe228e9a771002880b98cdcd25611215af6c7918e677f5",
-      "id": "24abecbc0476fc1ca8fe228e9a771002880b98cdcd25611215af6c7918e677f5",
-      "title_en": "The House has approved a plan for foreign missions, and the number of troops deployed to defend NATO's eastern wing is falling.",
-      "lead_en": "In the next two years, the Czech Republic will be able to deploy up to 1,600 troops to defend NATO's eastern flank, instead of the Czech army's foreign missions government plan, which was approved by the House of Representatives on Tuesday, despite reservations.",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 7,
-        "security": 9,
-        "foreign_affairs": 4
-      },
-      "topics": [
-        "security",
-        "politics",
-        "foreign_affairs"
-      ],
-      "primary_topic": "security",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "Seznam Zpravy",
-      "url": "https://www.seznamzpravy.cz/clanek/domaci-politika-pavel-oznami-zda-bude-znovu-kandidovat-na-prezidenta-v-polovine-pristiho-roku-323034",
-      "published_utc": "2026-12-15T18:41:00Z",
-      "title_raw": "Pavel oznámí, zda bude znovu kandidovat na prezidenta, v polovině příštího roku",
-      "lead_raw": "„Předpokládám, že někde polovina příštího roku by mohla být realistickým termínem,“ odpověděl prezident Petr Pavel na otázku, kdy oznámí případnou obhajobu mandátu. Rozhodnou dle něj rodinné a zdravotní podmínky a podpora občanů.",
-      "fingerprint": "77576e714e9ce419525134a0d058d2f616321ecb060307d8c286581e18f7eff0",
-      "id": "77576e714e9ce419525134a0d058d2f616321ecb060307d8c286581e18f7eff0",
-      "title_en": "Paul will announce whether he'll run for president again midway through next year.",
-      "lead_en": "\"I suppose that sometime in the middle of next year could be a realistic deadline\", President Petr Pavel replied when asked when he would announce a possible defence of the mandate.",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 4,
-        "security": 0,
-        "foreign_affairs": 0
-      },
-      "topics": [
-        "politics"
-      ],
-      "primary_topic": "politics",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "iROZHLAS (World)",
-      "url": "https://www.irozhlas.cz/zpravy-svet/slovensko-nakonec-nezrusi-korupcni-trestny-cin-snemovna-neprolomila-veto_2612151855_elv",
-      "published_utc": "2026-12-15T17:55:00Z",
-      "title_raw": "Slovensko nakonec nezruší korupční trestný čin. Sněmovna neprolomila veto prezidenta Pellegriniho",
-      "lead_raw": "Slovensko nezruší jeden z korupčních trestných činů, jak o tom na začátku prosince rozhodla sněmovna. Ta v této záležitosti podle očekávání neprolomila veto prezidenta Pellegriniho.",
-      "fingerprint": "b51b78c38164986be34f5b380a9b2781cab0e125e4c9ae546d19f82cda1ec5c0",
-      "id": "b51b78c38164986be34f5b380a9b2781cab0e125e4c9ae546d19f82cda1ec5c0",
-      "title_en": "Slovakia will ultimately not abolish corruption.",
-      "lead_en": "Slovakia will not abolish one of the corruption offences, as decided by the House at the beginning of December, which did not violate President Pellegrini's veto in this matter.",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 8,
-        "security": 0,
-        "foreign_affairs": 0
-      },
-      "topics": [
-        "politics",
-        "foreign_affairs"
       ],
       "primary_topic": "politics",
       "czech_related": true,
