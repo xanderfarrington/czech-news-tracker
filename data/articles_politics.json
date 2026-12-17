@@ -1,8 +1,136 @@
 {
-  "updated_at_utc": "2026-12-16T19:00:13Z",
+  "updated_at_utc": "2026-12-17T01:28:07Z",
   "topic": "politics",
-  "count": 30,
+  "count": 35,
   "articles": [
+    {
+      "source": "Seznam Zpravy",
+      "url": "https://www.seznamzpravy.cz/clanek/domaci-politika-senat-odmitl-dvoutisicovy-prispevek-k-penzim-penize-chce-pouzit-adresneji-323158",
+      "published_utc": "2026-12-16T22:43:29Z",
+      "title_raw": "Senát odmítl dvoutisícový příspěvek k penzím, peníze chce použít adresněji",
+      "lead_raw": "Horní komora parlamentu vrátila Sněmovně zákon, podle kterého mají důchodci dostat na začátku příštího roku dvoutisícový příspěvek.",
+      "fingerprint": "07364eb76977ad726458acfd06fda02a603eb00e6327191671271a14d98d4bdf",
+      "id": "07364eb76977ad726458acfd06fda02a603eb00e6327191671271a14d98d4bdf",
+      "title_en": "The Senate has rejected the $2,000 pension contribution, wants to use the money more appropriately",
+      "lead_en": "The upper house of parliament has returned a bill to the House that allows retirees to receive a $2,000 contribution early next year.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 6,
+        "security": 0,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "Seznam Zpravy",
+      "url": "https://www.seznamzpravy.cz/clanek/domaci-politika-jste-nejhorsi-v-nato-vycinil-rutte-babisove-vlade-nizke-vydaje-na-obranu-323154",
+      "published_utc": "2026-12-16T21:29:50Z",
+      "title_raw": "Jste nejhorší v NATO, vyčinil Rutte Babišově vládě nízké výdaje na obranu",
+      "lead_raw": "Česko ani letos nedodrží minimální závazek dávat na obranu dvě procenta HDP. Generální tajemník NATO proto napsal českému premiérovi Andreji Babišovi dopis, kde ho na nedostatečné výdaje v době ruské agrese upozorňuje.",
+      "fingerprint": "e704322f32be98c31196c433f191aa777237c6b205ed8a15d309be22103b9525",
+      "id": "e704322f32be98c31196c433f191aa777237c6b205ed8a15d309be22103b9525",
+      "title_en": "You're the worst in NATO. You've made the Rutte Babiš government spend low on defense.",
+      "lead_en": "Even this year, the Czech Republic will not keep its minimum commitment of 2% of GDP for defence.The NATO Secretary-General has therefore written a letter to the Czech Prime Minister, Andrey Babis, warning him of the lack of spending during the Russian aggression.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 4,
+        "security": 4,
+        "foreign_affairs": 4
+      },
+      "topics": [
+        "foreign_affairs",
+        "politics",
+        "security"
+      ],
+      "primary_topic": "foreign_affairs",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "iROZHLAS (Domestic)",
+      "url": "https://www.irozhlas.cz/zpravy-domov/kratom-pomaha-lidem-ze-zavislosti-zakaz-povede-k-sireni-nebezpecnejsich-latek_2612162227_ako",
+      "published_utc": "2026-12-16T21:27:00Z",
+      "title_raw": "Kratom pomáhá lidem ze závislostí, zákaz povede k šíření nebezpečnějších látek, varuje Michailidu",
+      "lead_raw": "Vláda chce od léta zakázat prodej kratomu v Česku. Ve Sněmovně přitom už prvním čtením prošla novela zákona o návykových látkách přezdívaná lex kratom, která chce jeho distribuci jen regulovat.",
+      "fingerprint": "471cf16cc2f450053ee310af42ac38b77bbc6a6c940ef79b2e977b1d94bf4637",
+      "id": "471cf16cc2f450053ee310af42ac38b77bbc6a6c940ef79b2e977b1d94bf4637",
+      "title_en": "Kratom helps people with addiction, prohibition will lead to more dangerous substances, warns Michaild",
+      "lead_en": "The government has been trying to ban the sale of kratom in the Czech Republic for years, and the parliament has already passed an amendment to the drug law called lex kratom, which only wants to regulate its distribution.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 3,
+        "security": 0,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "iROZHLAS (Domestic)",
+      "url": "https://www.irozhlas.cz/zpravy-domov/posun-k-lepsimu-ale-chybi-vymezeni-pojmu-seknou-se-ty-nejzavaznejsi-pripady_2612162140_brz",
+      "published_utc": "2026-12-16T20:40:00Z",
+      "title_raw": "Posun k lepšímu, ale chybí vymezení pojmů. Seknou se ty nejzávažnější případy týrání zvířat, říká Zíta",
+      "lead_raw": "Tresty za týrání člověka ve společné domácnosti a zvířat zřejmě čeká zpřísnění. Sněmovna ve středu schválila koaliční novelu trestního zákoníku, podle níž by za tyto činy hrozilo nejméně roční vězení místo půlročního.",
+      "fingerprint": "ff22b5eb268a9af27e6e1677225e4f35ad50a17b8fcb8bcda3230ef790fb86a8",
+      "id": "ff22b5eb268a9af27e6e1677225e4f35ad50a17b8fcb8bcda3230ef790fb86a8",
+      "title_en": "The most serious cases of animal cruelty, Zita says, are on the rise.",
+      "lead_en": "Penalties for domestic and animal abuse are likely to be tightened, as the House of Representatives on Wednesday approved a coalition amendment to the Criminal Code that would put at least one year in prison instead of six months for these acts.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 3,
+        "security": 0,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "iROZHLAS (Domestic)",
+      "url": "https://www.irozhlas.cz/zpravy-domov/kdo-muze-za-kyberutok-krejci-ukazovat-na-ostatni-je-prirozene-letocha-vinu-nesou_2612162020_jor",
+      "published_utc": "2026-12-16T19:20:00Z",
+      "title_raw": "Kdo může za kyberútok? Krejčí: Ukazovat na ostatní je přirozené. Letocha: Vinu nesou oba ministři",
+      "lead_raw": "Česko bylo podle premiéra Andreje Babiše (ANO) kvůli kybernetickému útoku na ministerstvo vnitra na pokraji paralýzy. Vláda a opozice se přou o to, kdo a kdy o hrozbě věděl a zda jí bylo možné zabránit.",
+      "fingerprint": "8b58e316475f971f0e6b09944f9245f9a7ce98bb8718f75b264071990c7e3e86",
+      "id": "8b58e316475f971f0e6b09944f9245f9a7ce98bb8718f75b264071990c7e3e86",
+      "title_en": "Who's to blame for the cyberattack?",
+      "lead_en": "According to Prime Minister Andrey Babiš (ANO), the Czech Republic was on the brink of paralysis due to a cyber attack on the Ministry of Interior.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 7,
+        "security": 4,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics",
+        "security"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
     {
       "source": "Seznam Zpravy",
       "url": "https://www.seznamzpravy.cz/clanek/domaci-politika-snemovna-schvalila-trestnost-pridani-omamne-latky-do-napoje-nebo-jidla-323150",
