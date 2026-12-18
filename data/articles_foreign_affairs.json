@@ -1,8 +1,59 @@
 {
-  "updated_at_utc": "2026-12-18T08:24:46Z",
+  "updated_at_utc": "2026-12-18T16:20:53Z",
   "topic": "foreign_affairs",
-  "count": 8,
+  "count": 9,
   "articles": [
+    {
+      "source": "Aktualne.cz",
+      "url": "https://zpravy.aktualne.cz/zahranici/kontroverzni-nemecky-exkancler-skoncil-v-dozorci-rade-ruskeho-retezce-supermarketu/r~aaa29ed119f76fe16eddca69a522d673",
+      "published_utc": "2026-12-18T15:01:00Z",
+      "title_raw": "Kontroverzní německý exkancléř skončil v dozorčí radě ruského řetězce supermarketů",
+      "lead_raw": "Bývalý německý kancléř Gerhard Schröder v pátek odstoupil z dozorčí rady ruské sítě supermarketů Hyperglobus. Stalo se tak den poté, co Evropská unie v rámci nových sankcí zakázala svým občanům, aby se podíleli na vedení ruských společností, informovala agentura AFP.",
+      "fingerprint": "1336efab24b43298ddbc64121f019de3a86c6b589f17458f9f62d3e95706d143",
+      "id": "1336efab24b43298ddbc64121f019de3a86c6b589f17458f9f62d3e95706d143",
+      "title_en": "The controversial German ex-chancellor ended up on the board of directors of a Russian supermarket chain.",
+      "lead_en": "Former German Chancellor Gerhard Schröder resigned from the Supervisory Board of the Russian supermarket chain Hyperglobus on Friday, the day after the European Union banned its citizens from running Russian companies under new sanctions, AFP reported.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 0,
+        "security": 0,
+        "foreign_affairs": 2
+      },
+      "topics": [
+        "foreign_affairs"
+      ],
+      "primary_topic": "foreign_affairs",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "iROZHLAS (Domestic)",
+      "url": "https://www.irozhlas.cz/zpravy-domov/ministerstvo-zahranici-podalo-trestni-oznameni-na-byvaleho-komisare-ucasti-na_2612181357_adn",
+      "published_utc": "2026-12-18T12:57:00Z",
+      "title_raw": "Ministerstvo zahraničí podalo trestní oznámení na bývalého komisaře účasti na Expo 2025 Sošku",
+      "lead_raw": "Ministerstvo zahraničí podalo trestní oznámení na bývalého generálního komisaře české účasti na světové výstavě Expo 2025 v Ósace Ondřeje Sošku. Uvedl to v pátek server Aktuálně.cz a ČTK to potvrdil mluvčí české diplomacie Adam Čörgő.",
+      "fingerprint": "6b33f57ddea2f7d2239340acdd415679a4e78581d5234207b820d827e8e1f400",
+      "id": "6b33f57ddea2f7d2239340acdd415679a4e78581d5234207b820d827e8e1f400",
+      "title_en": "The Ministry of Foreign Affairs has filed a criminal complaint against the former Commissioner of participation in Expo 2025 Sochi",
+      "lead_en": "The Ministry of Foreign Affairs filed a criminal complaint against the former Commissioner General of the Czech Republic's participation in the Expo 2025 World Exhibition in Osaka, Ondrej Sošku, the Aktuálně.cz server said on Friday, and ČTK confirmed this by Czech diplomacy spokesman Adam Čörgő.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 4,
+        "security": 0,
+        "foreign_affairs": 5
+      },
+      "topics": [
+        "foreign_affairs",
+        "politics"
+      ],
+      "primary_topic": "foreign_affairs",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
     {
       "source": "Seznam Zpravy",
       "url": "https://www.seznamzpravy.cz/clanek/domaci-politika-jsme-nejhorsi-uznal-babis-po-vytce-sefa-nato-rutteho-323258",
@@ -172,31 +223,6 @@
         "politics": 1,
         "security": 1,
         "foreign_affairs": 5
-      },
-      "topics": [
-        "foreign_affairs"
-      ],
-      "primary_topic": "foreign_affairs",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "iROZHLAS (World)",
-      "url": "https://www.irozhlas.cz/zpravy-svet/trump-hazi-odpovednost-za-pokracovani-valky-na-zelenskeho-rusko-si-mezitim_2612160821_elev",
-      "published_utc": "2026-12-16T12:21:00Z",
-      "title_raw": "Trump hází odpovědnost za pokračování války na Zelenského. Rusko si mezitím upevňuje pozici",
-      "lead_raw": "Podle amerického prezidenta Donalda Trumpa usiluje ruský vůdce Vladimir Putin o mírovou dohodu, zatímco ukrajinský prezident Volodymyr Zelenskyj nikoli a měl by odstoupit. Šéf Bílého domu to prohlásil na závěr summitu skupiny G20 v Miami.",
-      "fingerprint": "bbf3dffeed4db433fd6d1cbbc94c5dde626ac9afba0be11000e5ed67a71e5f4a",
-      "id": "bbf3dffeed4db433fd6d1cbbc94c5dde626ac9afba0be11000e5ed67a71e5f4a",
-      "title_en": "Trump is throwing responsibility for the continuation of the war on Zelensky.",
-      "lead_en": "According to US President Donald Trump, Russian leader Vladimir Putin is seeking a peace deal, while Ukrainian President Volodymyr Zelenskyy is not and should step down, the White House chief said at the end of the G20 summit in Miami.",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 2,
-        "security": 0,
-        "foreign_affairs": 1
       },
       "topics": [
         "foreign_affairs"

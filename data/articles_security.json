@@ -1,8 +1,58 @@
 {
-  "updated_at_utc": "2026-12-18T08:24:46Z",
+  "updated_at_utc": "2026-12-18T16:20:53Z",
   "topic": "security",
-  "count": 10,
+  "count": 11,
   "articles": [
+    {
+      "source": "Seznam Zpravy",
+      "url": "https://www.seznamzpravy.cz/clanek/domaci-zivot-v-cesku-na-prazskem-hlavnim-nadrazi-budou-cd-pouzivat-novy-bezpecnostni-system-323357",
+      "published_utc": "2026-12-18T16:00:00Z",
+      "title_raw": "Na pražském hlavním nádraží budou ČD používat nový bezpečnostní systém",
+      "lead_raw": "Od úterý začnou České dráhy používat na hlavním nádraží nový bezpečnostní systém čtyř očí. Půjde o kontrolu povolení k odjezdu vlaku.",
+      "fingerprint": "c5129d9d2f8cb5c666122f3448333471d6afb54d6ffff5720c69eb41044f7f3f",
+      "id": "c5129d9d2f8cb5c666122f3448333471d6afb54d6ffff5720c69eb41044f7f3f",
+      "title_en": "The new security system will be used at Prague Main Station",
+      "lead_en": "From Tuesday, the Czech Railways will start using a new four-eyed security system at the main station.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 0,
+        "security": 8,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "security"
+      ],
+      "primary_topic": "security",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "Seznam Zpravy",
+      "url": "https://www.seznamzpravy.cz/clanek/domaci-zivot-v-cesku-zunuv-protiutok-chlubi-se-uspechy-a-rekordy-jeho-vyroky-jsou-ale-zavadejici-323224",
+      "published_utc": "2026-12-18T14:00:46Z",
+      "title_raw": "Zůnův protiútok, chlubí se úspěchy a rekordy. Jeho výroky jsou ale zavádějící",
+      "lead_raw": "Ministr obrany Jaromír Zůna tvrdí, že jeho úřad zrychlil nákupy pro armádu. Připisuje si i zásluhy za zvýšení platu vojáků.",
+      "fingerprint": "6f9a8d05c6aba584ceba6cb65b5e68b8f59b6b133dfbb4b31070334cd2158af6",
+      "id": "6f9a8d05c6aba584ceba6cb65b5e68b8f59b6b133dfbb4b31070334cd2158af6",
+      "title_en": "Zuno's counterattack, boasting successes and records, but his statements are misleading.",
+      "lead_en": "Defense Minister Jaromir Zuna claims that his office has accelerated purchases for the military and is credited with raising the salaries of the soldiers.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 1,
+        "security": 3,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "security"
+      ],
+      "primary_topic": "security",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
     {
       "source": "iROZHLAS (Domestic)",
       "url": "https://www.irozhlas.cz/zpravy-domov/obnoveni-systemu-vnitra-bude-trvat-az-mesice-utocnici-neziskali-citlive_2612180916_adn",
@@ -232,31 +282,6 @@
         "security"
       ],
       "primary_topic": "politics",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "iROZHLAS (Domestic)",
-      "url": "https://www.irozhlas.cz/zpravy-domov/macinka-zacal-s-obmenou-motoristickych-namestku-jako-prvni-odneslo-skolstvi_2612161513_jgr",
-      "published_utc": "2026-12-16T14:13:00Z",
-      "title_raw": "Macinka začal s obměnou motoristických náměstků. Jako první to ‚odneslo‘ školství, chystá se na obranu",
-      "lead_raw": "Vicepremiér Petr Macinka (Motoristé) chce občerstvit sestavu náměstků, které má strana na ministerstvech, a doplnit je i tam, kde nejsou. Velký důraz klade na obsazení postu na resortu obrany, kde dosud motoristický náměstek nebyl.",
-      "fingerprint": "72bd354b3434a365c016b8c02511f76edb9c0fc65245063c22bd9514e1176fcd",
-      "id": "72bd354b3434a365c016b8c02511f76edb9c0fc65245063c22bd9514e1176fcd",
-      "title_en": "The machine started with the change of motorcycle assistants.",
-      "lead_en": "Deputy Prime Minister Petr Macinka (Motorists) wants to refresh the party's ministerial staff and fill in where they are not.",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 1,
-        "security": 4,
-        "foreign_affairs": 0
-      },
-      "topics": [
-        "security"
-      ],
-      "primary_topic": "security",
       "czech_related": true,
       "classification_version": "v3",
       "translation_provider": "nllb200",
