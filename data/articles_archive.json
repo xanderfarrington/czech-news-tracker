@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-17T22:11:32Z",
+  "updated_at_utc": "2026-12-18T01:31:24Z",
   "count": 515,
   "articles": [
     {
@@ -32,14 +32,14 @@
       "url": "https://www.seznamzpravy.cz/clanek/domaci-politika-snemovna-ma-opet-hlasovat-ve-4-36-rano-tentokrat-o-pravomoci-odvolacich-soudu-323267",
       "published_utc": "2026-12-17T20:55:29Z",
       "title_raw": "Sněmovna má opět hlasovat ve 4:36 ráno. Tentokrát o „soudní výhodě“ pro Babiše",
-      "lead_raw": "Poslanci budou znovu hlasovat ve 4:36 ráno. Tedy ve stejný čas, kdy Poslanecká sněmovna v říjnu v úvodním čtení schválila změnu financování veřejnoprávních médií.",
+      "lead_raw": "Poslanci ve čtvrtek večer rozhodli, že o zákoně, který opozice nazývá lex Čapí hnízdo, se bude opět hlasovat ve 4:36 ráno. Nakonec se však koalice s opozicí dohodla a hlasování odložila.",
       "fingerprint": "9adb8a00ee39f3b2aa4325523c664d920a76d9775250bc32d4a94274d9ed57fb",
       "id": "9adb8a00ee39f3b2aa4325523c664d920a76d9775250bc32d4a94274d9ed57fb",
       "title_en": "The House is due to vote again at 4:36 a.m. this time on a court benefit for Grandma.",
       "lead_en": "Members will vote again at 4:36 a.m. at the same time as the House of Representatives in October passed an amendment to the funding of public broadcasting in an initial reading.",
       "translation_status": "translated",
       "topic_scores": {
-        "politics": 5,
+        "politics": 7,
         "security": 0,
         "foreign_affairs": 0
       },
