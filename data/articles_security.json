@@ -1,8 +1,86 @@
 {
-  "updated_at_utc": "2026-12-18T01:31:24Z",
+  "updated_at_utc": "2026-12-18T08:24:46Z",
   "topic": "security",
   "count": 10,
   "articles": [
+    {
+      "source": "iROZHLAS (Domestic)",
+      "url": "https://www.irozhlas.cz/zpravy-domov/obnoveni-systemu-vnitra-bude-trvat-az-mesice-utocnici-neziskali-citlive_2612180916_adn",
+      "published_utc": "2026-12-18T08:16:00Z",
+      "title_raw": "Obnovení systémů vnitra bude trvat až měsíce. Útočníci nezískali citlivé informace, uvedl Metnar",
+      "lead_raw": "Úplné obnovení vnitřních systémů ministerstva vnitra po kybernetickém útoku z minulého týdne bude trvat týdny až jednotky měsíců, řekl na pátečním jednání sněmovního bezpečnostního výboru ministr vnitra Lubomír Metnar (ANO). Od odborníků, kteří incident vyšetřují, nemá dosud Metnar informace o tom, že by se útočníci dostali k nějakým utajovaným či citlivým informacím.",
+      "fingerprint": "c90d554c740c70e28f193b2922c8a97984eaf863992e08af19238cd5abaa236d",
+      "id": "c90d554c740c70e28f193b2922c8a97984eaf863992e08af19238cd5abaa236d",
+      "title_en": "It will take months to restore internal systems, but the attackers have not received any sensitive information, Metnar said.",
+      "lead_en": "Full restoration of the Interior Ministry's internal systems after last week's cyberattack will take weeks to months, Interior Minister Lubomír Metnar (ANO) said at a Friday meeting of the House Security Committee.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 3,
+        "security": 3,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics",
+        "security"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "CT24",
+      "url": "https://ct24.ceskatelevize.cz/clanek/domaci/obnoveni-vnitrnich-systemu-vnitra-po-kyberutoku-potrva-tydny-az-mesice-uvedl-metnar-380585",
+      "published_utc": "2026-12-18T08:13:36Z",
+      "title_raw": "Obnovení vnitřních systémů vnitra po kyberútoku potrvá týdny až měsíce, uvedl Metnar",
+      "lead_raw": "Úplné obnovení vnitřních systémů ministerstva vnitra po kybernetickém útoku z minulého týdne bude trvat týdny až jednotky měsíců. Na jednání sněmovního bezpečnostního výboru to řekl ministr vnitra Lubomír Metnar (ANO).",
+      "fingerprint": "63689e0765626a0878ee7ec4f4d1a2eeaa633ce626aec6365fa7377f1ca75e66",
+      "id": "63689e0765626a0878ee7ec4f4d1a2eeaa633ce626aec6365fa7377f1ca75e66",
+      "title_en": "Restoring internal systems after a cyberattack will take weeks to months, Metnar said.",
+      "lead_en": "A full recovery of the Interior Ministry's internal systems after last week's cyberattack will take weeks to months, Interior Minister Lubomír Metnar (ANO) said at a parliamentary security committee meeting.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 3,
+        "security": 6,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "security",
+        "politics"
+      ],
+      "primary_topic": "security",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "Aktualne.cz",
+      "url": "https://zpravy.aktualne.cz/domaci/obnova-systemu-po-utoku-potrva-tydny-az-mesice-rekl-metnar-vnitro-stavi-novou-sit/r~aaa293f67aa98e9be8ccb2b74ff03a71",
+      "published_utc": "2026-12-18T08:07:00Z",
+      "title_raw": "Obnova systémů po útoku potrvá týdny až měsíce, řekl Metnar. Vnitro staví novou síť",
+      "lead_raw": "Úplné obnovení vnitřních systémů ministerstva vnitra po kybernetickém útoku z minulého týdne bude trvat týdny až jednotky měsíců, řekl na pátečním jednání sněmovního bezpečnostního výboru ministr vnitra Lubomír Metnar (ANO). Od odborníků, kteří incident vyšetřují, nemá dosud Metnar informace o tom, že by se útočníci dostali k nějakým utajovaným či citlivým informacím.",
+      "fingerprint": "b8f82af4ad558cc02f4460e02c10aefa648247885ad336c5b28d0956292ce907",
+      "id": "b8f82af4ad558cc02f4460e02c10aefa648247885ad336c5b28d0956292ce907",
+      "title_en": "Rebuilding the systems after the attack will take weeks to months, Metnar said.",
+      "lead_en": "Full restoration of the Interior Ministry's internal systems after last week's cyberattack will take weeks to months, Interior Minister Lubomír Metnar (ANO) said at a Friday meeting of the House Security Committee.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 3,
+        "security": 3,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics",
+        "security"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
     {
       "source": "iROZHLAS (World)",
       "url": "https://www.irozhlas.cz/zpravy-svet/kyberutok-na-orlen-je-zavazny-zasah-do-rizeni-vyroby-zatim-nic-nenasvedcuje-rika_2612172004_zfr",
@@ -173,81 +251,6 @@
       "topic_scores": {
         "politics": 1,
         "security": 4,
-        "foreign_affairs": 0
-      },
-      "topics": [
-        "security"
-      ],
-      "primary_topic": "security",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "iROZHLAS (Domestic)",
-      "url": "https://www.irozhlas.cz/zpravy-domov/sabotaz-spionaz-expertka-analyzuje-kyberutok-na-cesko-i-jak-se-stava-ai_2612160600_cen",
-      "published_utc": "2026-12-16T05:00:00Z",
-      "title_raw": "Sabotáž, špionáž...? Expertka analyzuje kyberútok na Česko i to, jak se stává AI komplicem hackerů",
-      "lead_raw": "Hodiny od totální paralýzy – slova premiéra Babiše. Česku zavařili hackeři.",
-      "fingerprint": "2bdaac7d4f4405e2843ed06641784ddea11aaf16db2bfc5258f3078d2cd54fb4",
-      "id": "2bdaac7d4f4405e2843ed06641784ddea11aaf16db2bfc5258f3078d2cd54fb4",
-      "title_en": "Sabotage, espionage... an expert analyzes a cyberattack on the Czech Republic and how AI becomes an accomplice to hackers",
-      "lead_en": "Hours of total paralysis from the words of Prime Minister Babiš, the Czech Republic was seized by hackers.",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 1,
-        "security": 9,
-        "foreign_affairs": 0
-      },
-      "topics": [
-        "security"
-      ],
-      "primary_topic": "security",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "Seznam Zpravy",
-      "url": "https://www.seznamzpravy.cz/clanek/audio-podcast-5-59-babis-nechce-nest-odpovednost-ale-vladne-uz-rok-rika-novinar-ke-kyberutoku-323016",
-      "published_utc": "2026-12-16T04:59:00Z",
-      "title_raw": "Česko vs. kyberútoky. Z bezpečnostních kruhů znějí varování před průšvihem",
-      "lead_raw": "Rozsáhlý kybernetický útok na ministerstvo vnitra odhalil zranitelnost klíčových systémů českého státu. Kdo nese za zjevně nedostatečné zabezpečení odpovědnost?",
-      "fingerprint": "8cb62f680c936068d938f5e9cb6354153b031f58aef190bed0b66c91bf7698e5",
-      "id": "8cb62f680c936068d938f5e9cb6354153b031f58aef190bed0b66c91bf7698e5",
-      "title_en": "Czech Republic vs. cyberattacks.",
-      "lead_en": "A large-scale cyberattack on the Interior Ministry has exposed the vulnerability of the Czech state's key systems.",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 1,
-        "security": 10,
-        "foreign_affairs": 0
-      },
-      "topics": [
-        "security"
-      ],
-      "primary_topic": "security",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "Aktualne.cz",
-      "url": "https://magazin.aktualne.cz/mesto-na-sudu-se-strelnym-prachem-pribeh-srbskeho-barice-za-plotem-municky/r~aaa290077a9880c08a993487f1b7597a",
-      "published_utc": "2026-12-16T04:59:00Z",
-      "title_raw": "Město na sudu se střelným prachem. Příběh srbského Bariče za plotem muničky",
-      "lead_raw": "Než srbským Baričem minulou sobotu otřásla ničivá exploze, býval symbolem poklidného života u řeky Sávy. Poválečná roztržka mezi Titem a Stalinem ale všechno změnila – strach ze sovětské invaze odstartoval masivní zbrojení a proměnil někdejší vinařskou obec v obří muniční továrnu.",
-      "fingerprint": "eed222b27a6cb462fe7c5d79303750f53686bbff7e342529e58500bbd37279e3",
-      "id": "eed222b27a6cb462fe7c5d79303750f53686bbff7e342529e58500bbd37279e3",
-      "title_en": "A city on a barrel of gunpowder.",
-      "lead_en": "Before a devastating explosion shook the Serbian Baric last Saturday, he was a symbol of peaceful life on the Sava River.",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 0,
-        "security": 8,
         "foreign_affairs": 0
       },
       "topics": [
