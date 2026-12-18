@@ -1,8 +1,34 @@
 {
-  "updated_at_utc": "2026-12-18T16:20:53Z",
+  "updated_at_utc": "2026-12-18T22:06:15Z",
   "topic": "foreign_affairs",
-  "count": 9,
+  "count": 8,
   "articles": [
+    {
+      "source": "Aktualne.cz",
+      "url": "https://zpravy.aktualne.cz/domaci/jestrabka-z-nato-miri-na-obranu-macinka-ji-posila-do-resortu-kde-se-stretne-s-spd/r~aaa29b34a3f94a98a0f850739707ddb5",
+      "published_utc": "2026-12-18T16:17:00Z",
+      "title_raw": "Jestřábka z NATO míří na obranu. Macinka ji posílá do resortu, kde se střetne s SPD",
+      "lead_raw": "Má za sebou téměř dvě desetiletí v NATO, tvrdě vystupuje proti ruským hrozbám a zdůrazňuje nutnost plnění aliančních závazků. Diplomatka Tatjana Jakšičová míří do vedení ministerstva obrany jako náměstkyně na pokyn ministra zahraničí Petra Macinky (Motoristé).",
+      "fingerprint": "06271a84b2981f7383e65fa4c4fbed9d7c2a0385e2f2610f218d91f6de96c852",
+      "id": "06271a84b2981f7383e65fa4c4fbed9d7c2a0385e2f2610f218d91f6de96c852",
+      "title_en": "A NATO squirrel is heading for the defense, and the machine is sending it to the resort, where it will meet the SPD.",
+      "lead_en": "She has been a member of NATO for almost two decades, strongly opposed to Russian threats and stressed the need to fulfill alliance commitments.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 2,
+        "security": 4,
+        "foreign_affairs": 5
+      },
+      "topics": [
+        "foreign_affairs",
+        "security"
+      ],
+      "primary_topic": "foreign_affairs",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
     {
       "source": "Aktualne.cz",
       "url": "https://zpravy.aktualne.cz/zahranici/kontroverzni-nemecky-exkancler-skoncil-v-dozorci-rade-ruskeho-retezce-supermarketu/r~aaa29ed119f76fe16eddca69a522d673",
@@ -166,58 +192,6 @@
       "id": "57deb5ada346aafcc73faeb58cc4f74f1cc644e63677e6257cde2c869b57c48f",
       "title_en": "Are we a NATO black passenger again?",
       "lead_en": "\"You're the worst in NATO\", NATO Secretary General Rutte told Prime Minister Babiš in a letter criticizing him for not spending enough on defense.",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 1,
-        "security": 1,
-        "foreign_affairs": 5
-      },
-      "topics": [
-        "foreign_affairs"
-      ],
-      "primary_topic": "foreign_affairs",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "Seznam Zpravy",
-      "url": "https://www.seznamzpravy.cz/clanek/domaci-politika-jste-nejhorsi-v-nato-vycinil-rutte-babisove-vlade-nizke-vydaje-na-obranu-323154",
-      "published_utc": "2026-12-16T21:29:50Z",
-      "title_raw": "Jste nejhorší v NATO, vyčinil Rutte Babišově vládě nízké výdaje na obranu",
-      "lead_raw": "Česko ani letos nedodrží minimální závazek dávat na obranu dvě procenta HDP. Generální tajemník NATO proto napsal českému premiérovi Andreji Babišovi dopis, v němž ho na nedostatečné výdaje v době ruské agrese upozorňuje.",
-      "fingerprint": "e704322f32be98c31196c433f191aa777237c6b205ed8a15d309be22103b9525",
-      "id": "e704322f32be98c31196c433f191aa777237c6b205ed8a15d309be22103b9525",
-      "title_en": "You're the worst in NATO. You've made the Rutte Babiš government spend low on defense.",
-      "lead_en": "Even this year, the Czech Republic will not keep its minimum commitment of 2% of GDP for defence.The NATO Secretary-General has therefore written a letter to the Czech Prime Minister, Andrey Babis, warning him of the lack of spending during the Russian aggression.",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 4,
-        "security": 4,
-        "foreign_affairs": 4
-      },
-      "topics": [
-        "foreign_affairs",
-        "politics",
-        "security"
-      ],
-      "primary_topic": "foreign_affairs",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "CT24",
-      "url": "https://ct24.ceskatelevize.cz/clanek/svet/cesko-bude-letos-nejhorsi-v-nato-napsal-rutte-babisovi-380540",
-      "published_utc": "2026-12-16T18:36:38Z",
-      "title_raw": "Česko bude letos nejhorší v NATO, napsal Rutte Babišovi",
-      "lead_raw": "Česko podle šéfa Severoatlantické aliance (NATO) Marka Rutteho ani letos nesplní závazek dávat na obranu aspoň dvě procenta HDP a s očekávaným výsledkem 1,86 procenta bude nejhorší v rámci Aliance. Rutte na to podle týdeníku Respekt upozornil v polovině prosince dopisem premiéra Andreje Babiše (ANO).",
-      "fingerprint": "665df222e01e53750000ff1c2996d8e6975a53491af79eaa1463daf70da577d6",
-      "id": "665df222e01e53750000ff1c2996d8e6975a53491af79eaa1463daf70da577d6",
-      "title_en": "The Czech Republic will be the worst in NATO this year, wrote Rutte Babiš",
-      "lead_en": "According to NATO chief Mark Rutte, even this year the Czech Republic will not fulfill its commitment to spend at least 2% of GDP on defence, and with an expected outcome of 1.86%, it will be the worst in the Alliance.",
       "translation_status": "translated",
       "topic_scores": {
         "politics": 1,

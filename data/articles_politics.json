@@ -1,8 +1,83 @@
 {
-  "updated_at_utc": "2026-12-18T16:20:53Z",
+  "updated_at_utc": "2026-12-18T22:06:15Z",
   "topic": "politics",
-  "count": 50,
+  "count": 47,
   "articles": [
+    {
+      "source": "Aktualne.cz",
+      "url": "https://zpravy.aktualne.cz/zahranici/nemuze-byt-muzejnim-statem-britsky-premier-si-stoji-za-planem-na-zruseni-snemovny-lordu/r~aaa29cd428c33ea4f8ee68ded05ff325",
+      "published_utc": "2026-12-18T19:25:00Z",
+      "title_raw": "Nemůžeme být muzejním státem. Britský premiér si stojí za plánem na zrušení Sněmovny lordů",
+      "lead_raw": "Británie nemůže být muzejním státem, kde je pompa důležitější než důvěra v politiku, řekl v pátek premiér Andy Burnham v rozhovoru se stanicí BBC, když obhajoval návrh na zrušení Sněmovny lordů. Labouristický ministerský předseda o den dříve uvedl, že chce nevolenou horní komoru britského parlamentu nahradit Senátem národů a regionů složeným ze zástupců zemí a regionů Spojeného království.",
+      "fingerprint": "1d4c86902608022795def1df98340e9cdd1ffc5aa536f81f9e69f7decc105545",
+      "id": "1d4c86902608022795def1df98340e9cdd1ffc5aa536f81f9e69f7decc105545",
+      "title_en": "The British Prime Minister is behind a plan to abolish the House of Lords",
+      "lead_en": "Britain cannot be a museum state where pomp is more important than confidence in politics, Prime Minister Andy Burnham said in an interview with the BBC on Friday, defending a proposal to abolish the House of Lords.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 10,
+        "security": 0,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "Seznam Zpravy",
+      "url": "https://www.seznamzpravy.cz/clanek/domaci-zivot-v-cesku-ct-a-cro-uz-nebudou-mit-vyjimku-na-odpocty-dph-snemovna-ji-neprodlouzila-323364",
+      "published_utc": "2026-12-18T17:30:41Z",
+      "title_raw": "ČT a ČRo už nebudou mít výjimku na odpočty DPH, Sněmovna ji neprodloužila",
+      "lead_raw": "Výjimka pro ČT a ČRo týkající se nároku na odpočty DPH se do zákona dostala v roce 2017, ministryně financí Alena Schillerová však nyní uvedla, že výjimka je v rozporu se směrnicí EU o DPH. Sněmovna ji neprodloužila.",
+      "fingerprint": "e9e051b1ff0d182efdefe6df7b47dc89ca9f5b387b86591d87b980d9cfd4653d",
+      "id": "e9e051b1ff0d182efdefe6df7b47dc89ca9f5b387b86591d87b980d9cfd4653d",
+      "title_en": "The Czech Republic and the Czech Republic will no longer be exempt from VAT deductions.",
+      "lead_en": "The exemption for the Czech Republic and the Czech Republic regarding the right to deduct VAT was introduced into law in 2017, but Finance Minister Alena Schiller has now stated that the exemption is contrary to the EU VAT Directive.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 6,
+        "security": 0,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "iROZHLAS (Domestic)",
+      "url": "https://www.irozhlas.cz/zpravy-domov/ztrata-sta-milionu-rocne-ct-a-cro-prijdou-o-vyjimku-na-odpocty-dph-snemovna-ji_2612181801_jor",
+      "published_utc": "2026-12-18T17:01:00Z",
+      "title_raw": "Ztráta sta milionů ročně. ČT a ČRo přijdou o výjimku na odpočty DPH, Sněmovna ji neprodloužila",
+      "lead_raw": "Český rozhlas (ČRo) a Česká televize (ČT) už nebudou mít od roku 2028 výjimku týkající se nároku na odpočty daně z přidané hodnoty (DPH). Při schvalování novely zákona o DPH ji poslanci odmítli prodloužit.",
+      "fingerprint": "40554913b74714ffea7a5c73c6b2f59e131a2ea133676e343dd73c8ec5be7152",
+      "id": "40554913b74714ffea7a5c73c6b2f59e131a2ea133676e343dd73c8ec5be7152",
+      "title_en": "The Czech Republic and the Czech Republic will lose the VAT exemption, which the House has not extended.",
+      "lead_en": "Czech Radio (ČRO) and Česká televize (ČT) will no longer have an exemption from the VAT deduction requirement from 2028.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 5,
+        "security": 0,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
     {
       "source": "Seznam Zpravy",
       "url": "https://www.seznamzpravy.cz/clanek/domaci-zivot-v-cesku-petka-sz-babis-oslavil-prvni-rok-vlady-gratulaci-poslal-i-rutte-nebo-ne-323315",
@@ -1098,159 +1173,6 @@
       "translation_status": "translated",
       "topic_scores": {
         "politics": 6,
-        "security": 0,
-        "foreign_affairs": 0
-      },
-      "topics": [
-        "politics"
-      ],
-      "primary_topic": "politics",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "Seznam Zpravy",
-      "url": "https://www.seznamzpravy.cz/clanek/domaci-politika-jste-nejhorsi-v-nato-vycinil-rutte-babisove-vlade-nizke-vydaje-na-obranu-323154",
-      "published_utc": "2026-12-16T21:29:50Z",
-      "title_raw": "Jste nejhorší v NATO, vyčinil Rutte Babišově vládě nízké výdaje na obranu",
-      "lead_raw": "Česko ani letos nedodrží minimální závazek dávat na obranu dvě procenta HDP. Generální tajemník NATO proto napsal českému premiérovi Andreji Babišovi dopis, v němž ho na nedostatečné výdaje v době ruské agrese upozorňuje.",
-      "fingerprint": "e704322f32be98c31196c433f191aa777237c6b205ed8a15d309be22103b9525",
-      "id": "e704322f32be98c31196c433f191aa777237c6b205ed8a15d309be22103b9525",
-      "title_en": "You're the worst in NATO. You've made the Rutte Babiš government spend low on defense.",
-      "lead_en": "Even this year, the Czech Republic will not keep its minimum commitment of 2% of GDP for defence.The NATO Secretary-General has therefore written a letter to the Czech Prime Minister, Andrey Babis, warning him of the lack of spending during the Russian aggression.",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 4,
-        "security": 4,
-        "foreign_affairs": 4
-      },
-      "topics": [
-        "foreign_affairs",
-        "politics",
-        "security"
-      ],
-      "primary_topic": "foreign_affairs",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "iROZHLAS (Domestic)",
-      "url": "https://www.irozhlas.cz/zpravy-domov/kratom-pomaha-lidem-ze-zavislosti-zakaz-povede-k-sireni-nebezpecnejsich-latek_2612162227_ako",
-      "published_utc": "2026-12-16T21:27:00Z",
-      "title_raw": "Kratom pomáhá lidem ze závislostí, zákaz povede k šíření nebezpečnějších látek, varuje Michailidu",
-      "lead_raw": "Vláda chce od léta zakázat prodej kratomu v Česku. Ve Sněmovně přitom už prvním čtením prošla novela zákona o návykových látkách přezdívaná lex kratom, která chce jeho distribuci jen regulovat.",
-      "fingerprint": "471cf16cc2f450053ee310af42ac38b77bbc6a6c940ef79b2e977b1d94bf4637",
-      "id": "471cf16cc2f450053ee310af42ac38b77bbc6a6c940ef79b2e977b1d94bf4637",
-      "title_en": "Kratom helps people with addiction, prohibition will lead to more dangerous substances, warns Michaild",
-      "lead_en": "The government has been trying to ban the sale of kratom in the Czech Republic for years, and the parliament has already passed an amendment to the drug law called lex kratom, which only wants to regulate its distribution.",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 3,
-        "security": 0,
-        "foreign_affairs": 0
-      },
-      "topics": [
-        "politics"
-      ],
-      "primary_topic": "politics",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "iROZHLAS (Domestic)",
-      "url": "https://www.irozhlas.cz/zpravy-domov/posun-k-lepsimu-ale-chybi-vymezeni-pojmu-seknou-se-ty-nejzavaznejsi-pripady_2612162140_brz",
-      "published_utc": "2026-12-16T20:40:00Z",
-      "title_raw": "Posun k lepšímu, ale chybí vymezení pojmů. Seknou se ty nejzávažnější případy týrání zvířat, říká Zíta",
-      "lead_raw": "Tresty za týrání člověka ve společné domácnosti a zvířat zřejmě čeká zpřísnění. Sněmovna ve středu schválila koaliční novelu trestního zákoníku, podle níž by za tyto činy hrozilo nejméně roční vězení místo půlročního.",
-      "fingerprint": "ff22b5eb268a9af27e6e1677225e4f35ad50a17b8fcb8bcda3230ef790fb86a8",
-      "id": "ff22b5eb268a9af27e6e1677225e4f35ad50a17b8fcb8bcda3230ef790fb86a8",
-      "title_en": "The most serious cases of animal cruelty, Zita says, are on the rise.",
-      "lead_en": "Penalties for domestic and animal abuse are likely to be tightened, as the House of Representatives on Wednesday approved a coalition amendment to the Criminal Code that would put at least one year in prison instead of six months for these acts.",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 3,
-        "security": 0,
-        "foreign_affairs": 0
-      },
-      "topics": [
-        "politics"
-      ],
-      "primary_topic": "politics",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "iROZHLAS (Domestic)",
-      "url": "https://www.irozhlas.cz/zpravy-domov/kdo-muze-za-kyberutok-krejci-ukazovat-na-ostatni-je-prirozene-letocha-vinu-nesou_2612162020_jor",
-      "published_utc": "2026-12-16T19:20:00Z",
-      "title_raw": "Kdo může za kyberútok? Krejčí: Ukazovat na ostatní je přirozené. Letocha: Vinu nesou oba ministři",
-      "lead_raw": "Česko bylo podle premiéra Andreje Babiše (ANO) kvůli kybernetickému útoku na ministerstvo vnitra na pokraji paralýzy. Vláda a opozice se přou o to, kdo a kdy o hrozbě věděl a zda jí bylo možné zabránit.",
-      "fingerprint": "8b58e316475f971f0e6b09944f9245f9a7ce98bb8718f75b264071990c7e3e86",
-      "id": "8b58e316475f971f0e6b09944f9245f9a7ce98bb8718f75b264071990c7e3e86",
-      "title_en": "Who's to blame for the cyberattack?",
-      "lead_en": "According to Prime Minister Andrey Babiš (ANO), the Czech Republic was on the brink of paralysis due to a cyber attack on the Ministry of Interior.",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 7,
-        "security": 4,
-        "foreign_affairs": 0
-      },
-      "topics": [
-        "politics",
-        "security"
-      ],
-      "primary_topic": "politics",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "Seznam Zpravy",
-      "url": "https://www.seznamzpravy.cz/clanek/domaci-politika-snemovna-schvalila-trestnost-pridani-omamne-latky-do-napoje-nebo-jidla-323150",
-      "published_utc": "2026-12-16T18:51:19Z",
-      "title_raw": "Sněmovna schválila trestnost přidání omamné látky do nápoje nebo jídla",
-      "lead_raw": "Drink spiking, neboli podání drogy do pití nebo jídla bez vědomí člověka, bude nejspíš nový trestný čin. Sněmovna novelu zákona schválila 127 hlasy.",
-      "fingerprint": "8b1c7996cd807df2aa27d09472d63259326b958ca8a8d32c94bb73ff44676865",
-      "id": "8b1c7996cd807df2aa27d09472d63259326b958ca8a8d32c94bb73ff44676865",
-      "title_en": "The House has approved the punishment of adding a intoxicant to a drink or a meal.",
-      "lead_en": "Drinking spiking, or giving drugs into a drink or a meal without a person's knowledge, is likely to be a new offence.",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 5,
-        "security": 0,
-        "foreign_affairs": 0
-      },
-      "topics": [
-        "politics"
-      ],
-      "primary_topic": "politics",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "Seznam Zpravy",
-      "url": "https://www.seznamzpravy.cz/clanek/domaci-politika-senat-vratil-snemovne-dan-pro-rafinerie-chce-zmenit-jeji-vypocet-323149",
-      "published_utc": "2026-12-16T18:21:11Z",
-      "title_raw": "Senát vrátil Sněmovně daň pro rafinerie. Chce změnit její výpočet",
-      "lead_raw": "Senát vrátil novelu o mimořádné dani pro rafinerie do Sněmovny. Horní komora navrhla změnit výpočet daně a zavést nezdanitelné pásmo, což by odvod zmírnilo.",
-      "fingerprint": "f14170b519a8b016f0fce136460912b5be2b64f7b57ce30aeb9050b35351f759",
-      "id": "f14170b519a8b016f0fce136460912b5be2b64f7b57ce30aeb9050b35351f759",
-      "title_en": "The Senate has returned the refinery tax to the House.",
-      "lead_en": "The Senate has returned the extraordinary tax bill for refineries to the House, and the upper chamber has proposed changing the tax calculation and introducing a tax-free zone, which would ease the deduction.",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 8,
         "security": 0,
         "foreign_affairs": 0
       },

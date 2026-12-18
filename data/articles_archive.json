@@ -1,7 +1,108 @@
 {
-  "updated_at_utc": "2026-12-18T16:20:53Z",
-  "count": 532,
+  "updated_at_utc": "2026-12-18T22:06:15Z",
+  "count": 536,
   "articles": [
+    {
+      "source": "Aktualne.cz",
+      "url": "https://zpravy.aktualne.cz/zahranici/nemuze-byt-muzejnim-statem-britsky-premier-si-stoji-za-planem-na-zruseni-snemovny-lordu/r~aaa29cd428c33ea4f8ee68ded05ff325",
+      "published_utc": "2026-12-18T19:25:00Z",
+      "title_raw": "Nemůžeme být muzejním státem. Britský premiér si stojí za plánem na zrušení Sněmovny lordů",
+      "lead_raw": "Británie nemůže být muzejním státem, kde je pompa důležitější než důvěra v politiku, řekl v pátek premiér Andy Burnham v rozhovoru se stanicí BBC, když obhajoval návrh na zrušení Sněmovny lordů. Labouristický ministerský předseda o den dříve uvedl, že chce nevolenou horní komoru britského parlamentu nahradit Senátem národů a regionů složeným ze zástupců zemí a regionů Spojeného království.",
+      "fingerprint": "1d4c86902608022795def1df98340e9cdd1ffc5aa536f81f9e69f7decc105545",
+      "id": "1d4c86902608022795def1df98340e9cdd1ffc5aa536f81f9e69f7decc105545",
+      "title_en": "The British Prime Minister is behind a plan to abolish the House of Lords",
+      "lead_en": "Britain cannot be a museum state where pomp is more important than confidence in politics, Prime Minister Andy Burnham said in an interview with the BBC on Friday, defending a proposal to abolish the House of Lords.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 10,
+        "security": 0,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "Seznam Zpravy",
+      "url": "https://www.seznamzpravy.cz/clanek/domaci-zivot-v-cesku-ct-a-cro-uz-nebudou-mit-vyjimku-na-odpocty-dph-snemovna-ji-neprodlouzila-323364",
+      "published_utc": "2026-12-18T17:30:41Z",
+      "title_raw": "ČT a ČRo už nebudou mít výjimku na odpočty DPH, Sněmovna ji neprodloužila",
+      "lead_raw": "Výjimka pro ČT a ČRo týkající se nároku na odpočty DPH se do zákona dostala v roce 2017, ministryně financí Alena Schillerová však nyní uvedla, že výjimka je v rozporu se směrnicí EU o DPH. Sněmovna ji neprodloužila.",
+      "fingerprint": "e9e051b1ff0d182efdefe6df7b47dc89ca9f5b387b86591d87b980d9cfd4653d",
+      "id": "e9e051b1ff0d182efdefe6df7b47dc89ca9f5b387b86591d87b980d9cfd4653d",
+      "title_en": "The Czech Republic and the Czech Republic will no longer be exempt from VAT deductions.",
+      "lead_en": "The exemption for the Czech Republic and the Czech Republic regarding the right to deduct VAT was introduced into law in 2017, but Finance Minister Alena Schiller has now stated that the exemption is contrary to the EU VAT Directive.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 6,
+        "security": 0,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "iROZHLAS (Domestic)",
+      "url": "https://www.irozhlas.cz/zpravy-domov/ztrata-sta-milionu-rocne-ct-a-cro-prijdou-o-vyjimku-na-odpocty-dph-snemovna-ji_2612181801_jor",
+      "published_utc": "2026-12-18T17:01:00Z",
+      "title_raw": "Ztráta sta milionů ročně. ČT a ČRo přijdou o výjimku na odpočty DPH, Sněmovna ji neprodloužila",
+      "lead_raw": "Český rozhlas (ČRo) a Česká televize (ČT) už nebudou mít od roku 2028 výjimku týkající se nároku na odpočty daně z přidané hodnoty (DPH). Při schvalování novely zákona o DPH ji poslanci odmítli prodloužit.",
+      "fingerprint": "40554913b74714ffea7a5c73c6b2f59e131a2ea133676e343dd73c8ec5be7152",
+      "id": "40554913b74714ffea7a5c73c6b2f59e131a2ea133676e343dd73c8ec5be7152",
+      "title_en": "The Czech Republic and the Czech Republic will lose the VAT exemption, which the House has not extended.",
+      "lead_en": "Czech Radio (ČRO) and Česká televize (ČT) will no longer have an exemption from the VAT deduction requirement from 2028.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 5,
+        "security": 0,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "Aktualne.cz",
+      "url": "https://zpravy.aktualne.cz/domaci/jestrabka-z-nato-miri-na-obranu-macinka-ji-posila-do-resortu-kde-se-stretne-s-spd/r~aaa29b34a3f94a98a0f850739707ddb5",
+      "published_utc": "2026-12-18T16:17:00Z",
+      "title_raw": "Jestřábka z NATO míří na obranu. Macinka ji posílá do resortu, kde se střetne s SPD",
+      "lead_raw": "Má za sebou téměř dvě desetiletí v NATO, tvrdě vystupuje proti ruským hrozbám a zdůrazňuje nutnost plnění aliančních závazků. Diplomatka Tatjana Jakšičová míří do vedení ministerstva obrany jako náměstkyně na pokyn ministra zahraničí Petra Macinky (Motoristé).",
+      "fingerprint": "06271a84b2981f7383e65fa4c4fbed9d7c2a0385e2f2610f218d91f6de96c852",
+      "id": "06271a84b2981f7383e65fa4c4fbed9d7c2a0385e2f2610f218d91f6de96c852",
+      "title_en": "A NATO squirrel is heading for the defense, and the machine is sending it to the resort, where it will meet the SPD.",
+      "lead_en": "She has been a member of NATO for almost two decades, strongly opposed to Russian threats and stressed the need to fulfill alliance commitments.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 2,
+        "security": 4,
+        "foreign_affairs": 5
+      },
+      "topics": [
+        "foreign_affairs",
+        "security"
+      ],
+      "primary_topic": "foreign_affairs",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
     {
       "source": "Seznam Zpravy",
       "url": "https://www.seznamzpravy.cz/clanek/domaci-zivot-v-cesku-na-prazskem-hlavnim-nadrazi-budou-cd-pouzivat-novy-bezpecnostni-system-323357",
