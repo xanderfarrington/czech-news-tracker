@@ -1,8 +1,34 @@
 {
-  "updated_at_utc": "2026-12-18T22:06:15Z",
+  "updated_at_utc": "2026-12-19T01:23:15Z",
   "topic": "politics",
   "count": 47,
   "articles": [
+    {
+      "source": "iROZHLAS (Domestic)",
+      "url": "https://www.irozhlas.cz/zpravy-domov/ministerstvo-financi-dela-vse-pro-aby-statni-sprava-it-odborniky-nemela_2612190010_vaa",
+      "published_utc": "2026-12-18T23:10:00Z",
+      "title_raw": "Ministerstvo financí dělá vše pro to, aby státní správa IT odborníky neměla, kritizuje Michal Bláha",
+      "lead_raw": "Ministerstvo vnitra před týdnem kvůli hackerskému útoku dočasně odpojilo ze sítě některé své systémy, včetně stránky policie či hasičů. Premiér Andrej Babiš (ANO) obvinil z odpovědnosti za nepřipravenost ministerstva Národní úřad pro kybernetickou a informační bezpečnost (NÚKIB).",
+      "fingerprint": "98da0235189059059911a4b19bd6b9f48cca3d11dc38e28bca40af9be49abfc1",
+      "id": "98da0235189059059911a4b19bd6b9f48cca3d11dc38e28bca40af9be49abfc1",
+      "title_en": "The Ministry of Finance is doing everything to ensure that the state administration does not have IT experts, criticises Michal Blaha",
+      "lead_en": "The Ministry of the Interior temporarily disconnected some of its systems from the network a week ago due to a hacking attack, including the website of the police and fire departments.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 5,
+        "security": 3,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics",
+        "security"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
     {
       "source": "Aktualne.cz",
       "url": "https://zpravy.aktualne.cz/zahranici/nemuze-byt-muzejnim-statem-britsky-premier-si-stoji-za-planem-na-zruseni-snemovny-lordu/r~aaa29cd428c33ea4f8ee68ded05ff325",
@@ -1145,31 +1171,6 @@
       "id": "81eea5dcc185557e67ff9a1b9f9152028ad6e6612666bb8ff50379690778affd",
       "title_en": "The U.S. is aiming to restrict the sale of Chinese cars, Congress has passed a key law",
       "lead_en": "The U.S. House of Representatives on Thursday passed legislation that could ban the sale of Chinese vehicles in the United States until 2042, the most significant legislation in the automotive industry in decades, according to Reuters.",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 6,
-        "security": 0,
-        "foreign_affairs": 0
-      },
-      "topics": [
-        "politics"
-      ],
-      "primary_topic": "politics",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "Seznam Zpravy",
-      "url": "https://www.seznamzpravy.cz/clanek/domaci-politika-senat-odmitl-dvoutisicovy-prispevek-k-penzim-penize-chce-pouzit-adresneji-323158",
-      "published_utc": "2026-12-16T22:43:29Z",
-      "title_raw": "Senát odmítl dvoutisícový příspěvek k penzím, peníze chce použít adresněji",
-      "lead_raw": "Horní komora parlamentu vrátila Sněmovně zákon, podle kterého mají důchodci dostat na začátku příštího roku dvoutisícový příspěvek.",
-      "fingerprint": "07364eb76977ad726458acfd06fda02a603eb00e6327191671271a14d98d4bdf",
-      "id": "07364eb76977ad726458acfd06fda02a603eb00e6327191671271a14d98d4bdf",
-      "title_en": "The Senate has rejected the $2,000 pension contribution, wants to use the money more appropriately",
-      "lead_en": "The upper house of parliament has returned a bill to the House that allows retirees to receive a $2,000 contribution early next year.",
       "translation_status": "translated",
       "topic_scores": {
         "politics": 6,
