@@ -1,7 +1,7 @@
 {
-  "updated_at_utc": "2026-12-19T14:16:40Z",
+  "updated_at_utc": "2026-12-19T18:35:56Z",
   "topic": "foreign_affairs",
-  "count": 6,
+  "count": 3,
   "articles": [
     {
       "source": "Aktualne.cz",
@@ -73,83 +73,6 @@
       "topics": [
         "foreign_affairs",
         "politics"
-      ],
-      "primary_topic": "foreign_affairs",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "Seznam Zpravy",
-      "url": "https://www.seznamzpravy.cz/clanek/domaci-politika-jsme-nejhorsi-uznal-babis-po-vytce-sefa-nato-rutteho-323258",
-      "published_utc": "2026-12-17T17:57:19Z",
-      "title_raw": "Jsme nejhorší, uznal Babiš po výtce šéfa NATO Rutteho",
-      "lead_raw": "Předseda vlády Andrej Babiš (ANO) uznal, že nikdo v NATO nevydává v procentech na obranu méně než Česko. Reagoval tak na výtku generálního tajemníka Severoatlantické aliance Marka Rutteho.",
-      "fingerprint": "85fec8886e5f36c275ec900141dd3f600c51dc016de151401ebb196904e809d1",
-      "id": "85fec8886e5f36c275ec900141dd3f600c51dc016de151401ebb196904e809d1",
-      "title_en": "We're the worst, Grandma admitted after NATO chief Rutte's disgrace",
-      "lead_en": "Prime Minister Andrej Babiš (ANO) acknowledged that no one in NATO spends less on defence than the Czech Republic, responding to a rebuke by Secretary-General of the North Atlantic Alliance Mark Rutte.",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 2,
-        "security": 1,
-        "foreign_affairs": 5
-      },
-      "topics": [
-        "foreign_affairs"
-      ],
-      "primary_topic": "foreign_affairs",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "Aktualne.cz",
-      "url": "https://zpravy.aktualne.cz/domaci/cesta-generala-hlavace-na-ukrajinu-ma-zelenou-pojede-s-macinkou-oznamil-babis/r~aaa29277eafaf16190ce58fa9399795c",
-      "published_utc": "2026-12-17T16:03:00Z",
-      "title_raw": "Cesta generála Hlaváče na Ukrajinu má zelenou. Pojede s Macinkou, oznámil Babiš",
-      "lead_raw": "Náčelník generálního štábu Miroslav Hlaváč navštíví Ukrajinu jako člen delegace v čele s ministrem zahraničí Petrem Macinkou (Motoristé). Oznámil to ve čtvrtek při interpelacích ve Sněmovně premiér Andrej Babiš (ANO).",
-      "fingerprint": "2194cad847227c67a533de87a1f7d376349ebf5238ed96571876050e098ffd6c",
-      "id": "2194cad847227c67a533de87a1f7d376349ebf5238ed96571876050e098ffd6c",
-      "title_en": "General Head's road to Ukraine is green.",
-      "lead_en": "The Chief of the General Staff, Miroslav Glaváč, will visit Ukraine as a member of a delegation led by Minister of Foreign Affairs Petr Macinka (Motorists), Prime Minister Andrej Babiš (ANO) announced this on Thursday during interpellations in the Chamber of Deputies.",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 3,
-        "security": 0,
-        "foreign_affairs": 0
-      },
-      "topics": [
-        "politics",
-        "foreign_affairs"
-      ],
-      "primary_topic": "politics",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "Seznam Zpravy",
-      "url": "https://www.seznamzpravy.cz/clanek/domaci-politika-macinka-navrhne-na-namestkyni-obrany-diplomatku-ktera-pusobila-v-nato-323249",
-      "published_utc": "2026-12-17T15:55:18Z",
-      "title_raw": "Macinka navrhne na náměstkyni obrany diplomatku, která působila v NATO",
-      "lead_raw": "Novou náměstkyní ministra obrany se má stát diplomatka se zkušenostmi z NATO Tatjana Jakšičová. Na rozdíl od současných politických náměstků má bezpečnostní prověrku.",
-      "fingerprint": "773970668f73eca592697dc071dad5f410e4e0567eb24c4b81f36eba7771f9a7",
-      "id": "773970668f73eca592697dc071dad5f410e4e0567eb24c4b81f36eba7771f9a7",
-      "title_en": "Macinka proposes a deputy defense diplomat who served in NATO",
-      "lead_en": "The new deputy defense minister, Tatyana Jaksicova, is a NATO diplomat with experience.",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 2,
-        "security": 6,
-        "foreign_affairs": 8
-      },
-      "topics": [
-        "foreign_affairs",
-        "security"
       ],
       "primary_topic": "foreign_affairs",
       "czech_related": true,

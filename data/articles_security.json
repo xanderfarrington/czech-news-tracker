@@ -1,7 +1,7 @@
 {
-  "updated_at_utc": "2026-12-19T14:16:40Z",
+  "updated_at_utc": "2026-12-19T18:35:56Z",
   "topic": "security",
-  "count": 10,
+  "count": 9,
   "articles": [
     {
       "source": "Seznam Zpravy",
@@ -228,32 +228,6 @@
         "security"
       ],
       "primary_topic": "security",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "Seznam Zpravy",
-      "url": "https://www.seznamzpravy.cz/clanek/domaci-politika-macinka-navrhne-na-namestkyni-obrany-diplomatku-ktera-pusobila-v-nato-323249",
-      "published_utc": "2026-12-17T15:55:18Z",
-      "title_raw": "Macinka navrhne na náměstkyni obrany diplomatku, která působila v NATO",
-      "lead_raw": "Novou náměstkyní ministra obrany se má stát diplomatka se zkušenostmi z NATO Tatjana Jakšičová. Na rozdíl od současných politických náměstků má bezpečnostní prověrku.",
-      "fingerprint": "773970668f73eca592697dc071dad5f410e4e0567eb24c4b81f36eba7771f9a7",
-      "id": "773970668f73eca592697dc071dad5f410e4e0567eb24c4b81f36eba7771f9a7",
-      "title_en": "Macinka proposes a deputy defense diplomat who served in NATO",
-      "lead_en": "The new deputy defense minister, Tatyana Jaksicova, is a NATO diplomat with experience.",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 2,
-        "security": 6,
-        "foreign_affairs": 8
-      },
-      "topics": [
-        "foreign_affairs",
-        "security"
-      ],
-      "primary_topic": "foreign_affairs",
       "czech_related": true,
       "classification_version": "v3",
       "translation_provider": "nllb200",
