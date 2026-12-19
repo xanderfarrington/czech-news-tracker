@@ -1,7 +1,7 @@
 {
-  "updated_at_utc": "2026-12-19T08:00:26Z",
+  "updated_at_utc": "2026-12-19T14:16:40Z",
   "topic": "foreign_affairs",
-  "count": 8,
+  "count": 6,
   "articles": [
     {
       "source": "Aktualne.cz",
@@ -150,56 +150,6 @@
       "topics": [
         "foreign_affairs",
         "security"
-      ],
-      "primary_topic": "foreign_affairs",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "Seznam Zpravy",
-      "url": "https://www.seznamzpravy.cz/clanek/zahranicni-z-vynosu-emisnich-povolenek-miri-do-ceska-523-milionu-eur-uvedla-evropska-komise-323226",
-      "published_utc": "2026-12-17T13:00:10Z",
-      "title_raw": "Z výnosů emisních povolenek míří do Česka 523 milionů eur, uvedla Evropská komise",
-      "lead_raw": "Díky podpoře energetických projektů v členských zemích EU míří do Česka 523 milionů eur, což je čtvrtá nejvyšší částka. Peníze pochází z Modernizačního fondu, který financují výnosy systému emisních povolenek EU ETS.",
-      "fingerprint": "4a57272396e31840369fe1a7f84f5b2e7ce5b42e39f1605e2a6c5ed6d53e5942",
-      "id": "4a57272396e31840369fe1a7f84f5b2e7ce5b42e39f1605e2a6c5ed6d53e5942",
-      "title_en": "Out of the proceeds of emission allowances, €523 million goes to the Czech Republic, the European Commission said.",
-      "lead_en": "Support for energy projects in EU Member States brings €523 million to the Czech Republic, the fourth highest amount.",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 0,
-        "security": 0,
-        "foreign_affairs": 3
-      },
-      "topics": [
-        "foreign_affairs"
-      ],
-      "primary_topic": "foreign_affairs",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "Seznam Zpravy",
-      "url": "https://www.seznamzpravy.cz/clanek/audio-podcast-ptam-se-ja-jsme-opet-cernym-pasazerem-nato-fiala-odpovida-323156",
-      "published_utc": "2026-12-17T08:31:49Z",
-      "title_raw": "Jsme opět černým pasažérem NATO? Fiala odpovídá",
-      "lead_raw": "„Jste nejhorší v NATO,“ vzkázal generální tajemník Severoatlantické aliance Rutte premiérovi Babišovi v dopise, ve kterém ho kritizuje za nedostatečné výdaje na obranu. Co to pro Česko znamená?",
-      "fingerprint": "57deb5ada346aafcc73faeb58cc4f74f1cc644e63677e6257cde2c869b57c48f",
-      "id": "57deb5ada346aafcc73faeb58cc4f74f1cc644e63677e6257cde2c869b57c48f",
-      "title_en": "Are we a NATO black passenger again?",
-      "lead_en": "\"You're the worst in NATO\", NATO Secretary General Rutte told Prime Minister Babiš in a letter criticizing him for not spending enough on defense.",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 1,
-        "security": 1,
-        "foreign_affairs": 5
-      },
-      "topics": [
-        "foreign_affairs"
       ],
       "primary_topic": "foreign_affairs",
       "czech_related": true,

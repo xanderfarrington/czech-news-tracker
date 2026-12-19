@@ -1,7 +1,82 @@
 {
-  "updated_at_utc": "2026-12-19T08:00:26Z",
-  "count": 539,
+  "updated_at_utc": "2026-12-19T14:16:40Z",
+  "count": 542,
   "articles": [
+    {
+      "source": "Seznam Zpravy",
+      "url": "https://www.seznamzpravy.cz/clanek/zahranicni-orlen-po-kybernetickem-utoku-obnovil-provoz-vsech-30-cerpacich-stanic-v-litve-323393",
+      "published_utc": "2026-12-19T12:06:01Z",
+      "title_raw": "Orlen po kybernetickém útoku obnovil provoz všech 30 čerpacích stanic v Litvě",
+      "lead_raw": "Kybernetický útok způsobil dočasné problémy s platbami na některých benzinkách. Systémy byly z bezpečnostních důvodů odstaveny, teď už je obnoven provoz všech 30 čerpacích stanic.",
+      "fingerprint": "10707237b8a5fd4aad076f8d537c7ac651b5504aae841e95bc3db9d59dca7f00",
+      "id": "10707237b8a5fd4aad076f8d537c7ac651b5504aae841e95bc3db9d59dca7f00",
+      "title_en": "Orlen resumed operation of all 30 petrol stations in Lithuania after a cyber attack",
+      "lead_en": "The cyber-attack has caused temporary payment problems at some gas stations, and the systems have been shut down for security reasons, and all 30 filling stations have now been restored.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 0,
+        "security": 6,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "security"
+      ],
+      "primary_topic": "security",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "iROZHLAS (Domestic)",
+      "url": "https://www.irozhlas.cz/zpravy-domov/za-znasilneni-uz-nemaji-padat-podminky-ministerstvo-spravedlnosti-chysta_2612191230_vaa",
+      "published_utc": "2026-12-19T11:30:00Z",
+      "title_raw": "Za znásilnění už nemají padat podmínky. Ministerstvo spravedlnosti chystá zpřísnění trestů",
+      "lead_raw": "Podmínky za znásilnění by už podle chystaného návrhu ministerstva spravedlnosti padat neměly. Další změnu trestního zákoníku připravuje ministr Jeroným Tejc za ANO.",
+      "fingerprint": "7a15bc7177e4fb0e36690dae4879bf286595fb2aa1591d17a5d543125f3caaf5",
+      "id": "7a15bc7177e4fb0e36690dae4879bf286595fb2aa1591d17a5d543125f3caaf5",
+      "title_en": "There are no longer any conditions for rape.",
+      "lead_en": "The conditions for rape should no longer be dropped, according to a draft proposal from the Ministry of Justice.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 6,
+        "security": 0,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "Seznam Zpravy",
+      "url": "https://www.seznamzpravy.cz/clanek/porady-stastne-pondeli-jindricha-sidla-11-sezona-cesko-2026-skripnete-opozici-zada-chartista-323333",
+      "published_utc": "2026-12-19T09:30:00Z",
+      "title_raw": "Šťastné slovo: Česko 2026: Skřípněte opozici, žádá chartista",
+      "lead_raw": "Pohled na nový český establishment není úplně povzbudivý. Nejde ale jen o aktuální politickou elitu, ale taky o celý ekosystém, který ji obklopuje.",
+      "fingerprint": "36443e28dc8edd290e7d2b047b304ee27ad856e991e88c821c8631189008d3da",
+      "id": "36443e28dc8edd290e7d2b047b304ee27ad856e991e88c821c8631189008d3da",
+      "title_en": "Happy Word: Czech Republic 2026: Scream the opposition, calls the Chartist",
+      "lead_en": "Looking at the new Czech establishment is not entirely encouraging, but it's not just the current political elite, but the entire ecosystem that surrounds it.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 4,
+        "security": 0,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
     {
       "source": "iROZHLAS (Domestic)",
       "url": "https://www.irozhlas.cz/zpravy-domov/kauza-bereta-smeruje-k-ustavnimu-soudu-prectete-si-proc-jeji-akteri-uz-drive_2612190700_pik",

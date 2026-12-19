@@ -1,8 +1,58 @@
 {
-  "updated_at_utc": "2026-12-19T08:00:26Z",
+  "updated_at_utc": "2026-12-19T14:16:40Z",
   "topic": "politics",
-  "count": 41,
+  "count": 37,
   "articles": [
+    {
+      "source": "iROZHLAS (Domestic)",
+      "url": "https://www.irozhlas.cz/zpravy-domov/za-znasilneni-uz-nemaji-padat-podminky-ministerstvo-spravedlnosti-chysta_2612191230_vaa",
+      "published_utc": "2026-12-19T11:30:00Z",
+      "title_raw": "Za znásilnění už nemají padat podmínky. Ministerstvo spravedlnosti chystá zpřísnění trestů",
+      "lead_raw": "Podmínky za znásilnění by už podle chystaného návrhu ministerstva spravedlnosti padat neměly. Další změnu trestního zákoníku připravuje ministr Jeroným Tejc za ANO.",
+      "fingerprint": "7a15bc7177e4fb0e36690dae4879bf286595fb2aa1591d17a5d543125f3caaf5",
+      "id": "7a15bc7177e4fb0e36690dae4879bf286595fb2aa1591d17a5d543125f3caaf5",
+      "title_en": "There are no longer any conditions for rape.",
+      "lead_en": "The conditions for rape should no longer be dropped, according to a draft proposal from the Ministry of Justice.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 6,
+        "security": 0,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "Seznam Zpravy",
+      "url": "https://www.seznamzpravy.cz/clanek/porady-stastne-pondeli-jindricha-sidla-11-sezona-cesko-2026-skripnete-opozici-zada-chartista-323333",
+      "published_utc": "2026-12-19T09:30:00Z",
+      "title_raw": "Šťastné slovo: Česko 2026: Skřípněte opozici, žádá chartista",
+      "lead_raw": "Pohled na nový český establishment není úplně povzbudivý. Nejde ale jen o aktuální politickou elitu, ale taky o celý ekosystém, který ji obklopuje.",
+      "fingerprint": "36443e28dc8edd290e7d2b047b304ee27ad856e991e88c821c8631189008d3da",
+      "id": "36443e28dc8edd290e7d2b047b304ee27ad856e991e88c821c8631189008d3da",
+      "title_en": "Happy Word: Czech Republic 2026: Scream the opposition, calls the Chartist",
+      "lead_en": "Looking at the new Czech establishment is not entirely encouraging, but it's not just the current political elite, but the entire ecosystem that surrounds it.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 4,
+        "security": 0,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
     {
       "source": "iROZHLAS (Domestic)",
       "url": "https://www.irozhlas.cz/zpravy-domov/kauza-bereta-smeruje-k-ustavnimu-soudu-prectete-si-proc-jeji-akteri-uz-drive_2612190700_pik",
@@ -877,157 +927,6 @@
       },
       "topics": [
         "politics"
-      ],
-      "primary_topic": "politics",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "Seznam Zpravy",
-      "url": "https://www.seznamzpravy.cz/clanek/zahranicni-britsky-premier-chce-nahradit-snemovnu-lordu-zvolenym-senatem-323227",
-      "published_utc": "2026-12-17T13:20:00Z",
-      "title_raw": "Britský premiér chce nahradit Sněmovnu lordů zvoleným Senátem",
-      "lead_raw": "Britský premiér chce nevolenou horní komoru parlamentu nahradit zvolenými zástupci. Nově vzniklý Senát by mohl vzejít z příštích voleb.",
-      "fingerprint": "2f946a162f3dac9a24ca848c395a47db7efe447fd8b2c941665607b11a062b8e",
-      "id": "2f946a162f3dac9a24ca848c395a47db7efe447fd8b2c941665607b11a062b8e",
-      "title_en": "The British Prime Minister wants to replace the House of Lords with an elected Senate.",
-      "lead_en": "The British prime minister wants to replace the unelected upper house of parliament with elected representatives.",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 13,
-        "security": 0,
-        "foreign_affairs": 0
-      },
-      "topics": [
-        "politics"
-      ],
-      "primary_topic": "politics",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "iROZHLAS (Domestic)",
-      "url": "https://www.irozhlas.cz/zpravy-domov/dvoutisicovy-prispevek-pro-seniory-neni-populismus-ze-ho-senat-odmitl-me-mrzi_2612171400_mst",
-      "published_utc": "2026-12-17T13:00:00Z",
-      "title_raw": "Dvoutisícový příspěvek pro seniory není populismus. Že ho Senát odmítl, mě mrzí, říká poslankyně",
-      "lead_raw": "Senát se postavil proti plošnému vyplacení jednorázového příspěvku důchodcům. Doporučil upravit vládní důchodovou novelu, která má také valorizovat některé penze podle věku.",
-      "fingerprint": "8e50de0445b3cb8a12e4f746a8c2ab1be760b39edac00e9e38b627032742cd65",
-      "id": "8e50de0445b3cb8a12e4f746a8c2ab1be760b39edac00e9e38b627032742cd65",
-      "title_en": "The $2,000 donation to seniors is not populism.",
-      "lead_en": "The Senate opposed the widespread payment of a one-time pension to pensioners, recommending an amendment to the government's pension bill, which also aims to value some pensions by age.",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 8,
-        "security": 0,
-        "foreign_affairs": 0
-      },
-      "topics": [
-        "politics"
-      ],
-      "primary_topic": "politics",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "Seznam Zpravy",
-      "url": "https://www.seznamzpravy.cz/clanek/domaci-zivot-v-cesku-babis-se-ma-omluvit-seznam-cz-za-nektere-nepravdive-vyroky-323223",
-      "published_utc": "2026-12-17T12:15:13Z",
-      "title_raw": "Babiš se má omluvit Seznam.cz za lži o daních. Premiér i Seznam se odvolají",
-      "lead_raw": "Premiér Andrej Babiš se má omluvit Seznam.cz za některé nepravdivé výroky, například o krácení daní, rozhodl nepravomocně soud. Babiš se proti rozsudku odvolá.",
-      "fingerprint": "4f0cc9a7bafd577433ef6996d1c42fa5fdecc80b5ffeba7f16c8706765c7d376",
-      "id": "4f0cc9a7bafd577433ef6996d1c42fa5fdecc80b5ffeba7f16c8706765c7d376",
-      "title_en": "Grandma's going to apologize to List.cz for the tax lies.",
-      "lead_en": "Prime Minister Andrej Babiš apologizes to Seznam.cz for some false statements, for example about tax cuts.",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 4,
-        "security": 0,
-        "foreign_affairs": 0
-      },
-      "topics": [
-        "politics"
-      ],
-      "primary_topic": "politics",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "iROZHLAS (Domestic)",
-      "url": "https://www.irozhlas.cz/zpravy-domov/vyhostovani-cizincu-nebo-vezeni-pro-neukaznene-sportovni-fanousky-tejc-pripravil_2612171230_mst",
-      "published_utc": "2026-12-17T11:30:00Z",
-      "title_raw": "Vyhošťování cizinců nebo vězení pro neukázněné sportovní fanoušky. Tejc připravil změnu zákoníku",
-      "lead_raw": "Ministr spravedlnosti Jeroným Tejc (za ANO) navrhuje rozšíření mezí nutné obrany při ochraně obydlí, možností vyhošťovat pachatele z řad cizinců nebo ochrany zdravotníků a dalších zachraňujících profesí proti násilí. Návrh novely trestního zákoníku odeslalo ministerstvo do připomínkového řízení.",
-      "fingerprint": "4cbd831c69011a622b21eff0e298aa9758f715cd363a7945f9465c9115449aab",
-      "id": "4cbd831c69011a622b21eff0e298aa9758f715cd363a7945f9465c9115449aab",
-      "title_en": "Expulsion of strangers or imprisonment for unpunished sports fans.",
-      "lead_en": "Minister of Justice Jeroným Tejc (for the ANO) proposes expanding the boundaries of the necessary defence in the protection of housing, the possibility of expelling offenders from the ranks of foreigners or protecting doctors and other rescuers from violence.",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 6,
-        "security": 1,
-        "foreign_affairs": 0
-      },
-      "topics": [
-        "politics"
-      ],
-      "primary_topic": "politics",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "CT24",
-      "url": "https://ct24.ceskatelevize.cz/clanek/kultura/kulturni-organizace-budou-mluvit-s-babisem-o-klempirovi-380559",
-      "published_utc": "2026-12-17T09:07:39Z",
-      "title_raw": "Zástupci kultury trvají na odvolání Klempíře i po schůzce s premiérem",
-      "lead_raw": "Zhruba deset zástupců kultury dorazilo na Úřad vlády na jednání s premiérem Andrejem Babišem (ANO) a s ministrem kultury Otou Klempířem (za Motoristy). Chtěli Klempířovo odvolání.",
-      "fingerprint": "9f15ccb50848c67062914530f28a2fa6772bb1d68b7aca97a362548978a0a41a",
-      "id": "9f15ccb50848c67062914530f28a2fa6772bb1d68b7aca97a362548978a0a41a",
-      "title_en": "Cultural representatives are insisting on the removal of Klempir even after meeting with the Prime Minister",
-      "lead_en": "About ten representatives of culture arrived at the Government Office for a meeting with Prime Minister Andrey Babis (ANO) and Minister of Culture Ota Klempiř (for Motorists).",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 6,
-        "security": 0,
-        "foreign_affairs": 0
-      },
-      "topics": [
-        "politics"
-      ],
-      "primary_topic": "politics",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "CT24",
-      "url": "https://ct24.ceskatelevize.cz/clanek/svet/snemovna-usa-zamitla-navrh-zakona-o-obrane-hrozi-ze-poprve-kongresem-neprojde-380557",
-      "published_utc": "2026-12-17T08:06:34Z",
-      "title_raw": "Sněmovna USA zamítla návrh zákona o obraně. Hrozí, že poprvé Kongresem neprojde",
-      "lead_raw": "Sněmovna reprezentantů USA v noci na čtvrtek zamítla návrh zákona o obraně, což vyvolává obavy, že by poprvé od roku 1961, kdy byl zaveden, mohl tento rozsáhlý návrh neprojít Kongresem, informovala agentura Reuters. V dolní komoře Kongresu, kde mají těsnou většinu republikáni, hlasovalo proti návrhu tohoto zákona v objemu 1,15 bilionu dolarů (téměř 26,4 bilionu korun) 216 zákonodárců, pro něj 205.",
-      "fingerprint": "71ce1b2db4665ef9c9df5788fe66c614186612eec85fc034b88a771c118d10e9",
-      "id": "71ce1b2db4665ef9c9df5788fe66c614186612eec85fc034b88a771c118d10e9",
-      "title_en": "The U.S. House of Representatives has rejected a defense bill that threatens to pass Congress for the first time.",
-      "lead_en": "The U.S. House of Representatives on Thursday night rejected a defense bill, raising concerns that for the first time since it was introduced in 1961, this sweeping bill could not pass Congress, Reuters reported.",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 8,
-        "security": 4,
-        "foreign_affairs": 0
-      },
-      "topics": [
-        "politics",
-        "security"
       ],
       "primary_topic": "politics",
       "czech_related": true,

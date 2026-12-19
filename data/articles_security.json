@@ -1,8 +1,33 @@
 {
-  "updated_at_utc": "2026-12-19T08:00:26Z",
+  "updated_at_utc": "2026-12-19T14:16:40Z",
   "topic": "security",
   "count": 10,
   "articles": [
+    {
+      "source": "Seznam Zpravy",
+      "url": "https://www.seznamzpravy.cz/clanek/zahranicni-orlen-po-kybernetickem-utoku-obnovil-provoz-vsech-30-cerpacich-stanic-v-litve-323393",
+      "published_utc": "2026-12-19T12:06:01Z",
+      "title_raw": "Orlen po kybernetickém útoku obnovil provoz všech 30 čerpacích stanic v Litvě",
+      "lead_raw": "Kybernetický útok způsobil dočasné problémy s platbami na některých benzinkách. Systémy byly z bezpečnostních důvodů odstaveny, teď už je obnoven provoz všech 30 čerpacích stanic.",
+      "fingerprint": "10707237b8a5fd4aad076f8d537c7ac651b5504aae841e95bc3db9d59dca7f00",
+      "id": "10707237b8a5fd4aad076f8d537c7ac651b5504aae841e95bc3db9d59dca7f00",
+      "title_en": "Orlen resumed operation of all 30 petrol stations in Lithuania after a cyber attack",
+      "lead_en": "The cyber-attack has caused temporary payment problems at some gas stations, and the systems have been shut down for security reasons, and all 30 filling stations have now been restored.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 0,
+        "security": 6,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "security"
+      ],
+      "primary_topic": "security",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
     {
       "source": "iROZHLAS (Domestic)",
       "url": "https://www.irozhlas.cz/zpravy-domov/ministerstvo-financi-dela-vse-pro-aby-statni-sprava-it-odborniky-nemela_2612190010_vaa",
@@ -229,32 +254,6 @@
         "security"
       ],
       "primary_topic": "foreign_affairs",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "CT24",
-      "url": "https://ct24.ceskatelevize.cz/clanek/svet/snemovna-usa-zamitla-navrh-zakona-o-obrane-hrozi-ze-poprve-kongresem-neprojde-380557",
-      "published_utc": "2026-12-17T08:06:34Z",
-      "title_raw": "Sněmovna USA zamítla návrh zákona o obraně. Hrozí, že poprvé Kongresem neprojde",
-      "lead_raw": "Sněmovna reprezentantů USA v noci na čtvrtek zamítla návrh zákona o obraně, což vyvolává obavy, že by poprvé od roku 1961, kdy byl zaveden, mohl tento rozsáhlý návrh neprojít Kongresem, informovala agentura Reuters. V dolní komoře Kongresu, kde mají těsnou většinu republikáni, hlasovalo proti návrhu tohoto zákona v objemu 1,15 bilionu dolarů (téměř 26,4 bilionu korun) 216 zákonodárců, pro něj 205.",
-      "fingerprint": "71ce1b2db4665ef9c9df5788fe66c614186612eec85fc034b88a771c118d10e9",
-      "id": "71ce1b2db4665ef9c9df5788fe66c614186612eec85fc034b88a771c118d10e9",
-      "title_en": "The U.S. House of Representatives has rejected a defense bill that threatens to pass Congress for the first time.",
-      "lead_en": "The U.S. House of Representatives on Thursday night rejected a defense bill, raising concerns that for the first time since it was introduced in 1961, this sweeping bill could not pass Congress, Reuters reported.",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 8,
-        "security": 4,
-        "foreign_affairs": 0
-      },
-      "topics": [
-        "politics",
-        "security"
-      ],
-      "primary_topic": "politics",
       "czech_related": true,
       "classification_version": "v3",
       "translation_provider": "nllb200",
