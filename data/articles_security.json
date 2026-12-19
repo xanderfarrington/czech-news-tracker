@@ -1,7 +1,7 @@
 {
-  "updated_at_utc": "2026-12-19T01:23:15Z",
+  "updated_at_utc": "2026-12-19T08:00:26Z",
   "topic": "security",
-  "count": 11,
+  "count": 10,
   "articles": [
     {
       "source": "iROZHLAS (Domestic)",
@@ -247,32 +247,6 @@
       "translation_status": "translated",
       "topic_scores": {
         "politics": 8,
-        "security": 4,
-        "foreign_affairs": 0
-      },
-      "topics": [
-        "politics",
-        "security"
-      ],
-      "primary_topic": "politics",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "Seznam Zpravy",
-      "url": "https://www.seznamzpravy.cz/clanek/zahranicni-snemovna-usa-neschvalila-navrh-zakona-o-obrane-mozna-neprojde-kongresem-323167",
-      "published_utc": "2026-12-17T07:38:17Z",
-      "title_raw": "Sněmovna USA neschválila návrh zákona o obraně, možná neprojde Kongresem",
-      "lead_raw": "Návrh zákona o obraně by nemusel projít Kongresem. Demokratům vadí výdaje na válku.",
-      "fingerprint": "d47786949eece023118efac724e69c25f98f288ad50f05e543c78dc065929400",
-      "id": "d47786949eece023118efac724e69c25f98f288ad50f05e543c78dc065929400",
-      "title_en": "The U.S. House of Representatives has not passed the Defense Bill, it may not pass Congress.",
-      "lead_en": "A defense bill shouldn't have to pass Congress.",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 7,
         "security": 4,
         "foreign_affairs": 0
       },

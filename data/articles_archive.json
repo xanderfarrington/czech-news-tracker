@@ -1,7 +1,57 @@
 {
-  "updated_at_utc": "2026-12-19T01:23:15Z",
-  "count": 537,
+  "updated_at_utc": "2026-12-19T08:00:26Z",
+  "count": 539,
   "articles": [
+    {
+      "source": "iROZHLAS (Domestic)",
+      "url": "https://www.irozhlas.cz/zpravy-domov/kauza-bereta-smeruje-k-ustavnimu-soudu-prectete-si-proc-jeji-akteri-uz-drive_2612190700_pik",
+      "published_utc": "2026-12-19T06:00:00Z",
+      "title_raw": "Kauza Bereta směřuje k Ústavnímu soudu. Přečtěte si, proč její aktéři už dříve neuspěli s dovoláním",
+      "lead_raw": "V polovině prosince podali hlavní aktéři kauzy Bereta, exžalobkyně Dagmar Máchová a soukromý detektiv Igor Gáborík, ústavní stížnost. Chtějí se tak ještě pokusit zvrátit deset let trvající kauzu, ve které je soudy opakovaně odsoudily za vynášení informací z trestních spisů.",
+      "fingerprint": "c1cfd1525aa250004fc30c524e95a6c8fd71e03b5b41fc540f21598638bcaf34",
+      "id": "c1cfd1525aa250004fc30c524e95a6c8fd71e03b5b41fc540f21598638bcaf34",
+      "title_en": "Beretta's case is headed to the Constitutional Court.",
+      "lead_en": "In mid-December, the main actors in Beret's case, former prosecutor Dagmar Máchová and private investigator Igor Gaborík, filed a constitutional complaint in an attempt to reverse a ten-year-long case in which the courts have repeatedly convicted them of extracting information from criminal records.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 4,
+        "security": 0,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "Aktualne.cz",
+      "url": "https://zpravy.aktualne.cz/domaci/socialisticka-danova-uderka-hlasy-v-ods-pritvrzuji-vuci-opozicnimu-rivalovi/r~aaa29588aa2be52c222295c729da5339",
+      "published_utc": "2026-12-19T04:30:00Z",
+      "title_raw": "„Socialistická daňová úderka“. Hlasy v ODS přitvrzují vůči opozičnímu rivalovi",
+      "lead_raw": "Kdo je současným lídrem opozice? Podle průzkumů hnutí STAN v čele s Vítem Rakušanem.",
+      "fingerprint": "14b6f756ea4211485bff85b6aa758196794bb150b4d2fd5404e39f0f45d5c471",
+      "id": "14b6f756ea4211485bff85b6aa758196794bb150b4d2fd5404e39f0f45d5c471",
+      "title_en": "Socialist tax cuts The votes in the ODS tighten against the opposition rival",
+      "lead_en": "Who is the current leader of the opposition?",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 4,
+        "security": 0,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
     {
       "source": "iROZHLAS (Domestic)",
       "url": "https://www.irozhlas.cz/zpravy-domov/ministerstvo-financi-dela-vse-pro-aby-statni-sprava-it-odborniky-nemela_2612190010_vaa",

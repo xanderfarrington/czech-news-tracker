@@ -1,8 +1,58 @@
 {
-  "updated_at_utc": "2026-12-19T01:23:15Z",
+  "updated_at_utc": "2026-12-19T08:00:26Z",
   "topic": "politics",
-  "count": 47,
+  "count": 41,
   "articles": [
+    {
+      "source": "iROZHLAS (Domestic)",
+      "url": "https://www.irozhlas.cz/zpravy-domov/kauza-bereta-smeruje-k-ustavnimu-soudu-prectete-si-proc-jeji-akteri-uz-drive_2612190700_pik",
+      "published_utc": "2026-12-19T06:00:00Z",
+      "title_raw": "Kauza Bereta směřuje k Ústavnímu soudu. Přečtěte si, proč její aktéři už dříve neuspěli s dovoláním",
+      "lead_raw": "V polovině prosince podali hlavní aktéři kauzy Bereta, exžalobkyně Dagmar Máchová a soukromý detektiv Igor Gáborík, ústavní stížnost. Chtějí se tak ještě pokusit zvrátit deset let trvající kauzu, ve které je soudy opakovaně odsoudily za vynášení informací z trestních spisů.",
+      "fingerprint": "c1cfd1525aa250004fc30c524e95a6c8fd71e03b5b41fc540f21598638bcaf34",
+      "id": "c1cfd1525aa250004fc30c524e95a6c8fd71e03b5b41fc540f21598638bcaf34",
+      "title_en": "Beretta's case is headed to the Constitutional Court.",
+      "lead_en": "In mid-December, the main actors in Beret's case, former prosecutor Dagmar Máchová and private investigator Igor Gaborík, filed a constitutional complaint in an attempt to reverse a ten-year-long case in which the courts have repeatedly convicted them of extracting information from criminal records.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 4,
+        "security": 0,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "Aktualne.cz",
+      "url": "https://zpravy.aktualne.cz/domaci/socialisticka-danova-uderka-hlasy-v-ods-pritvrzuji-vuci-opozicnimu-rivalovi/r~aaa29588aa2be52c222295c729da5339",
+      "published_utc": "2026-12-19T04:30:00Z",
+      "title_raw": "„Socialistická daňová úderka“. Hlasy v ODS přitvrzují vůči opozičnímu rivalovi",
+      "lead_raw": "Kdo je současným lídrem opozice? Podle průzkumů hnutí STAN v čele s Vítem Rakušanem.",
+      "fingerprint": "14b6f756ea4211485bff85b6aa758196794bb150b4d2fd5404e39f0f45d5c471",
+      "id": "14b6f756ea4211485bff85b6aa758196794bb150b4d2fd5404e39f0f45d5c471",
+      "title_en": "Socialist tax cuts The votes in the ODS tighten against the opposition rival",
+      "lead_en": "Who is the current leader of the opposition?",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 4,
+        "security": 0,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
     {
       "source": "iROZHLAS (Domestic)",
       "url": "https://www.irozhlas.cz/zpravy-domov/ministerstvo-financi-dela-vse-pro-aby-statni-sprava-it-odborniky-nemela_2612190010_vaa",
@@ -978,207 +1028,6 @@
       "topics": [
         "politics",
         "security"
-      ],
-      "primary_topic": "politics",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "Seznam Zpravy",
-      "url": "https://www.seznamzpravy.cz/clanek/zahranicni-snemovna-usa-neschvalila-navrh-zakona-o-obrane-mozna-neprojde-kongresem-323167",
-      "published_utc": "2026-12-17T07:38:17Z",
-      "title_raw": "Sněmovna USA neschválila návrh zákona o obraně, možná neprojde Kongresem",
-      "lead_raw": "Návrh zákona o obraně by nemusel projít Kongresem. Demokratům vadí výdaje na válku.",
-      "fingerprint": "d47786949eece023118efac724e69c25f98f288ad50f05e543c78dc065929400",
-      "id": "d47786949eece023118efac724e69c25f98f288ad50f05e543c78dc065929400",
-      "title_en": "The U.S. House of Representatives has not passed the Defense Bill, it may not pass Congress.",
-      "lead_en": "A defense bill shouldn't have to pass Congress.",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 7,
-        "security": 4,
-        "foreign_affairs": 0
-      },
-      "topics": [
-        "politics",
-        "security"
-      ],
-      "primary_topic": "politics",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "iROZHLAS (World)",
-      "url": "https://www.irozhlas.cz/zpravy-svet/nepodepisu-zakon-ktery-tresta-svedky-trump-vetoval-zverejneni-dalsi-varky_2612170820_kvr",
-      "published_utc": "2026-12-17T07:20:00Z",
-      "title_raw": "‚Nepodepíšu zákon, který trestá svědky.‘ Trump vetoval zveřejnění další várky Epsteinových spisů",
-      "lead_raw": "Americký prezident Donald Trump ve středu v noci místního času vetoval zákon, kterým by bylo ministerstvo spravedlnosti nuceno zveřejnit další dokumenty týkající se odsouzeného sexuálního delikventa Jeffreyho Epsteina, napsala agentura Reuters. Učinil tak několik minut před půlnocí, přičemž zákon měl vstoupit v platnost ve čtvrtek, dodala agentura AFP.",
-      "fingerprint": "b008d8f4822a36d825a79b14c3107d728339356b31efc42e89dfda110165b001",
-      "id": "b008d8f4822a36d825a79b14c3107d728339356b31efc42e89dfda110165b001",
-      "title_en": "I'm not signing a law that punishes witnesses. Trump vetoed the release of another batch of Epstein files.",
-      "lead_en": "U.S. President Donald Trump vetoed a bill Wednesday night to force the Justice Department to release additional documents related to convicted sex offender Jeffrey Epstein, Reuters reported, minutes before midnight, with the law set to go into effect on Thursday, AFP added.",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 6,
-        "security": 0,
-        "foreign_affairs": 0
-      },
-      "topics": [
-        "politics"
-      ],
-      "primary_topic": "politics",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "Aktualne.cz",
-      "url": "https://zpravy.aktualne.cz/ekonomika/rozpoctove-triky-2-0-babis-si-na-pristi-rok-pujci-penize-z-roku-2028/r~aaa29489342ef46d89bade8840009ad5",
-      "published_utc": "2026-12-17T07:12:00Z",
-      "title_raw": "Rozpočtové triky 2.0. Babiš si na příští rok půjčí peníze z roku 2028",
-      "lead_raw": "Stanjurovo waterloo, rozpočtový armagedon. Zástupci současné vládní koalice ještě v roli opozice podrobovali rozpočty minulého kabinetu Petra Fialy zdrcující kritice.",
-      "fingerprint": "5c497af72ed75b3325f733ebd78b229ca97ab06a096f70ea1c6f116e3ed24ac3",
-      "id": "5c497af72ed75b3325f733ebd78b229ca97ab06a096f70ea1c6f116e3ed24ac3",
-      "title_en": "Next year, Grandma's gonna borrow money from 2028.",
-      "lead_en": "Representatives of the current government coalition, still in opposition role, have subjected the budgets of Peter Fialy's previous cabinet to overwhelming criticism.",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 8,
-        "security": 0,
-        "foreign_affairs": 0
-      },
-      "topics": [
-        "politics"
-      ],
-      "primary_topic": "politics",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "Seznam Zpravy",
-      "url": "https://www.seznamzpravy.cz/clanek/domaci-politika-cerveny-hadr-pro-vladu-spokojenost-s-babisem-a-spol-klesa-i-u-priznivcu-323013",
-      "published_utc": "2026-12-17T06:45:00Z",
-      "title_raw": "„Červený hadr pro vládu.“ Spokojenost s Babišem a spol. klesá i u příznivců",
-      "lead_raw": "Jen půlka voličů si myslí, že vláda naplňuje jejich očekávání. Spokojenost klesla i u jejich příznivců.",
-      "fingerprint": "4e6c0118b5e17183a61a4f789b570ba15138d9bfcc92c7bc8569c76a75d7972c",
-      "id": "4e6c0118b5e17183a61a4f789b570ba15138d9bfcc92c7bc8569c76a75d7972c",
-      "title_en": "Red cloth for the government. Satisfaction with Babis and his allies is falling among supporters.",
-      "lead_en": "Only half of the voters think the government is living up to their expectations.",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 4,
-        "security": 0,
-        "foreign_affairs": 0
-      },
-      "topics": [
-        "politics"
-      ],
-      "primary_topic": "politics",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "Aktualne.cz",
-      "url": "https://zpravy.aktualne.cz/zahranici/trump-vetoval-zakon-o-zverejneni-dalsich-dokumentu-k-pripadu-jeffreyho-epsteina/r~aaa29caef75d0eed50d788e43e225a57",
-      "published_utc": "2026-12-17T06:30:00Z",
-      "title_raw": "Trump vetoval zákon o zveřejnění dalších dokumentů k případu Jeffreyho Epsteina",
-      "lead_raw": "Americký prezident Donald Trump ve středu v noci místního času vetoval zákon, kterým by bylo ministerstvo spravedlnosti nuceno zveřejnit další dokumenty týkající se odsouzeného sexuálního delikventa Jeffreyho Epsteina, napsala agentura Reuters. Učinil tak několik minut před půlnocí, přičemž zákon měl vstoupit v platnost ve čtvrtek, dodala agentura AFP.",
-      "fingerprint": "51e19482bd5237a9b68f19c5ea913c1369ac3c0ec2a924a5319f358e574b1074",
-      "id": "51e19482bd5237a9b68f19c5ea913c1369ac3c0ec2a924a5319f358e574b1074",
-      "title_en": "Trump vetoed a bill to release more documents on the Jeffrey Epstein case.",
-      "lead_en": "U.S. President Donald Trump vetoed a bill Wednesday night to force the Justice Department to release additional documents related to convicted sex offender Jeffrey Epstein, Reuters reported, minutes before midnight, with the law set to go into effect on Thursday, AFP added.",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 6,
-        "security": 0,
-        "foreign_affairs": 0
-      },
-      "topics": [
-        "politics"
-      ],
-      "primary_topic": "politics",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "iROZHLAS (Domestic)",
-      "url": "https://www.irozhlas.cz/zpravy-domov/median-ano-kleslo-na-30-procent-a-stan-se-drzi-na-druhe-pricce-motoriste-se-do_2612170729_kvr",
-      "published_utc": "2026-12-17T06:29:00Z",
-      "title_raw": "Median: ANO kleslo na 30 procent a STAN se drží na druhé příčce. Motoristé by se do Sněmovny nedostali",
-      "lead_raw": "Sněmovní volby by v listopadu podle volebního modelu agentury Median vyhrálo hnutí ANO se ziskem 30 procent hlasů, oproti říjnu si pohoršilo. Druhé by skončilo hnutí STAN, které by volilo 18,5 procenta lidí, pro třetí ODS by hlasovalo deset procent voličů.",
-      "fingerprint": "e25bfd4a87dbd0a59e5bcd2fa4ed4b20243c86be3324e6a1332827f733e6cac6",
-      "id": "e25bfd4a87dbd0a59e5bcd2fa4ed4b20243c86be3324e6a1332827f733e6cac6",
-      "title_en": "Median: Yes has dropped to 30 percent and STAN is holding on to second place.",
-      "lead_en": "The November parliamentary elections, according to the Median election model, would be won by the ANO with 30% of the vote, compared to October, the second would end with the STAN, which would have 18.5% of the vote, and the third ODS would have 10% of the vote.",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 6,
-        "security": 0,
-        "foreign_affairs": 0
-      },
-      "topics": [
-        "politics"
-      ],
-      "primary_topic": "politics",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "CT24",
-      "url": "https://ct24.ceskatelevize.cz/clanek/svet/trump-vetoval-zakon-ktery-narizoval-zverejnit-dalsi-dokumenty-v-pripadu-epstein-380553",
-      "published_utc": "2026-12-17T06:10:26Z",
-      "title_raw": "Trump vetoval zákon, který nařizoval zveřejnit další dokumenty v případu Epstein",
-      "lead_raw": "Americký prezident Donald Trump ve středu v noci místního času (ve čtvrtek brzy ráno SEČ) vetoval zákon, kterým by bylo ministerstvo spravedlnosti USA nuceno zveřejnit další dokumenty týkající se odsouzeného sexuálního delikventa Jeffreyho Epsteina, napsala agentura Reuters či portál CNN. Učinil tak několik minut před půlnocí, přičemž zákon měl vstoupit v platnost ve čtvrtek, dodala agentura AFP.",
-      "fingerprint": "f11d21c28a230790e70cb4e8fa51a7e69169c9f2a8ec6e82be5b39f9e3bde94c",
-      "id": "f11d21c28a230790e70cb4e8fa51a7e69169c9f2a8ec6e82be5b39f9e3bde94c",
-      "title_en": "Trump vetoed a bill that ordered the release of additional documents in the Epstein case.",
-      "lead_en": "U.S. President Donald Trump vetoed a bill on Wednesday night to force the U.S. Department of Justice to release additional documents related to convicted sex offender Jeffrey Epstein, Reuters or CNN reported.",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 6,
-        "security": 0,
-        "foreign_affairs": 0
-      },
-      "topics": [
-        "politics"
-      ],
-      "primary_topic": "politics",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "Aktualne.cz",
-      "url": "https://zpravy.aktualne.cz/zahranici/usa-miri-k-omezeni-prodeje-cinskych-aut-senat-schvalil-klicovy-zakon/r~aaa2933e43837780bfde3cc5721bb3b3",
-      "published_utc": "2026-12-17T05:53:00Z",
-      "title_raw": "USA míří k omezení prodeje čínských aut, Kongres schválil klíčový zákon",
-      "lead_raw": "Americká Sněmovna reprezentantů ve čtvrtek den po Senátu schválila legislativu, která může zakázat prodej čínských vozidel ve Spojených státech až do roku 2042. Podle agentury Reuters se jedná o nejvýznamnější legislativu v odvětví automobilového průmyslu za posledních několik desítek let.",
-      "fingerprint": "81eea5dcc185557e67ff9a1b9f9152028ad6e6612666bb8ff50379690778affd",
-      "id": "81eea5dcc185557e67ff9a1b9f9152028ad6e6612666bb8ff50379690778affd",
-      "title_en": "The U.S. is aiming to restrict the sale of Chinese cars, Congress has passed a key law",
-      "lead_en": "The U.S. House of Representatives on Thursday passed legislation that could ban the sale of Chinese vehicles in the United States until 2042, the most significant legislation in the automotive industry in decades, according to Reuters.",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 6,
-        "security": 0,
-        "foreign_affairs": 0
-      },
-      "topics": [
-        "politics"
       ],
       "primary_topic": "politics",
       "czech_related": true,
