@@ -1,7 +1,7 @@
 {
-  "updated_at_utc": "2026-12-19T18:35:56Z",
+  "updated_at_utc": "2026-12-19T23:07:41Z",
   "keep_hours": 48,
-  "count": 31,
+  "count": 27,
   "articles": [
     {
       "source": "Seznam Zpravy",
@@ -679,106 +679,6 @@
         "politics"
       ],
       "primary_topic": "politics",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "Aktualne.cz",
-      "url": "https://zpravy.aktualne.cz/domaci/snemovna-bude-hlasovat-o-navrzich-ke-sporne-novele-trestniho-radu-v-patek-ve-4-36/r~aaa296316c836113ba332606098da33a",
-      "published_utc": "2026-12-17T21:26:00Z",
-      "title_raw": "Sněmovna bude hlasovat o návrzích ke sporné novele trestního řádu v pátek ve 4:36",
-      "lead_raw": "Sněmovna by měla hlasovat o návrzích k novele se zúžením pravomocí odvolacích soudů v pátek ve 04:36. Koalice původně chtěla dřívější hodinu.",
-      "fingerprint": "2f7b0e4774361c8eb4343b893e045588872952de2767f20643e8a8ac6dd6f86e",
-      "id": "2f7b0e4774361c8eb4343b893e045588872952de2767f20643e8a8ac6dd6f86e",
-      "title_en": "The House will vote on proposals for a controversial new criminal code on Friday at 4:36 a.m.",
-      "lead_en": "The House is scheduled to vote on proposals for a new narrowing of appellate courts Friday at 4:36 a.m. The coalition originally wanted an hour earlier.",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 5,
-        "security": 0,
-        "foreign_affairs": 0
-      },
-      "topics": [
-        "politics"
-      ],
-      "primary_topic": "politics",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "Seznam Zpravy",
-      "url": "https://www.seznamzpravy.cz/clanek/domaci-politika-snemovna-ma-opet-hlasovat-ve-4-36-rano-tentokrat-o-pravomoci-odvolacich-soudu-323267",
-      "published_utc": "2026-12-17T20:55:29Z",
-      "title_raw": "Sněmovna má opět hlasovat ve 4:36 ráno. Tentokrát o „soudní výhodě“ pro Babiše",
-      "lead_raw": "Poslanci ve čtvrtek večer rozhodli, že o zákoně, který opozice nazývá lex Čapí hnízdo, se bude opět hlasovat ve 4:36 ráno. Nakonec se však koalice s opozicí dohodla a hlasování odložila.",
-      "fingerprint": "9adb8a00ee39f3b2aa4325523c664d920a76d9775250bc32d4a94274d9ed57fb",
-      "id": "9adb8a00ee39f3b2aa4325523c664d920a76d9775250bc32d4a94274d9ed57fb",
-      "title_en": "The House is due to vote again at 4:36 a.m. this time on a court benefit for Grandma.",
-      "lead_en": "Members will vote again at 4:36 a.m. at the same time as the House of Representatives in October passed an amendment to the funding of public broadcasting in an initial reading.",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 7,
-        "security": 0,
-        "foreign_affairs": 0
-      },
-      "topics": [
-        "politics"
-      ],
-      "primary_topic": "politics",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "iROZHLAS (World)",
-      "url": "https://www.irozhlas.cz/zpravy-svet/americky-kongres-podporil-zakaz-prodeje-cinskych-vozidel-nepolitizujte-obchod_2612172150_bod",
-      "published_utc": "2026-12-17T20:50:00Z",
-      "title_raw": "Americký Kongres podpořil zákaz prodeje čínských vozidel. Nepolitizujte obchod, reaguje Peking",
-      "lead_raw": "Americká Sněmovna reprezentantů den po Senátu schválila legislativu, která může zakázat prodej čínských vozidel ve Spojených státech až do roku 2042. Ministerstvo obchodu by zároveň mělo pravomoc tento zákaz prodloužit z důvodů spojených s národní bezpečností.",
-      "fingerprint": "5b08393b29a9bab8577a8659c900a3821e33f5ea7a54912e8bf777e3f910e5d8",
-      "id": "5b08393b29a9bab8577a8659c900a3821e33f5ea7a54912e8bf777e3f910e5d8",
-      "title_en": "The U.S. Congress has backed a ban on the sale of Chinese vehicles.",
-      "lead_en": "The U.S. House of Representatives passed legislation the day after the Senate passed legislation that could ban the sale of Chinese vehicles in the United States until 2042.",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 4,
-        "security": 1,
-        "foreign_affairs": 0
-      },
-      "topics": [
-        "politics"
-      ],
-      "primary_topic": "politics",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "iROZHLAS (World)",
-      "url": "https://www.irozhlas.cz/zpravy-svet/kyberutok-na-orlen-je-zavazny-zasah-do-rizeni-vyroby-zatim-nic-nenasvedcuje-rika_2612172004_zfr",
-      "published_utc": "2026-12-17T19:04:00Z",
-      "title_raw": "Kyberútok na Orlen je závažný. Zásahu do řízení výroby zatím nic nenasvědčuje, říká Pitner",
-      "lead_raw": "Polská skupina Orlen, která v Česku vlastní Orlen Unipetrol, po kybernetickém útoku dočasně omezila služby pro velkoobchodní zákazníky. Na českých čerpacích stanicích je podle firmy paliva dostatek, na Slovensku musel Orlen stanice dočasně uzavřít.",
-      "fingerprint": "44b174db91fae67c750bc60f3807f4db4fe648d964d9ea26c110c63124dcfc8a",
-      "id": "44b174db91fae67c750bc60f3807f4db4fe648d964d9ea26c110c63124dcfc8a",
-      "title_en": "The cyberattack on Orlen is serious, and there's no evidence of production control interference yet, Pitner says.",
-      "lead_en": "The Polish group Orlen, which owns Orlen Unipetrol in the Czech Republic, temporarily restricted services to wholesale customers following the cyber attack.",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 0,
-        "security": 4,
-        "foreign_affairs": 0
-      },
-      "topics": [
-        "security"
-      ],
-      "primary_topic": "security",
       "czech_related": true,
       "classification_version": "v3",
       "translation_provider": "nllb200",

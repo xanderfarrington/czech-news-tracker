@@ -1,7 +1,7 @@
 {
-  "updated_at_utc": "2026-12-19T18:35:56Z",
+  "updated_at_utc": "2026-12-19T23:07:41Z",
   "topic": "security",
-  "count": 9,
+  "count": 8,
   "articles": [
     {
       "source": "Seznam Zpravy",
@@ -203,31 +203,6 @@
         "security"
       ],
       "primary_topic": "politics",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "iROZHLAS (World)",
-      "url": "https://www.irozhlas.cz/zpravy-svet/kyberutok-na-orlen-je-zavazny-zasah-do-rizeni-vyroby-zatim-nic-nenasvedcuje-rika_2612172004_zfr",
-      "published_utc": "2026-12-17T19:04:00Z",
-      "title_raw": "Kyberútok na Orlen je závažný. Zásahu do řízení výroby zatím nic nenasvědčuje, říká Pitner",
-      "lead_raw": "Polská skupina Orlen, která v Česku vlastní Orlen Unipetrol, po kybernetickém útoku dočasně omezila služby pro velkoobchodní zákazníky. Na českých čerpacích stanicích je podle firmy paliva dostatek, na Slovensku musel Orlen stanice dočasně uzavřít.",
-      "fingerprint": "44b174db91fae67c750bc60f3807f4db4fe648d964d9ea26c110c63124dcfc8a",
-      "id": "44b174db91fae67c750bc60f3807f4db4fe648d964d9ea26c110c63124dcfc8a",
-      "title_en": "The cyberattack on Orlen is serious, and there's no evidence of production control interference yet, Pitner says.",
-      "lead_en": "The Polish group Orlen, which owns Orlen Unipetrol in the Czech Republic, temporarily restricted services to wholesale customers following the cyber attack.",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 0,
-        "security": 4,
-        "foreign_affairs": 0
-      },
-      "topics": [
-        "security"
-      ],
-      "primary_topic": "security",
       "czech_related": true,
       "classification_version": "v3",
       "translation_provider": "nllb200",
