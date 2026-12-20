@@ -1,7 +1,57 @@
 {
-  "updated_at_utc": "2026-12-20T18:31:00Z",
-  "count": 550,
+  "updated_at_utc": "2026-12-20T23:39:06Z",
+  "count": 552,
   "articles": [
+    {
+      "source": "Aktualne.cz",
+      "url": "https://zpravy.aktualne.cz/domaci/zvitezi-pavel-nad-babisem-uz-se-vi-kdy-by-mohlo-byt-jasno-o-traskave-zalobe-z-hradu/r~aaa29eee28d47c0ae6c28d8c0af5eb16",
+      "published_utc": "2026-12-20T21:26:00Z",
+      "title_raw": "Zvítězí Pavel nad Babišem? Už se ví, kdy by mohlo být jasno o třaskavé žalobě z Hradu",
+      "lead_raw": "Ústavní soud (ÚS) by mohl v lednu rozhodnout o kompetenční žalobě, kterou v červnu kvůli sporu s vládou o zastupování státu navenek podal prezident Petr Pavel. České televizi (ČT) to řekl předseda ÚS Josef Baxa.",
+      "fingerprint": "79d9c331c428b28b4f10a89ac182f6992bef29b9518fc3e0f06401c76ed2c541",
+      "id": "79d9c331c428b28b4f10a89ac182f6992bef29b9518fc3e0f06401c76ed2c541",
+      "title_en": "Paul's victory over Babysis?",
+      "lead_en": "The Constitutional Court (US) could decide in January on a competence lawsuit filed in June by President Petr Pavel over a dispute with the government over the representation of the state abroad.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 4,
+        "security": 0,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "iROZHLAS (Domestic)",
+      "url": "https://www.irozhlas.cz/zpravy-domov/o-kompetencni-zalobe-prezidenta-ustavni-soud-mohl-rozhodnout-v-lednu-rekl-baxa_2612202035_bod",
+      "published_utc": "2026-12-20T19:35:00Z",
+      "title_raw": "O kompetenční žalobě prezidenta by Ústavní soud mohl rozhodnout v lednu, řekl Baxa",
+      "lead_raw": "Ústavní soud (ÚS) by mohl v lednu rozhodnout o kompetenční žalobě, kterou v červnu kvůli sporu s vládou o zastupování státu navenek podal prezident Petr Pavel. České televizi (ČT) to řekl předseda ÚS Josef Baxa.",
+      "fingerprint": "6fc64852031fdf45b8119ad1f0a44e005f23d81b54afa584f7f9f80f988fd9c5",
+      "id": "6fc64852031fdf45b8119ad1f0a44e005f23d81b54afa584f7f9f80f988fd9c5",
+      "title_en": "The Constitutional Court could rule on the President's claim in January, Baxa said.",
+      "lead_en": "The Constitutional Court (US) could decide in January on a competence lawsuit filed in June by President Petr Pavel over a dispute with the government over the representation of the state abroad.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 13,
+        "security": 0,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
     {
       "source": "Seznam Zpravy",
       "url": "https://www.seznamzpravy.cz/clanek/zahranicni-velvyslanec-kyjev-se-dohodl-na-vyrobe-ctyr-letounu-l-39ng-skyfox-pro-ukrajinu-323429",

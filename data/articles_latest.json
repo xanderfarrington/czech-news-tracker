@@ -1,8 +1,58 @@
 {
-  "updated_at_utc": "2026-12-20T18:31:00Z",
+  "updated_at_utc": "2026-12-20T23:39:06Z",
   "keep_hours": 48,
   "count": 15,
   "articles": [
+    {
+      "source": "Aktualne.cz",
+      "url": "https://zpravy.aktualne.cz/domaci/zvitezi-pavel-nad-babisem-uz-se-vi-kdy-by-mohlo-byt-jasno-o-traskave-zalobe-z-hradu/r~aaa29eee28d47c0ae6c28d8c0af5eb16",
+      "published_utc": "2026-12-20T21:26:00Z",
+      "title_raw": "Zvítězí Pavel nad Babišem? Už se ví, kdy by mohlo být jasno o třaskavé žalobě z Hradu",
+      "lead_raw": "Ústavní soud (ÚS) by mohl v lednu rozhodnout o kompetenční žalobě, kterou v červnu kvůli sporu s vládou o zastupování státu navenek podal prezident Petr Pavel. České televizi (ČT) to řekl předseda ÚS Josef Baxa.",
+      "fingerprint": "79d9c331c428b28b4f10a89ac182f6992bef29b9518fc3e0f06401c76ed2c541",
+      "id": "79d9c331c428b28b4f10a89ac182f6992bef29b9518fc3e0f06401c76ed2c541",
+      "title_en": "Paul's victory over Babysis?",
+      "lead_en": "The Constitutional Court (US) could decide in January on a competence lawsuit filed in June by President Petr Pavel over a dispute with the government over the representation of the state abroad.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 4,
+        "security": 0,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "iROZHLAS (Domestic)",
+      "url": "https://www.irozhlas.cz/zpravy-domov/o-kompetencni-zalobe-prezidenta-ustavni-soud-mohl-rozhodnout-v-lednu-rekl-baxa_2612202035_bod",
+      "published_utc": "2026-12-20T19:35:00Z",
+      "title_raw": "O kompetenční žalobě prezidenta by Ústavní soud mohl rozhodnout v lednu, řekl Baxa",
+      "lead_raw": "Ústavní soud (ÚS) by mohl v lednu rozhodnout o kompetenční žalobě, kterou v červnu kvůli sporu s vládou o zastupování státu navenek podal prezident Petr Pavel. České televizi (ČT) to řekl předseda ÚS Josef Baxa.",
+      "fingerprint": "6fc64852031fdf45b8119ad1f0a44e005f23d81b54afa584f7f9f80f988fd9c5",
+      "id": "6fc64852031fdf45b8119ad1f0a44e005f23d81b54afa584f7f9f80f988fd9c5",
+      "title_en": "The Constitutional Court could rule on the President's claim in January, Baxa said.",
+      "lead_en": "The Constitutional Court (US) could decide in January on a competence lawsuit filed in June by President Petr Pavel over a dispute with the government over the representation of the state abroad.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 13,
+        "security": 0,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
     {
       "source": "Seznam Zpravy",
       "url": "https://www.seznamzpravy.cz/clanek/zahranicni-velvyslanec-kyjev-se-dohodl-na-vyrobe-ctyr-letounu-l-39ng-skyfox-pro-ukrajinu-323429",
@@ -317,57 +367,6 @@
       "translation_status": "translated",
       "topic_scores": {
         "politics": 4,
-        "security": 0,
-        "foreign_affairs": 0
-      },
-      "topics": [
-        "politics"
-      ],
-      "primary_topic": "politics",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "iROZHLAS (Domestic)",
-      "url": "https://www.irozhlas.cz/zpravy-domov/ministerstvo-financi-dela-vse-pro-aby-statni-sprava-it-odborniky-nemela_2612190010_vaa",
-      "published_utc": "2026-12-18T23:10:00Z",
-      "title_raw": "Ministerstvo financí dělá vše pro to, aby státní správa IT odborníky neměla, kritizuje Michal Bláha",
-      "lead_raw": "Ministerstvo vnitra před týdnem kvůli hackerskému útoku dočasně odpojilo ze sítě některé své systémy, včetně stránky policie či hasičů. Premiér Andrej Babiš (ANO) obvinil z odpovědnosti za nepřipravenost ministerstva Národní úřad pro kybernetickou a informační bezpečnost (NÚKIB).",
-      "fingerprint": "98da0235189059059911a4b19bd6b9f48cca3d11dc38e28bca40af9be49abfc1",
-      "id": "98da0235189059059911a4b19bd6b9f48cca3d11dc38e28bca40af9be49abfc1",
-      "title_en": "The Ministry of Finance is doing everything to ensure that the state administration does not have IT experts, criticises Michal Blaha",
-      "lead_en": "The Ministry of the Interior temporarily disconnected some of its systems from the network a week ago due to a hacking attack, including the website of the police and fire departments.",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 5,
-        "security": 3,
-        "foreign_affairs": 0
-      },
-      "topics": [
-        "politics",
-        "security"
-      ],
-      "primary_topic": "politics",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "Aktualne.cz",
-      "url": "https://zpravy.aktualne.cz/zahranici/nemuze-byt-muzejnim-statem-britsky-premier-si-stoji-za-planem-na-zruseni-snemovny-lordu/r~aaa29cd428c33ea4f8ee68ded05ff325",
-      "published_utc": "2026-12-18T19:25:00Z",
-      "title_raw": "Nemůžeme být muzejním státem. Britský premiér si stojí za plánem na zrušení Sněmovny lordů",
-      "lead_raw": "Británie nemůže být muzejním státem, kde je pompa důležitější než důvěra v politiku, řekl v pátek premiér Andy Burnham v rozhovoru se stanicí BBC, když obhajoval návrh na zrušení Sněmovny lordů. Labouristický ministerský předseda o den dříve uvedl, že chce nevolenou horní komoru britského parlamentu nahradit Senátem národů a regionů složeným ze zástupců zemí a regionů Spojeného království.",
-      "fingerprint": "1d4c86902608022795def1df98340e9cdd1ffc5aa536f81f9e69f7decc105545",
-      "id": "1d4c86902608022795def1df98340e9cdd1ffc5aa536f81f9e69f7decc105545",
-      "title_en": "The British Prime Minister is behind a plan to abolish the House of Lords",
-      "lead_en": "Britain cannot be a museum state where pomp is more important than confidence in politics, Prime Minister Andy Burnham said in an interview with the BBC on Friday, defending a proposal to abolish the House of Lords.",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 10,
         "security": 0,
         "foreign_affairs": 0
       },
