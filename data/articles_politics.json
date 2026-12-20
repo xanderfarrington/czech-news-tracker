@@ -1,8 +1,59 @@
 {
-  "updated_at_utc": "2026-12-19T23:07:41Z",
+  "updated_at_utc": "2026-12-20T05:11:42Z",
   "topic": "politics",
-  "count": 22,
+  "count": 23,
   "articles": [
+    {
+      "source": "Aktualne.cz",
+      "url": "https://zpravy.aktualne.cz/domaci/neobvykli-hoste-u-prezidenta-pavel-na-prazskem-hrade-prijal-lidi-bez-domova/r~aaa290ce8ea56c944d40552b0ba3b622",
+      "published_utc": "2026-12-20T04:30:00Z",
+      "title_raw": "Neobvyklí hosté u prezidenta. Pavel na Pražském hradě přijal lidi bez domova",
+      "lead_raw": "Ve středu Pražský hrad přívítal neobvyklé hosty. Prezident Petr Pavel s první dámou Evou Pavlovou pozvali do hradní knihovny prodejce časopisu Nový prostor, tedy lidi, kteří sami zažili bezdomovectví.",
+      "fingerprint": "d42d06e35a07ca04b7fafa35ffe014e5eb066eecc0feb8ca4a2bec6b74945b93",
+      "id": "d42d06e35a07ca04b7fafa35ffe014e5eb066eecc0feb8ca4a2bec6b74945b93",
+      "title_en": "An unusual guest at the president's house.",
+      "lead_en": "On Wednesday, the Prague Castle welcomed unusual guests.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 4,
+        "security": 0,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "iROZHLAS (Domestic)",
+      "url": "https://www.irozhlas.cz/zpravy-domov/poruchy-uz-stacily-obrana-kupuje-letadlo-pro-vladu-a-prezidenta-o-stroj-se_2612200500_hrk",
+      "published_utc": "2026-12-20T04:00:00Z",
+      "title_raw": "Poruchy už stačily. Obrana kupuje letadlo pro vládu a prezidenta, o stroj se zajímají i zahraniční armády",
+      "lead_raw": "Armádní letecký park se rozšíří o další stroj. Půjde o nový typ klasického letounu, sloužit bude pro přepravu ústavních činitelů.",
+      "fingerprint": "bad1a26c63763f643031fc60dd6ede34cd5250129a548e9437079370068caaac",
+      "id": "bad1a26c63763f643031fc60dd6ede34cd5250129a548e9437079370068caaac",
+      "title_en": "The defense is buying planes for the government and the president, and foreign militaries are interested in the machine.",
+      "lead_en": "The military airfield will be expanded by another machine, a new type of conventional aircraft, to be used for transporting constitutional officers.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 7,
+        "security": 7,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics",
+        "security"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
     {
       "source": "iROZHLAS (Domestic)",
       "url": "https://www.irozhlas.cz/zpravy-domov/za-znasilneni-uz-nemaji-padat-podminky-ministerstvo-spravedlnosti-chysta_2612191230_vaa",
@@ -518,31 +569,6 @@
       "id": "574917448735e40120d071ee64b03445dcd24de1d631ae30b4e7e7f1e91b661c",
       "title_en": "The Czech Minister of Sport has supported the efforts of Formula 1 with the Autoklub aiming for Brno.",
       "lead_en": "Attempts to organize races at the Masarykov circuit in Brno received the support of the Minister of Sport Boris Šťastný z Motoristami.",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 4,
-        "security": 0,
-        "foreign_affairs": 0
-      },
-      "topics": [
-        "politics"
-      ],
-      "primary_topic": "politics",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "iROZHLAS (Domestic)",
-      "url": "https://www.irozhlas.cz/zpravy-domov/smrtelny-uder-pro-svinstvo-kratom-nahle-a-emocionalni-soudi-o-vladni-otocce_2612180600_cen",
-      "published_utc": "2026-12-18T05:00:00Z",
-      "title_raw": "Smrtelný úder pro ‚svinstvo‘ kratom? Náhlé a emocionální, soudí o vládní otočce komentátor",
-      "lead_raw": "Nejdřív chtěli zákaz, pak tvrdší regulaci a nakonec zase zákaz. Totální válka vlády proti kratomu.",
-      "fingerprint": "f3de6c874b0b57496b231706a73ba4901f50b02765c681d3d639b72aef2e1e0e",
-      "id": "f3de6c874b0b57496b231706a73ba4901f50b02765c681d3d639b72aef2e1e0e",
-      "title_en": "A deadly blow to the crime briefly, sudden and emotional, judging by the government's turn",
-      "lead_en": "First they wanted a ban, then stricter regulation, and finally a ban, a total government war against kratom.",
       "translation_status": "translated",
       "topic_scores": {
         "politics": 4,

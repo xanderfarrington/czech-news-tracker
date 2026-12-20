@@ -1,8 +1,34 @@
 {
-  "updated_at_utc": "2026-12-19T23:07:41Z",
+  "updated_at_utc": "2026-12-20T05:11:42Z",
   "topic": "security",
-  "count": 8,
+  "count": 9,
   "articles": [
+    {
+      "source": "iROZHLAS (Domestic)",
+      "url": "https://www.irozhlas.cz/zpravy-domov/poruchy-uz-stacily-obrana-kupuje-letadlo-pro-vladu-a-prezidenta-o-stroj-se_2612200500_hrk",
+      "published_utc": "2026-12-20T04:00:00Z",
+      "title_raw": "Poruchy už stačily. Obrana kupuje letadlo pro vládu a prezidenta, o stroj se zajímají i zahraniční armády",
+      "lead_raw": "Armádní letecký park se rozšíří o další stroj. Půjde o nový typ klasického letounu, sloužit bude pro přepravu ústavních činitelů.",
+      "fingerprint": "bad1a26c63763f643031fc60dd6ede34cd5250129a548e9437079370068caaac",
+      "id": "bad1a26c63763f643031fc60dd6ede34cd5250129a548e9437079370068caaac",
+      "title_en": "The defense is buying planes for the government and the president, and foreign militaries are interested in the machine.",
+      "lead_en": "The military airfield will be expanded by another machine, a new type of conventional aircraft, to be used for transporting constitutional officers.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 7,
+        "security": 7,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics",
+        "security"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
     {
       "source": "Seznam Zpravy",
       "url": "https://www.seznamzpravy.cz/clanek/zahranicni-orlen-po-kybernetickem-utoku-obnovil-provoz-vsech-30-cerpacich-stanic-v-litve-323393",

@@ -1,7 +1,58 @@
 {
-  "updated_at_utc": "2026-12-19T23:07:41Z",
-  "count": 542,
+  "updated_at_utc": "2026-12-20T05:11:42Z",
+  "count": 544,
   "articles": [
+    {
+      "source": "Aktualne.cz",
+      "url": "https://zpravy.aktualne.cz/domaci/neobvykli-hoste-u-prezidenta-pavel-na-prazskem-hrade-prijal-lidi-bez-domova/r~aaa290ce8ea56c944d40552b0ba3b622",
+      "published_utc": "2026-12-20T04:30:00Z",
+      "title_raw": "Neobvyklí hosté u prezidenta. Pavel na Pražském hradě přijal lidi bez domova",
+      "lead_raw": "Ve středu Pražský hrad přívítal neobvyklé hosty. Prezident Petr Pavel s první dámou Evou Pavlovou pozvali do hradní knihovny prodejce časopisu Nový prostor, tedy lidi, kteří sami zažili bezdomovectví.",
+      "fingerprint": "d42d06e35a07ca04b7fafa35ffe014e5eb066eecc0feb8ca4a2bec6b74945b93",
+      "id": "d42d06e35a07ca04b7fafa35ffe014e5eb066eecc0feb8ca4a2bec6b74945b93",
+      "title_en": "An unusual guest at the president's house.",
+      "lead_en": "On Wednesday, the Prague Castle welcomed unusual guests.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 4,
+        "security": 0,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "iROZHLAS (Domestic)",
+      "url": "https://www.irozhlas.cz/zpravy-domov/poruchy-uz-stacily-obrana-kupuje-letadlo-pro-vladu-a-prezidenta-o-stroj-se_2612200500_hrk",
+      "published_utc": "2026-12-20T04:00:00Z",
+      "title_raw": "Poruchy už stačily. Obrana kupuje letadlo pro vládu a prezidenta, o stroj se zajímají i zahraniční armády",
+      "lead_raw": "Armádní letecký park se rozšíří o další stroj. Půjde o nový typ klasického letounu, sloužit bude pro přepravu ústavních činitelů.",
+      "fingerprint": "bad1a26c63763f643031fc60dd6ede34cd5250129a548e9437079370068caaac",
+      "id": "bad1a26c63763f643031fc60dd6ede34cd5250129a548e9437079370068caaac",
+      "title_en": "The defense is buying planes for the government and the president, and foreign militaries are interested in the machine.",
+      "lead_en": "The military airfield will be expanded by another machine, a new type of conventional aircraft, to be used for transporting constitutional officers.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 7,
+        "security": 7,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics",
+        "security"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
     {
       "source": "Seznam Zpravy",
       "url": "https://www.seznamzpravy.cz/clanek/zahranicni-orlen-po-kybernetickem-utoku-obnovil-provoz-vsech-30-cerpacich-stanic-v-litve-323393",
