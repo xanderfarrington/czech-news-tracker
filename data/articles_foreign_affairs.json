@@ -1,8 +1,33 @@
 {
-  "updated_at_utc": "2026-12-20T05:11:42Z",
+  "updated_at_utc": "2026-12-20T12:29:12Z",
   "topic": "foreign_affairs",
-  "count": 3,
+  "count": 4,
   "articles": [
+    {
+      "source": "Seznam Zpravy",
+      "url": "https://www.seznamzpravy.cz/clanek/zahranicni-velvyslanec-kyjev-se-dohodl-na-vyrobe-ctyr-letounu-l-39ng-skyfox-pro-ukrajinu-323429",
+      "published_utc": "2026-12-20T12:00:17Z",
+      "title_raw": "Velvyslanec: Kyjev se dohodl na výrobě čtyř letounů L-39NG Skyfox pro Ukrajinu",
+      "lead_raw": "Ukrajinský velvyslanec v Česku Vasyl Zvaryč oznámil podpis smlouvy na výrobu čtyř letounů L-39NG Skyfox. Dohoda na podmínkách dodání zatím zahrnuty nejsou.",
+      "fingerprint": "5df77acff900b4f4cf608071daf83338923db4b8876f001404a20a4c176bbd11",
+      "id": "5df77acff900b4f4cf608071daf83338923db4b8876f001404a20a4c176bbd11",
+      "title_en": "Ambassador: Kiev has agreed to produce four L-39NG Skyfox aircraft for Ukraine",
+      "lead_en": "Ukrainian Ambassador to the Czech Republic Vasyl Zvaryč announced the signing of a contract for the production of four L-39NG Skyfox aircraft.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 0,
+        "security": 0,
+        "foreign_affairs": 4
+      },
+      "topics": [
+        "foreign_affairs"
+      ],
+      "primary_topic": "foreign_affairs",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
     {
       "source": "Aktualne.cz",
       "url": "https://zpravy.aktualne.cz/domaci/jestrabka-z-nato-miri-na-obranu-macinka-ji-posila-do-resortu-kde-se-stretne-s-spd/r~aaa29b34a3f94a98a0f850739707ddb5",

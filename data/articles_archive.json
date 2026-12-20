@@ -1,7 +1,157 @@
 {
-  "updated_at_utc": "2026-12-20T05:11:42Z",
-  "count": 544,
+  "updated_at_utc": "2026-12-20T12:29:12Z",
+  "count": 550,
   "articles": [
+    {
+      "source": "Seznam Zpravy",
+      "url": "https://www.seznamzpravy.cz/clanek/zahranicni-velvyslanec-kyjev-se-dohodl-na-vyrobe-ctyr-letounu-l-39ng-skyfox-pro-ukrajinu-323429",
+      "published_utc": "2026-12-20T12:00:17Z",
+      "title_raw": "Velvyslanec: Kyjev se dohodl na výrobě čtyř letounů L-39NG Skyfox pro Ukrajinu",
+      "lead_raw": "Ukrajinský velvyslanec v Česku Vasyl Zvaryč oznámil podpis smlouvy na výrobu čtyř letounů L-39NG Skyfox. Dohoda na podmínkách dodání zatím zahrnuty nejsou.",
+      "fingerprint": "5df77acff900b4f4cf608071daf83338923db4b8876f001404a20a4c176bbd11",
+      "id": "5df77acff900b4f4cf608071daf83338923db4b8876f001404a20a4c176bbd11",
+      "title_en": "Ambassador: Kiev has agreed to produce four L-39NG Skyfox aircraft for Ukraine",
+      "lead_en": "Ukrainian Ambassador to the Czech Republic Vasyl Zvaryč announced the signing of a contract for the production of four L-39NG Skyfox aircraft.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 0,
+        "security": 0,
+        "foreign_affairs": 4
+      },
+      "topics": [
+        "foreign_affairs"
+      ],
+      "primary_topic": "foreign_affairs",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "Seznam Zpravy",
+      "url": "https://www.seznamzpravy.cz/clanek/domaci-politika-cerne-stavby-na-pozemku-ministryne-mrazove-byly-odstraneny-323433",
+      "published_utc": "2026-12-20T11:26:51Z",
+      "title_raw": "Černé stavby na pozemku ministryně Mrázové byly odstraněny",
+      "lead_raw": "Černé stavby na pozemku ministryně pro místní rozvoj Zuzany Mrázové byly odstraněny. Vlastník dle slov mosteckého magistrátu stavby odstranil dobrovolně a nevyužil možnosti požádat o jejich dodatečné povolení.",
+      "fingerprint": "67410fe7f0dc91804ae5ddaf52bfa0693199ccefb3f3ead3f9ab777c8f8bdb36",
+      "id": "67410fe7f0dc91804ae5ddaf52bfa0693199ccefb3f3ead3f9ab777c8f8bdb36",
+      "title_en": "The black buildings on Minister Mraz's property have been removed.",
+      "lead_en": "The black buildings on the land of the Minister of Local Development Zuzana Mrazová were removed, according to the owner of the bridge building, the construction was removed voluntarily and did not use the opportunity to apply for additional permits.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 4,
+        "security": 0,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "Aktualne.cz",
+      "url": "https://magazin.aktualne.cz/bramborovy-salat-podle-prazskeho-hradu-prezident-pavel-sahl-po-neobvykle-ingredienci/r~aaa295c0ce1a0eb31406080ea2512b68",
+      "published_utc": "2026-12-20T11:20:00Z",
+      "title_raw": "Bramborový salát podle Pražského hradu. Prezident Pavel sáhl po neobvyklé ingredienci",
+      "lead_raw": "Patří do bramborového salátu chilli papričky? Prezidentu Petru Pavlovi zachutnaly.",
+      "fingerprint": "0193dab87048bb1170e6c7c24745a048de9495dbe5b2a41b5ab499ebe7251c29",
+      "id": "0193dab87048bb1170e6c7c24745a048de9495dbe5b2a41b5ab499ebe7251c29",
+      "title_en": "Potato salad according to Prague Castle.",
+      "lead_en": "Are chili peppers part of the potato salad?",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 4,
+        "security": 0,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "Seznam Zpravy",
+      "url": "https://www.seznamzpravy.cz/clanek/audio-podcast-vlevo-dole-ministr-zuna-jako-doktor-cvach-kazdemu-poradi-sam-vystrelit-neumi-323299",
+      "published_utc": "2026-12-20T11:00:00Z",
+      "title_raw": "Ministr Zůna jako doktor Cvach. Každému poradí, sám vystřelit neumí",
+      "lead_raw": "Kdo je nejslabším ministrem Babišovy vlády, která si tento týden připomíná rok existence? Favoritů je docela dost.",
+      "fingerprint": "19a2deb65de54f21f21134dd2043588395128be95bce417d0f008d1b65cd59a4",
+      "id": "19a2deb65de54f21f21134dd2043588395128be95bce417d0f008d1b65cd59a4",
+      "title_en": "Minister Zona as Dr. Cvach advises everyone not to shoot himself",
+      "lead_en": "Who's the weakest minister in Babiš's government, which is celebrating its centenary this week?",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 5,
+        "security": 0,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "Seznam Zpravy",
+      "url": "https://www.seznamzpravy.cz/clanek/domaci-politika-babis-v-pondeli-predstavi-koalici-pozmenovaci-navrh-k-poplatkum-za-ct-a-cro-323427",
+      "published_utc": "2026-12-20T10:09:32Z",
+      "title_raw": "Babiš v pondělí představí koalici pozměňovací návrh k poplatkům za ČT a ČRo",
+      "lead_raw": "Premiér Andrej Babiš v pondělí předloží koalici pozměňovací návrh ke zrušení televizních a rozhlasových poplatků. Co bude návrh obsahovat, premiér neupřesnil.",
+      "fingerprint": "633c331e20f1278205a1b36b265287312d4e0c4988927328ed059119a5d67756",
+      "id": "633c331e20f1278205a1b36b265287312d4e0c4988927328ed059119a5d67756",
+      "title_en": "Babiš will present to the coalition on Monday an amendment to the charges for the Czech Republic and the Czech Republic",
+      "lead_en": "Prime Minister Andrej Babiš will submit an amendment to the coalition on Monday to abolish television and radio charges.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 5,
+        "security": 0,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "Seznam Zpravy",
+      "url": "https://www.seznamzpravy.cz/clanek/zahranicni-americky-senat-schvalil-reformu-vysokoskolskeho-sportu-omezi-odmeny-sportovcum-323426",
+      "published_utc": "2026-12-20T09:11:21Z",
+      "title_raw": "Americký Senát schválil reformu vysokoškolského sportu, omezí odměny sportovcům",
+      "lead_raw": "Vysokoškolský sport v USA čeká zásadní reforma. Senát schválil zákon, který reguluje milionové odměny pro sportovce, omezuje střídání škol i odstupné trenérům.",
+      "fingerprint": "9b2e3b782e8a4033e7fbd23fbdf7d2f169d57a1113703c69006870a9dd046f24",
+      "id": "9b2e3b782e8a4033e7fbd23fbdf7d2f169d57a1113703c69006870a9dd046f24",
+      "title_en": "The U.S. Senate has passed a reform of college sports, restricting athlete bonuses.",
+      "lead_en": "The U.S. college sports industry is facing a major overhaul, with the Senate passing a bill regulating multi-million dollar athletic bonuses, restricting school alternations and retirement coaches.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 5,
+        "security": 0,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
     {
       "source": "Aktualne.cz",
       "url": "https://zpravy.aktualne.cz/domaci/neobvykli-hoste-u-prezidenta-pavel-na-prazskem-hrade-prijal-lidi-bez-domova/r~aaa290ce8ea56c944d40552b0ba3b622",

@@ -1,8 +1,133 @@
 {
-  "updated_at_utc": "2026-12-20T05:11:42Z",
+  "updated_at_utc": "2026-12-20T12:29:12Z",
   "topic": "politics",
-  "count": 23,
+  "count": 22,
   "articles": [
+    {
+      "source": "Seznam Zpravy",
+      "url": "https://www.seznamzpravy.cz/clanek/domaci-politika-cerne-stavby-na-pozemku-ministryne-mrazove-byly-odstraneny-323433",
+      "published_utc": "2026-12-20T11:26:51Z",
+      "title_raw": "Černé stavby na pozemku ministryně Mrázové byly odstraněny",
+      "lead_raw": "Černé stavby na pozemku ministryně pro místní rozvoj Zuzany Mrázové byly odstraněny. Vlastník dle slov mosteckého magistrátu stavby odstranil dobrovolně a nevyužil možnosti požádat o jejich dodatečné povolení.",
+      "fingerprint": "67410fe7f0dc91804ae5ddaf52bfa0693199ccefb3f3ead3f9ab777c8f8bdb36",
+      "id": "67410fe7f0dc91804ae5ddaf52bfa0693199ccefb3f3ead3f9ab777c8f8bdb36",
+      "title_en": "The black buildings on Minister Mraz's property have been removed.",
+      "lead_en": "The black buildings on the land of the Minister of Local Development Zuzana Mrazová were removed, according to the owner of the bridge building, the construction was removed voluntarily and did not use the opportunity to apply for additional permits.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 4,
+        "security": 0,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "Aktualne.cz",
+      "url": "https://magazin.aktualne.cz/bramborovy-salat-podle-prazskeho-hradu-prezident-pavel-sahl-po-neobvykle-ingredienci/r~aaa295c0ce1a0eb31406080ea2512b68",
+      "published_utc": "2026-12-20T11:20:00Z",
+      "title_raw": "Bramborový salát podle Pražského hradu. Prezident Pavel sáhl po neobvyklé ingredienci",
+      "lead_raw": "Patří do bramborového salátu chilli papričky? Prezidentu Petru Pavlovi zachutnaly.",
+      "fingerprint": "0193dab87048bb1170e6c7c24745a048de9495dbe5b2a41b5ab499ebe7251c29",
+      "id": "0193dab87048bb1170e6c7c24745a048de9495dbe5b2a41b5ab499ebe7251c29",
+      "title_en": "Potato salad according to Prague Castle.",
+      "lead_en": "Are chili peppers part of the potato salad?",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 4,
+        "security": 0,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "Seznam Zpravy",
+      "url": "https://www.seznamzpravy.cz/clanek/audio-podcast-vlevo-dole-ministr-zuna-jako-doktor-cvach-kazdemu-poradi-sam-vystrelit-neumi-323299",
+      "published_utc": "2026-12-20T11:00:00Z",
+      "title_raw": "Ministr Zůna jako doktor Cvach. Každému poradí, sám vystřelit neumí",
+      "lead_raw": "Kdo je nejslabším ministrem Babišovy vlády, která si tento týden připomíná rok existence? Favoritů je docela dost.",
+      "fingerprint": "19a2deb65de54f21f21134dd2043588395128be95bce417d0f008d1b65cd59a4",
+      "id": "19a2deb65de54f21f21134dd2043588395128be95bce417d0f008d1b65cd59a4",
+      "title_en": "Minister Zona as Dr. Cvach advises everyone not to shoot himself",
+      "lead_en": "Who's the weakest minister in Babiš's government, which is celebrating its centenary this week?",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 5,
+        "security": 0,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "Seznam Zpravy",
+      "url": "https://www.seznamzpravy.cz/clanek/domaci-politika-babis-v-pondeli-predstavi-koalici-pozmenovaci-navrh-k-poplatkum-za-ct-a-cro-323427",
+      "published_utc": "2026-12-20T10:09:32Z",
+      "title_raw": "Babiš v pondělí představí koalici pozměňovací návrh k poplatkům za ČT a ČRo",
+      "lead_raw": "Premiér Andrej Babiš v pondělí předloží koalici pozměňovací návrh ke zrušení televizních a rozhlasových poplatků. Co bude návrh obsahovat, premiér neupřesnil.",
+      "fingerprint": "633c331e20f1278205a1b36b265287312d4e0c4988927328ed059119a5d67756",
+      "id": "633c331e20f1278205a1b36b265287312d4e0c4988927328ed059119a5d67756",
+      "title_en": "Babiš will present to the coalition on Monday an amendment to the charges for the Czech Republic and the Czech Republic",
+      "lead_en": "Prime Minister Andrej Babiš will submit an amendment to the coalition on Monday to abolish television and radio charges.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 5,
+        "security": 0,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "Seznam Zpravy",
+      "url": "https://www.seznamzpravy.cz/clanek/zahranicni-americky-senat-schvalil-reformu-vysokoskolskeho-sportu-omezi-odmeny-sportovcum-323426",
+      "published_utc": "2026-12-20T09:11:21Z",
+      "title_raw": "Americký Senát schválil reformu vysokoškolského sportu, omezí odměny sportovcům",
+      "lead_raw": "Vysokoškolský sport v USA čeká zásadní reforma. Senát schválil zákon, který reguluje milionové odměny pro sportovce, omezuje střídání škol i odstupné trenérům.",
+      "fingerprint": "9b2e3b782e8a4033e7fbd23fbdf7d2f169d57a1113703c69006870a9dd046f24",
+      "id": "9b2e3b782e8a4033e7fbd23fbdf7d2f169d57a1113703c69006870a9dd046f24",
+      "title_en": "The U.S. Senate has passed a reform of college sports, restricting athlete bonuses.",
+      "lead_en": "The U.S. college sports industry is facing a major overhaul, with the Senate passing a bill regulating multi-million dollar athletic bonuses, restricting school alternations and retirement coaches.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 5,
+        "security": 0,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
     {
       "source": "Aktualne.cz",
       "url": "https://zpravy.aktualne.cz/domaci/neobvykli-hoste-u-prezidenta-pavel-na-prazskem-hrade-prijal-lidi-bez-domova/r~aaa290ce8ea56c944d40552b0ba3b622",
@@ -419,159 +544,6 @@
       "translation_status": "translated",
       "topic_scores": {
         "politics": 3,
-        "security": 0,
-        "foreign_affairs": 0
-      },
-      "topics": [
-        "politics"
-      ],
-      "primary_topic": "politics",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "iROZHLAS (Domestic)",
-      "url": "https://www.irozhlas.cz/zpravy-domov/obnoveni-systemu-vnitra-bude-trvat-az-mesice-utocnici-neziskali-citlive_2612180916_adn",
-      "published_utc": "2026-12-18T08:16:00Z",
-      "title_raw": "Obnovení systémů vnitra bude trvat až měsíce. Útočníci nezískali citlivé informace, uvedl Metnar",
-      "lead_raw": "Úplné obnovení vnitřních systémů ministerstva vnitra po kybernetickém útoku z minulého týdne bude trvat týdny až jednotky měsíců, řekl na pátečním jednání sněmovního bezpečnostního výboru ministr vnitra Lubomír Metnar (ANO). Od odborníků, kteří incident vyšetřují, nemá dosud Metnar informace o tom, že by se útočníci dostali k nějakým utajovaným či citlivým informacím.",
-      "fingerprint": "c90d554c740c70e28f193b2922c8a97984eaf863992e08af19238cd5abaa236d",
-      "id": "c90d554c740c70e28f193b2922c8a97984eaf863992e08af19238cd5abaa236d",
-      "title_en": "It will take months to restore internal systems, but the attackers have not received any sensitive information, Metnar said.",
-      "lead_en": "Full restoration of the Interior Ministry's internal systems after last week's cyberattack will take weeks to months, Interior Minister Lubomír Metnar (ANO) said at a Friday meeting of the House Security Committee.",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 3,
-        "security": 3,
-        "foreign_affairs": 0
-      },
-      "topics": [
-        "politics",
-        "security"
-      ],
-      "primary_topic": "politics",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "CT24",
-      "url": "https://ct24.ceskatelevize.cz/clanek/domaci/obnoveni-vnitrnich-systemu-vnitra-po-kyberutoku-potrva-tydny-az-mesice-uvedl-metnar-380585",
-      "published_utc": "2026-12-18T08:13:36Z",
-      "title_raw": "Obnovení vnitřních systémů vnitra po kyberútoku potrvá týdny až měsíce, uvedl Metnar",
-      "lead_raw": "Úplné obnovení vnitřních systémů ministerstva vnitra po kybernetickém útoku z minulého týdne bude trvat týdny až jednotky měsíců. Na jednání sněmovního bezpečnostního výboru to řekl ministr vnitra Lubomír Metnar (ANO).",
-      "fingerprint": "63689e0765626a0878ee7ec4f4d1a2eeaa633ce626aec6365fa7377f1ca75e66",
-      "id": "63689e0765626a0878ee7ec4f4d1a2eeaa633ce626aec6365fa7377f1ca75e66",
-      "title_en": "Restoring internal systems after a cyberattack will take weeks to months, Metnar said.",
-      "lead_en": "A full recovery of the Interior Ministry's internal systems after last week's cyberattack will take weeks to months, Interior Minister Lubomír Metnar (ANO) said at a parliamentary security committee meeting.",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 3,
-        "security": 6,
-        "foreign_affairs": 0
-      },
-      "topics": [
-        "security",
-        "politics"
-      ],
-      "primary_topic": "security",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "Aktualne.cz",
-      "url": "https://zpravy.aktualne.cz/domaci/obnova-systemu-po-utoku-potrva-tydny-az-mesice-rekl-metnar-vnitro-stavi-novou-sit/r~aaa293f67aa98e9be8ccb2b74ff03a71",
-      "published_utc": "2026-12-18T08:07:00Z",
-      "title_raw": "Obnova systémů po útoku potrvá týdny až měsíce, řekl Metnar. Vnitro staví novou síť",
-      "lead_raw": "Úplné obnovení vnitřních systémů ministerstva vnitra po kybernetickém útoku z minulého týdne bude trvat týdny až jednotky měsíců, řekl na pátečním jednání sněmovního bezpečnostního výboru ministr vnitra Lubomír Metnar (ANO). Od odborníků, kteří incident vyšetřují, nemá dosud Metnar informace o tom, že by se útočníci dostali k nějakým utajovaným či citlivým informacím.",
-      "fingerprint": "b8f82af4ad558cc02f4460e02c10aefa648247885ad336c5b28d0956292ce907",
-      "id": "b8f82af4ad558cc02f4460e02c10aefa648247885ad336c5b28d0956292ce907",
-      "title_en": "Rebuilding the systems after the attack will take weeks to months, Metnar said.",
-      "lead_en": "Full restoration of the Interior Ministry's internal systems after last week's cyberattack will take weeks to months, Interior Minister Lubomír Metnar (ANO) said at a Friday meeting of the House Security Committee.",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 3,
-        "security": 3,
-        "foreign_affairs": 0
-      },
-      "topics": [
-        "politics",
-        "security"
-      ],
-      "primary_topic": "politics",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "CT24",
-      "url": "https://ct24.ceskatelevize.cz/clanek/domaci/poslanci-budou-schvalovat-radu-predloh-ktere-vychazeji-z-unijnich-predpisu-380584",
-      "published_utc": "2026-12-18T08:00:30Z",
-      "title_raw": "Poslanci budou schvalovat řadu předloh, které vycházejí z unijních předpisů",
-      "lead_raw": "Sněmovna schválila novelu zákona o podnikání na kapitálovém trhu, malé a střední podniky tak na něj zřejmě získají snazší přístup. Zákonodárci se také vyslovili pro návrh zákona, který by zavedl dobrovolné skládání mistrovské zkoušky.",
-      "fingerprint": "778035db3080624e277dd41f565bfe70befe55e036f7c03beba8a598ede08222",
-      "id": "778035db3080624e277dd41f565bfe70befe55e036f7c03beba8a598ede08222",
-      "title_en": "MEPs will approve a number of proposals based on EU legislation",
-      "lead_en": "Parliament should approve on Friday a narrowing of the circle of Czech companies obliged to process reports on the environmental and social impacts of their business.",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 5,
-        "security": 0,
-        "foreign_affairs": 0
-      },
-      "topics": [
-        "politics"
-      ],
-      "primary_topic": "politics",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "Aktualne.cz",
-      "url": "https://zpravy.aktualne.cz/domaci/k-dalsimu-4-36-chybelo-malo-jak-vladni-vetsina-malem-skocila-na-chytak-piratu/r~aaa2970f0357955ca33bc10c0ed580ca",
-      "published_utc": "2026-12-18T07:28:00Z",
-      "title_raw": "Noční tragikomedie. Vládní poslanci v Lex Čapí hnízdo málem skočili na lep Pirátům",
-      "lead_raw": "Poslanecká sněmovna má za sebou další takřka neuvěřitelný příběh, který poslanci a poslankyně psali těsně před půlnocí ze čtvrtka na pátek. Už teď je přitom jasné, že se budou hádat o interpretaci toho, co se vlastně stalo.",
-      "fingerprint": "0057a462f4818c8a15dc1d14b871bd7549b46f55784a831e3ac247d72c3a5b20",
-      "id": "0057a462f4818c8a15dc1d14b871bd7549b46f55784a831e3ac247d72c3a5b20",
-      "title_en": "Nightly tragedy: government officials in the Lex Hat nest almost jumped on a leash on the Pirates",
-      "lead_en": "The House of Representatives has another almost incredible story behind it, which was written just before midnight Thursday to Friday by the members of the House of Representatives and it's clear now that they're going to argue about the interpretation of what really happened.",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 8,
-        "security": 0,
-        "foreign_affairs": 0
-      },
-      "topics": [
-        "politics"
-      ],
-      "primary_topic": "politics",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "iROZHLAS (Domestic)",
-      "url": "https://www.irozhlas.cz/zpravy-domov/stesti-preje-pripravenym-snahy-o-formuli-1-v-cesku-podporil-ministr-sportu-s_2612180700_mkm",
-      "published_utc": "2026-12-18T06:00:00Z",
-      "title_raw": "Štěstí přeje připraveným. Snahy o formuli 1 v Česku podpořil ministr sportu, s Autoklubem cílí na Brno",
-      "lead_raw": "Snaha uspořádat závody na Masarykově v okruhu v Brně získala podporu ministra sportu Borise Šťastného z Motoristů sobě. O hostování prestižního klání usiluje Autoklub České republiky.",
-      "fingerprint": "574917448735e40120d071ee64b03445dcd24de1d631ae30b4e7e7f1e91b661c",
-      "id": "574917448735e40120d071ee64b03445dcd24de1d631ae30b4e7e7f1e91b661c",
-      "title_en": "The Czech Minister of Sport has supported the efforts of Formula 1 with the Autoklub aiming for Brno.",
-      "lead_en": "Attempts to organize races at the Masarykov circuit in Brno received the support of the Minister of Sport Boris Šťastný z Motoristami.",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 4,
         "security": 0,
         "foreign_affairs": 0
       },
