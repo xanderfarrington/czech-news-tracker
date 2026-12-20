@@ -1,7 +1,7 @@
 {
-  "updated_at_utc": "2026-12-20T12:29:12Z",
+  "updated_at_utc": "2026-12-20T18:31:00Z",
   "topic": "foreign_affairs",
-  "count": 4,
+  "count": 1,
   "articles": [
     {
       "source": "Seznam Zpravy",
@@ -21,83 +21,6 @@
       },
       "topics": [
         "foreign_affairs"
-      ],
-      "primary_topic": "foreign_affairs",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "Aktualne.cz",
-      "url": "https://zpravy.aktualne.cz/domaci/jestrabka-z-nato-miri-na-obranu-macinka-ji-posila-do-resortu-kde-se-stretne-s-spd/r~aaa29b34a3f94a98a0f850739707ddb5",
-      "published_utc": "2026-12-18T16:17:00Z",
-      "title_raw": "Jestřábka z NATO míří na obranu. Macinka ji posílá do resortu, kde se střetne s SPD",
-      "lead_raw": "Má za sebou téměř dvě desetiletí v NATO, tvrdě vystupuje proti ruským hrozbám a zdůrazňuje nutnost plnění aliančních závazků. Diplomatka Tatjana Jakšičová míří do vedení ministerstva obrany jako náměstkyně na pokyn ministra zahraničí Petra Macinky (Motoristé).",
-      "fingerprint": "06271a84b2981f7383e65fa4c4fbed9d7c2a0385e2f2610f218d91f6de96c852",
-      "id": "06271a84b2981f7383e65fa4c4fbed9d7c2a0385e2f2610f218d91f6de96c852",
-      "title_en": "A NATO squirrel is heading for the defense, and the machine is sending it to the resort, where it will meet the SPD.",
-      "lead_en": "She has been a member of NATO for almost two decades, strongly opposed to Russian threats and stressed the need to fulfill alliance commitments.",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 2,
-        "security": 4,
-        "foreign_affairs": 5
-      },
-      "topics": [
-        "foreign_affairs",
-        "security"
-      ],
-      "primary_topic": "foreign_affairs",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "Aktualne.cz",
-      "url": "https://zpravy.aktualne.cz/zahranici/kontroverzni-nemecky-exkancler-skoncil-v-dozorci-rade-ruskeho-retezce-supermarketu/r~aaa29ed119f76fe16eddca69a522d673",
-      "published_utc": "2026-12-18T15:01:00Z",
-      "title_raw": "Kontroverzní německý exkancléř skončil v dozorčí radě ruského řetězce supermarketů",
-      "lead_raw": "Bývalý německý kancléř Gerhard Schröder v pátek odstoupil z dozorčí rady ruské sítě supermarketů Hyperglobus. Stalo se tak den poté, co Evropská unie v rámci nových sankcí zakázala svým občanům, aby se podíleli na vedení ruských společností, informovala agentura AFP.",
-      "fingerprint": "1336efab24b43298ddbc64121f019de3a86c6b589f17458f9f62d3e95706d143",
-      "id": "1336efab24b43298ddbc64121f019de3a86c6b589f17458f9f62d3e95706d143",
-      "title_en": "The controversial German ex-chancellor ended up on the board of directors of a Russian supermarket chain.",
-      "lead_en": "Former German Chancellor Gerhard Schröder resigned from the Supervisory Board of the Russian supermarket chain Hyperglobus on Friday, the day after the European Union banned its citizens from running Russian companies under new sanctions, AFP reported.",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 0,
-        "security": 0,
-        "foreign_affairs": 2
-      },
-      "topics": [
-        "foreign_affairs"
-      ],
-      "primary_topic": "foreign_affairs",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "iROZHLAS (Domestic)",
-      "url": "https://www.irozhlas.cz/zpravy-domov/ministerstvo-zahranici-podalo-trestni-oznameni-na-byvaleho-komisare-ucasti-na_2612181357_adn",
-      "published_utc": "2026-12-18T12:57:00Z",
-      "title_raw": "Ministerstvo zahraničí podalo trestní oznámení na bývalého komisaře účasti na Expo 2025 Sošku",
-      "lead_raw": "Ministerstvo zahraničí podalo trestní oznámení na bývalého generálního komisaře české účasti na světové výstavě Expo 2025 v Ósace Ondřeje Sošku. Uvedl to v pátek server Aktuálně.cz a ČTK to potvrdil mluvčí české diplomacie Adam Čörgő.",
-      "fingerprint": "6b33f57ddea2f7d2239340acdd415679a4e78581d5234207b820d827e8e1f400",
-      "id": "6b33f57ddea2f7d2239340acdd415679a4e78581d5234207b820d827e8e1f400",
-      "title_en": "The Ministry of Foreign Affairs has filed a criminal complaint against the former Commissioner of participation in Expo 2025 Sochi",
-      "lead_en": "The Ministry of Foreign Affairs filed a criminal complaint against the former Commissioner General of the Czech Republic's participation in the Expo 2025 World Exhibition in Osaka, Ondrej Sošku, the Aktuálně.cz server said on Friday, and ČTK confirmed this by Czech diplomacy spokesman Adam Čörgő.",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 4,
-        "security": 0,
-        "foreign_affairs": 5
-      },
-      "topics": [
-        "foreign_affairs",
-        "politics"
       ],
       "primary_topic": "foreign_affairs",
       "czech_related": true,
