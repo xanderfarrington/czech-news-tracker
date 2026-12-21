@@ -1,8 +1,439 @@
 {
-  "updated_at_utc": "2026-12-21T05:49:35Z",
+  "updated_at_utc": "2026-12-21T15:37:51Z",
   "topic": "politics",
-  "count": 14,
+  "count": 28,
   "articles": [
+    {
+      "source": "Seznam Zpravy",
+      "url": "https://www.seznamzpravy.cz/clanek/ekonomika-firmy-pokud-by-orlen-odesel-z-ceska-vlada-rada-rafinerie-koupi-rekl-babis-323532",
+      "published_utc": "2026-12-21T15:23:09Z",
+      "title_raw": "Pokud by Orlen odešel z Česka, vláda ráda rafinerie koupí, řekl Babiš",
+      "lead_raw": "Premiér Andrej Babiš neočekává, že by polská společnost Orlen Unipetrol v důsledku zavedení speciální daně na rafinérské marže opustila český trh. Pokud by k tomu došlo, vláda podle něj rafinerie ráda koupí.",
+      "fingerprint": "e56bdab7fff10b829fc0de3ba664af5a67a4c6eafbba8fcaf94709ad5060156a",
+      "id": "e56bdab7fff10b829fc0de3ba664af5a67a4c6eafbba8fcaf94709ad5060156a",
+      "title_en": "If Orlen left the Czech Republic, the government would like to buy the refinery, said Babiš.",
+      "lead_en": "Prime Minister Andrej Babiš does not expect the Polish company Orlen Unipetrol to leave the Czech market as a result of the introduction of a special tax on refinery margin.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 5,
+        "security": 0,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "Aktualne.cz",
+      "url": "https://zpravy.aktualne.cz/domaci/vlada-je-jako-slon-v-porcelanu-tvrdi-rakusan-opozice-kritizuje-odvolani-sefa-nukib/r~aaa295842c77da459b161eed6ad24ea4",
+      "published_utc": "2026-12-21T15:20:00Z",
+      "title_raw": "Vláda je jako slon v porcelánu, tvrdí Rakušan. Opozice kritizuje odvolání šéfa NÚKIB",
+      "lead_raw": "Opozice kritizuje pondělní rozhodnutí vlády odvolat ředitele Národního úřadu pro kybernetickou a informační bezpečnost (NÚKIB) Lukáše Kintra. Vláda podle ní jen hledá viníka.",
+      "fingerprint": "5a4af4091d3b39ec718e63287fa249b37180f4eba28497128e1d29f0642af62d",
+      "id": "5a4af4091d3b39ec718e63287fa249b37180f4eba28497128e1d29f0642af62d",
+      "title_en": "The government is like an elephant in the porcelain, says the Austrian.",
+      "lead_en": "The opposition has criticized the government's decision on Monday to dismiss the director of the National Office for Cyber and Information Security (NÚKIB) Lukáš Kintra, saying the government is only looking for a culprit.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 8,
+        "security": 6,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics",
+        "security"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "Seznam Zpravy",
+      "url": "https://www.seznamzpravy.cz/clanek/domaci-politika-babis-naznacil-jak-zmeni-financovani-ct-a-rozhlasu-o-navrhu-jedna-koalice-323486",
+      "published_utc": "2026-12-21T15:11:09Z",
+      "title_raw": "Babiš naznačil, jak změní financování ČT a rozhlasu. O návrhu jedná koalice",
+      "lead_raw": "Pevná částka a inflační doložka ve výši šesti procent. Premiér Andrej Babiš nastínil, jak chce reformovat financování České televize a Českého rozhlasu.",
+      "fingerprint": "82587d53746929dd1f5578fdc46c319906c0f47e8c7e5bbe3deb42bea2e13094",
+      "id": "82587d53746929dd1f5578fdc46c319906c0f47e8c7e5bbe3deb42bea2e13094",
+      "title_en": "The grandmother has suggested how to change the funding of CTV and radio.",
+      "lead_en": "Prime Minister Andrej Babiš has outlined how he wants to reform the financing of Czech TV and Czech Radio.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 4,
+        "security": 0,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "CT24",
+      "url": "https://ct24.ceskatelevize.cz/clanek/domaci/ct-a-cro-budou-financovane-pevnou-castkou-upravovanou-o-inflaci-tvrdi-babis-380660",
+      "published_utc": "2026-12-21T15:10:18Z",
+      "title_raw": "ČT a ČRo budou financované pevnou částkou upravovanou o inflaci, tvrdí Babiš",
+      "lead_raw": "Veřejnoprávní Česká televize (ČT) a Český rozhlas (ČRo) mají být podle premiéra Andreje Babiše (ANO) financované pevnou roční částkou, která bude upravovaná o inflaci, pokud dosáhne kumulovaně šesti procent. Počítá s tím pozměňovací návrh k zákonu o financování ČT a ČRo, který chce premiér během pondělí představit koaličním partnerům.",
+      "fingerprint": "8704a388aadea78ddf686aa713a3588f8a0f35ec44b0c7318807681e5e54adbd",
+      "id": "8704a388aadea78ddf686aa713a3588f8a0f35ec44b0c7318807681e5e54adbd",
+      "title_en": "The Czech Republic and the Czech Republic will be financed by a fixed amount adjusted for inflation, says Babiš",
+      "lead_en": "According to Prime Minister Andrej Babiš (ANO), public-law Czech Television (ČT) and Czech Radio (ČRO) are to be financed by a fixed annual amount, which will be adjusted for inflation if it reaches a cumulative six percent.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 3,
+        "security": 0,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "iROZHLAS (Domestic)",
+      "url": "https://www.irozhlas.cz/zpravy-domov/armada-poridi-novy-letoun-pro-prepravu-ustavnich-cinitelu-jeho-nakup-schvalila_2612211541_jor",
+      "published_utc": "2026-12-21T15:05:00Z",
+      "title_raw": "Armáda pořídí nový letoun pro přepravu ústavních činitelů, jeho nákup schválila vláda",
+      "lead_raw": "Záměr na pořízení nového dopravního letounu L-410 NG, který má sloužit zejména k přepravě ústavních činitelů na cestách po Evropě, v pondělí schválila vláda. Premiér Andrej Babiš (ANO) po jednání kabinetu uvedl, že současná kapacita vládní letky není dostatečná.",
+      "fingerprint": "b53890b455b0cecdd6b23f12e9d24744ec42e30c437c23a770c314dc70cd5a63",
+      "id": "b53890b455b0cecdd6b23f12e9d24744ec42e30c437c23a770c314dc70cd5a63",
+      "title_en": "The army will buy a new aircraft for the transport of constitutional officers, its purchase approved by the government",
+      "lead_en": "On Monday, the Government approved the purchase of a new L-410 NG transport aircraft, which is to be used mainly for the transport of constitutional officers on European routes.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 10,
+        "security": 3,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics",
+        "security"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "Aktualne.cz",
+      "url": "https://zpravy.aktualne.cz/domaci/prezidentska-volba-ano-sleduje-jiny-cil-babis-se-vyjadril-i-ke-svobodovi/r~aaa29ae8ae0c657a1fa4d99fc68892ae",
+      "published_utc": "2026-12-21T15:04:00Z",
+      "title_raw": "Prezidentská volba? ANO sleduje jiný cíl. Babiš se vyjádřil i ke Svobodovi",
+      "lead_raw": "V lednu 2028 budou Češi opět volit prezidenta. Ten současný Petr Pavel zatím svoji obhajobu nepotvrdil.",
+      "fingerprint": "69009ffba91566c0a08de28da97b72bed9848fd8a2700eac6edf9cea130b8e44",
+      "id": "69009ffba91566c0a08de28da97b72bed9848fd8a2700eac6edf9cea130b8e44",
+      "title_en": "Grandma has also spoken out against freedom.",
+      "lead_en": "In January 2028, the Czechs will elect a new president, but the current Petr Pavel has not yet confirmed his defense.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 7,
+        "security": 0,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "Seznam Zpravy",
+      "url": "https://www.seznamzpravy.cz/clanek/audio-podcast-stastny-podcast-stastny-podcast-cas-pochvalit-vladu-nasli-jsme-nejlepsi-ministry-323435",
+      "published_utc": "2026-12-21T15:00:00Z",
+      "title_raw": "Šťastný podcast: Čas pochválit vládu. Našli jsme nejlepší ministry",
+      "lead_raw": "Pryč s obvyklým cynismem, je čas otevřít svá srdce a konečně pochválit vládu Andreje Babiše. Šťastný podcast ve složení Šídlo–Povolná–Lasák přináší tři zcela rozličné nominace na „ministra roku“.",
+      "fingerprint": "a5d12f5238e672c6a5b2162de028c524c89af17fee44e995fb162e338606f526",
+      "id": "a5d12f5238e672c6a5b2162de028c524c89af17fee44e995fb162e338606f526",
+      "title_en": "Happy podcast: Time to praise the government.",
+      "lead_en": "Despite the usual cynicism, it's time to open our hearts and finally praise the government of Andrey Babiš.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 8,
+        "security": 0,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "Aktualne.cz",
+      "url": "https://zpravy.aktualne.cz/domaci/vlada-posunula-stavbu-nove-nemocnice-pozemek-na-vinohradech-prevedla-pod-armadu/r~aaa299ca851044703d64b366590ce525",
+      "published_utc": "2026-12-21T14:28:00Z",
+      "title_raw": "Stavba supernemocnice začne ještě do voleb, uvedl Babiš. Pozemek převede pod armádu",
+      "lead_raw": "Stavba nové nemocnice v Praze by měla začít ještě v tomto volebním období. Vláda v pondělí schválila převod pozemku ve Fakultní nemocnici Královské Vinohrady (FNKV) pod ministerstvo obrany.",
+      "fingerprint": "3cc625db7289a9179c2886f91ef10f1a792cd7b8e298cc2b1afcf2502abc2a20",
+      "id": "3cc625db7289a9179c2886f91ef10f1a792cd7b8e298cc2b1afcf2502abc2a20",
+      "title_en": "The construction of the super hospital will begin before the election, Grandma said.",
+      "lead_en": "Construction of a new hospital in Prague is expected to begin this election period, and the government on Monday approved the transfer of land in the Faculty Hospital of the Royal Vineyard (FNKV) to the Ministry of Defence.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 6,
+        "security": 5,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics",
+        "security"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "iROZHLAS (Domestic)",
+      "url": "https://www.irozhlas.cz/zpravy-domov/macinka-chce-hned-dvojite-zpoplatnit-dotazy-uradum-pres-stosestku-zmenu_2612211521_jgr",
+      "published_utc": "2026-12-21T14:21:00Z",
+      "title_raw": "Macinka chce hned dvojitě zpoplatnit dotazy úřadům přes ‚stošestku‘. Změnu ‚infozákona‘ nese na koalici",
+      "lead_raw": "Zákon o svobodném přístupu k informacím by se mohl dočkat změny. Jak zjistil web iROZHLAS.cz, vicepremiér Petr Macinka (Motoristé) chce zpoplatnit nejen vypracování odpovědí na dotazy veřejnosti i novinářů.",
+      "fingerprint": "68fa218d68015d912f44ab720618158e2ea31e34df48331614abe6ba7cf278e3",
+      "id": "68fa218d68015d912f44ab720618158e2ea31e34df48331614abe6ba7cf278e3",
+      "title_en": "Macinka wants to double the fees to the authorities right now.",
+      "lead_en": "According to the website iROZHLAS.cz, Deputy Prime Minister Petr Macinka (Motorists) wants to charge not only the preparation of answers to questions from the public but also journalists.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 4,
+        "security": 0,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "Aktualne.cz",
+      "url": "https://zpravy.aktualne.cz/zahranici/americky-senat-zprisnil-cestu-cipu-do-ciny-o-navrhu-rozhodne-snemovna/r~aaa29c03fbd9e12138eec8653ba6e9b4",
+      "published_utc": "2026-12-21T13:45:00Z",
+      "title_raw": "Americký Senát zpřísnil cestu čipů do Číny, o návrhu rozhodne Sněmovna",
+      "lead_raw": "Americký Senát v neděli schválil návrh na nová vývozní omezení. Stalo se tak v době, kdy zákonodárci čelili tlaku, aby omezili přístup Číny k citlivým americkým technologiím, jako jsou pokročilé čipy pro umělou inteligenci (AI), píší tiskové agentury.",
+      "fingerprint": "6c22fff8be930dde9a056a8bb39678971f3c63871cff342ebbcb5281d38688db",
+      "id": "6c22fff8be930dde9a056a8bb39678971f3c63871cff342ebbcb5281d38688db",
+      "title_en": "The U.S. Senate has tightened the road for chips to China.",
+      "lead_en": "The U.S. Senate approved a new export ban on Sunday, at a time when lawmakers were under pressure to restrict China's access to sensitive U.S. technology, such as advanced AI chips, news agencies reported.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 8,
+        "security": 0,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "iROZHLAS (Domestic)",
+      "url": "https://www.irozhlas.cz/zpravy-domov/kintr-nukib-babis-vlada-odvolani-kyberurad-kyberutok-vnitro_2612211440_ako",
+      "published_utc": "2026-12-21T13:40:00Z",
+      "title_raw": "Babišova vláda odvolala šéfa kyberúřadu Kintra. Premiér ho dříve zkritizoval, že neplní svoji roli",
+      "lead_raw": "Vláda v pondělí odvolala šéfa Národního úřadu pro kybernetickou a informační bezpečnost Lukáše Kintra. Úřad převezme dosavadní náměstek Tomáš Krejčí.",
+      "fingerprint": "4a08effa4fa9e9b823fefcd2f675178e230072000e65599706f2de6303aab84b",
+      "id": "4a08effa4fa9e9b823fefcd2f675178e230072000e65599706f2de6303aab84b",
+      "title_en": "Babiš's government has fired the head of Kintra's cyber office, which the prime minister has previously criticized for failing to fulfill his role.",
+      "lead_en": "The government on Monday dismissed the head of the National Office for Cyber and Information Security, Lukasz Kintra, who will take over from the current deputy Tomáš Krejči.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 7,
+        "security": 2,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "Aktualne.cz",
+      "url": "https://zpravy.aktualne.cz/domaci/babisova-vlada-odvolala-sefa-nukib-premier-ho-kritizoval-kvuli-kyberutoku/r~aaa29128f05ca134e6f30a1ccc753fb5",
+      "published_utc": "2026-12-21T13:37:00Z",
+      "title_raw": "Babiš odvolal šéfa NÚKIB. Počty kyberútoků výrazně rostou, škody bude hasit i armáda",
+      "lead_raw": "Vláda odvolala ředitele Národního úřadu pro kybernetickou a informační bezpečnost (NÚKIB) Lukáše Kintra. Premiér Andrej Babiš (ANO) před týdnem práci NÚKIB kritizoval v souvislosti s kybernetickým útokem na ministerstvo vnitra.",
+      "fingerprint": "2822be85fd9ba6cf6a4e9c77158edb7add70f8b63a8428341fabd2ba0691ca36",
+      "id": "2822be85fd9ba6cf6a4e9c77158edb7add70f8b63a8428341fabd2ba0691ca36",
+      "title_en": "Your grandmother has dismissed the head of the NUKIB, the number of cyberattacks is rising sharply, the damage will be extinguished by the military",
+      "lead_en": "The government has dismissed the Director of the National Office for Cyber and Information Security (NÚKIB) Lukáš Kintra. Prime Minister Andrej Babiš (ANO) criticised the NÚKIB's work a week ago in connection with a cyber attack on the Ministry of Interior.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 3,
+        "security": 12,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "security",
+        "politics"
+      ],
+      "primary_topic": "security",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "CT24",
+      "url": "https://ct24.ceskatelevize.cz/clanek/domaci/vlada-odvolala-sefa-nukibu-kintra-pisi-seznam-zpravy-380656",
+      "published_utc": "2026-12-21T13:04:49Z",
+      "title_raw": "Vláda odvolala šéfa NÚKIBu Kintra, schválila pomoc vojáků po kyberútoku",
+      "lead_raw": "Vláda Andreje Babiše (ANO) odvolala ředitele Národního úřadu pro kybernetickou a informační bezpečnost (NÚKIB) Lukáše Kintra. Informaci, kterou původně přinesly Seznam Zprávy, potvrdil premiér.",
+      "fingerprint": "78b5a998b30427fc3ec7a344caddbb12b5d6b5b03741775101fa6f0f18a0a797",
+      "id": "78b5a998b30427fc3ec7a344caddbb12b5d6b5b03741775101fa6f0f18a0a797",
+      "title_en": "The government has dismissed Chief NUKIB Kintra, approved military assistance after the cyberattack",
+      "lead_en": "The Government of Andrej Babiš (ANO) has dismissed the Director of the National Office for Cyber and Information Security (NÚKIB) Lukáš Kintra.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 5,
+        "security": 12,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "security",
+        "politics"
+      ],
+      "primary_topic": "security",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "Seznam Zpravy",
+      "url": "https://www.seznamzpravy.cz/clanek/domaci-politika-vlada-odvolala-sefa-nukib-lukase-kintra-323516",
+      "published_utc": "2026-12-21T12:46:01Z",
+      "title_raw": "Vláda odvolala šéfa NÚKIB Lukáše Kintra",
+      "lead_raw": "Vláda Andreje Babiše (ANO) odvolala ředitele Národního úřadu pro kybernetickou a informační bezpečnost Lukáše Kintra. Instituci dočasně povede náměstek Tomáš Krejčí.",
+      "fingerprint": "1db41f962e11fff6f3b71aecd62d74041debf38289e313ae019be516822b6190",
+      "id": "1db41f962e11fff6f3b71aecd62d74041debf38289e313ae019be516822b6190",
+      "title_en": "The government has dismissed NUKIB Chief Lukash Kintra",
+      "lead_en": "The Government of Andrej Babiš (ANO) has dismissed the Director of the National Office for Cyber and Information Security Lukáš Kintra, who will be temporarily headed by Deputy Tomáš Krejči.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 4,
+        "security": 5,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "security",
+        "politics"
+      ],
+      "primary_topic": "security",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "Seznam Zpravy",
+      "url": "https://www.seznamzpravy.cz/clanek/audio-podcast-dobrovsky-sidlo-dobrovsky-sidlo-jak-dlouho-to-muze-jeste-babis-vydrzet-a-co-bude-pak-323469",
+      "published_utc": "2026-12-21T12:40:00Z",
+      "title_raw": "Dobrovský & Šídlo: Jak dlouho to může ještě Babiš vydržet? A co bude pak?",
+      "lead_raw": "V době příštích sněmovních voleb bude Andreji Babišovi 75 let. Může to ale čím dál unavenější premiér ještě vůbec vydržet?",
+      "fingerprint": "b3a4c7120e9deff443a39e7c1779020aafdbff36ae8823015080f2ab30f30cf8",
+      "id": "b3a4c7120e9deff443a39e7c1779020aafdbff36ae8823015080f2ab30f30cf8",
+      "title_en": "How much longer can Grandma hold out?",
+      "lead_en": "At the time of the next parliamentary election, Andrey Babis will be 75 years old, but can an increasingly weary prime minister still hold out?",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 3,
+        "security": 0,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "Aktualne.cz",
+      "url": "https://zpravy.aktualne.cz/ekonomika/auto/elektromobilita/novinky-z-trhu/nemecka-vlada-dotuje-cinske-elektromobily-podpora-ale-ve-velkem-pomaha-i-cesku/r~aaa29d096e754e4cc3d14809299a063d",
+      "published_utc": "2026-12-21T11:41:00Z",
+      "title_raw": "Německá vláda dotuje čínské elektromobily. Podpora ale ve velkém pomáhá i Česku",
+      "lead_raw": "Němci od začátku letošního roku štědře podporují nákup nového elektromobilu nebo plug-in hybridu. A podle aktuálních statistik z toho významně těží i český autoprůmysl.",
+      "fingerprint": "0bc503a5413d0c258bd4899f3c0f031ee97c8252909c0947eb9bfac94e7f9890",
+      "id": "0bc503a5413d0c258bd4899f3c0f031ee97c8252909c0947eb9bfac94e7f9890",
+      "title_en": "The German government is subsidizing Chinese electric cars.",
+      "lead_en": "Since the beginning of this year, the Germans have generously supported the purchase of a new electric car or plug-in hybrid.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 3,
+        "security": 0,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "Aktualne.cz",
+      "url": "https://zpravy.aktualne.cz/domaci/vetsi-trable-nez-s-jancurou-leo-express-pred-vanoci-omezuje-spoje-jinam-posila-autobusy/r~aaa29f533d5a0cf10fe2616f4e263062",
+      "published_utc": "2026-12-21T10:38:00Z",
+      "title_raw": "Potíže Leo Expressu rozzuřily ministra. Naznačil, jak může proti dopravci postupovat",
+      "lead_raw": "První týden provozu podle nového jízdního řádu ukázal, že největší problém překreslené české železnice se jmenuje Ex36. Tedy linka mezi Prahou, Domažlicemi a Mnichovem.",
+      "fingerprint": "158eb3078594e17b737031a0fd28cce7d50751704f28b7884a4d893db4b4b553",
+      "id": "158eb3078594e17b737031a0fd28cce7d50751704f28b7884a4d893db4b4b553",
+      "title_en": "Leo Express's troubles have angered the minister, and he has indicated how he can act against the carrier.",
+      "lead_en": "The first week of operation under the new rules showed that the biggest problem of the overdrawn Czech railway was the Ex36, i.e. the line between Prague, Domažlice and Munich.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 3,
+        "security": 0,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
     {
       "source": "Aktualne.cz",
       "url": "https://zpravy.aktualne.cz/domaci/kolika-ministrum-pomaha-babis-s-jejich-praci-je-jich-hned-nekolik/r~aaa2996e1fcba940ee5411a903efe532",
@@ -272,81 +703,6 @@
       "topics": [
         "politics",
         "security"
-      ],
-      "primary_topic": "politics",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "iROZHLAS (Domestic)",
-      "url": "https://www.irozhlas.cz/zpravy-domov/za-znasilneni-uz-nemaji-padat-podminky-ministerstvo-spravedlnosti-chysta_2612191230_vaa",
-      "published_utc": "2026-12-19T11:30:00Z",
-      "title_raw": "Za znásilnění už nemají padat podmínky. Ministerstvo spravedlnosti chystá zpřísnění trestů",
-      "lead_raw": "Podmínky za znásilnění by už podle chystaného návrhu ministerstva spravedlnosti padat neměly. Další změnu trestního zákoníku připravuje ministr Jeroným Tejc za ANO.",
-      "fingerprint": "7a15bc7177e4fb0e36690dae4879bf286595fb2aa1591d17a5d543125f3caaf5",
-      "id": "7a15bc7177e4fb0e36690dae4879bf286595fb2aa1591d17a5d543125f3caaf5",
-      "title_en": "There are no longer any conditions for rape.",
-      "lead_en": "The conditions for rape should no longer be dropped, according to a draft proposal from the Ministry of Justice.",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 6,
-        "security": 0,
-        "foreign_affairs": 0
-      },
-      "topics": [
-        "politics"
-      ],
-      "primary_topic": "politics",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "Seznam Zpravy",
-      "url": "https://www.seznamzpravy.cz/clanek/porady-stastne-pondeli-jindricha-sidla-11-sezona-cesko-2026-skripnete-opozici-zada-chartista-323333",
-      "published_utc": "2026-12-19T09:30:00Z",
-      "title_raw": "Šťastné slovo: Česko 2026: Skřípněte opozici, žádá chartista",
-      "lead_raw": "Pohled na nový český establishment není úplně povzbudivý. Nejde ale jen o aktuální politickou elitu, ale taky o celý ekosystém, který ji obklopuje.",
-      "fingerprint": "36443e28dc8edd290e7d2b047b304ee27ad856e991e88c821c8631189008d3da",
-      "id": "36443e28dc8edd290e7d2b047b304ee27ad856e991e88c821c8631189008d3da",
-      "title_en": "Happy Word: Czech Republic 2026: Scream the opposition, calls the Chartist",
-      "lead_en": "Looking at the new Czech establishment is not entirely encouraging, but it's not just the current political elite, but the entire ecosystem that surrounds it.",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 4,
-        "security": 0,
-        "foreign_affairs": 0
-      },
-      "topics": [
-        "politics"
-      ],
-      "primary_topic": "politics",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "iROZHLAS (Domestic)",
-      "url": "https://www.irozhlas.cz/zpravy-domov/kauza-bereta-smeruje-k-ustavnimu-soudu-prectete-si-proc-jeji-akteri-uz-drive_2612190700_pik",
-      "published_utc": "2026-12-19T06:00:00Z",
-      "title_raw": "Kauza Bereta směřuje k Ústavnímu soudu. Přečtěte si, proč její aktéři už dříve neuspěli s dovoláním",
-      "lead_raw": "V polovině prosince podali hlavní aktéři kauzy Bereta, exžalobkyně Dagmar Máchová a soukromý detektiv Igor Gáborík, ústavní stížnost. Chtějí se tak ještě pokusit zvrátit deset let trvající kauzu, ve které je soudy opakovaně odsoudily za vynášení informací z trestních spisů.",
-      "fingerprint": "c1cfd1525aa250004fc30c524e95a6c8fd71e03b5b41fc540f21598638bcaf34",
-      "id": "c1cfd1525aa250004fc30c524e95a6c8fd71e03b5b41fc540f21598638bcaf34",
-      "title_en": "Beretta's case is headed to the Constitutional Court.",
-      "lead_en": "In mid-December, the main actors in Beret's case, former prosecutor Dagmar Máchová and private investigator Igor Gaborík, filed a constitutional complaint in an attempt to reverse a ten-year-long case in which the courts have repeatedly convicted them of extracting information from criminal records.",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 4,
-        "security": 0,
-        "foreign_affairs": 0
-      },
-      "topics": [
-        "politics"
       ],
       "primary_topic": "politics",
       "czech_related": true,
