@@ -1,7 +1,82 @@
 {
-  "updated_at_utc": "2026-12-20T23:39:06Z",
-  "count": 552,
+  "updated_at_utc": "2026-12-21T05:49:35Z",
+  "count": 555,
   "articles": [
+    {
+      "source": "Aktualne.cz",
+      "url": "https://zpravy.aktualne.cz/ekonomika/je-to-cista-zavist-proc-chce-babis-zdanit-zbrojare-vysvetluje-pojar/r~aaa29c08939b8b52b6edfccf94a18ba5",
+      "published_utc": "2026-12-21T04:30:00Z",
+      "title_raw": "„Je to čistá závist.“ Proč chce Babiš zdanit zbrojaře, vysvětluje Pojar",
+      "lead_raw": "Andrej Babiš se podíval na žebříček nejbohatších Čechů, uviděl na něm zbrojaře a začal jim závidět. Tak si plán vlády zavést sektorovou daň na obranný průmysl vysvětluje bývalý národní bezpečnostní poradce Tomáš Pojar.",
+      "fingerprint": "90d34b5f0274dde78c08d3eea0afbe8e58f84c432630a10ec57cb20eadcc748f",
+      "id": "90d34b5f0274dde78c08d3eea0afbe8e58f84c432630a10ec57cb20eadcc748f",
+      "title_en": "It's pure jealousy. Why Grandma wants to tax the armoury, Pojar explains.",
+      "lead_en": "Andrej Babiš looked up the ladder of the richest Czechs, saw armormen on it, and became jealous of them.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 1,
+        "security": 3,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "security"
+      ],
+      "primary_topic": "security",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "Aktualne.cz",
+      "url": "https://zpravy.aktualne.cz/domaci/kolika-ministrum-pomaha-babis-s-jejich-praci-je-jich-hned-nekolik/r~aaa2996e1fcba940ee5411a903efe532",
+      "published_utc": "2026-12-21T04:30:00Z",
+      "title_raw": "Kolika ministrům „pomáhá\" Babiš s jejich prací? Je jich hned několik",
+      "lead_raw": "Jestliže má Andreje Babiš u svého jména post předsedy vlády, není to úplně přesné. Z ročního fungování kabinetu je zřejmé, že je tak trochu i ministrem kultury, ministrem obrany i ministrem práce a sociálních věcí - a občas i ministrem zdravotnictví a školství.",
+      "fingerprint": "d26098c4afce31ce150a376b0a3b680892fd6fa6f3a8310d438c129be4d28adf",
+      "id": "d26098c4afce31ce150a376b0a3b680892fd6fa6f3a8310d438c129be4d28adf",
+      "title_en": "How many ministers does Grandma help with their work?",
+      "lead_en": "If Andreja Babiš has a prime minister's post in his name, it's not entirely accurate, but it's clear from the cabinet's yearly functioning that he's a bit like the minister of culture, the minister of defense and the minister of labour and social affairs - and sometimes the minister of health and education.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 6,
+        "security": 1,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "iROZHLAS (Domestic)",
+      "url": "https://www.irozhlas.cz/zpravy-domov/sokolove-prodali-vlastni-sokolovnu-i-s-arealem-aby-meli-na-provoz-na-obchodu_2612210500_pik",
+      "published_utc": "2026-12-21T04:00:00Z",
+      "title_raw": "Sokolové prodali vlastní sokolovnu i s areálem, aby měli na provoz. Na obchodu vydělala místní politička",
+      "lead_raw": "Kačičtí sokolové se dostali před lety do finančních obtíží, a tak se dohodli na prodeji své sokolovny a přilehlých pozemků obci. Současně s tím ale převedli část parcely za 600 tisíc korun tamní místostarostce, která vše obratem zhodnotila.",
+      "fingerprint": "86728dbc4214631becb2b9f0009a1f759339525fe1d486f0db1600a96a422102",
+      "id": "86728dbc4214631becb2b9f0009a1f759339525fe1d486f0db1600a96a422102",
+      "title_en": "The falcons sold their own falconry and land to run the business.",
+      "lead_en": "Years ago, the duck falcons ran into financial difficulties, and they agreed to sell their falconery and adjacent land to the municipality, but at the same time, they transferred part of the plot to a local alderman for 600,000 crowns, who valued it in turn.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 3,
+        "security": 0,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
     {
       "source": "Aktualne.cz",
       "url": "https://zpravy.aktualne.cz/domaci/zvitezi-pavel-nad-babisem-uz-se-vi-kdy-by-mohlo-byt-jasno-o-traskave-zalobe-z-hradu/r~aaa29eee28d47c0ae6c28d8c0af5eb16",

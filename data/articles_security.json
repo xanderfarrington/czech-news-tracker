@@ -1,8 +1,33 @@
 {
-  "updated_at_utc": "2026-12-20T23:39:06Z",
+  "updated_at_utc": "2026-12-21T05:49:35Z",
   "topic": "security",
-  "count": 2,
+  "count": 3,
   "articles": [
+    {
+      "source": "Aktualne.cz",
+      "url": "https://zpravy.aktualne.cz/ekonomika/je-to-cista-zavist-proc-chce-babis-zdanit-zbrojare-vysvetluje-pojar/r~aaa29c08939b8b52b6edfccf94a18ba5",
+      "published_utc": "2026-12-21T04:30:00Z",
+      "title_raw": "„Je to čistá závist.“ Proč chce Babiš zdanit zbrojaře, vysvětluje Pojar",
+      "lead_raw": "Andrej Babiš se podíval na žebříček nejbohatších Čechů, uviděl na něm zbrojaře a začal jim závidět. Tak si plán vlády zavést sektorovou daň na obranný průmysl vysvětluje bývalý národní bezpečnostní poradce Tomáš Pojar.",
+      "fingerprint": "90d34b5f0274dde78c08d3eea0afbe8e58f84c432630a10ec57cb20eadcc748f",
+      "id": "90d34b5f0274dde78c08d3eea0afbe8e58f84c432630a10ec57cb20eadcc748f",
+      "title_en": "It's pure jealousy. Why Grandma wants to tax the armoury, Pojar explains.",
+      "lead_en": "Andrej Babiš looked up the ladder of the richest Czechs, saw armormen on it, and became jealous of them.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 1,
+        "security": 3,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "security"
+      ],
+      "primary_topic": "security",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
     {
       "source": "iROZHLAS (Domestic)",
       "url": "https://www.irozhlas.cz/zpravy-domov/poruchy-uz-stacily-obrana-kupuje-letadlo-pro-vladu-a-prezidenta-o-stroj-se_2612200500_hrk",
