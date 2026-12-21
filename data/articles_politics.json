@@ -1,8 +1,109 @@
 {
-  "updated_at_utc": "2026-12-21T15:37:51Z",
+  "updated_at_utc": "2026-12-21T23:06:07Z",
   "topic": "politics",
-  "count": 28,
+  "count": 32,
   "articles": [
+    {
+      "source": "iROZHLAS (Domestic)",
+      "url": "https://www.irozhlas.cz/zpravy-domov/politicka-prace-je-neskutecne-tvrda-lipavsky-konci-ve-vysoke-politice-prejde-do_2612212105_jor",
+      "published_utc": "2026-12-21T20:05:00Z",
+      "title_raw": "‚Politická práce je neskutečně tvrdá.‘ Lipavský končí ve vysoké politice, přejde do soukromé sféry",
+      "lead_raw": "Poslanec za ODS a bývalý ministr zahraničí Jan Lipavský na začátku roku 2027 skončí ve vysoké politice a přejde do soukromé sféry. Zároveň vstoupí do ODS.",
+      "fingerprint": "d44c51a6d16a49c1e6441d14a855e7c21a6ebf6d5ccaf5f2e8341af662a27624",
+      "id": "d44c51a6d16a49c1e6441d14a855e7c21a6ebf6d5ccaf5f2e8341af662a27624",
+      "title_en": "Political work is incredibly hard. Lipawski ends up in high politics, moves into the private sphere.",
+      "lead_en": "Member for the SDG and former Foreign Minister Jan Lipavsky will end up in high-level politics at the beginning of 2027 and move into the private sector.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 5,
+        "security": 0,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "Seznam Zpravy",
+      "url": "https://www.seznamzpravy.cz/clanek/domaci-politika-exministr-lipavsky-konci-ve-vrcholne-politice-zaroven-vstoupil-do-ods-323549",
+      "published_utc": "2026-12-21T18:59:56Z",
+      "title_raw": "Exministr Lipavský končí ve vrcholné politice. Zároveň vstoupil do ODS",
+      "lead_raw": "Bývalý ministr zahraničí ve vládě Petra Fialy Jan Lipavský oznámil, že na konci roku skončí ve vrcholné politice. Na začátku příštího roku se vzdá i mandátu poslance.",
+      "fingerprint": "e97f0b42eba70b5ff50c01729c43517c9a3431e458815990537ad37823741ff6",
+      "id": "e97f0b42eba70b5ff50c01729c43517c9a3431e458815990537ad37823741ff6",
+      "title_en": "Prime Minister Lipavsky ends up in top politics.",
+      "lead_en": "Former Minister of Foreign Affairs in the government of Peter Fialy Jan Lipavsky announced that he will end up in top politics at the end of the year.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 3,
+        "security": 0,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "iROZHLAS (Domestic)",
+      "url": "https://www.irozhlas.cz/zpravy-domov/na-nedostatecne-oddelene-site-vnitra-jsem-ministry-upozornoval-rika-odvolany_2612211814_jor",
+      "published_utc": "2026-12-21T18:14:00Z",
+      "title_raw": "Na nedostatečně oddělené sítě vnitra jsem ministry upozorňoval, říká odvolaný ředitel NÚKIB",
+      "lead_raw": "Vláda odvolala ředitele Národního úřadu pro kybernetickou a informační bezpečnost Lukáše Kintra. Ten se už před týdnem veřejně ohradil proti kritice, kterou na adresu úřadu v souvislosti s kybernetickým útokem na ministerstvo vnitra pronesl premiér Andrej Babiš (ANO).",
+      "fingerprint": "ab75f679583f008713eaafd62f0deacb6c247ce61954f02bf09063c8170f2c2c",
+      "id": "ab75f679583f008713eaafd62f0deacb6c247ce61954f02bf09063c8170f2c2c",
+      "title_en": "I have warned the ministers of the under-separated internal networks, says the dismissed director of the NUKIB",
+      "lead_en": "The government dismissed the Director of the National Office for Cyber and Information Security, Lukash Kintra, who publicly responded a week ago to criticism directed at the Office by Prime Minister Andrej Babiš (ANO) over a cyber attack on the Ministry of Interior.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 6,
+        "security": 5,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics",
+        "security"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "Seznam Zpravy",
+      "url": "https://www.seznamzpravy.cz/clanek/domaci-zivot-v-cesku-zemrel-clen-rady-ct-a-byvaly-sef-brnenskeho-studia-vladimir-karmazin-323541",
+      "published_utc": "2026-12-21T16:53:52Z",
+      "title_raw": "Zemřel člen Rady ČT a bývalý šéf brněnského studia Vladimír Karmazín",
+      "lead_raw": "Radní České televize Vladimír Karmazín minulý týden zemřel, bylo mu 69 let. Pozici radního zastával s přestávkou necelých sedm let, předtím působil také jako ředitel televizního studia ČT v Brně.",
+      "fingerprint": "456686f0f8dc7400ba0009fbc97705a161bb87ac18710b7095ad0f71fe9a3b27",
+      "id": "456686f0f8dc7400ba0009fbc97705a161bb87ac18710b7095ad0f71fe9a3b27",
+      "title_en": "Died a member of the Council of the Czech Republic and former head of the Brno studio Vladimir Karmazin",
+      "lead_en": "Czech TV councillor Vladimir Karmazín died last week, aged 69. He held the position of councillor with a break of less than seven years, before that he also worked as the director of the TV studio ČT in Brno.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 4,
+        "security": 0,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
     {
       "source": "Seznam Zpravy",
       "url": "https://www.seznamzpravy.cz/clanek/ekonomika-firmy-pokud-by-orlen-odesel-z-ceska-vlada-rada-rafinerie-koupi-rekl-babis-323532",
@@ -59,14 +160,14 @@
       "url": "https://www.seznamzpravy.cz/clanek/domaci-politika-babis-naznacil-jak-zmeni-financovani-ct-a-rozhlasu-o-navrhu-jedna-koalice-323486",
       "published_utc": "2026-12-21T15:11:09Z",
       "title_raw": "Babiš naznačil, jak změní financování ČT a rozhlasu. O návrhu jedná koalice",
-      "lead_raw": "Pevná částka a inflační doložka ve výši šesti procent. Premiér Andrej Babiš nastínil, jak chce reformovat financování České televize a Českého rozhlasu.",
+      "lead_raw": "Česká televize a Český rozhlas by měly nově dostávat peníze na svůj provoz z části výnosů z daně z příjmů právnických osob. Od poloviny příštího roku by tak mělo skončit financování skrz koncesionářské poplatky.",
       "fingerprint": "82587d53746929dd1f5578fdc46c319906c0f47e8c7e5bbe3deb42bea2e13094",
       "id": "82587d53746929dd1f5578fdc46c319906c0f47e8c7e5bbe3deb42bea2e13094",
       "title_en": "The grandmother has suggested how to change the funding of CTV and radio.",
       "lead_en": "Prime Minister Andrej Babiš has outlined how he wants to reform the financing of Czech TV and Czech Radio.",
       "translation_status": "translated",
       "topic_scores": {
-        "politics": 4,
+        "politics": 3,
         "security": 0,
         "foreign_affairs": 0
       },

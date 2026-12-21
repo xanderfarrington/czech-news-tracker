@@ -1,8 +1,83 @@
 {
-  "updated_at_utc": "2026-12-21T15:37:51Z",
+  "updated_at_utc": "2026-12-21T23:06:07Z",
   "topic": "foreign_affairs",
-  "count": 1,
+  "count": 4,
   "articles": [
+    {
+      "source": "Seznam Zpravy",
+      "url": "https://www.seznamzpravy.cz/clanek/zahranicni-zelenskyj-odvolal-velvyslance-v-cesku-vasyla-zvaryce-323545",
+      "published_utc": "2026-12-21T17:50:10Z",
+      "title_raw": "Zelenskyj odvolal velvyslance v Česku Vasyla Zvaryče",
+      "lead_raw": "Ukrajinský velvyslanec v Česku končí. Tamní média v srpnu spekulovala o tom, že by se měl stát náměstkem ukrajinského ministra zahraničí.",
+      "fingerprint": "2a29a3c76522adf21efffd691d760b2721f4d82d8ad25cec147ff3615260b931",
+      "id": "2a29a3c76522adf21efffd691d760b2721f4d82d8ad25cec147ff3615260b931",
+      "title_en": "Zelensky recalled the ambassador to the Czech Republic Vassil Zvaryč",
+      "lead_en": "The Ukrainian ambassador to the Czech Republic is leaving, and in August, local media speculated that he should become the deputy foreign minister of Ukraine.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 1,
+        "security": 0,
+        "foreign_affairs": 4
+      },
+      "topics": [
+        "foreign_affairs"
+      ],
+      "primary_topic": "foreign_affairs",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "Aktualne.cz",
+      "url": "https://zpravy.aktualne.cz/zahranici/zelenskyj-odvolal-ukrajinskeho-velvyslance-v-cr-zvaryce/r~aaa29fc6a18f8194d54f23b115ffd0dc",
+      "published_utc": "2026-12-21T17:48:00Z",
+      "title_raw": "Zelenskyj odvolal ukrajinského velvyslance v ČR Zvaryče",
+      "lead_raw": "Ukrajinský prezident Volodymyr Zelenskyj v pondělí odvolal ukrajinské velvyslance v České republice Vasyla Zvaryče a v Polsku Vasyla Bodnara. Vyplývá to z dekretů zveřejněných na webových stránkách ukrajinské hlavy státu.",
+      "fingerprint": "719758e3fc667abdd3917a3279970b23f844fa0f4105eb7a946cfc22d3c9eb57",
+      "id": "719758e3fc667abdd3917a3279970b23f844fa0f4105eb7a946cfc22d3c9eb57",
+      "title_en": "Zelensky recalled the Ukrainian ambassador to the Czech Republic",
+      "lead_en": "Ukrainian President Volodymyr Zelensky recalled on Monday the Ukrainian ambassadors to the Czech Republic, Vasyl Zvarych, and Poland, Vasyl Bodnar, according to decrees published on the Ukrainian head of state's website.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 1,
+        "security": 0,
+        "foreign_affairs": 4
+      },
+      "topics": [
+        "foreign_affairs"
+      ],
+      "primary_topic": "foreign_affairs",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "Seznam Zpravy",
+      "url": "https://www.seznamzpravy.cz/clanek/domaci-vystupujeme-fakticky-z-nato-a-ani-neni-treba-to-verejne-oznamovat-323478",
+      "published_utc": "2026-12-21T15:58:34Z",
+      "title_raw": "Vystupujeme fakticky z NATO a ani není třeba to veřejně oznamovat",
+      "lead_raw": "Česká pohádka o skvělé armádě zdarma skončí příští rok na summitu NATO tragédií. Není zas takový problém být podvodník, když podvádějí i ostatní.",
+      "fingerprint": "b5c71015115e2a0d08286580ee5c8513580f13a3111c94492da8010f447aa7d1",
+      "id": "b5c71015115e2a0d08286580ee5c8513580f13a3111c94492da8010f447aa7d1",
+      "title_en": "We're effectively withdrawing from NATO, and we don't even need to publicly announce it.",
+      "lead_en": "The Czech fairy tale of a great free army ends next year at the NATO summit of tragedies.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 0,
+        "security": 1,
+        "foreign_affairs": 5
+      },
+      "topics": [
+        "foreign_affairs"
+      ],
+      "primary_topic": "foreign_affairs",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
     {
       "source": "Seznam Zpravy",
       "url": "https://www.seznamzpravy.cz/clanek/zahranicni-velvyslanec-kyjev-se-dohodl-na-vyrobe-ctyr-letounu-l-39ng-skyfox-pro-ukrajinu-323429",

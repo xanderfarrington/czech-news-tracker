@@ -1,8 +1,84 @@
 {
-  "updated_at_utc": "2026-12-21T15:37:51Z",
+  "updated_at_utc": "2026-12-21T23:06:07Z",
   "topic": "security",
-  "count": 9,
+  "count": 12,
   "articles": [
+    {
+      "source": "Aktualne.cz",
+      "url": "https://zpravy.aktualne.cz/domaci/na-slabe-site-vnitra-jsem-upozornoval-metnara-i-rakusana-rika-odvolany-sef-nukib/r~aaa29fc08da4f140c832a5da294e6d6e",
+      "published_utc": "2026-12-21T19:03:00Z",
+      "title_raw": "Na slabé sítě vnitra jsem upozorňoval Metnara i Rakušana, hájí se odvolaný šéf NÚKIB",
+      "lead_raw": "Odvolaný ředitel Národního úřadu pro kybernetickou a informační bezpečnost (NÚKIB) Lukáš Kintr upozorňoval na nedostatečně oddělené vnitřní sítě ministerstva vnitra současného i minulého ministra, tedy Lubomíra Metnara (ANO) i Víta Rakušana (STAN).",
+      "fingerprint": "44f11afbfe799b7fd375b802159283393feef1664db5c5f1c523650ee48bab6d",
+      "id": "44f11afbfe799b7fd375b802159283393feef1664db5c5f1c523650ee48bab6d",
+      "title_en": "I've warned Metnar and Rakushan of the weak internal networks, the dismissed head of the NUKIB defends himself.",
+      "lead_en": "The dismissed Director of the National Office for Cyber and Information Security (NÚKIB), Lukáš Kintr, drew attention to the insufficiently segregated internal networks of the Ministry of Interior of the current and former Minister, Lubomír Metnara (ANO) and Vita Rakušan (STAN).",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 2,
+        "security": 6,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "security"
+      ],
+      "primary_topic": "security",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "iROZHLAS (Domestic)",
+      "url": "https://www.irozhlas.cz/zpravy-domov/na-nedostatecne-oddelene-site-vnitra-jsem-ministry-upozornoval-rika-odvolany_2612211814_jor",
+      "published_utc": "2026-12-21T18:14:00Z",
+      "title_raw": "Na nedostatečně oddělené sítě vnitra jsem ministry upozorňoval, říká odvolaný ředitel NÚKIB",
+      "lead_raw": "Vláda odvolala ředitele Národního úřadu pro kybernetickou a informační bezpečnost Lukáše Kintra. Ten se už před týdnem veřejně ohradil proti kritice, kterou na adresu úřadu v souvislosti s kybernetickým útokem na ministerstvo vnitra pronesl premiér Andrej Babiš (ANO).",
+      "fingerprint": "ab75f679583f008713eaafd62f0deacb6c247ce61954f02bf09063c8170f2c2c",
+      "id": "ab75f679583f008713eaafd62f0deacb6c247ce61954f02bf09063c8170f2c2c",
+      "title_en": "I have warned the ministers of the under-separated internal networks, says the dismissed director of the NUKIB",
+      "lead_en": "The government dismissed the Director of the National Office for Cyber and Information Security, Lukash Kintra, who publicly responded a week ago to criticism directed at the Office by Prime Minister Andrej Babiš (ANO) over a cyber attack on the Ministry of Interior.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 6,
+        "security": 5,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics",
+        "security"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "Seznam Zpravy",
+      "url": "https://www.seznamzpravy.cz/clanek/domaci-zivot-v-cesku-petka-sz-co-muze-zpusobit-jedno-souveti-jindricha-rajchla-a-konec-sefa-nukib-323484",
+      "published_utc": "2026-12-21T16:00:00Z",
+      "title_raw": "Co může způsobit jedno souvětí Jindřicha Rajchla a konec šéfa NÚKIB",
+      "lead_raw": "Denní přehled Seznam Zpráv.",
+      "fingerprint": "9704a177f792ecd34a47cf111efc1bff6b94e8663bc52da016fa563bac9f1c2f",
+      "id": "9704a177f792ecd34a47cf111efc1bff6b94e8663bc52da016fa563bac9f1c2f",
+      "title_en": "What can cause one of the worlds of Jindrich Reichl and the end of the head of the NUKIB",
+      "lead_en": "A daily overview of the News List.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 0,
+        "security": 3,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "security"
+      ],
+      "primary_topic": "security",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
     {
       "source": "Aktualne.cz",
       "url": "https://zpravy.aktualne.cz/domaci/vlada-je-jako-slon-v-porcelanu-tvrdi-rakusan-opozice-kritizuje-odvolani-sefa-nukib/r~aaa295842c77da459b161eed6ad24ea4",
