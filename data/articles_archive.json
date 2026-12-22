@@ -1,7 +1,311 @@
 {
-  "updated_at_utc": "2026-12-22T06:49:50Z",
-  "count": 585,
+  "updated_at_utc": "2026-12-22T15:57:58Z",
+  "count": 597,
   "articles": [
+    {
+      "source": "Aktualne.cz",
+      "url": "https://nazory.aktualne.cz/babisuv-majstrstyk-zmenu-financovani-ct-a-rozhlasu-spojil-s-politickymi-i-ekonomickymi-zajmy/r~aaa29fc02d45112af646e5b84ac7f189",
+      "published_utc": "2026-12-22T15:31:00Z",
+      "title_raw": "Babišův majstrštyk: změnu financování ČT a rozhlasu spojil s politickými i ekonomickými zájmy",
+      "lead_raw": "Zrušení koncesionářských poplatků za veřejnoprávní média právě současnou českou vládou je logický krok, který byl zřejmý už před volbami. Slíbili jsme to voličům, chceme, aby naši lidi ušetřili – to je hlavní podpůrný argument.",
+      "fingerprint": "6431699fb4f6fa947b503c091b5ebee0e556634563e39479c7b99af8082b7e5b",
+      "id": "6431699fb4f6fa947b503c091b5ebee0e556634563e39479c7b99af8082b7e5b",
+      "title_en": "Babiš's masterpiece: changing the financing of RTD and radio to political and economic interests",
+      "lead_en": "The abolition of concession fees for public media by the current Czech government is a logical step, which was obvious even before the elections.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 5,
+        "security": 0,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "iROZHLAS (Domestic)",
+      "url": "https://www.irozhlas.cz/zpravy-domov/poslanec-za-motoristy-miroslav-krejci-kintr-odvedl-dobrou-praci-musime-byt-o_2612221550_elev",
+      "published_utc": "2026-12-22T14:50:00Z",
+      "title_raw": "Poslanec za Motoristy Miroslav Krejčí: Kintr odvedl dobrou práci. Musíme být o krůček před hackery",
+      "lead_raw": "Vláda odvolala ředitele Národního úřadu pro kybernetickou a informační bezpečnost Lukáše Kintra. NÚKIB nejprve dočasně povede Kintrův dosavadní náměstek Tomáš Krejčí.",
+      "fingerprint": "e21280fe574f9ad8200088cd75b1d82af83fa6d6cb4d63b7f0a2092e40b8f4d6",
+      "id": "e21280fe574f9ad8200088cd75b1d82af83fa6d6cb4d63b7f0a2092e40b8f4d6",
+      "title_en": "MP for Motorists Miroslav Krejčić: Kintr has done a good job.",
+      "lead_en": "The government has dismissed the Director of the National Office for Cyber and Information Security, Lukáš Kintra.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 4,
+        "security": 3,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics",
+        "security"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "iROZHLAS (Domestic)",
+      "url": "https://www.irozhlas.cz/zpravy-domov/tunde-bartha-uz-neni-ve-stinu-premiera-presun-vladnich-agend-obhajovala-i-po_2612221550_zfr",
+      "published_utc": "2026-12-22T14:50:00Z",
+      "title_raw": "Tünde Bartha už není ve stínu premiéra. Přesun vládních agend obhajovala i po desítkách rezignací",
+      "lead_raw": "Tünde Bartha vede Úřad vlády za premiéra Andreje Babiše (ANO) už podruhé. Letos na sebe upozornila hlavně přesunem agend, jako jsou lidská práva a protidrogová politika, z Úřadu vlády na ministerstva.",
+      "fingerprint": "834a9a4a3a7c13bc38d5a567c711d9b0bb94fc5e90228c8cd4eccd3bd9768489",
+      "id": "834a9a4a3a7c13bc38d5a567c711d9b0bb94fc5e90228c8cd4eccd3bd9768489",
+      "title_en": "Tünde Bartha is no longer in the prime minister's shadow.",
+      "lead_en": "Tünde Bartha is leading the Office of the Prime Minister for the second time under Prime Minister Andreja Babiš (ANO), and this year has focused on moving agendas such as human rights and drug policy from the Office of the Prime Minister to ministries.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 9,
+        "security": 0,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "iROZHLAS (Domestic)",
+      "url": "https://www.irozhlas.cz/zpravy-domov/zmena-financovani-cro-a-ct-snizi-prijmy-statu-i-obcim-navic-opomiji-tu-nejvetsi_2612221529_kvr",
+      "published_utc": "2026-12-22T14:29:00Z",
+      "title_raw": "Změna financování ČRo a ČT sníží příjmy státu i obcím. Navíc opomíjí tu největší výhodu, líčí expertka",
+      "lead_raw": "Český rozhlas a Česká televize mají být podle plánu vlády financovány částí hrubého výnosu z daně z příjmů právnických osob, to znamená před rozdělením podle rozpočtového určení daní. Dohodla se na tom v pondělí koaliční rada.",
+      "fingerprint": "a7461d1827d4390527b96d966928a680d394e22909cfab236e76cca399a8b287",
+      "id": "a7461d1827d4390527b96d966928a680d394e22909cfab236e76cca399a8b287",
+      "title_en": "Changes to the financing of the Czech Republic and the Czech Republic will reduce the revenues of the state and the municipalities.",
+      "lead_en": "According to the government's plan, Czech Radio and Czech Television are to be financed by a part of the gross revenue from corporate income tax, i.e. before the tax is allocated according to the budget.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 3,
+        "security": 0,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "iROZHLAS (Domestic)",
+      "url": "https://www.irozhlas.cz/zpravy-domov/rakusan-mel-na-opravu-it-ctyri-roky-my-sekci-stabilizovali-za-rok-tvrdi-ministr_2612221420_elev",
+      "published_utc": "2026-12-22T13:20:00Z",
+      "title_raw": "Rakušan měl na opravu IT čtyři roky, my sekci stabilizovali za rok, tvrdí ministr Metnar",
+      "lead_raw": "Ministerstvo vnitra podle Lubomíra Metnara (ANO) stabilizovalo za rok pod jeho vedením sekci informačních technologií a postupně řešilo všechny nedostatky, na které Národní úřad pro kybernetickou a informační bezpečnost (NÚKIB) upozorňoval. Reagoval tak na odvolaného ředitele úřadu Lukáše Kintra, který tvrdí, že na nedostatečně oddělené vnitřní sítě ministerstva upozorňoval Metnara i jeho předchůdce ve funkci Víta Rakušana (STAN).",
+      "fingerprint": "d4b6113322d9a83ca2ca19696eee92929641a72fd5dd4f3dd43af7f27ec353d6",
+      "id": "d4b6113322d9a83ca2ca19696eee92929641a72fd5dd4f3dd43af7f27ec353d6",
+      "title_en": "The Austrian had four years to repair IT, we stabilized the section in a year, says Minister Metnar",
+      "lead_en": "According to Lubomir Metnar (ANO), the Ministry of the Interior has stabilized the information technology section over the course of a year under his leadership and has gradually addressed all the shortcomings that the National Cyber and Information Security Office (NÚKIB) has pointed out, in response to the resignation of the Director of the Office Lukáš Kintra, who claims that Metnar and his predecessor in the position of Vice-Chancellor (STAN) have pointed out the insufficiently segregated internal network of the Ministry.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 4,
+        "security": 3,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics",
+        "security"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "iROZHLAS (Domestic)",
+      "url": "https://www.irozhlas.cz/zpravy-domov/zemrel-exministr-obrany-a-byvaly-ustavni-soudce-vyborny-podilel-se-na-referendu_2612221355_kvr",
+      "published_utc": "2026-12-22T12:55:00Z",
+      "title_raw": "Zemřel exministr obrany a bývalý ústavní soudce Výborný. Podílel se na referendu o vstupu Česka do EU",
+      "lead_raw": "Ve věku 74 let zemřel lidovecký politik, někdejší ministr obrany a bývalý soudce Ústavního soudu a Nejvyššího správního soudu Miloslav Výborný. Na sociální síti X to v úterý oznámil jeho syn a nynější poslanec KDU-ČSL Marek Výborný.",
+      "fingerprint": "3a9caaf7051ebeee329d08d15a4e8ec7707f23ab3685e1dd22e30912bd340f48",
+      "id": "3a9caaf7051ebeee329d08d15a4e8ec7707f23ab3685e1dd22e30912bd340f48",
+      "title_en": "Former Minister of Defence and former Constitutional Judge Komorny died participating in the Czech accession referendum",
+      "lead_en": "At the age of 74, the former minister of defense and former judge of the Constitutional Court and the Supreme Administrative Court, Miloslav Komborný, died.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 12,
+        "security": 4,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics",
+        "security"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "CT24",
+      "url": "https://ct24.ceskatelevize.cz/clanek/domaci/zemrel-byvaly-soudce-a-exministr-obrany-miloslav-vyborny-380688",
+      "published_utc": "2026-12-22T12:50:15Z",
+      "title_raw": "Zemřel bývalý soudce a exministr obrany Miloslav Výborný",
+      "lead_raw": "Ve věku 74 let zemřel lidovecký politik, někdejší ministr obrany a bývalý soudce Ústavního soudu a Nejvyššího správního soudu Miloslav Výborný. Na síti X to v úterý oznámil jeho syn a nynější poslanec KDU-ČSL Marek Výborný.",
+      "fingerprint": "67d7de77ade10e24a0cf4da31de58b6d6b62b33d19ba35e5ba63f068fe322e9f",
+      "id": "67d7de77ade10e24a0cf4da31de58b6d6b62b33d19ba35e5ba63f068fe322e9f",
+      "title_en": "Former judge and former defense minister Miloslav Komorny has died.",
+      "lead_en": "At the age of 74, the former Minister of Defence and former judge of the Constitutional Court and Supreme Administrative Court Miloslav Komborný died.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 3,
+        "security": 4,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "security",
+        "politics"
+      ],
+      "primary_topic": "security",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "iROZHLAS (Domestic)",
+      "url": "https://www.irozhlas.cz/zpravy-domov/perebyjnis-se-vraci-do-ceska-nahradi-zvaryce-na-pozici-ukrajinskeho-velvyslance_2612221313_kvr",
+      "published_utc": "2026-12-22T12:13:00Z",
+      "title_raw": "Perebyjnis se vrací do Česka. Nahradí Zvaryče na pozici ukrajinského velvyslance v Praze",
+      "lead_raw": "Novým ukrajinským velvyslancem v Praze se stane náměstek ministra zahraničí Jevhen Perebyjnis, řekl v úterý podle webu Jevropejska pravda prezident Volodymyr Zelenskyj. Ten v pondělí z pozice velvyslance v České republice odvolal Vasyla Zvaryče, který funkci do té doby zastával.",
+      "fingerprint": "ae0ebbc7794f33cb6abcfe1aa47332867768abf405e2ddcd73f623f6fa4a6caa",
+      "id": "ae0ebbc7794f33cb6abcfe1aa47332867768abf405e2ddcd73f623f6fa4a6caa",
+      "title_en": "Perebyjnis returns to the Czech Republic to replace Zvaryč as Ukrainian ambassador to Prague.",
+      "lead_en": "The new Ukrainian ambassador in Prague will be Deputy Foreign Minister Yevhen Perebyjnis, President Volodymyr Zelenskyj said on Tuesday, according to the European website Truth.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 2,
+        "security": 0,
+        "foreign_affairs": 4
+      },
+      "topics": [
+        "foreign_affairs"
+      ],
+      "primary_topic": "foreign_affairs",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "Seznam Zpravy",
+      "url": "https://www.seznamzpravy.cz/clanek/zahranicni-do-funkce-ukrajinskeho-velvyslance-v-cesku-se-vrati-jevhen-perebyjnis-323603",
+      "published_utc": "2026-12-22T11:43:29Z",
+      "title_raw": "Do funkce ukrajinského velvyslance v Česku se vrátí Jevhen Perebyjnis",
+      "lead_raw": "Jevhen Perebyjnis se opět stane ukrajinským velvyslancem v Praze. Nahradí Vasyla Zvaryče, který byl odvolán v pondělí.",
+      "fingerprint": "67bb951c672228f0a20542537c563bd8f70314f1fe6e79f0d0c9807212894fb2",
+      "id": "67bb951c672228f0a20542537c563bd8f70314f1fe6e79f0d0c9807212894fb2",
+      "title_en": "Yevhen Perebyny will return to the post of Ukrainian Ambassador to the Czech Republic",
+      "lead_en": "Yevhen Perebyjnis will once again become Ukraine's ambassador to Prague, replacing Vasyl Zvaryč, who was dismissed on Monday.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 0,
+        "security": 0,
+        "foreign_affairs": 4
+      },
+      "topics": [
+        "foreign_affairs"
+      ],
+      "primary_topic": "foreign_affairs",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "Seznam Zpravy",
+      "url": "https://www.seznamzpravy.cz/clanek/ekonomika-evropska-komise-schvalila-statni-podporu-na-nove-bloky-dukovan-323597",
+      "published_utc": "2026-12-22T10:48:50Z",
+      "title_raw": "Česká podpora pro Dukovany je v pořádku. Evropská komise ji schválila",
+      "lead_raw": "Brusel schválil český podpůrný balíček na výstavbu a provoz dvou nových jaderných bloků v Dukovanech v souladu s pravidly EU pro státní podporu.",
+      "fingerprint": "149276988845977e0411a37f586d3645b8779d67c25372cbc49e66df103a8418",
+      "id": "149276988845977e0411a37f586d3645b8779d67c25372cbc49e66df103a8418",
+      "title_en": "Czech support for Dukovany is fine.",
+      "lead_en": "Brussels has approved a Czech support package for the construction and operation of two new nuclear power plants in Dukovan, in line with EU State aid rules.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 0,
+        "security": 0,
+        "foreign_affairs": 4
+      },
+      "topics": [
+        "foreign_affairs"
+      ],
+      "primary_topic": "foreign_affairs",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "iROZHLAS (Domestic)",
+      "url": "https://www.irozhlas.cz/zpravy-domov/tejc-neuspel-u-soudu-ted-chce-zmenit-zakon-ministr-planuje-soudcum-omezit_2612221024_eml",
+      "published_utc": "2026-12-22T09:24:00Z",
+      "title_raw": "Tejc neuspěl u soudu, teď chce změnit zákon. Ministr plánuje soudcům omezit nahlížení do spisů kolegů",
+      "lead_raw": "Soudci by neměli mít skoro žádnou možnost nahlížet do spisů, které nejsou jejich – to je dnes možné třeba ze studijních důvodů. Změnu navrhuje ministerstvo spravedlnosti pod vedením Jeronýma Tejce za ANO.",
+      "fingerprint": "564bd1e0a12e04a58e6d1b2a3dddea9c0178d9fe87bf8103aaaec8a5649e173a",
+      "id": "564bd1e0a12e04a58e6d1b2a3dddea9c0178d9fe87bf8103aaaec8a5649e173a",
+      "title_en": "Tejc failed in court, now he wants to change the law.",
+      "lead_en": "Judges should have almost no opportunity to look at files that are not theirs it is now possible for study reasons.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 7,
+        "security": 0,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "CT24",
+      "url": "https://ct24.ceskatelevize.cz/clanek/domaci/ustavni-pojistkou-muzou-byt-i-referenda-mini-okamura-vystrcil-haji-vyznam-senatu-380674",
+      "published_utc": "2026-12-22T07:32:35Z",
+      "title_raw": "Senát by Okamura nahradil zákonem o referendu. Vystrčil hájí důležitost horní komory",
+      "lead_raw": "O míře potřebnosti Senátu, o příspěvku pro důchodce i o financování České televize (ČT) a Českého rozhlasu (ČRo) diskutoval v Událostech, komentářích moderátor Lukáš Dolanský s předsedou Senátu Milošem Vystrčilem (ODS) a šéfem Poslanecké sněmovny Tomiem Okamurou (SPD). Okamura by úlohu Senátu coby „pojistky“ nahradil zákonem o referendu.",
+      "fingerprint": "220a7a6f55c3c8d62cfd8af1021b3204b13dcc577d5b96a210920be93f5a1a63",
+      "id": "220a7a6f55c3c8d62cfd8af1021b3204b13dcc577d5b96a210920be93f5a1a63",
+      "title_en": "The Senate would replace Okamura with a referendum bill.",
+      "lead_en": "On the extent of the need for the Senate, the contribution for pensioners and the financing of Czech Television (ČT) and Czech Radio (ČRo) discussed in Events, comments moderator Lukáš Dolanský with the President of the Senate Miloš Vystrčil (ODS) and the head of the Chamber of Deputies Tomi Okamura (SPD).",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 14,
+        "security": 0,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
     {
       "source": "Aktualne.cz",
       "url": "https://zpravy.aktualne.cz/domaci/pruzkum-pruzkumu-babisuv-uhlavni-rival-sili-ale-jinak-nez-by-si-pral/r~aaa29f634820643da8279a5bfb88e19f",

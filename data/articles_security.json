@@ -1,8 +1,112 @@
 {
-  "updated_at_utc": "2026-12-22T06:49:50Z",
+  "updated_at_utc": "2026-12-22T15:57:58Z",
   "topic": "security",
-  "count": 12,
+  "count": 16,
   "articles": [
+    {
+      "source": "iROZHLAS (Domestic)",
+      "url": "https://www.irozhlas.cz/zpravy-domov/poslanec-za-motoristy-miroslav-krejci-kintr-odvedl-dobrou-praci-musime-byt-o_2612221550_elev",
+      "published_utc": "2026-12-22T14:50:00Z",
+      "title_raw": "Poslanec za Motoristy Miroslav Krejčí: Kintr odvedl dobrou práci. Musíme být o krůček před hackery",
+      "lead_raw": "Vláda odvolala ředitele Národního úřadu pro kybernetickou a informační bezpečnost Lukáše Kintra. NÚKIB nejprve dočasně povede Kintrův dosavadní náměstek Tomáš Krejčí.",
+      "fingerprint": "e21280fe574f9ad8200088cd75b1d82af83fa6d6cb4d63b7f0a2092e40b8f4d6",
+      "id": "e21280fe574f9ad8200088cd75b1d82af83fa6d6cb4d63b7f0a2092e40b8f4d6",
+      "title_en": "MP for Motorists Miroslav Krejčić: Kintr has done a good job.",
+      "lead_en": "The government has dismissed the Director of the National Office for Cyber and Information Security, Lukáš Kintra.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 4,
+        "security": 3,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics",
+        "security"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "iROZHLAS (Domestic)",
+      "url": "https://www.irozhlas.cz/zpravy-domov/rakusan-mel-na-opravu-it-ctyri-roky-my-sekci-stabilizovali-za-rok-tvrdi-ministr_2612221420_elev",
+      "published_utc": "2026-12-22T13:20:00Z",
+      "title_raw": "Rakušan měl na opravu IT čtyři roky, my sekci stabilizovali za rok, tvrdí ministr Metnar",
+      "lead_raw": "Ministerstvo vnitra podle Lubomíra Metnara (ANO) stabilizovalo za rok pod jeho vedením sekci informačních technologií a postupně řešilo všechny nedostatky, na které Národní úřad pro kybernetickou a informační bezpečnost (NÚKIB) upozorňoval. Reagoval tak na odvolaného ředitele úřadu Lukáše Kintra, který tvrdí, že na nedostatečně oddělené vnitřní sítě ministerstva upozorňoval Metnara i jeho předchůdce ve funkci Víta Rakušana (STAN).",
+      "fingerprint": "d4b6113322d9a83ca2ca19696eee92929641a72fd5dd4f3dd43af7f27ec353d6",
+      "id": "d4b6113322d9a83ca2ca19696eee92929641a72fd5dd4f3dd43af7f27ec353d6",
+      "title_en": "The Austrian had four years to repair IT, we stabilized the section in a year, says Minister Metnar",
+      "lead_en": "According to Lubomir Metnar (ANO), the Ministry of the Interior has stabilized the information technology section over the course of a year under his leadership and has gradually addressed all the shortcomings that the National Cyber and Information Security Office (NÚKIB) has pointed out, in response to the resignation of the Director of the Office Lukáš Kintra, who claims that Metnar and his predecessor in the position of Vice-Chancellor (STAN) have pointed out the insufficiently segregated internal network of the Ministry.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 4,
+        "security": 3,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics",
+        "security"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "iROZHLAS (Domestic)",
+      "url": "https://www.irozhlas.cz/zpravy-domov/zemrel-exministr-obrany-a-byvaly-ustavni-soudce-vyborny-podilel-se-na-referendu_2612221355_kvr",
+      "published_utc": "2026-12-22T12:55:00Z",
+      "title_raw": "Zemřel exministr obrany a bývalý ústavní soudce Výborný. Podílel se na referendu o vstupu Česka do EU",
+      "lead_raw": "Ve věku 74 let zemřel lidovecký politik, někdejší ministr obrany a bývalý soudce Ústavního soudu a Nejvyššího správního soudu Miloslav Výborný. Na sociální síti X to v úterý oznámil jeho syn a nynější poslanec KDU-ČSL Marek Výborný.",
+      "fingerprint": "3a9caaf7051ebeee329d08d15a4e8ec7707f23ab3685e1dd22e30912bd340f48",
+      "id": "3a9caaf7051ebeee329d08d15a4e8ec7707f23ab3685e1dd22e30912bd340f48",
+      "title_en": "Former Minister of Defence and former Constitutional Judge Komorny died participating in the Czech accession referendum",
+      "lead_en": "At the age of 74, the former minister of defense and former judge of the Constitutional Court and the Supreme Administrative Court, Miloslav Komborný, died.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 12,
+        "security": 4,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics",
+        "security"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "CT24",
+      "url": "https://ct24.ceskatelevize.cz/clanek/domaci/zemrel-byvaly-soudce-a-exministr-obrany-miloslav-vyborny-380688",
+      "published_utc": "2026-12-22T12:50:15Z",
+      "title_raw": "Zemřel bývalý soudce a exministr obrany Miloslav Výborný",
+      "lead_raw": "Ve věku 74 let zemřel lidovecký politik, někdejší ministr obrany a bývalý soudce Ústavního soudu a Nejvyššího správního soudu Miloslav Výborný. Na síti X to v úterý oznámil jeho syn a nynější poslanec KDU-ČSL Marek Výborný.",
+      "fingerprint": "67d7de77ade10e24a0cf4da31de58b6d6b62b33d19ba35e5ba63f068fe322e9f",
+      "id": "67d7de77ade10e24a0cf4da31de58b6d6b62b33d19ba35e5ba63f068fe322e9f",
+      "title_en": "Former judge and former defense minister Miloslav Komorny has died.",
+      "lead_en": "At the age of 74, the former Minister of Defence and former judge of the Constitutional Court and Supreme Administrative Court Miloslav Komborný died.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 3,
+        "security": 4,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "security",
+        "politics"
+      ],
+      "primary_topic": "security",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
     {
       "source": "iROZHLAS (Domestic)",
       "url": "https://www.irozhlas.cz/zpravy-domov/cesti-specialove-prevazeli-drony-na-ukrajinu-ministerstvo-taji-zda-za_2612220500_hrk",

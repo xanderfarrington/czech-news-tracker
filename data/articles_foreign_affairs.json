@@ -1,8 +1,83 @@
 {
-  "updated_at_utc": "2026-12-22T06:49:50Z",
+  "updated_at_utc": "2026-12-22T15:57:58Z",
   "topic": "foreign_affairs",
-  "count": 4,
+  "count": 6,
   "articles": [
+    {
+      "source": "iROZHLAS (Domestic)",
+      "url": "https://www.irozhlas.cz/zpravy-domov/perebyjnis-se-vraci-do-ceska-nahradi-zvaryce-na-pozici-ukrajinskeho-velvyslance_2612221313_kvr",
+      "published_utc": "2026-12-22T12:13:00Z",
+      "title_raw": "Perebyjnis se vrací do Česka. Nahradí Zvaryče na pozici ukrajinského velvyslance v Praze",
+      "lead_raw": "Novým ukrajinským velvyslancem v Praze se stane náměstek ministra zahraničí Jevhen Perebyjnis, řekl v úterý podle webu Jevropejska pravda prezident Volodymyr Zelenskyj. Ten v pondělí z pozice velvyslance v České republice odvolal Vasyla Zvaryče, který funkci do té doby zastával.",
+      "fingerprint": "ae0ebbc7794f33cb6abcfe1aa47332867768abf405e2ddcd73f623f6fa4a6caa",
+      "id": "ae0ebbc7794f33cb6abcfe1aa47332867768abf405e2ddcd73f623f6fa4a6caa",
+      "title_en": "Perebyjnis returns to the Czech Republic to replace Zvaryč as Ukrainian ambassador to Prague.",
+      "lead_en": "The new Ukrainian ambassador in Prague will be Deputy Foreign Minister Yevhen Perebyjnis, President Volodymyr Zelenskyj said on Tuesday, according to the European website Truth.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 2,
+        "security": 0,
+        "foreign_affairs": 4
+      },
+      "topics": [
+        "foreign_affairs"
+      ],
+      "primary_topic": "foreign_affairs",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "Seznam Zpravy",
+      "url": "https://www.seznamzpravy.cz/clanek/zahranicni-do-funkce-ukrajinskeho-velvyslance-v-cesku-se-vrati-jevhen-perebyjnis-323603",
+      "published_utc": "2026-12-22T11:43:29Z",
+      "title_raw": "Do funkce ukrajinského velvyslance v Česku se vrátí Jevhen Perebyjnis",
+      "lead_raw": "Jevhen Perebyjnis se opět stane ukrajinským velvyslancem v Praze. Nahradí Vasyla Zvaryče, který byl odvolán v pondělí.",
+      "fingerprint": "67bb951c672228f0a20542537c563bd8f70314f1fe6e79f0d0c9807212894fb2",
+      "id": "67bb951c672228f0a20542537c563bd8f70314f1fe6e79f0d0c9807212894fb2",
+      "title_en": "Yevhen Perebyny will return to the post of Ukrainian Ambassador to the Czech Republic",
+      "lead_en": "Yevhen Perebyjnis will once again become Ukraine's ambassador to Prague, replacing Vasyl Zvaryč, who was dismissed on Monday.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 0,
+        "security": 0,
+        "foreign_affairs": 4
+      },
+      "topics": [
+        "foreign_affairs"
+      ],
+      "primary_topic": "foreign_affairs",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "Seznam Zpravy",
+      "url": "https://www.seznamzpravy.cz/clanek/ekonomika-evropska-komise-schvalila-statni-podporu-na-nove-bloky-dukovan-323597",
+      "published_utc": "2026-12-22T10:48:50Z",
+      "title_raw": "Česká podpora pro Dukovany je v pořádku. Evropská komise ji schválila",
+      "lead_raw": "Brusel schválil český podpůrný balíček na výstavbu a provoz dvou nových jaderných bloků v Dukovanech v souladu s pravidly EU pro státní podporu.",
+      "fingerprint": "149276988845977e0411a37f586d3645b8779d67c25372cbc49e66df103a8418",
+      "id": "149276988845977e0411a37f586d3645b8779d67c25372cbc49e66df103a8418",
+      "title_en": "Czech support for Dukovany is fine.",
+      "lead_en": "Brussels has approved a Czech support package for the construction and operation of two new nuclear power plants in Dukovan, in line with EU State aid rules.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 0,
+        "security": 0,
+        "foreign_affairs": 4
+      },
+      "topics": [
+        "foreign_affairs"
+      ],
+      "primary_topic": "foreign_affairs",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
     {
       "source": "Seznam Zpravy",
       "url": "https://www.seznamzpravy.cz/clanek/zahranicni-zelenskyj-odvolal-velvyslance-v-cesku-vasyla-zvaryce-323545",
@@ -68,31 +143,6 @@
         "politics": 0,
         "security": 1,
         "foreign_affairs": 5
-      },
-      "topics": [
-        "foreign_affairs"
-      ],
-      "primary_topic": "foreign_affairs",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "Seznam Zpravy",
-      "url": "https://www.seznamzpravy.cz/clanek/zahranicni-velvyslanec-kyjev-se-dohodl-na-vyrobe-ctyr-letounu-l-39ng-skyfox-pro-ukrajinu-323429",
-      "published_utc": "2026-12-20T12:00:17Z",
-      "title_raw": "Velvyslanec: Kyjev se dohodl na výrobě čtyř letounů L-39NG Skyfox pro Ukrajinu",
-      "lead_raw": "Ukrajinský velvyslanec v Česku Vasyl Zvaryč oznámil podpis smlouvy na výrobu čtyř letounů L-39NG Skyfox. Dohoda na podmínkách dodání zatím zahrnuty nejsou.",
-      "fingerprint": "5df77acff900b4f4cf608071daf83338923db4b8876f001404a20a4c176bbd11",
-      "id": "5df77acff900b4f4cf608071daf83338923db4b8876f001404a20a4c176bbd11",
-      "title_en": "Ambassador: Kiev has agreed to produce four L-39NG Skyfox aircraft for Ukraine",
-      "lead_en": "Ukrainian Ambassador to the Czech Republic Vasyl Zvaryč announced the signing of a contract for the production of four L-39NG Skyfox aircraft.",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 0,
-        "security": 0,
-        "foreign_affairs": 4
       },
       "topics": [
         "foreign_affairs"
