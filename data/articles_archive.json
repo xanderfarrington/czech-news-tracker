@@ -1,7 +1,132 @@
 {
-  "updated_at_utc": "2026-12-22T15:57:58Z",
-  "count": 597,
+  "updated_at_utc": "2026-12-22T21:32:05Z",
+  "count": 602,
   "articles": [
+    {
+      "source": "Aktualne.cz",
+      "url": "https://zpravy.aktualne.cz/domaci/prohra-poslance-ano-za-dechberouci-lez-o-vyzivnem-musi-vyvesit-omluvu-na-30-dni/r~aaa298ddb87fb9ff1a1085cc7951d05a",
+      "published_utc": "2026-12-22T20:09:00Z",
+      "title_raw": "Prohra poslance ANO. Za „dechberoucí lež“ o výživném musí vyvěsit omluvu na 30 dní",
+      "lead_raw": "Poslanec hnutí ANO Pavel Růžička se musel omluvit podnikateli Janu Veverkovi za tvrzení, že platil výživné bývalým partnerkám z peněz na drony pro Ukrajinu. Omluvný příspěvek bude viset na jeho profilu 30 dní, potvrdila redakci Aktuálně.cz právní zástupkyně zákonodárce Andrea Kneiflová.",
+      "fingerprint": "fe47a43271a6632cef282d309fab6ce65a05568e1227564a25ef6dd91789d918",
+      "id": "fe47a43271a6632cef282d309fab6ce65a05568e1227564a25ef6dd91789d918",
+      "title_en": "Loss of a member of the ANO. He has to apologize for lying about nutrition for 30 days",
+      "lead_en": "ANO MP Pavel Růžička had to apologize to entrepreneur Jan Veverkov for alleging that he had paid alimony to his former partners from drone money for Ukraine.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 5,
+        "security": 1,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "Aktualne.cz",
+      "url": "https://zpravy.aktualne.cz/domaci/cesko-dalo-letos-na-obranu-zatim-1-55-procenta-hdp-do-konce-roku-ma-utratit-jeste-16-miliard/r~aaa2909248658615447e61ed3432b464",
+      "published_utc": "2026-12-22T19:14:00Z",
+      "title_raw": "Česko dalo letos na obranu zatím 1,55 procenta HDP. Do konce roku má utratit ještě 16 miliard",
+      "lead_raw": "Vláda Andreje Babiše (ANO) dala letos na obranu státu zatím 138,6 miliardy korun, tedy 1,55 procenta hrubého domácího produktu (HDP). Česká televize (ČT) to zjistila z údajů ministerstva financí k 20.",
+      "fingerprint": "d6d8850c3da47c11cae58015d0772f6e1901e119c4be36a16d2bdf7b8d8e719d",
+      "id": "d6d8850c3da47c11cae58015d0772f6e1901e119c4be36a16d2bdf7b8d8e719d",
+      "title_en": "So far this year, the Czech Republic has given 1.55 per cent of its GDP to defence.",
+      "lead_en": "The government of Andrej Babiš (ANO) has so far given 138.6 billion crowns, or 1.55 percent of the gross domestic product (GDP), to the state defense this year.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 2,
+        "security": 4,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "security"
+      ],
+      "primary_topic": "security",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "CT24",
+      "url": "https://ct24.ceskatelevize.cz/clanek/domaci/cesko-zatim-letos-poslalo-na-obranu-pres-15-procenta-hdp-zjistila-ct-380699",
+      "published_utc": "2026-12-22T18:15:47Z",
+      "title_raw": "Česko zatím letos vydalo na obranu přes 1,5 procenta HDP, zjistila ČT",
+      "lead_raw": "Vláda letos poslala na obranu státu něco přes 1,5 procenta HDP – konkrétně 138,5 miliardy korun. ČT to zjistila z průběžných dat ministerstva financí platných ke 20.",
+      "fingerprint": "a7f17e526a35bef9987b24790642922b0465a885354995060a1a28bd6831cf6b",
+      "id": "a7f17e526a35bef9987b24790642922b0465a885354995060a1a28bd6831cf6b",
+      "title_en": "So far this year, the Czech Republic has spent more than 1.5 percent of GDP on defence, ČT found.",
+      "lead_en": "The government has sent a little more than 1.5 percent of GDP to the state's defense this year 138.5 billion crowns, according to the Ministry of Finance's interim data for 20.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 2,
+        "security": 4,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "security"
+      ],
+      "primary_topic": "security",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "Seznam Zpravy",
+      "url": "https://www.seznamzpravy.cz/clanek/domaci-politika-negativni-zpetnou-vazbu-mi-osobne-nikdo-nedal-rika-odvolany-sef-nukib-323630",
+      "published_utc": "2026-12-22T16:20:00Z",
+      "title_raw": "Důvody pro mé odvolání mi nedávají smysl, říká exředitel NÚKIB Kintr",
+      "lead_raw": "Že by mohl být odvolán, tušil Lukáš Kintr už po kritice premiéra po kyberútoku na ministerstvo vnitra. O konci v čele NÚKIB se pak dozvěděl v pondělí po telefonu.",
+      "fingerprint": "e2ee957e035d57fb8a31dba1afaf9393b3ea5888922710de0f71e55d3e84de61",
+      "id": "e2ee957e035d57fb8a31dba1afaf9393b3ea5888922710de0f71e55d3e84de61",
+      "title_en": "The reasons for my appeal make no sense to me.",
+      "lead_en": "Lukáš Kintr knew he could be fired after criticizing the Prime Minister after a cyberattack on the Home Office.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 2,
+        "security": 5,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "security"
+      ],
+      "primary_topic": "security",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "iROZHLAS (Domestic)",
+      "url": "https://www.irozhlas.cz/zpravy-domov/hlavni-akter-bitcoinove-kauzy-neuspel-u-ustavniho-soudu-stezoval-si-na-docasny_2612221705_zfr",
+      "published_utc": "2026-12-22T16:05:00Z",
+      "title_raw": "Hlavní aktér bitcoinové kauzy neuspěl u Ústavního soudu. Stěžoval si na dočasný přesun z Brna do Prahy",
+      "lead_raw": "Ústavní soud (ÚS) zamítl stížnost Tomáše Jiřikovského proti dočasnému přemístění z brněnské vazební věznice do Prahy. Hlavní aktér bitcoinové kauzy byl ve věznici na Pankráci od loňského října do letošního března.",
+      "fingerprint": "52152abdf7574974fdba5fa9a005631b4f76107cc97cc3e4ce265be7cd8605bf",
+      "id": "52152abdf7574974fdba5fa9a005631b4f76107cc97cc3e4ce265be7cd8605bf",
+      "title_en": "The main actor in the bitcoin case failed in the Constitutional Court, complaining of a temporary transfer from Brno to Prague",
+      "lead_en": "The Constitutional Court (US) rejected the complaint of Tomasz Jyrikovsky against the temporary transfer from Brno prison to Prague.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 5,
+        "security": 0,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
     {
       "source": "Aktualne.cz",
       "url": "https://nazory.aktualne.cz/babisuv-majstrstyk-zmenu-financovani-ct-a-rozhlasu-spojil-s-politickymi-i-ekonomickymi-zajmy/r~aaa29fc02d45112af646e5b84ac7f189",
