@@ -1,8 +1,84 @@
 {
-  "updated_at_utc": "2026-12-21T23:06:07Z",
+  "updated_at_utc": "2026-12-22T06:49:50Z",
   "keep_hours": 48,
-  "count": 40,
+  "count": 41,
   "articles": [
+    {
+      "source": "Aktualne.cz",
+      "url": "https://zpravy.aktualne.cz/domaci/pruzkum-pruzkumu-babisuv-uhlavni-rival-sili-ale-jinak-nez-by-si-pral/r~aaa29f634820643da8279a5bfb88e19f",
+      "published_utc": "2026-12-22T04:30:00Z",
+      "title_raw": "Průzkum průzkumů: Babišův úhlavní rival sílí. Ale jinak, než by si přál",
+      "lead_raw": "Pokud by se parlamentní volby konaly nyní, Poslanecká sněmovna by ztratila na své nynější pestrobarevnosti. Premiérem by se ovšem nejspíš opět stal Andrej Babiš, ukazuje poslední letošní průzkum průzkumů.",
+      "fingerprint": "8ab33cfef3a9e4e32c0243cbc5c729c0b49e12991194e2d2967f5769caf6753c",
+      "id": "8ab33cfef3a9e4e32c0243cbc5c729c0b49e12991194e2d2967f5769caf6753c",
+      "title_en": "Grandma's main rival is getting stronger, but different than she'd like.",
+      "lead_en": "If the parliamentary elections were held now, the House of Representatives would lose its present colourfulness, but it is likely that Andrej Babiš would become prime minister again, according to the latest poll of this year's poll.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 5,
+        "security": 0,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "iROZHLAS (Domestic)",
+      "url": "https://www.irozhlas.cz/zpravy-domov/cesti-specialove-prevazeli-drony-na-ukrajinu-ministerstvo-taji-zda-za_2612220500_hrk",
+      "published_utc": "2026-12-22T04:00:00Z",
+      "title_raw": "Čeští speciálové převáželi drony na Ukrajinu. Ministerstvo tají, zda za kontroverzní operaci trestalo",
+      "lead_raw": "Veřejnost se oficiálně nedozví, jestli převoz dronů Nemesis, ze sbírky pořádané spolkem Skupina D, příslušníky speciálních sil proběhl podle pravidel. Nebo naopak při něm došlo ke kázeňskému provinění.",
+      "fingerprint": "d9e50b2cb0a150ade9f813e328271330c33fe8e8746c641c990f965780f8716c",
+      "id": "d9e50b2cb0a150ade9f813e328271330c33fe8e8746c641c990f965780f8716c",
+      "title_en": "Czech special forces were transporting drones to Ukraine.",
+      "lead_en": "The public will not be officially informed whether the transport of the Nemesis drones from a collection organised by the Group D association, by special forces personnel, was carried out in accordance with the rules or, conversely, whether there was a criminal offence.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 3,
+        "security": 4,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "security",
+        "politics"
+      ],
+      "primary_topic": "security",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "Seznam Zpravy",
+      "url": "https://www.seznamzpravy.cz/clanek/domaci-kauzy-mestske-firme-zmizel-notebook-s-ucetnictvim-tesne-po-volbach-323134",
+      "published_utc": "2026-12-22T04:00:00Z",
+      "title_raw": "Účetnictví městské firmy bylo v jednom notebooku. Po volbách ho ukradli",
+      "lead_raw": "Městská firma Osmá servisní, jejímž vlastníkem je městská část Praha 8, přišla o notebook s částí účetnictví. Těsně po volbách policii oznámila, že jí přístroj někdo ukradl.",
+      "fingerprint": "a9984ad8a0cb8b1d7b0528c8d2e6ee7118c195fea4d26758f4f7eb544ea2a487",
+      "id": "a9984ad8a0cb8b1d7b0528c8d2e6ee7118c195fea4d26758f4f7eb544ea2a487",
+      "title_en": "The city's accounting firm was in one of the laptops.",
+      "lead_en": "The city's eighth service company, owned by the city of Prague 8, lost a laptop with some of its accounting.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 4,
+        "security": 0,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
     {
       "source": "iROZHLAS (Domestic)",
       "url": "https://www.irozhlas.cz/zpravy-domov/politicka-prace-je-neskutecne-tvrda-lipavsky-konci-ve-vysoke-politice-prejde-do_2612212105_jor",
@@ -953,57 +1029,6 @@
       },
       "topics": [
         "politics"
-      ],
-      "primary_topic": "politics",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "Aktualne.cz",
-      "url": "https://zpravy.aktualne.cz/domaci/neobvykli-hoste-u-prezidenta-pavel-na-prazskem-hrade-prijal-lidi-bez-domova/r~aaa290ce8ea56c944d40552b0ba3b622",
-      "published_utc": "2026-12-20T04:30:00Z",
-      "title_raw": "Neobvyklí hosté u prezidenta. Pavel na Pražském hradě přijal lidi bez domova",
-      "lead_raw": "Ve středu Pražský hrad přívítal neobvyklé hosty. Prezident Petr Pavel s první dámou Evou Pavlovou pozvali do hradní knihovny prodejce časopisu Nový prostor, tedy lidi, kteří sami zažili bezdomovectví.",
-      "fingerprint": "d42d06e35a07ca04b7fafa35ffe014e5eb066eecc0feb8ca4a2bec6b74945b93",
-      "id": "d42d06e35a07ca04b7fafa35ffe014e5eb066eecc0feb8ca4a2bec6b74945b93",
-      "title_en": "An unusual guest at the president's house.",
-      "lead_en": "On Wednesday, the Prague Castle welcomed unusual guests.",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 4,
-        "security": 0,
-        "foreign_affairs": 0
-      },
-      "topics": [
-        "politics"
-      ],
-      "primary_topic": "politics",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "iROZHLAS (Domestic)",
-      "url": "https://www.irozhlas.cz/zpravy-domov/poruchy-uz-stacily-obrana-kupuje-letadlo-pro-vladu-a-prezidenta-o-stroj-se_2612200500_hrk",
-      "published_utc": "2026-12-20T04:00:00Z",
-      "title_raw": "Poruchy už stačily. Obrana kupuje letadlo pro vládu a prezidenta, o stroj se zajímají i zahraniční armády",
-      "lead_raw": "Armádní letecký park se rozšíří o další stroj. Půjde o nový typ klasického letounu, sloužit bude pro přepravu ústavních činitelů.",
-      "fingerprint": "bad1a26c63763f643031fc60dd6ede34cd5250129a548e9437079370068caaac",
-      "id": "bad1a26c63763f643031fc60dd6ede34cd5250129a548e9437079370068caaac",
-      "title_en": "The defense is buying planes for the government and the president, and foreign militaries are interested in the machine.",
-      "lead_en": "The military airfield will be expanded by another machine, a new type of conventional aircraft, to be used for transporting constitutional officers.",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 7,
-        "security": 7,
-        "foreign_affairs": 0
-      },
-      "topics": [
-        "politics",
-        "security"
       ],
       "primary_topic": "politics",
       "czech_related": true,
