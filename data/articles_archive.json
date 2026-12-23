@@ -1,7 +1,108 @@
 {
-  "updated_at_utc": "2026-12-23T11:34:58Z",
-  "count": 610,
+  "updated_at_utc": "2026-12-23T19:04:47Z",
+  "count": 614,
   "articles": [
+    {
+      "source": "iROZHLAS (Domestic)",
+      "url": "https://www.irozhlas.cz/zpravy-domov/priprava-mestskych-bytu-v-pardubicich-zastavena-projekt-kritizovali-mistni_2612231915_lbl",
+      "published_utc": "2026-12-23T18:15:00Z",
+      "title_raw": "Příprava městských bytů v Pardubicích zastavena. Projekt kritizovali místní, opozice zase jeho zrušení",
+      "lead_raw": "Pardubická radnice zastavila přípravu dvou bytových domů v ulici K Polabinám. Proti záměru protestovali místní obyvatelé, podle vedení města by město zároveň nemělo samo investovat do nových bytů.",
+      "fingerprint": "4da32a6b557e08bbde43c500157127354ae75340ae8cd4a7788923ab937b40cb",
+      "id": "4da32a6b557e08bbde43c500157127354ae75340ae8cd4a7788923ab937b40cb",
+      "title_en": "Planning for urban housing in Pardubice has been halted, the project has been criticized by locals and the opposition has repeatedly called for its cancellation.",
+      "lead_en": "The Pardubi City Council stopped the construction of two apartment buildings on K Polabinám Street.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 3,
+        "security": 0,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "Aktualne.cz",
+      "url": "https://zpravy.aktualne.cz/domaci/prezident-pavel-popral-ve-videu-klidne-vanoce-promluvila-i-prvni-dama/r~aaa29ea584ad75d82e88d59dfbf4f906",
+      "published_utc": "2026-12-23T16:52:00Z",
+      "title_raw": "Prezident s manželkou popřáli klidné Vánoce. „Ne všude je lidé mohou takto prožít“",
+      "lead_raw": "Prezident Petr Pavel ve středu večer, několik hodin před Štědrým dnem, popřál společně s manželkou Evou občanům příjemně strávené Vánoce i šťastný nový rok. Pavel s manželkou vyzdvihli například ty, kteří stráví vánoční svátky v práci či službě.",
+      "fingerprint": "da6a77ffc37aa504d633dcbfa9d3f584ea514cbfcdcdd455bf2963bc697a2b0f",
+      "id": "da6a77ffc37aa504d633dcbfa9d3f584ea514cbfcdcdd455bf2963bc697a2b0f",
+      "title_en": "The president and his wife have wished a peaceful Christmas.",
+      "lead_en": "On Wednesday evening, a few hours before Christmas Day, President Peter Paul and his wife, Eva, congratulated the citizens on a pleasant Christmas and a happy New Year.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 4,
+        "security": 0,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "Aktualne.cz",
+      "url": "https://zpravy.aktualne.cz/podcasty/aktualne-tady-konci-sranda/tady-konci-sranda-jagr-se-provinil-tim-ze-nic-nerekl-mel-odsoudit-rusko-vysvetleni-kritiky-od-prezidenta/r~aaa29bd721c2098ab99265359a885900",
+      "published_utc": "2026-12-23T16:00:00Z",
+      "title_raw": "Tady končí sranda: Jágr se provinil tím, že nic neřekl. Měl odsoudit Rusko? Vysvětlení kritiky od prezidenta",
+      "lead_raw": "Čím si Jaromír Jágr vysloužil poznámku prezidenta Petra Pavla o svých „zvláštních názorech“? Musí sportovci veřejně deklarovat politické postoje?",
+      "fingerprint": "202be44b298406ef525f6dc79d4140f7593e086dbd45efc6f5bec2f79f221733",
+      "id": "202be44b298406ef525f6dc79d4140f7593e086dbd45efc6f5bec2f79f221733",
+      "title_en": "That's where the joke ends: Jagr was guilty of not saying anything.",
+      "lead_en": "What did Jaromir Jagr do to deserve President Peter Paul's remark about his special views?",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 5,
+        "security": 0,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics",
+        "foreign_affairs"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "Seznam Zpravy",
+      "url": "https://www.seznamzpravy.cz/clanek/audio-podcast-ptam-se-ja-na-zivotnim-prostredi-zakazuji-nektere-pojmy-to-zname-z-ruska-rika-miko-323472",
+      "published_utc": "2026-12-23T12:43:00Z",
+      "title_raw": "Na ministerstvu životního prostředí mají „seznam zakázaných pojmů“, říká Miko",
+      "lead_raw": "Už rok vládnou Ministerstvu životního prostředí Motoristé. Kauzy týkající se resortu pravidelně plní média.",
+      "fingerprint": "2a25390ff341844dd7ab8266e740a5c162c9824fe2f03da6e03ab53379a5f03d",
+      "id": "2a25390ff341844dd7ab8266e740a5c162c9824fe2f03da6e03ab53379a5f03d",
+      "title_en": "They have a list of prohibited concepts at the Ministry of Environment, says Miko",
+      "lead_en": "For a year now, the Ministry of the Environment has been ruled by motorists.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 5,
+        "security": 0,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
     {
       "source": "iROZHLAS (Domestic)",
       "url": "https://www.irozhlas.cz/zpravy-domov/armadu-cekaji-od-noveho-roku-personalni-zmeny-novym-velitelem-kybernetickych-sil_2612231020_kvr",
