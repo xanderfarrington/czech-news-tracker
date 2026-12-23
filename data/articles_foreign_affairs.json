@@ -1,8 +1,59 @@
 {
-  "updated_at_utc": "2026-12-23T02:29:22Z",
+  "updated_at_utc": "2026-12-23T11:34:59Z",
   "topic": "foreign_affairs",
-  "count": 6,
+  "count": 8,
   "articles": [
+    {
+      "source": "iROZHLAS (Domestic)",
+      "url": "https://www.irozhlas.cz/zpravy-domov/babis-dostal-od-zuny-odpoved-pro-sefa-nato-jsme-nejhorsi-a-neni-zadne-prekvapeni_2612230748_kvr",
+      "published_utc": "2026-12-23T06:48:00Z",
+      "title_raw": "Babiš dostal od Zůny odpověď pro šéfa NATO. ‚Jsme nejhorší a není to žádné překvapení,’ řekl nedávno",
+      "lead_raw": "Ministerstvo obrany připravilo pro premiéra Andreje Babiše (ANO) návrh odpovědi na dopis generálního tajemníka Severoatlantické aliance (NATO) Marka Rutteho. Ten v něm podle časopisu Respekt kritizoval nízké výdaje Česka na obranu.",
+      "fingerprint": "c09ad20634dfb75db5e5dbc17476228845665c6a21c3286759d5156b3d0f27f8",
+      "id": "c09ad20634dfb75db5e5dbc17476228845665c6a21c3286759d5156b3d0f27f8",
+      "title_en": "\"We're the worst, and it's no surprise\", he said recently.",
+      "lead_en": "The Ministry of Defence prepared a draft response for Prime Minister Andrey Babiš (ANO) to a letter from Secretary General of the North Atlantic Alliance (NATO) Mark Rutte, in which he criticized the low defence spending of the Czech Republic, according to Respekt magazine.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 2,
+        "security": 2,
+        "foreign_affairs": 5
+      },
+      "topics": [
+        "foreign_affairs"
+      ],
+      "primary_topic": "foreign_affairs",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "Seznam Zpravy",
+      "url": "https://www.seznamzpravy.cz/clanek/domaci-zivot-v-cesku-zunovo-ministerstvo-pripravilo-pro-babise-navrh-odpovedi-na-dopis-sefa-nato-323650",
+      "published_utc": "2026-12-23T06:29:17Z",
+      "title_raw": "Zůnovo ministerstvo připravilo pro Babiše návrh odpovědi na dopis šéfa NATO",
+      "lead_raw": "Mark Rutte v původním dopise upozornil českého premiéra na nedostatečné výdaje na obranu, které nečiní smluvená dvě procenta HDP. Česko se tak ocitá na chvostu mezi spojenci.",
+      "fingerprint": "0a2d0c7f46a7bd339281e020c87466e5fff95c1e02758868b9e3d52769b0af6b",
+      "id": "0a2d0c7f46a7bd339281e020c87466e5fff95c1e02758868b9e3d52769b0af6b",
+      "title_en": "In June , the Ministry prepared a proposal for a reply to a letter from the NATO chief .",
+      "lead_en": "Mark Rutte, in his original letter, warned the Czech Prime Minister of the lack of defence spending, which does not make the contracted 2% of GDP.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 4,
+        "security": 1,
+        "foreign_affairs": 3
+      },
+      "topics": [
+        "politics",
+        "foreign_affairs"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
     {
       "source": "iROZHLAS (Domestic)",
       "url": "https://www.irozhlas.cz/zpravy-domov/perebyjnis-se-vraci-do-ceska-nahradi-zvaryce-na-pozici-ukrajinskeho-velvyslance_2612221313_kvr",

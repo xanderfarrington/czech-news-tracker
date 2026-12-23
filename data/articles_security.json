@@ -1,8 +1,110 @@
 {
-  "updated_at_utc": "2026-12-23T02:29:22Z",
+  "updated_at_utc": "2026-12-23T11:34:59Z",
   "topic": "security",
-  "count": 19,
+  "count": 21,
   "articles": [
+    {
+      "source": "iROZHLAS (Domestic)",
+      "url": "https://www.irozhlas.cz/zpravy-domov/armadu-cekaji-od-noveho-roku-personalni-zmeny-novym-velitelem-kybernetickych-sil_2612231020_kvr",
+      "published_utc": "2026-12-23T09:20:00Z",
+      "title_raw": "Armádu čekají od nového roku personální změny. Novým velitelem kybernetických sil bude Mahr",
+      "lead_raw": "Velitelství informačních a kybernetických sil české armády bude mít od 1. ledna nového velitele, kterým se stane Ivan Mahr.",
+      "fingerprint": "2b7f487c59f11c5682eb101c72d21142c9f684a847168260a4ee6f0ed9330be7",
+      "id": "2b7f487c59f11c5682eb101c72d21142c9f684a847168260a4ee6f0ed9330be7",
+      "title_en": "The army is awaiting personnel changes from the new year, with Mahr as the new cyber commander.",
+      "lead_en": "The headquarters of the information and cyber forces of the Czech army will have a new commander, Ivan Mahr, from 1 January.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 0,
+        "security": 8,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "security"
+      ],
+      "primary_topic": "security",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "Aktualne.cz",
+      "url": "https://zpravy.aktualne.cz/domaci/ministr-obrany-jmenoval-noveho-velitele-armadnich-kybernetickych-sil/r~aaa299db45aa91bc47741a8292930e3e",
+      "published_utc": "2026-12-23T08:48:00Z",
+      "title_raw": "Ministr obrany jmenoval nového velitele armádních kybernetických sil",
+      "lead_raw": "Velitelství informačních a kybernetických sil české armády bude mít od 1. ledna nového velitele, kterým se stane Ivan Mahr.",
+      "fingerprint": "c9dc5fb4ee0894bebd8d1da4f04c3c782097820415077d595a982fafc225e575",
+      "id": "c9dc5fb4ee0894bebd8d1da4f04c3c782097820415077d595a982fafc225e575",
+      "title_en": "The Secretary of Defense has appointed a new commander of the Army Cyber Force.",
+      "lead_en": "The headquarters of the information and cyber forces of the Czech army will have a new commander, Ivan Mahr, from 1 January.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 3,
+        "security": 11,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "security",
+        "politics"
+      ],
+      "primary_topic": "security",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "CT24",
+      "url": "https://ct24.ceskatelevize.cz/clanek/domaci/haratka-ve-veleni-kybernetickych-sil-nahradi-ivan-mahr-380710",
+      "published_utc": "2026-12-23T08:30:40Z",
+      "title_raw": "Haratka ve velení kybernetických sil nahradí Ivan Mahr",
+      "lead_raw": "Velitelství informačních a kybernetických sil české armády bude mít od 1. ledna nového velitele, kterým se stane Ivan Mahr.",
+      "fingerprint": "f92d17a4cb02e3f9f4bba5a8e3e0765d8160d7bc7e9a47b0e16e45a1a811683d",
+      "id": "f92d17a4cb02e3f9f4bba5a8e3e0765d8160d7bc7e9a47b0e16e45a1a811683d",
+      "title_en": "Haratka in command of the cyber forces will replace Ivan Mahr",
+      "lead_en": "The headquarters of the information and cyber forces of the Czech army will have a new commander, Ivan Mahr, from 1 January.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 0,
+        "security": 5,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "security"
+      ],
+      "primary_topic": "security",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "Aktualne.cz",
+      "url": "https://zpravy.aktualne.cz/domaci/kazda-armada-je-bojeschopna-odmitl-zuna-kritiku-prezidenta-pavla/r~aaa29f2531594839add7794790786263",
+      "published_utc": "2026-12-23T06:49:00Z",
+      "title_raw": "„Každá armáda je bojeschopná,“ odmítl Zůna kritiku prezidenta Pavla",
+      "lead_raw": "Česká armáda je bojeschopná a v případě závažné bezpečnostní krize by byla nasazena s takovou úrovní schopností, jakou by v danou chvíli disponovala. V rozhovoru to řekl ministr obrany Jaromír Zůna (za SPD).",
+      "fingerprint": "6fbdba7464a94f9cfeeee6cf430aec411be37f8c05233340783ce2b1733d6a21",
+      "id": "6fbdba7464a94f9cfeeee6cf430aec411be37f8c05233340783ce2b1733d6a21",
+      "title_en": "'Every army is capable of battle,' the Zone rejected criticism of President Paul",
+      "lead_en": "The Czech army is capable of fighting and in the event of a serious security crisis it would be deployed with the level of capability it would have at the moment.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 4,
+        "security": 7,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "security",
+        "politics"
+      ],
+      "primary_topic": "security",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
     {
       "source": "Aktualne.cz",
       "url": "https://zpravy.aktualne.cz/domaci/cesko-dalo-letos-na-obranu-zatim-1-55-procenta-hdp-do-konce-roku-ma-utratit-jeste-16-miliard/r~aaa2909248658615447e61ed3432b464",
@@ -433,56 +535,6 @@
       "topics": [
         "security",
         "politics"
-      ],
-      "primary_topic": "security",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "Seznam Zpravy",
-      "url": "https://www.seznamzpravy.cz/clanek/domaci-zivot-v-cesku-nukib-ceka-v-pristich-mesicich-narust-utoku-s-ai-doporucuje-rychlejsi-opravy-323498",
-      "published_utc": "2026-12-21T11:15:28Z",
-      "title_raw": "NÚKIB čeká v příštích měsících nárůst útoků s AI, doporučuje rychlejší opravy",
-      "lead_raw": "Podle Národního úřadu pro kybernetickou a informační bezpečnost budou díky AI kybernetické útoky častější, dokáže totiž odhadovat a řetězit neznámé zranitelnosti do komplexních útoků. Rozdíl je v rychlosti, rozsahu a dostupnosti.",
-      "fingerprint": "58e8e8562f2589f30c44854e50e26aa0f76a31abfe221582f49d8036e0a5c119",
-      "id": "58e8e8562f2589f30c44854e50e26aa0f76a31abfe221582f49d8036e0a5c119",
-      "title_en": "NUKIB expects an increase in AI attacks in the coming months, recommends faster repairs",
-      "lead_en": "According to the National Office for Cyber and Information Security, AI will increase the frequency of cyberattacks because it can estimate and chain unknown vulnerabilities into complex attacks, with the difference in speed, scope and availability.",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 0,
-        "security": 5,
-        "foreign_affairs": 0
-      },
-      "topics": [
-        "security"
-      ],
-      "primary_topic": "security",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "Aktualne.cz",
-      "url": "https://zpravy.aktualne.cz/ekonomika/je-to-cista-zavist-proc-chce-babis-zdanit-zbrojare-vysvetluje-pojar/r~aaa29c08939b8b52b6edfccf94a18ba5",
-      "published_utc": "2026-12-21T04:30:00Z",
-      "title_raw": "„Je to čistá závist.“ Proč chce Babiš zdanit zbrojaře, vysvětluje Pojar",
-      "lead_raw": "Andrej Babiš se podíval na žebříček nejbohatších Čechů, uviděl na něm zbrojaře a začal jim závidět. Tak si plán vlády zavést sektorovou daň na obranný průmysl vysvětluje bývalý národní bezpečnostní poradce Tomáš Pojar.",
-      "fingerprint": "90d34b5f0274dde78c08d3eea0afbe8e58f84c432630a10ec57cb20eadcc748f",
-      "id": "90d34b5f0274dde78c08d3eea0afbe8e58f84c432630a10ec57cb20eadcc748f",
-      "title_en": "It's pure jealousy. Why Grandma wants to tax the armoury, Pojar explains.",
-      "lead_en": "Andrej Babiš looked up the ladder of the richest Czechs, saw armormen on it, and became jealous of them.",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 1,
-        "security": 3,
-        "foreign_affairs": 0
-      },
-      "topics": [
-        "security"
       ],
       "primary_topic": "security",
       "czech_related": true,

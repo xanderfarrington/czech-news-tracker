@@ -1,7 +1,210 @@
 {
-  "updated_at_utc": "2026-12-23T02:29:22Z",
-  "count": 602,
+  "updated_at_utc": "2026-12-23T11:34:58Z",
+  "count": 610,
   "articles": [
+    {
+      "source": "iROZHLAS (Domestic)",
+      "url": "https://www.irozhlas.cz/zpravy-domov/armadu-cekaji-od-noveho-roku-personalni-zmeny-novym-velitelem-kybernetickych-sil_2612231020_kvr",
+      "published_utc": "2026-12-23T09:20:00Z",
+      "title_raw": "Armádu čekají od nového roku personální změny. Novým velitelem kybernetických sil bude Mahr",
+      "lead_raw": "Velitelství informačních a kybernetických sil české armády bude mít od 1. ledna nového velitele, kterým se stane Ivan Mahr.",
+      "fingerprint": "2b7f487c59f11c5682eb101c72d21142c9f684a847168260a4ee6f0ed9330be7",
+      "id": "2b7f487c59f11c5682eb101c72d21142c9f684a847168260a4ee6f0ed9330be7",
+      "title_en": "The army is awaiting personnel changes from the new year, with Mahr as the new cyber commander.",
+      "lead_en": "The headquarters of the information and cyber forces of the Czech army will have a new commander, Ivan Mahr, from 1 January.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 0,
+        "security": 8,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "security"
+      ],
+      "primary_topic": "security",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "Aktualne.cz",
+      "url": "https://zpravy.aktualne.cz/domaci/ministr-obrany-jmenoval-noveho-velitele-armadnich-kybernetickych-sil/r~aaa299db45aa91bc47741a8292930e3e",
+      "published_utc": "2026-12-23T08:48:00Z",
+      "title_raw": "Ministr obrany jmenoval nového velitele armádních kybernetických sil",
+      "lead_raw": "Velitelství informačních a kybernetických sil české armády bude mít od 1. ledna nového velitele, kterým se stane Ivan Mahr.",
+      "fingerprint": "c9dc5fb4ee0894bebd8d1da4f04c3c782097820415077d595a982fafc225e575",
+      "id": "c9dc5fb4ee0894bebd8d1da4f04c3c782097820415077d595a982fafc225e575",
+      "title_en": "The Secretary of Defense has appointed a new commander of the Army Cyber Force.",
+      "lead_en": "The headquarters of the information and cyber forces of the Czech army will have a new commander, Ivan Mahr, from 1 January.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 3,
+        "security": 11,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "security",
+        "politics"
+      ],
+      "primary_topic": "security",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "CT24",
+      "url": "https://ct24.ceskatelevize.cz/clanek/domaci/haratka-ve-veleni-kybernetickych-sil-nahradi-ivan-mahr-380710",
+      "published_utc": "2026-12-23T08:30:40Z",
+      "title_raw": "Haratka ve velení kybernetických sil nahradí Ivan Mahr",
+      "lead_raw": "Velitelství informačních a kybernetických sil české armády bude mít od 1. ledna nového velitele, kterým se stane Ivan Mahr.",
+      "fingerprint": "f92d17a4cb02e3f9f4bba5a8e3e0765d8160d7bc7e9a47b0e16e45a1a811683d",
+      "id": "f92d17a4cb02e3f9f4bba5a8e3e0765d8160d7bc7e9a47b0e16e45a1a811683d",
+      "title_en": "Haratka in command of the cyber forces will replace Ivan Mahr",
+      "lead_en": "The headquarters of the information and cyber forces of the Czech army will have a new commander, Ivan Mahr, from 1 January.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 0,
+        "security": 5,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "security"
+      ],
+      "primary_topic": "security",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "Aktualne.cz",
+      "url": "https://zpravy.aktualne.cz/domaci/za-trinact-let-jsem-tohle-nezazil-babisuv-poslanec-se-oprel-do-klempire/r~aaa29bbb303040fb142a661c2f41b873",
+      "published_utc": "2026-12-23T07:06:00Z",
+      "title_raw": "„Za třináct let jsem tohle nezažil.“ Babišův poslanec se opřel do Klempíře",
+      "lead_raw": "Patří k nejméně populárním členům vlády Andreje Babiše (ANO) a kvůli napjatým vztahům s kulturní obcí a sporům okolo placení poplatků za veřejnoprávní média čelí silné kritice. Řeč je o Otu Klempířovi (Motoristé sobě), šéfovi resortu kultury.",
+      "fingerprint": "20c31a938172e80f9c3344abe9af5cdea448f2b56cdb2ea471d8894b210c1ed1",
+      "id": "20c31a938172e80f9c3344abe9af5cdea448f2b56cdb2ea471d8894b210c1ed1",
+      "title_en": "I haven't experienced this in 13 years.",
+      "lead_en": "He is one of the least popular members of the Andrej Babiš (ANO) government and is facing strong criticism for his strained relations with cultural communities and disputes over the payment of public media fees.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 4,
+        "security": 0,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "Aktualne.cz",
+      "url": "https://zpravy.aktualne.cz/domaci/kazda-armada-je-bojeschopna-odmitl-zuna-kritiku-prezidenta-pavla/r~aaa29f2531594839add7794790786263",
+      "published_utc": "2026-12-23T06:49:00Z",
+      "title_raw": "„Každá armáda je bojeschopná,“ odmítl Zůna kritiku prezidenta Pavla",
+      "lead_raw": "Česká armáda je bojeschopná a v případě závažné bezpečnostní krize by byla nasazena s takovou úrovní schopností, jakou by v danou chvíli disponovala. V rozhovoru to řekl ministr obrany Jaromír Zůna (za SPD).",
+      "fingerprint": "6fbdba7464a94f9cfeeee6cf430aec411be37f8c05233340783ce2b1733d6a21",
+      "id": "6fbdba7464a94f9cfeeee6cf430aec411be37f8c05233340783ce2b1733d6a21",
+      "title_en": "'Every army is capable of battle,' the Zone rejected criticism of President Paul",
+      "lead_en": "The Czech army is capable of fighting and in the event of a serious security crisis it would be deployed with the level of capability it would have at the moment.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 4,
+        "security": 7,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "security",
+        "politics"
+      ],
+      "primary_topic": "security",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "iROZHLAS (Domestic)",
+      "url": "https://www.irozhlas.cz/zpravy-domov/babis-dostal-od-zuny-odpoved-pro-sefa-nato-jsme-nejhorsi-a-neni-zadne-prekvapeni_2612230748_kvr",
+      "published_utc": "2026-12-23T06:48:00Z",
+      "title_raw": "Babiš dostal od Zůny odpověď pro šéfa NATO. ‚Jsme nejhorší a není to žádné překvapení,’ řekl nedávno",
+      "lead_raw": "Ministerstvo obrany připravilo pro premiéra Andreje Babiše (ANO) návrh odpovědi na dopis generálního tajemníka Severoatlantické aliance (NATO) Marka Rutteho. Ten v něm podle časopisu Respekt kritizoval nízké výdaje Česka na obranu.",
+      "fingerprint": "c09ad20634dfb75db5e5dbc17476228845665c6a21c3286759d5156b3d0f27f8",
+      "id": "c09ad20634dfb75db5e5dbc17476228845665c6a21c3286759d5156b3d0f27f8",
+      "title_en": "\"We're the worst, and it's no surprise\", he said recently.",
+      "lead_en": "The Ministry of Defence prepared a draft response for Prime Minister Andrey Babiš (ANO) to a letter from Secretary General of the North Atlantic Alliance (NATO) Mark Rutte, in which he criticized the low defence spending of the Czech Republic, according to Respekt magazine.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 2,
+        "security": 2,
+        "foreign_affairs": 5
+      },
+      "topics": [
+        "foreign_affairs"
+      ],
+      "primary_topic": "foreign_affairs",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "Seznam Zpravy",
+      "url": "https://www.seznamzpravy.cz/clanek/domaci-zivot-v-cesku-zunovo-ministerstvo-pripravilo-pro-babise-navrh-odpovedi-na-dopis-sefa-nato-323650",
+      "published_utc": "2026-12-23T06:29:17Z",
+      "title_raw": "Zůnovo ministerstvo připravilo pro Babiše návrh odpovědi na dopis šéfa NATO",
+      "lead_raw": "Mark Rutte v původním dopise upozornil českého premiéra na nedostatečné výdaje na obranu, které nečiní smluvená dvě procenta HDP. Česko se tak ocitá na chvostu mezi spojenci.",
+      "fingerprint": "0a2d0c7f46a7bd339281e020c87466e5fff95c1e02758868b9e3d52769b0af6b",
+      "id": "0a2d0c7f46a7bd339281e020c87466e5fff95c1e02758868b9e3d52769b0af6b",
+      "title_en": "In June , the Ministry prepared a proposal for a reply to a letter from the NATO chief .",
+      "lead_en": "Mark Rutte, in his original letter, warned the Czech Prime Minister of the lack of defence spending, which does not make the contracted 2% of GDP.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 4,
+        "security": 1,
+        "foreign_affairs": 3
+      },
+      "topics": [
+        "politics",
+        "foreign_affairs"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "iROZHLAS (Domestic)",
+      "url": "https://www.irozhlas.cz/zpravy-domov/opatreni-zmeny-zakony-ve-prospech-babise-agrofertu-zdravotnictvi-stret-zajmu_2612230500_tec",
+      "published_utc": "2026-12-23T04:00:00Z",
+      "title_raw": "Ku prospěchu všech, nebo premiéra? Experti hodnotí, z jakých kroků vlády může profitovat Babiš i ‚jeho byznys‘",
+      "lead_raw": "Dotace, poslanecké návrhy, reformy ve zdravotnictví a novela zákona o střetu zájmů jen jako pomyslný vrchol. Současná vládní koalice prosazuje řadu změn, které podle expertů nemají za cíl veřejné blaho, ale může z nich profitovat přímo premiér Andrej Babiš (ANO), jeho zdravotnický byznys nebo Agrofert, který sice vložil do svěřenského fondu, ale podle Evropské komise tím svůj střet zájmů nevyřešil.",
+      "fingerprint": "13d189cded571d33e6fa95a24f01e25824056c050e3358fd834ba997913a3caa",
+      "id": "13d189cded571d33e6fa95a24f01e25824056c050e3358fd834ba997913a3caa",
+      "title_en": "Experts are assessing what steps the government can take to benefit Babiš and his business.",
+      "lead_en": "The current government coalition is pushing for a number of changes that experts say are not aimed at the public good but can directly benefit Prime Minister Andrej Babiš (ANO), his healthcare business or Agrofert, who, although he has invested in the trust fund, has not resolved his conflict of interest, according to the European Commission.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 11,
+        "security": 0,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
     {
       "source": "Aktualne.cz",
       "url": "https://zpravy.aktualne.cz/domaci/prohra-poslance-ano-za-dechberouci-lez-o-vyzivnem-musi-vyvesit-omluvu-na-30-dni/r~aaa298ddb87fb9ff1a1085cc7951d05a",

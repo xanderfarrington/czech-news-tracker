@@ -1,8 +1,136 @@
 {
-  "updated_at_utc": "2026-12-23T02:29:22Z",
+  "updated_at_utc": "2026-12-23T11:34:59Z",
   "topic": "politics",
-  "count": 37,
+  "count": 39,
   "articles": [
+    {
+      "source": "Aktualne.cz",
+      "url": "https://zpravy.aktualne.cz/domaci/ministr-obrany-jmenoval-noveho-velitele-armadnich-kybernetickych-sil/r~aaa299db45aa91bc47741a8292930e3e",
+      "published_utc": "2026-12-23T08:48:00Z",
+      "title_raw": "Ministr obrany jmenoval nového velitele armádních kybernetických sil",
+      "lead_raw": "Velitelství informačních a kybernetických sil české armády bude mít od 1. ledna nového velitele, kterým se stane Ivan Mahr.",
+      "fingerprint": "c9dc5fb4ee0894bebd8d1da4f04c3c782097820415077d595a982fafc225e575",
+      "id": "c9dc5fb4ee0894bebd8d1da4f04c3c782097820415077d595a982fafc225e575",
+      "title_en": "The Secretary of Defense has appointed a new commander of the Army Cyber Force.",
+      "lead_en": "The headquarters of the information and cyber forces of the Czech army will have a new commander, Ivan Mahr, from 1 January.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 3,
+        "security": 11,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "security",
+        "politics"
+      ],
+      "primary_topic": "security",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "Aktualne.cz",
+      "url": "https://zpravy.aktualne.cz/domaci/za-trinact-let-jsem-tohle-nezazil-babisuv-poslanec-se-oprel-do-klempire/r~aaa29bbb303040fb142a661c2f41b873",
+      "published_utc": "2026-12-23T07:06:00Z",
+      "title_raw": "„Za třináct let jsem tohle nezažil.“ Babišův poslanec se opřel do Klempíře",
+      "lead_raw": "Patří k nejméně populárním členům vlády Andreje Babiše (ANO) a kvůli napjatým vztahům s kulturní obcí a sporům okolo placení poplatků za veřejnoprávní média čelí silné kritice. Řeč je o Otu Klempířovi (Motoristé sobě), šéfovi resortu kultury.",
+      "fingerprint": "20c31a938172e80f9c3344abe9af5cdea448f2b56cdb2ea471d8894b210c1ed1",
+      "id": "20c31a938172e80f9c3344abe9af5cdea448f2b56cdb2ea471d8894b210c1ed1",
+      "title_en": "I haven't experienced this in 13 years.",
+      "lead_en": "He is one of the least popular members of the Andrej Babiš (ANO) government and is facing strong criticism for his strained relations with cultural communities and disputes over the payment of public media fees.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 4,
+        "security": 0,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "Aktualne.cz",
+      "url": "https://zpravy.aktualne.cz/domaci/kazda-armada-je-bojeschopna-odmitl-zuna-kritiku-prezidenta-pavla/r~aaa29f2531594839add7794790786263",
+      "published_utc": "2026-12-23T06:49:00Z",
+      "title_raw": "„Každá armáda je bojeschopná,“ odmítl Zůna kritiku prezidenta Pavla",
+      "lead_raw": "Česká armáda je bojeschopná a v případě závažné bezpečnostní krize by byla nasazena s takovou úrovní schopností, jakou by v danou chvíli disponovala. V rozhovoru to řekl ministr obrany Jaromír Zůna (za SPD).",
+      "fingerprint": "6fbdba7464a94f9cfeeee6cf430aec411be37f8c05233340783ce2b1733d6a21",
+      "id": "6fbdba7464a94f9cfeeee6cf430aec411be37f8c05233340783ce2b1733d6a21",
+      "title_en": "'Every army is capable of battle,' the Zone rejected criticism of President Paul",
+      "lead_en": "The Czech army is capable of fighting and in the event of a serious security crisis it would be deployed with the level of capability it would have at the moment.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 4,
+        "security": 7,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "security",
+        "politics"
+      ],
+      "primary_topic": "security",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "Seznam Zpravy",
+      "url": "https://www.seznamzpravy.cz/clanek/domaci-zivot-v-cesku-zunovo-ministerstvo-pripravilo-pro-babise-navrh-odpovedi-na-dopis-sefa-nato-323650",
+      "published_utc": "2026-12-23T06:29:17Z",
+      "title_raw": "Zůnovo ministerstvo připravilo pro Babiše návrh odpovědi na dopis šéfa NATO",
+      "lead_raw": "Mark Rutte v původním dopise upozornil českého premiéra na nedostatečné výdaje na obranu, které nečiní smluvená dvě procenta HDP. Česko se tak ocitá na chvostu mezi spojenci.",
+      "fingerprint": "0a2d0c7f46a7bd339281e020c87466e5fff95c1e02758868b9e3d52769b0af6b",
+      "id": "0a2d0c7f46a7bd339281e020c87466e5fff95c1e02758868b9e3d52769b0af6b",
+      "title_en": "In June , the Ministry prepared a proposal for a reply to a letter from the NATO chief .",
+      "lead_en": "Mark Rutte, in his original letter, warned the Czech Prime Minister of the lack of defence spending, which does not make the contracted 2% of GDP.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 4,
+        "security": 1,
+        "foreign_affairs": 3
+      },
+      "topics": [
+        "politics",
+        "foreign_affairs"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "iROZHLAS (Domestic)",
+      "url": "https://www.irozhlas.cz/zpravy-domov/opatreni-zmeny-zakony-ve-prospech-babise-agrofertu-zdravotnictvi-stret-zajmu_2612230500_tec",
+      "published_utc": "2026-12-23T04:00:00Z",
+      "title_raw": "Ku prospěchu všech, nebo premiéra? Experti hodnotí, z jakých kroků vlády může profitovat Babiš i ‚jeho byznys‘",
+      "lead_raw": "Dotace, poslanecké návrhy, reformy ve zdravotnictví a novela zákona o střetu zájmů jen jako pomyslný vrchol. Současná vládní koalice prosazuje řadu změn, které podle expertů nemají za cíl veřejné blaho, ale může z nich profitovat přímo premiér Andrej Babiš (ANO), jeho zdravotnický byznys nebo Agrofert, který sice vložil do svěřenského fondu, ale podle Evropské komise tím svůj střet zájmů nevyřešil.",
+      "fingerprint": "13d189cded571d33e6fa95a24f01e25824056c050e3358fd834ba997913a3caa",
+      "id": "13d189cded571d33e6fa95a24f01e25824056c050e3358fd834ba997913a3caa",
+      "title_en": "Experts are assessing what steps the government can take to benefit Babiš and his business.",
+      "lead_en": "The current government coalition is pushing for a number of changes that experts say are not aimed at the public good but can directly benefit Prime Minister Andrej Babiš (ANO), his healthcare business or Agrofert, who, although he has invested in the trust fund, has not resolved his conflict of interest, according to the European Commission.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 11,
+        "security": 0,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
     {
       "source": "Aktualne.cz",
       "url": "https://zpravy.aktualne.cz/domaci/prohra-poslance-ano-za-dechberouci-lez-o-vyzivnem-musi-vyvesit-omluvu-na-30-dni/r~aaa298ddb87fb9ff1a1085cc7951d05a",
@@ -850,81 +978,6 @@
       "id": "0bc503a5413d0c258bd4899f3c0f031ee97c8252909c0947eb9bfac94e7f9890",
       "title_en": "The German government is subsidizing Chinese electric cars.",
       "lead_en": "Since the beginning of this year, the Germans have generously supported the purchase of a new electric car or plug-in hybrid.",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 3,
-        "security": 0,
-        "foreign_affairs": 0
-      },
-      "topics": [
-        "politics"
-      ],
-      "primary_topic": "politics",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "Aktualne.cz",
-      "url": "https://zpravy.aktualne.cz/domaci/vetsi-trable-nez-s-jancurou-leo-express-pred-vanoci-omezuje-spoje-jinam-posila-autobusy/r~aaa29f533d5a0cf10fe2616f4e263062",
-      "published_utc": "2026-12-21T10:38:00Z",
-      "title_raw": "Potíže Leo Expressu rozzuřily ministra. Naznačil, jak může proti dopravci postupovat",
-      "lead_raw": "První týden provozu podle nového jízdního řádu ukázal, že největší problém překreslené české železnice se jmenuje Ex36. Tedy linka mezi Prahou, Domažlicemi a Mnichovem.",
-      "fingerprint": "158eb3078594e17b737031a0fd28cce7d50751704f28b7884a4d893db4b4b553",
-      "id": "158eb3078594e17b737031a0fd28cce7d50751704f28b7884a4d893db4b4b553",
-      "title_en": "Leo Express's troubles have angered the minister, and he has indicated how he can act against the carrier.",
-      "lead_en": "The first week of operation under the new rules showed that the biggest problem of the overdrawn Czech railway was the Ex36, i.e. the line between Prague, Domažlice and Munich.",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 3,
-        "security": 0,
-        "foreign_affairs": 0
-      },
-      "topics": [
-        "politics"
-      ],
-      "primary_topic": "politics",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "Aktualne.cz",
-      "url": "https://zpravy.aktualne.cz/domaci/kolika-ministrum-pomaha-babis-s-jejich-praci-je-jich-hned-nekolik/r~aaa2996e1fcba940ee5411a903efe532",
-      "published_utc": "2026-12-21T04:30:00Z",
-      "title_raw": "Kolika ministrům „pomáhá\" Babiš s jejich prací? Je jich hned několik",
-      "lead_raw": "Jestliže má Andreje Babiš u svého jména post předsedy vlády, není to úplně přesné. Z ročního fungování kabinetu je zřejmé, že je tak trochu i ministrem kultury, ministrem obrany i ministrem práce a sociálních věcí - a občas i ministrem zdravotnictví a školství.",
-      "fingerprint": "d26098c4afce31ce150a376b0a3b680892fd6fa6f3a8310d438c129be4d28adf",
-      "id": "d26098c4afce31ce150a376b0a3b680892fd6fa6f3a8310d438c129be4d28adf",
-      "title_en": "How many ministers does Grandma help with their work?",
-      "lead_en": "If Andreja Babiš has a prime minister's post in his name, it's not entirely accurate, but it's clear from the cabinet's yearly functioning that he's a bit like the minister of culture, the minister of defense and the minister of labour and social affairs - and sometimes the minister of health and education.",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 6,
-        "security": 1,
-        "foreign_affairs": 0
-      },
-      "topics": [
-        "politics"
-      ],
-      "primary_topic": "politics",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "iROZHLAS (Domestic)",
-      "url": "https://www.irozhlas.cz/zpravy-domov/sokolove-prodali-vlastni-sokolovnu-i-s-arealem-aby-meli-na-provoz-na-obchodu_2612210500_pik",
-      "published_utc": "2026-12-21T04:00:00Z",
-      "title_raw": "Sokolové prodali vlastní sokolovnu i s areálem, aby měli na provoz. Na obchodu vydělala místní politička",
-      "lead_raw": "Kačičtí sokolové se dostali před lety do finančních obtíží, a tak se dohodli na prodeji své sokolovny a přilehlých pozemků obci. Současně s tím ale převedli část parcely za 600 tisíc korun tamní místostarostce, která vše obratem zhodnotila.",
-      "fingerprint": "86728dbc4214631becb2b9f0009a1f759339525fe1d486f0db1600a96a422102",
-      "id": "86728dbc4214631becb2b9f0009a1f759339525fe1d486f0db1600a96a422102",
-      "title_en": "The falcons sold their own falconry and land to run the business.",
-      "lead_en": "Years ago, the duck falcons ran into financial difficulties, and they agreed to sell their falconery and adjacent land to the municipality, but at the same time, they transferred part of the plot to a local alderman for 600,000 crowns, who valued it in turn.",
       "translation_status": "translated",
       "topic_scores": {
         "politics": 3,
