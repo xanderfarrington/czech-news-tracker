@@ -1,7 +1,7 @@
 {
-  "updated_at_utc": "2026-12-24T17:19:54Z",
+  "updated_at_utc": "2026-12-24T23:01:05Z",
   "topic": "politics",
-  "count": 13,
+  "count": 12,
   "articles": [
     {
       "source": "Seznam Zpravy",
@@ -296,31 +296,6 @@
       "topic_scores": {
         "politics": 11,
         "security": 0,
-        "foreign_affairs": 0
-      },
-      "topics": [
-        "politics"
-      ],
-      "primary_topic": "politics",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "Aktualne.cz",
-      "url": "https://zpravy.aktualne.cz/domaci/prohra-poslance-ano-za-dechberouci-lez-o-vyzivnem-musi-vyvesit-omluvu-na-30-dni/r~aaa298ddb87fb9ff1a1085cc7951d05a",
-      "published_utc": "2026-12-22T20:09:00Z",
-      "title_raw": "Prohra poslance ANO. Za „dechberoucí lež“ o výživném musí vyvěsit omluvu na 30 dní",
-      "lead_raw": "Poslanec hnutí ANO Pavel Růžička se musel omluvit podnikateli Janu Veverkovi za tvrzení, že platil výživné bývalým partnerkám z peněz na drony pro Ukrajinu. Omluvný příspěvek bude viset na jeho profilu 30 dní, potvrdila redakci Aktuálně.cz právní zástupkyně zákonodárce Andrea Kneiflová.",
-      "fingerprint": "fe47a43271a6632cef282d309fab6ce65a05568e1227564a25ef6dd91789d918",
-      "id": "fe47a43271a6632cef282d309fab6ce65a05568e1227564a25ef6dd91789d918",
-      "title_en": "Loss of a member of the ANO. He has to apologize for lying about nutrition for 30 days",
-      "lead_en": "ANO MP Pavel Růžička had to apologize to entrepreneur Jan Veverkov for alleging that he had paid alimony to his former partners from drone money for Ukraine.",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 5,
-        "security": 1,
         "foreign_affairs": 0
       },
       "topics": [
