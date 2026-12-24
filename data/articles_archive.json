@@ -1,7 +1,32 @@
 {
-  "updated_at_utc": "2026-12-24T08:57:18Z",
-  "count": 618,
+  "updated_at_utc": "2026-12-24T17:19:54Z",
+  "count": 619,
   "articles": [
+    {
+      "source": "Seznam Zpravy",
+      "url": "https://www.seznamzpravy.cz/clanek/domaci-politika-dary-vzrostly-o-miliony-na-skrty-babisovy-vlady-lide-zareagovali-stedrosti-323118",
+      "published_utc": "2026-12-24T13:30:44Z",
+      "title_raw": "Dary vzrostly o miliony. Na škrty Babišovy vlády lidé zareagovali štědrostí",
+      "lead_raw": "Vláda po svém nástupu slíbila přísnější dohled nad neziskovým sektorem a ministerstva mu seškrtala dotace. Většina neziskových organizací hlásí, že lidé zareagovali darováním více peněz.",
+      "fingerprint": "83a9f0569c43ad8d1dd07f265a2e9474a66fb7864045704815e440d8ef36fd7b",
+      "id": "83a9f0569c43ad8d1dd07f265a2e9474a66fb7864045704815e440d8ef36fd7b",
+      "title_en": "Donations have risen by millions, and people have responded generously to the cuts made to Babi's government.",
+      "lead_en": "After the government took office, it promised tougher oversight of the nonprofit sector, and the ministry cut its subsidies, and most nonprofits report that people responded by donating more money.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 5,
+        "security": 0,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
     {
       "source": "Seznam Zpravy",
       "url": "https://www.seznamzpravy.cz/clanek/domaci-politika-upravi-navrh-zakona-a-sepise-projev-jak-poslanci-pracuji-s-ai-323475",
