@@ -1,8 +1,58 @@
 {
-  "updated_at_utc": "2026-12-23T19:04:47Z",
+  "updated_at_utc": "2026-12-24T00:28:12Z",
   "keep_hours": 48,
-  "count": 33,
+  "count": 34,
   "articles": [
+    {
+      "source": "iROZHLAS (World)",
+      "url": "https://www.irozhlas.cz/zpravy-svet/protesty-v-izraeli-nasili-a-vykriky-smrt-arabum-byly-vyrazne-mensinove-tvrdi_2612240010_jho",
+      "published_utc": "2026-12-23T23:10:00Z",
+      "title_raw": "Protesty v Izraeli? Násilí a výkřiky ‚smrt Arabům‘ byly výrazně menšinové, tvrdí česká velvyslankyně",
+      "lead_raw": "V Tel Avivu se v sobotu večer protestovalo proti nové vládě Gadiho Eisenkota, akce přerostla ve střety s policií. „Jsou to takové standardní větší demonstrace, které se podle mého názoru vytratí během několika týdnů,“ komentuje velvyslankyně České republiky v Izraeli Veronika Kuchyňová Šmigolová.",
+      "fingerprint": "96db0c4035736a6869f933535dfdf1da210662b92d5aed7bef747b036b240d7f",
+      "id": "96db0c4035736a6869f933535dfdf1da210662b92d5aed7bef747b036b240d7f",
+      "title_en": "Protests in Israel: Violence and cries of \"Death to the Arabs\" were markedly minor, says the Czech ambassador",
+      "lead_en": "Protests against the new government of Gadi Eisenkot took place in Tel Aviv on Saturday evening, escalating into clashes with police. \"These are the standard larger demonstrations that I think will disappear in a few weeks\", comments Veronika Kuchyňová Šmigolová, ambassador of the Czech Republic to Israel.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 1,
+        "security": 0,
+        "foreign_affairs": 4
+      },
+      "topics": [
+        "foreign_affairs"
+      ],
+      "primary_topic": "foreign_affairs",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "Aktualne.cz",
+      "url": "https://zpravy.aktualne.cz/domaci/prezidenta-na-motorce-u-jezulatka-nekdo-polil-cervenou-barvou-incident-setri-policie/r~aaa2932a4318c3286c36cdec7ff3eae1",
+      "published_utc": "2026-12-23T21:02:00Z",
+      "title_raw": "Prezidenta na motorce u Jezulátka někdo polil červenou barvou. Incident šetří policie",
+      "lead_raw": "Jednu z mnoha postaviček v betlému v kostele Pražského Jezulátka představuje figurka muže na motorce, která nápadně připomíná prezidenta Petra Pavla. V posledních dnech se stala terčem kritiky některých lidí.",
+      "fingerprint": "9f19f4fe3354859b00ac17b8fe9f5897f1066b6e91c73dac26c852f6293a8ec3",
+      "id": "9f19f4fe3354859b00ac17b8fe9f5897f1066b6e91c73dac26c852f6293a8ec3",
+      "title_en": "The president was stained with red paint on a motorcycle near Jezoulak.",
+      "lead_en": "One of the many figures in the Bethlehem of the Church of the Jesuits in Prague is a figure of a man on a motorcycle reminiscent of President Peter Paul.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 4,
+        "security": 0,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
     {
       "source": "iROZHLAS (Domestic)",
       "url": "https://www.irozhlas.cz/zpravy-domov/priprava-mestskych-bytu-v-pardubicich-zastavena-projekt-kritizovali-mistni_2612231915_lbl",
@@ -800,31 +850,6 @@
       "translation_status": "translated",
       "topic_scores": {
         "politics": 4,
-        "security": 0,
-        "foreign_affairs": 0
-      },
-      "topics": [
-        "politics"
-      ],
-      "primary_topic": "politics",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "iROZHLAS (Domestic)",
-      "url": "https://www.irozhlas.cz/zpravy-domov/politicka-prace-je-neskutecne-tvrda-lipavsky-konci-ve-vysoke-politice-prejde-do_2612212105_jor",
-      "published_utc": "2026-12-21T20:05:00Z",
-      "title_raw": "‚Politická práce je neskutečně tvrdá.‘ Lipavský končí ve vysoké politice, přejde do soukromé sféry",
-      "lead_raw": "Poslanec za ODS a bývalý ministr zahraničí Jan Lipavský na začátku roku 2027 skončí ve vysoké politice a přejde do soukromé sféry. Zároveň vstoupí do ODS.",
-      "fingerprint": "d44c51a6d16a49c1e6441d14a855e7c21a6ebf6d5ccaf5f2e8341af662a27624",
-      "id": "d44c51a6d16a49c1e6441d14a855e7c21a6ebf6d5ccaf5f2e8341af662a27624",
-      "title_en": "Political work is incredibly hard. Lipawski ends up in high politics, moves into the private sphere.",
-      "lead_en": "Member for the SDG and former Foreign Minister Jan Lipavsky will end up in high-level politics at the beginning of 2027 and move into the private sector.",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 5,
         "security": 0,
         "foreign_affairs": 0
       },
