@@ -1,7 +1,57 @@
 {
-  "updated_at_utc": "2026-12-24T00:28:12Z",
-  "count": 616,
+  "updated_at_utc": "2026-12-24T08:57:18Z",
+  "count": 618,
   "articles": [
+    {
+      "source": "Seznam Zpravy",
+      "url": "https://www.seznamzpravy.cz/clanek/domaci-politika-upravi-navrh-zakona-a-sepise-projev-jak-poslanci-pracuji-s-ai-323475",
+      "published_utc": "2026-12-24T08:00:00Z",
+      "title_raw": "Upraví návrh zákona a sepíše projev. Jak poslanci pracují s umělou inteligencí",
+      "lead_raw": "„Dobrý pomocník, ale zlý pán,“ říká například šéf ODS Martin Kupka o umělé inteligenci. Poslanci k ní přistupují obezřetně, chválí si především automatizaci rutinních úkolů a kontrolu legislativy.",
+      "fingerprint": "2d48476c58bc1b75effe26faba18d334d9e537eaa71ac39ad7c664ba8212dd33",
+      "id": "2d48476c58bc1b75effe26faba18d334d9e537eaa71ac39ad7c664ba8212dd33",
+      "title_en": "He'll draft a bill and write a speech.",
+      "lead_en": "'A good helper, but a bad master,' says ODS chief Martin Kupka, for example, about artificial intelligence. MEPs are cautious about it, praising above all the automation of routine tasks and the control of legislation.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 8,
+        "security": 0,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "Seznam Zpravy",
+      "url": "https://www.seznamzpravy.cz/clanek/domaci-tajny-trumf-proti-cine-spionazni-program-pentagonu-ma-na-starosti-cech-321385",
+      "published_utc": "2026-12-24T05:30:00Z",
+      "title_raw": "Tajný trumf proti Číně. Špionážní program Pentagonu má na starosti Čech",
+      "lead_raw": "Americké ministerstvo obrany chce zřídit utajený špionážní program, prostřednictvím nějž by vedlo ekonomickou válku proti Číně. Na starosti jej má syn českých emigrantů, který dříve zastával jednu z nejvyšších funkcí v CIA.",
+      "fingerprint": "faa2dbb8f820172c2ca80901951cad05c827eaab27052068e16a99fecd5817a0",
+      "id": "faa2dbb8f820172c2ca80901951cad05c827eaab27052068e16a99fecd5817a0",
+      "title_en": "The Pentagon's spy program is run by the Czech Republic.",
+      "lead_en": "The U.S. Department of Defense wants to create a covert espionage program that would lead to an economic war against China run by the son of Czech immigrants who once held one of the highest offices in the CIA.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 1,
+        "security": 6,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "security"
+      ],
+      "primary_topic": "security",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
     {
       "source": "iROZHLAS (World)",
       "url": "https://www.irozhlas.cz/zpravy-svet/protesty-v-izraeli-nasili-a-vykriky-smrt-arabum-byly-vyrazne-mensinove-tvrdi_2612240010_jho",

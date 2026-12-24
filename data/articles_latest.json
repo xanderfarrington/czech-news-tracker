@@ -1,8 +1,58 @@
 {
-  "updated_at_utc": "2026-12-24T00:28:12Z",
+  "updated_at_utc": "2026-12-24T08:57:19Z",
   "keep_hours": 48,
-  "count": 34,
+  "count": 32,
   "articles": [
+    {
+      "source": "Seznam Zpravy",
+      "url": "https://www.seznamzpravy.cz/clanek/domaci-politika-upravi-navrh-zakona-a-sepise-projev-jak-poslanci-pracuji-s-ai-323475",
+      "published_utc": "2026-12-24T08:00:00Z",
+      "title_raw": "Upraví návrh zákona a sepíše projev. Jak poslanci pracují s umělou inteligencí",
+      "lead_raw": "„Dobrý pomocník, ale zlý pán,“ říká například šéf ODS Martin Kupka o umělé inteligenci. Poslanci k ní přistupují obezřetně, chválí si především automatizaci rutinních úkolů a kontrolu legislativy.",
+      "fingerprint": "2d48476c58bc1b75effe26faba18d334d9e537eaa71ac39ad7c664ba8212dd33",
+      "id": "2d48476c58bc1b75effe26faba18d334d9e537eaa71ac39ad7c664ba8212dd33",
+      "title_en": "He'll draft a bill and write a speech.",
+      "lead_en": "'A good helper, but a bad master,' says ODS chief Martin Kupka, for example, about artificial intelligence. MEPs are cautious about it, praising above all the automation of routine tasks and the control of legislation.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 8,
+        "security": 0,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "Seznam Zpravy",
+      "url": "https://www.seznamzpravy.cz/clanek/domaci-tajny-trumf-proti-cine-spionazni-program-pentagonu-ma-na-starosti-cech-321385",
+      "published_utc": "2026-12-24T05:30:00Z",
+      "title_raw": "Tajný trumf proti Číně. Špionážní program Pentagonu má na starosti Čech",
+      "lead_raw": "Americké ministerstvo obrany chce zřídit utajený špionážní program, prostřednictvím nějž by vedlo ekonomickou válku proti Číně. Na starosti jej má syn českých emigrantů, který dříve zastával jednu z nejvyšších funkcí v CIA.",
+      "fingerprint": "faa2dbb8f820172c2ca80901951cad05c827eaab27052068e16a99fecd5817a0",
+      "id": "faa2dbb8f820172c2ca80901951cad05c827eaab27052068e16a99fecd5817a0",
+      "title_en": "The Pentagon's spy program is run by the Czech Republic.",
+      "lead_en": "The U.S. Department of Defense wants to create a covert espionage program that would lead to an economic war against China run by the son of Czech immigrants who once held one of the highest offices in the CIA.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 1,
+        "security": 6,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "security"
+      ],
+      "primary_topic": "security",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
     {
       "source": "iROZHLAS (World)",
       "url": "https://www.irozhlas.cz/zpravy-svet/protesty-v-izraeli-nasili-a-vykriky-smrt-arabum-byly-vyrazne-mensinove-tvrdi_2612240010_jho",
@@ -749,107 +799,6 @@
       "translation_status": "translated",
       "topic_scores": {
         "politics": 7,
-        "security": 0,
-        "foreign_affairs": 0
-      },
-      "topics": [
-        "politics"
-      ],
-      "primary_topic": "politics",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "CT24",
-      "url": "https://ct24.ceskatelevize.cz/clanek/domaci/ustavni-pojistkou-muzou-byt-i-referenda-mini-okamura-vystrcil-haji-vyznam-senatu-380674",
-      "published_utc": "2026-12-22T07:32:35Z",
-      "title_raw": "Senát by Okamura nahradil zákonem o referendu. Vystrčil hájí důležitost horní komory",
-      "lead_raw": "O míře potřebnosti Senátu, o příspěvku pro důchodce i o financování České televize (ČT) a Českého rozhlasu (ČRo) diskutoval v Událostech, komentářích moderátor Lukáš Dolanský s předsedou Senátu Milošem Vystrčilem (ODS) a šéfem Poslanecké sněmovny Tomiem Okamurou (SPD). Okamura by úlohu Senátu coby „pojistky“ nahradil zákonem o referendu.",
-      "fingerprint": "220a7a6f55c3c8d62cfd8af1021b3204b13dcc577d5b96a210920be93f5a1a63",
-      "id": "220a7a6f55c3c8d62cfd8af1021b3204b13dcc577d5b96a210920be93f5a1a63",
-      "title_en": "The Senate would replace Okamura with a referendum bill.",
-      "lead_en": "On the extent of the need for the Senate, the contribution for pensioners and the financing of Czech Television (ČT) and Czech Radio (ČRo) discussed in Events, comments moderator Lukáš Dolanský with the President of the Senate Miloš Vystrčil (ODS) and the head of the Chamber of Deputies Tomi Okamura (SPD).",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 14,
-        "security": 0,
-        "foreign_affairs": 0
-      },
-      "topics": [
-        "politics"
-      ],
-      "primary_topic": "politics",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "Aktualne.cz",
-      "url": "https://zpravy.aktualne.cz/domaci/pruzkum-pruzkumu-babisuv-uhlavni-rival-sili-ale-jinak-nez-by-si-pral/r~aaa29f634820643da8279a5bfb88e19f",
-      "published_utc": "2026-12-22T04:30:00Z",
-      "title_raw": "Průzkum průzkumů: Babišův úhlavní rival sílí. Ale jinak, než by si přál",
-      "lead_raw": "Pokud by se parlamentní volby konaly nyní, Poslanecká sněmovna by ztratila na své nynější pestrobarevnosti. Premiérem by se ovšem nejspíš opět stal Andrej Babiš, ukazuje poslední letošní průzkum průzkumů.",
-      "fingerprint": "8ab33cfef3a9e4e32c0243cbc5c729c0b49e12991194e2d2967f5769caf6753c",
-      "id": "8ab33cfef3a9e4e32c0243cbc5c729c0b49e12991194e2d2967f5769caf6753c",
-      "title_en": "Grandma's main rival is getting stronger, but different than she'd like.",
-      "lead_en": "If the parliamentary elections were held now, the House of Representatives would lose its present colourfulness, but it is likely that Andrej Babiš would become prime minister again, according to the latest poll of this year's poll.",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 5,
-        "security": 0,
-        "foreign_affairs": 0
-      },
-      "topics": [
-        "politics"
-      ],
-      "primary_topic": "politics",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "iROZHLAS (Domestic)",
-      "url": "https://www.irozhlas.cz/zpravy-domov/cesti-specialove-prevazeli-drony-na-ukrajinu-ministerstvo-taji-zda-za_2612220500_hrk",
-      "published_utc": "2026-12-22T04:00:00Z",
-      "title_raw": "Čeští speciálové převáželi drony na Ukrajinu. Ministerstvo tají, zda za kontroverzní operaci trestalo",
-      "lead_raw": "Veřejnost se oficiálně nedozví, jestli převoz dronů Nemesis, ze sbírky pořádané spolkem Skupina D, příslušníky speciálních sil proběhl podle pravidel. Nebo naopak při něm došlo ke kázeňskému provinění.",
-      "fingerprint": "d9e50b2cb0a150ade9f813e328271330c33fe8e8746c641c990f965780f8716c",
-      "id": "d9e50b2cb0a150ade9f813e328271330c33fe8e8746c641c990f965780f8716c",
-      "title_en": "Czech special forces were transporting drones to Ukraine.",
-      "lead_en": "The public will not be officially informed whether the transport of the Nemesis drones from a collection organised by the Group D association, by special forces personnel, was carried out in accordance with the rules or, conversely, whether there was a criminal offence.",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 3,
-        "security": 4,
-        "foreign_affairs": 0
-      },
-      "topics": [
-        "security",
-        "politics"
-      ],
-      "primary_topic": "security",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "Seznam Zpravy",
-      "url": "https://www.seznamzpravy.cz/clanek/domaci-kauzy-mestske-firme-zmizel-notebook-s-ucetnictvim-tesne-po-volbach-323134",
-      "published_utc": "2026-12-22T04:00:00Z",
-      "title_raw": "Účetnictví městské firmy bylo v jednom notebooku. Po volbách ho ukradli",
-      "lead_raw": "Městská firma Osmá servisní, jejímž vlastníkem je městská část Praha 8, přišla o notebook s částí účetnictví. Těsně po volbách policii oznámila, že jí přístroj někdo ukradl.",
-      "fingerprint": "a9984ad8a0cb8b1d7b0528c8d2e6ee7118c195fea4d26758f4f7eb544ea2a487",
-      "id": "a9984ad8a0cb8b1d7b0528c8d2e6ee7118c195fea4d26758f4f7eb544ea2a487",
-      "title_en": "The city's accounting firm was in one of the laptops.",
-      "lead_en": "The city's eighth service company, owned by the city of Prague 8, lost a laptop with some of its accounting.",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 4,
         "security": 0,
         "foreign_affairs": 0
       },
