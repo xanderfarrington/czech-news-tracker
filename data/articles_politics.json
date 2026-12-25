@@ -1,8 +1,33 @@
 {
-  "updated_at_utc": "2026-12-24T23:01:05Z",
+  "updated_at_utc": "2026-12-25T06:14:14Z",
   "topic": "politics",
   "count": 12,
   "articles": [
+    {
+      "source": "Aktualne.cz",
+      "url": "https://zpravy.aktualne.cz/domaci/ponor-do-turkova-uvazovani-budte-teflonovi-spolehejte-na-kontroverzi-a-sve-socialni-site/r~aaa2919dca1cf5193419254fe826e5b5",
+      "published_utc": "2026-12-25T04:30:00Z",
+      "title_raw": "Ponor do Turkova uvažování: Buďte teflonoví, spoléhejte na kontroverzi a své sociální sítě",
+      "lead_raw": "Poslanec Motoristů sobě Filip Turek patří do úzké skupinky politiků, kteří přitahují - v dobrém i zlém - velký zájem veřejnosti. Turkovi se díky tomu podařilo výrazně uspět ve volbách do Evropského parlamentu i do sněmovny.",
+      "fingerprint": "4163f857df959c0a7f793e6bca8227c14476c765b65e356fd5412393e7e7870b",
+      "id": "4163f857df959c0a7f793e6bca8227c14476c765b65e356fd5412393e7e7870b",
+      "title_en": "Immerse yourself in Turk's thinking: Be Teflonist, rely on controversy and your social networks",
+      "lead_en": "MEP Filip Turek belongs to a narrow group of politicians who attract, for better or worse, a great deal of public interest.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 4,
+        "security": 0,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
     {
       "source": "Seznam Zpravy",
       "url": "https://www.seznamzpravy.cz/clanek/domaci-politika-dary-vzrostly-o-miliony-na-skrty-babisovy-vlady-lide-zareagovali-stedrosti-323118",
@@ -275,31 +300,6 @@
       "topics": [
         "politics",
         "foreign_affairs"
-      ],
-      "primary_topic": "politics",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "iROZHLAS (Domestic)",
-      "url": "https://www.irozhlas.cz/zpravy-domov/opatreni-zmeny-zakony-ve-prospech-babise-agrofertu-zdravotnictvi-stret-zajmu_2612230500_tec",
-      "published_utc": "2026-12-23T04:00:00Z",
-      "title_raw": "Ku prospěchu všech, nebo premiéra? Experti hodnotí, z jakých kroků vlády může profitovat Babiš i ‚jeho byznys‘",
-      "lead_raw": "Dotace, poslanecké návrhy, reformy ve zdravotnictví a novela zákona o střetu zájmů jen jako pomyslný vrchol. Současná vládní koalice prosazuje řadu změn, které podle expertů nemají za cíl veřejné blaho, ale může z nich profitovat přímo premiér Andrej Babiš (ANO), jeho zdravotnický byznys nebo Agrofert, který sice vložil do svěřenského fondu, ale podle Evropské komise tím svůj střet zájmů nevyřešil.",
-      "fingerprint": "13d189cded571d33e6fa95a24f01e25824056c050e3358fd834ba997913a3caa",
-      "id": "13d189cded571d33e6fa95a24f01e25824056c050e3358fd834ba997913a3caa",
-      "title_en": "Experts are assessing what steps the government can take to benefit Babiš and his business.",
-      "lead_en": "The current government coalition is pushing for a number of changes that experts say are not aimed at the public good but can directly benefit Prime Minister Andrej Babiš (ANO), his healthcare business or Agrofert, who, although he has invested in the trust fund, has not resolved his conflict of interest, according to the European Commission.",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 11,
-        "security": 0,
-        "foreign_affairs": 0
-      },
-      "topics": [
-        "politics"
       ],
       "primary_topic": "politics",
       "czech_related": true,

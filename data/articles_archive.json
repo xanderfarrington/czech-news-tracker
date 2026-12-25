@@ -1,7 +1,32 @@
 {
-  "updated_at_utc": "2026-12-24T23:01:05Z",
-  "count": 619,
+  "updated_at_utc": "2026-12-25T06:14:14Z",
+  "count": 620,
   "articles": [
+    {
+      "source": "Aktualne.cz",
+      "url": "https://zpravy.aktualne.cz/domaci/ponor-do-turkova-uvazovani-budte-teflonovi-spolehejte-na-kontroverzi-a-sve-socialni-site/r~aaa2919dca1cf5193419254fe826e5b5",
+      "published_utc": "2026-12-25T04:30:00Z",
+      "title_raw": "Ponor do Turkova uvažování: Buďte teflonoví, spoléhejte na kontroverzi a své sociální sítě",
+      "lead_raw": "Poslanec Motoristů sobě Filip Turek patří do úzké skupinky politiků, kteří přitahují - v dobrém i zlém - velký zájem veřejnosti. Turkovi se díky tomu podařilo výrazně uspět ve volbách do Evropského parlamentu i do sněmovny.",
+      "fingerprint": "4163f857df959c0a7f793e6bca8227c14476c765b65e356fd5412393e7e7870b",
+      "id": "4163f857df959c0a7f793e6bca8227c14476c765b65e356fd5412393e7e7870b",
+      "title_en": "Immerse yourself in Turk's thinking: Be Teflonist, rely on controversy and your social networks",
+      "lead_en": "MEP Filip Turek belongs to a narrow group of politicians who attract, for better or worse, a great deal of public interest.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 4,
+        "security": 0,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
     {
       "source": "Seznam Zpravy",
       "url": "https://www.seznamzpravy.cz/clanek/domaci-politika-dary-vzrostly-o-miliony-na-skrty-babisovy-vlady-lide-zareagovali-stedrosti-323118",
