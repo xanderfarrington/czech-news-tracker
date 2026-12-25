@@ -1,8 +1,108 @@
 {
-  "updated_at_utc": "2026-12-25T06:14:14Z",
+  "updated_at_utc": "2026-12-25T13:59:45Z",
   "topic": "politics",
-  "count": 12,
+  "count": 11,
   "articles": [
+    {
+      "source": "iROZHLAS (Domestic)",
+      "url": "https://www.irozhlas.cz/zpravy-domov/do-katedraly-sv-vita-dorazily-na-pulnocni-msi-stovky-lidi-pro-nove-varhany-se_2612251119_vsn",
+      "published_utc": "2026-12-25T10:19:00Z",
+      "title_raw": "Do katedrály sv. Víta dorazily na půlnoční mši stovky lidí. Pro nové varhany se jednalo o vánoční premiéru",
+      "lead_raw": "Stovky věřících dorazily na půlnoční mši do katedrály svatého Víta v Praze. Tradiční vánoční bohoslužbu sloužil arcibiskup Stanislav Přibyl.",
+      "fingerprint": "0f2a2c8b87be156a742f02e06bd5fb1f93a459e183e63507022148a20aa4a297",
+      "id": "0f2a2c8b87be156a742f02e06bd5fb1f93a459e183e63507022148a20aa4a297",
+      "title_en": "Hundreds of people came to St. Vitus Cathedral for the midnight mass.",
+      "lead_en": "Hundreds of believers arrived at midnight Mass at St. Vitus Cathedral in Prague, where Archbishop Stanislav Přibyl held the traditional Christmas service.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 3,
+        "security": 0,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "Aktualne.cz",
+      "url": "https://zpravy.aktualne.cz/domaci/ministerstvo-vyplatilo-za-nezakonne-sterilizace-pres-400-milionu-korun/r~aaa29b714ec21d1f69f0e4650988b600",
+      "published_utc": "2026-12-25T07:00:00Z",
+      "title_raw": "Ministerstvo vyplatilo za nezákonné sterilizace přes 400 milionů korun",
+      "lead_raw": "Ministerstvo zdravotnictví (MZd) zatím vyplatilo za nezákonné sterilizace především romských žen za minulého režimu 403,5 milionu korun. O odškodné požádalo více než 3000 žen.",
+      "fingerprint": "548076de0e9050a83c7d52a53a80da8df7ad526b9ed74f6219edaa5aa5fa1c30",
+      "id": "548076de0e9050a83c7d52a53a80da8df7ad526b9ed74f6219edaa5aa5fa1c30",
+      "title_en": "The Ministry paid over 400 million crowns for illegal sterilization",
+      "lead_en": "The Ministry of Health (MZd) has so far paid 403.5 million crowns for the illegal sterilization of Roma women under the previous regime.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 4,
+        "security": 0,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "Seznam Zpravy",
+      "url": "https://www.seznamzpravy.cz/clanek/domaci-zivot-v-cesku-ministerstvo-zdravotnictvi-vyplatilo-za-nezakonne-sterilizace-pres-400-milionu-323708",
+      "published_utc": "2026-12-25T06:23:57Z",
+      "title_raw": "Ministerstvo zdravotnictví vyplatilo za nezákonné sterilizace přes 400 milionů",
+      "lead_raw": "Nezákonně sterilizované ženy mohou podle odškodňovacího zákona získat jednorázovou částku 300 000 korun.",
+      "fingerprint": "28e7c5993f019a866460a29434911347557fbd802865b0124493d9d2ceb750cb",
+      "id": "28e7c5993f019a866460a29434911347557fbd802865b0124493d9d2ceb750cb",
+      "title_en": "The Ministry of Health paid over $400 million for illegal sterilization.",
+      "lead_en": "Under the Compensation Act, illegally sterilized women can receive a one-time payment of 300 000 crowns.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 4,
+        "security": 0,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "iROZHLAS (Domestic)",
+      "url": "https://www.irozhlas.cz/zpravy-domov/o-odskodneni-za-nezakonne-sterilizace-pozadalo-3000-zen-ministerstvo_2612250716_tez",
+      "published_utc": "2026-12-25T06:16:00Z",
+      "title_raw": "O odškodnění za nezákonné sterilizace požádalo 3000 žen. Ministerstvo zdravotnictví vyplatilo 400 milionů",
+      "lead_raw": "Ministerstvo zdravotnictví zatím vyplatilo za nezákonné sterilizace především romských žen za minulého režimu 403,5 milionu korun. O odškodné požádalo více než tři tisíce žen.",
+      "fingerprint": "2ee9489849a345db2bf19652a9d7bf5918ecac819cb2177ad1ab2e0b178912e4",
+      "id": "2ee9489849a345db2bf19652a9d7bf5918ecac819cb2177ad1ab2e0b178912e4",
+      "title_en": "3,000 women have applied for compensation for illegal sterilization.",
+      "lead_en": "So far, the Ministry of Health has paid 403.5 million crowns for illegal sterilization of Roma women under the previous regime.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 4,
+        "security": 0,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
     {
       "source": "Aktualne.cz",
       "url": "https://zpravy.aktualne.cz/domaci/ponor-do-turkova-uvazovani-budte-teflonovi-spolehejte-na-kontroverzi-a-sve-socialni-site/r~aaa2919dca1cf5193419254fe826e5b5",
@@ -168,134 +268,6 @@
         "politics": 5,
         "security": 0,
         "foreign_affairs": 0
-      },
-      "topics": [
-        "politics",
-        "foreign_affairs"
-      ],
-      "primary_topic": "politics",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "Seznam Zpravy",
-      "url": "https://www.seznamzpravy.cz/clanek/audio-podcast-ptam-se-ja-na-zivotnim-prostredi-zakazuji-nektere-pojmy-to-zname-z-ruska-rika-miko-323472",
-      "published_utc": "2026-12-23T12:43:00Z",
-      "title_raw": "Na ministerstvu životního prostředí mají „seznam zakázaných pojmů“, říká Miko",
-      "lead_raw": "Už rok vládnou Ministerstvu životního prostředí Motoristé. Kauzy týkající se resortu pravidelně plní média.",
-      "fingerprint": "2a25390ff341844dd7ab8266e740a5c162c9824fe2f03da6e03ab53379a5f03d",
-      "id": "2a25390ff341844dd7ab8266e740a5c162c9824fe2f03da6e03ab53379a5f03d",
-      "title_en": "They have a list of prohibited concepts at the Ministry of Environment, says Miko",
-      "lead_en": "For a year now, the Ministry of the Environment has been ruled by motorists.",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 5,
-        "security": 0,
-        "foreign_affairs": 0
-      },
-      "topics": [
-        "politics"
-      ],
-      "primary_topic": "politics",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "Aktualne.cz",
-      "url": "https://zpravy.aktualne.cz/domaci/ministr-obrany-jmenoval-noveho-velitele-armadnich-kybernetickych-sil/r~aaa299db45aa91bc47741a8292930e3e",
-      "published_utc": "2026-12-23T08:48:00Z",
-      "title_raw": "Ministr obrany jmenoval nového velitele armádních kybernetických sil",
-      "lead_raw": "Velitelství informačních a kybernetických sil české armády bude mít od 1. ledna nového velitele, kterým se stane Ivan Mahr.",
-      "fingerprint": "c9dc5fb4ee0894bebd8d1da4f04c3c782097820415077d595a982fafc225e575",
-      "id": "c9dc5fb4ee0894bebd8d1da4f04c3c782097820415077d595a982fafc225e575",
-      "title_en": "The Secretary of Defense has appointed a new commander of the Army Cyber Force.",
-      "lead_en": "The headquarters of the information and cyber forces of the Czech army will have a new commander, Ivan Mahr, from 1 January.",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 3,
-        "security": 11,
-        "foreign_affairs": 0
-      },
-      "topics": [
-        "security",
-        "politics"
-      ],
-      "primary_topic": "security",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "Aktualne.cz",
-      "url": "https://zpravy.aktualne.cz/domaci/za-trinact-let-jsem-tohle-nezazil-babisuv-poslanec-se-oprel-do-klempire/r~aaa29bbb303040fb142a661c2f41b873",
-      "published_utc": "2026-12-23T07:06:00Z",
-      "title_raw": "„Za třináct let jsem tohle nezažil.“ Babišův poslanec se opřel do Klempíře",
-      "lead_raw": "Patří k nejméně populárním členům vlády Andreje Babiše (ANO) a kvůli napjatým vztahům s kulturní obcí a sporům okolo placení poplatků za veřejnoprávní média čelí silné kritice. Řeč je o Otu Klempířovi (Motoristé sobě), šéfovi resortu kultury.",
-      "fingerprint": "20c31a938172e80f9c3344abe9af5cdea448f2b56cdb2ea471d8894b210c1ed1",
-      "id": "20c31a938172e80f9c3344abe9af5cdea448f2b56cdb2ea471d8894b210c1ed1",
-      "title_en": "I haven't experienced this in 13 years.",
-      "lead_en": "He is one of the least popular members of the Andrej Babiš (ANO) government and is facing strong criticism for his strained relations with cultural communities and disputes over the payment of public media fees.",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 4,
-        "security": 0,
-        "foreign_affairs": 0
-      },
-      "topics": [
-        "politics"
-      ],
-      "primary_topic": "politics",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "Aktualne.cz",
-      "url": "https://zpravy.aktualne.cz/domaci/kazda-armada-je-bojeschopna-odmitl-zuna-kritiku-prezidenta-pavla/r~aaa29f2531594839add7794790786263",
-      "published_utc": "2026-12-23T06:49:00Z",
-      "title_raw": "„Každá armáda je bojeschopná,“ odmítl Zůna kritiku prezidenta Pavla",
-      "lead_raw": "Česká armáda je bojeschopná a v případě závažné bezpečnostní krize by byla nasazena s takovou úrovní schopností, jakou by v danou chvíli disponovala. V rozhovoru to řekl ministr obrany Jaromír Zůna (za SPD).",
-      "fingerprint": "6fbdba7464a94f9cfeeee6cf430aec411be37f8c05233340783ce2b1733d6a21",
-      "id": "6fbdba7464a94f9cfeeee6cf430aec411be37f8c05233340783ce2b1733d6a21",
-      "title_en": "'Every army is capable of battle,' the Zone rejected criticism of President Paul",
-      "lead_en": "The Czech army is capable of fighting and in the event of a serious security crisis it would be deployed with the level of capability it would have at the moment.",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 4,
-        "security": 7,
-        "foreign_affairs": 0
-      },
-      "topics": [
-        "security",
-        "politics"
-      ],
-      "primary_topic": "security",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "Seznam Zpravy",
-      "url": "https://www.seznamzpravy.cz/clanek/domaci-zivot-v-cesku-zunovo-ministerstvo-pripravilo-pro-babise-navrh-odpovedi-na-dopis-sefa-nato-323650",
-      "published_utc": "2026-12-23T06:29:17Z",
-      "title_raw": "Zůnovo ministerstvo připravilo pro Babiše návrh odpovědi na dopis šéfa NATO",
-      "lead_raw": "Mark Rutte v původním dopise upozornil českého premiéra na nedostatečné výdaje na obranu, které nečiní smluvená dvě procenta HDP. Česko se tak ocitá na chvostu mezi spojenci.",
-      "fingerprint": "0a2d0c7f46a7bd339281e020c87466e5fff95c1e02758868b9e3d52769b0af6b",
-      "id": "0a2d0c7f46a7bd339281e020c87466e5fff95c1e02758868b9e3d52769b0af6b",
-      "title_en": "In June , the Ministry prepared a proposal for a reply to a letter from the NATO chief .",
-      "lead_en": "Mark Rutte, in his original letter, warned the Czech Prime Minister of the lack of defence spending, which does not make the contracted 2% of GDP.",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 4,
-        "security": 1,
-        "foreign_affairs": 3
       },
       "topics": [
         "politics",

@@ -1,8 +1,33 @@
 {
-  "updated_at_utc": "2026-12-25T06:14:14Z",
+  "updated_at_utc": "2026-12-25T13:59:45Z",
   "topic": "security",
-  "count": 5,
+  "count": 2,
   "articles": [
+    {
+      "source": "Seznam Zpravy",
+      "url": "https://www.seznamzpravy.cz/clanek/ekonomika-vcely-pod-posteli-rasy-v-kancelari-tohle-jsou-ceske-vynalezy-roku-322930",
+      "published_utc": "2026-12-25T10:18:15Z",
+      "title_raw": "Deset českých nápadů, které zlepšují svět. Od včelí postele po laserové drony",
+      "lead_raw": "Laser, který dobíjí drony za letu, mikrořasy čistící kancelářský vzduch nebo umělá inteligence, která pomáhá lékařům odhalit rakovinu. Vybrali jsme deset nových českých inovací, které řeší problémy kolem nás.",
+      "fingerprint": "7d289a3e072f15873467b3b0713ac251cc3b382d9e96237a8b5d658a156c79a7",
+      "id": "7d289a3e072f15873467b3b0713ac251cc3b382d9e96237a8b5d658a156c79a7",
+      "title_en": "Ten Czech ideas that make the world a better place, from bee beds to laser drones.",
+      "lead_en": "The laser that charges drones in flight, microwaves that purify the office air, or artificial intelligence that helps doctors detect cancer.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 0,
+        "security": 4,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "security"
+      ],
+      "primary_topic": "security",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
     {
       "source": "Seznam Zpravy",
       "url": "https://www.seznamzpravy.cz/clanek/domaci-tajny-trumf-proti-cine-spionazni-program-pentagonu-ma-na-starosti-cech-321385",
@@ -21,108 +46,6 @@
       },
       "topics": [
         "security"
-      ],
-      "primary_topic": "security",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "iROZHLAS (Domestic)",
-      "url": "https://www.irozhlas.cz/zpravy-domov/armadu-cekaji-od-noveho-roku-personalni-zmeny-novym-velitelem-kybernetickych-sil_2612231020_kvr",
-      "published_utc": "2026-12-23T09:20:00Z",
-      "title_raw": "Armádu čekají od nového roku personální změny. Novým velitelem kybernetických sil bude Mahr",
-      "lead_raw": "Velitelství informačních a kybernetických sil české armády bude mít od 1. ledna nového velitele, kterým se stane Ivan Mahr.",
-      "fingerprint": "2b7f487c59f11c5682eb101c72d21142c9f684a847168260a4ee6f0ed9330be7",
-      "id": "2b7f487c59f11c5682eb101c72d21142c9f684a847168260a4ee6f0ed9330be7",
-      "title_en": "The army is awaiting personnel changes from the new year, with Mahr as the new cyber commander.",
-      "lead_en": "The headquarters of the information and cyber forces of the Czech army will have a new commander, Ivan Mahr, from 1 January.",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 0,
-        "security": 8,
-        "foreign_affairs": 0
-      },
-      "topics": [
-        "security"
-      ],
-      "primary_topic": "security",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "Aktualne.cz",
-      "url": "https://zpravy.aktualne.cz/domaci/ministr-obrany-jmenoval-noveho-velitele-armadnich-kybernetickych-sil/r~aaa299db45aa91bc47741a8292930e3e",
-      "published_utc": "2026-12-23T08:48:00Z",
-      "title_raw": "Ministr obrany jmenoval nového velitele armádních kybernetických sil",
-      "lead_raw": "Velitelství informačních a kybernetických sil české armády bude mít od 1. ledna nového velitele, kterým se stane Ivan Mahr.",
-      "fingerprint": "c9dc5fb4ee0894bebd8d1da4f04c3c782097820415077d595a982fafc225e575",
-      "id": "c9dc5fb4ee0894bebd8d1da4f04c3c782097820415077d595a982fafc225e575",
-      "title_en": "The Secretary of Defense has appointed a new commander of the Army Cyber Force.",
-      "lead_en": "The headquarters of the information and cyber forces of the Czech army will have a new commander, Ivan Mahr, from 1 January.",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 3,
-        "security": 11,
-        "foreign_affairs": 0
-      },
-      "topics": [
-        "security",
-        "politics"
-      ],
-      "primary_topic": "security",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "CT24",
-      "url": "https://ct24.ceskatelevize.cz/clanek/domaci/haratka-ve-veleni-kybernetickych-sil-nahradi-ivan-mahr-380710",
-      "published_utc": "2026-12-23T08:30:40Z",
-      "title_raw": "Haratka ve velení kybernetických sil nahradí Ivan Mahr",
-      "lead_raw": "Velitelství informačních a kybernetických sil české armády bude mít od 1. ledna nového velitele, kterým se stane Ivan Mahr.",
-      "fingerprint": "f92d17a4cb02e3f9f4bba5a8e3e0765d8160d7bc7e9a47b0e16e45a1a811683d",
-      "id": "f92d17a4cb02e3f9f4bba5a8e3e0765d8160d7bc7e9a47b0e16e45a1a811683d",
-      "title_en": "Haratka in command of the cyber forces will replace Ivan Mahr",
-      "lead_en": "The headquarters of the information and cyber forces of the Czech army will have a new commander, Ivan Mahr, from 1 January.",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 0,
-        "security": 5,
-        "foreign_affairs": 0
-      },
-      "topics": [
-        "security"
-      ],
-      "primary_topic": "security",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "Aktualne.cz",
-      "url": "https://zpravy.aktualne.cz/domaci/kazda-armada-je-bojeschopna-odmitl-zuna-kritiku-prezidenta-pavla/r~aaa29f2531594839add7794790786263",
-      "published_utc": "2026-12-23T06:49:00Z",
-      "title_raw": "„Každá armáda je bojeschopná,“ odmítl Zůna kritiku prezidenta Pavla",
-      "lead_raw": "Česká armáda je bojeschopná a v případě závažné bezpečnostní krize by byla nasazena s takovou úrovní schopností, jakou by v danou chvíli disponovala. V rozhovoru to řekl ministr obrany Jaromír Zůna (za SPD).",
-      "fingerprint": "6fbdba7464a94f9cfeeee6cf430aec411be37f8c05233340783ce2b1733d6a21",
-      "id": "6fbdba7464a94f9cfeeee6cf430aec411be37f8c05233340783ce2b1733d6a21",
-      "title_en": "'Every army is capable of battle,' the Zone rejected criticism of President Paul",
-      "lead_en": "The Czech army is capable of fighting and in the event of a serious security crisis it would be deployed with the level of capability it would have at the moment.",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 4,
-        "security": 7,
-        "foreign_affairs": 0
-      },
-      "topics": [
-        "security",
-        "politics"
       ],
       "primary_topic": "security",
       "czech_related": true,

@@ -1,7 +1,132 @@
 {
-  "updated_at_utc": "2026-12-25T06:14:14Z",
-  "count": 620,
+  "updated_at_utc": "2026-12-25T13:59:45Z",
+  "count": 625,
   "articles": [
+    {
+      "source": "iROZHLAS (Domestic)",
+      "url": "https://www.irozhlas.cz/zpravy-domov/do-katedraly-sv-vita-dorazily-na-pulnocni-msi-stovky-lidi-pro-nove-varhany-se_2612251119_vsn",
+      "published_utc": "2026-12-25T10:19:00Z",
+      "title_raw": "Do katedrály sv. Víta dorazily na půlnoční mši stovky lidí. Pro nové varhany se jednalo o vánoční premiéru",
+      "lead_raw": "Stovky věřících dorazily na půlnoční mši do katedrály svatého Víta v Praze. Tradiční vánoční bohoslužbu sloužil arcibiskup Stanislav Přibyl.",
+      "fingerprint": "0f2a2c8b87be156a742f02e06bd5fb1f93a459e183e63507022148a20aa4a297",
+      "id": "0f2a2c8b87be156a742f02e06bd5fb1f93a459e183e63507022148a20aa4a297",
+      "title_en": "Hundreds of people came to St. Vitus Cathedral for the midnight mass.",
+      "lead_en": "Hundreds of believers arrived at midnight Mass at St. Vitus Cathedral in Prague, where Archbishop Stanislav Přibyl held the traditional Christmas service.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 3,
+        "security": 0,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "Seznam Zpravy",
+      "url": "https://www.seznamzpravy.cz/clanek/ekonomika-vcely-pod-posteli-rasy-v-kancelari-tohle-jsou-ceske-vynalezy-roku-322930",
+      "published_utc": "2026-12-25T10:18:15Z",
+      "title_raw": "Deset českých nápadů, které zlepšují svět. Od včelí postele po laserové drony",
+      "lead_raw": "Laser, který dobíjí drony za letu, mikrořasy čistící kancelářský vzduch nebo umělá inteligence, která pomáhá lékařům odhalit rakovinu. Vybrali jsme deset nových českých inovací, které řeší problémy kolem nás.",
+      "fingerprint": "7d289a3e072f15873467b3b0713ac251cc3b382d9e96237a8b5d658a156c79a7",
+      "id": "7d289a3e072f15873467b3b0713ac251cc3b382d9e96237a8b5d658a156c79a7",
+      "title_en": "Ten Czech ideas that make the world a better place, from bee beds to laser drones.",
+      "lead_en": "The laser that charges drones in flight, microwaves that purify the office air, or artificial intelligence that helps doctors detect cancer.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 0,
+        "security": 4,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "security"
+      ],
+      "primary_topic": "security",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "Aktualne.cz",
+      "url": "https://zpravy.aktualne.cz/domaci/ministerstvo-vyplatilo-za-nezakonne-sterilizace-pres-400-milionu-korun/r~aaa29b714ec21d1f69f0e4650988b600",
+      "published_utc": "2026-12-25T07:00:00Z",
+      "title_raw": "Ministerstvo vyplatilo za nezákonné sterilizace přes 400 milionů korun",
+      "lead_raw": "Ministerstvo zdravotnictví (MZd) zatím vyplatilo za nezákonné sterilizace především romských žen za minulého režimu 403,5 milionu korun. O odškodné požádalo více než 3000 žen.",
+      "fingerprint": "548076de0e9050a83c7d52a53a80da8df7ad526b9ed74f6219edaa5aa5fa1c30",
+      "id": "548076de0e9050a83c7d52a53a80da8df7ad526b9ed74f6219edaa5aa5fa1c30",
+      "title_en": "The Ministry paid over 400 million crowns for illegal sterilization",
+      "lead_en": "The Ministry of Health (MZd) has so far paid 403.5 million crowns for the illegal sterilization of Roma women under the previous regime.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 4,
+        "security": 0,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "Seznam Zpravy",
+      "url": "https://www.seznamzpravy.cz/clanek/domaci-zivot-v-cesku-ministerstvo-zdravotnictvi-vyplatilo-za-nezakonne-sterilizace-pres-400-milionu-323708",
+      "published_utc": "2026-12-25T06:23:57Z",
+      "title_raw": "Ministerstvo zdravotnictví vyplatilo za nezákonné sterilizace přes 400 milionů",
+      "lead_raw": "Nezákonně sterilizované ženy mohou podle odškodňovacího zákona získat jednorázovou částku 300 000 korun.",
+      "fingerprint": "28e7c5993f019a866460a29434911347557fbd802865b0124493d9d2ceb750cb",
+      "id": "28e7c5993f019a866460a29434911347557fbd802865b0124493d9d2ceb750cb",
+      "title_en": "The Ministry of Health paid over $400 million for illegal sterilization.",
+      "lead_en": "Under the Compensation Act, illegally sterilized women can receive a one-time payment of 300 000 crowns.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 4,
+        "security": 0,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "iROZHLAS (Domestic)",
+      "url": "https://www.irozhlas.cz/zpravy-domov/o-odskodneni-za-nezakonne-sterilizace-pozadalo-3000-zen-ministerstvo_2612250716_tez",
+      "published_utc": "2026-12-25T06:16:00Z",
+      "title_raw": "O odškodnění za nezákonné sterilizace požádalo 3000 žen. Ministerstvo zdravotnictví vyplatilo 400 milionů",
+      "lead_raw": "Ministerstvo zdravotnictví zatím vyplatilo za nezákonné sterilizace především romských žen za minulého režimu 403,5 milionu korun. O odškodné požádalo více než tři tisíce žen.",
+      "fingerprint": "2ee9489849a345db2bf19652a9d7bf5918ecac819cb2177ad1ab2e0b178912e4",
+      "id": "2ee9489849a345db2bf19652a9d7bf5918ecac819cb2177ad1ab2e0b178912e4",
+      "title_en": "3,000 women have applied for compensation for illegal sterilization.",
+      "lead_en": "So far, the Ministry of Health has paid 403.5 million crowns for illegal sterilization of Roma women under the previous regime.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 4,
+        "security": 0,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
     {
       "source": "Aktualne.cz",
       "url": "https://zpravy.aktualne.cz/domaci/ponor-do-turkova-uvazovani-budte-teflonovi-spolehejte-na-kontroverzi-a-sve-socialni-site/r~aaa2919dca1cf5193419254fe826e5b5",
