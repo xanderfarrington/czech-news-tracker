@@ -1,7 +1,7 @@
 {
-  "updated_at_utc": "2026-12-25T13:59:45Z",
+  "updated_at_utc": "2026-12-25T19:55:24Z",
   "topic": "foreign_affairs",
-  "count": 2,
+  "count": 1,
   "articles": [
     {
       "source": "iROZHLAS (World)",
@@ -23,32 +23,6 @@
         "foreign_affairs"
       ],
       "primary_topic": "foreign_affairs",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "Aktualne.cz",
-      "url": "https://zpravy.aktualne.cz/podcasty/aktualne-tady-konci-sranda/tady-konci-sranda-jagr-se-provinil-tim-ze-nic-nerekl-mel-odsoudit-rusko-vysvetleni-kritiky-od-prezidenta/r~aaa29bd721c2098ab99265359a885900",
-      "published_utc": "2026-12-23T16:00:00Z",
-      "title_raw": "Tady končí sranda: Jágr se provinil tím, že nic neřekl. Měl odsoudit Rusko? Vysvětlení kritiky od prezidenta",
-      "lead_raw": "Čím si Jaromír Jágr vysloužil poznámku prezidenta Petra Pavla o svých „zvláštních názorech“? Musí sportovci veřejně deklarovat politické postoje?",
-      "fingerprint": "202be44b298406ef525f6dc79d4140f7593e086dbd45efc6f5bec2f79f221733",
-      "id": "202be44b298406ef525f6dc79d4140f7593e086dbd45efc6f5bec2f79f221733",
-      "title_en": "That's where the joke ends: Jagr was guilty of not saying anything.",
-      "lead_en": "What did Jaromir Jagr do to deserve President Peter Paul's remark about his special views?",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 5,
-        "security": 0,
-        "foreign_affairs": 0
-      },
-      "topics": [
-        "politics",
-        "foreign_affairs"
-      ],
-      "primary_topic": "politics",
       "czech_related": true,
       "classification_version": "v3",
       "translation_provider": "nllb200",

@@ -1,7 +1,32 @@
 {
-  "updated_at_utc": "2026-12-25T13:59:45Z",
-  "count": 625,
+  "updated_at_utc": "2026-12-25T19:55:24Z",
+  "count": 626,
   "articles": [
+    {
+      "source": "Seznam Zpravy",
+      "url": "https://www.seznamzpravy.cz/clanek/domaci-politika-prezident-pavel-dostal-830-zadosti-o-milost-vyhovel-trem-zenam-a-jednomu-muzi-323730",
+      "published_utc": "2026-12-25T19:43:37Z",
+      "title_raw": "Prezident Pavel dostal 830 žádostí o milost. Vyhověl čtyřem",
+      "lead_raw": "V roce 2026 projednávala Kancelář prezidenta republiky přes osm set žádostí o milost. Dočkali se čtyři žadatelé, kterým udělil Petr Pavel milost buď ze zdravotních důvodů, nebo kvůli péči o děti.",
+      "fingerprint": "2034b8c3d50030f77fa47e03272f72b62850c133286695133578dd141fe0f047",
+      "id": "2034b8c3d50030f77fa47e03272f72b62850c133286695133578dd141fe0f047",
+      "title_en": "President Paul received 830 petitions for mercy.",
+      "lead_en": "In 2026, the Office of the President of the Republic was considering more than eight hundred petitions for grace.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 4,
+        "security": 0,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
     {
       "source": "iROZHLAS (Domestic)",
       "url": "https://www.irozhlas.cz/zpravy-domov/do-katedraly-sv-vita-dorazily-na-pulnocni-msi-stovky-lidi-pro-nove-varhany-se_2612251119_vsn",
