@@ -1,8 +1,83 @@
 {
-  "updated_at_utc": "2026-12-26T06:01:34Z",
+  "updated_at_utc": "2026-12-26T13:16:54Z",
   "topic": "politics",
-  "count": 9,
+  "count": 11,
   "articles": [
+    {
+      "source": "iROZHLAS (Domestic)",
+      "url": "https://www.irozhlas.cz/zpravy-domov/mlada-politika-do-poslanecke-snemovny-na-prvni-pokus-i-po-letech-snahy_2612261000_bva",
+      "published_utc": "2026-12-26T11:00:00Z",
+      "title_raw": "Mladá politika: Do Poslanecké sněmovny na první pokus i po létech snahy",
+      "lead_raw": "Proč jdou mladí lidé v Česku do politiky a co v ní chtějí dokázat? V časosběrné sérii Mladá politika Českého rozhlasu Plus poznáváme dvě nové tváře v Poslanecké sněmovně: Pirátku Katerinu Demetrashvili a Libora Vondráčka (Svobodní, za SPD).",
+      "fingerprint": "d6c9f246ea200ea23777883f64297b1b480b58e80859fade36dab972663d4728",
+      "id": "d6c9f246ea200ea23777883f64297b1b480b58e80859fade36dab972663d4728",
+      "title_en": "Young politician: To the Chamber of Deputies for the first time after years of effort",
+      "lead_en": "Why do young people in the Czech Republic go into politics and what do they want to prove in politics? In the Czech Radio's Young Politician Plus series, we meet two new faces in the Chamber of Deputies: Pirate Katerín Demetrashvili and Libor Vondráček (Free, SPD).",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 8,
+        "security": 0,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "iROZHLAS (Domestic)",
+      "url": "https://www.irozhlas.cz/zpravy-domov/pavel-ho-na-zacatku-roku-odmitl-jmenovat-ministrem-presto-turek-letos-plnil_2612261100_bva",
+      "published_utc": "2026-12-26T10:00:00Z",
+      "title_raw": "Pavel ho na začátku roku odmítl jmenovat ministrem. Přesto Turek letos plnil titulní strany českých médií",
+      "lead_raw": "Měl být jednou z tváří vlády. To se Filip Turkovi sice nepovedlo – nakonec se ale o něm mluvilo víc, než by možná sám chtěl.",
+      "fingerprint": "a89c9d44b9e4dc112ca5d7ec8674d16a618a9b9d1021eec2fae76a01b4b9e896",
+      "id": "a89c9d44b9e4dc112ca5d7ec8674d16a618a9b9d1021eec2fae76a01b4b9e896",
+      "title_en": "At the beginning of the year, Pavel refused to appoint him as minister.",
+      "lead_en": "He was supposed to be one of the faces of the government, and Philip Turk didn't succeed, but in the end, more people talked about him than he might have wanted.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 4,
+        "security": 0,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "Aktualne.cz",
+      "url": "https://zpravy.aktualne.cz/domaci/pavel-je-dobry-prezident-v-necem-mozna-lepsi-nez-havel-rika-pisnickar-a-chartista-hutka/r~aaa297f2689236994354203f7bbe240e",
+      "published_utc": "2026-12-26T08:02:00Z",
+      "title_raw": "Známý písničkář a chartista překvapil. Řekl, v čem je Pavel lepší prezident než Havel",
+      "lead_raw": "Písničkář Jaroslav Hutka patřil v 70. letech k největším odpůrcům komunistického systému v bývalém Československu, jeho podpis přesto není mezi prvními 242 signatáři Charty 77, kteří prohlášení podepsali už koncem prosince 1976.",
+      "fingerprint": "3a5e03606a2a629292dbeff5f4f30a493718353b77344c6bf7db2c1e5f2cb080",
+      "id": "3a5e03606a2a629292dbeff5f4f30a493718353b77344c6bf7db2c1e5f2cb080",
+      "title_en": "A famous singer-songwriter and chartist surprised me, saying what makes Paul a better president than Havel",
+      "lead_en": "The composer Jaroslav Hutka was one of the greatest opponents of the communist system in the former Czechoslovakia in the 1970s, yet his signature is not among the first 242 signatories of Charter 77, who signed the declaration at the end of December 1976.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 3,
+        "security": 0,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
     {
       "source": "iROZHLAS (Domestic)",
       "url": "https://www.irozhlas.cz/zpravy-domov/influencery-darku-pro-putina-jsou-nekteri-clenove-vlady-a-donald-trump-glosuje_2612260010_tez",
@@ -191,31 +266,6 @@
       "translation_status": "translated",
       "topic_scores": {
         "politics": 5,
-        "security": 0,
-        "foreign_affairs": 0
-      },
-      "topics": [
-        "politics"
-      ],
-      "primary_topic": "politics",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "Seznam Zpravy",
-      "url": "https://www.seznamzpravy.cz/clanek/domaci-politika-upravi-navrh-zakona-a-sepise-projev-jak-poslanci-pracuji-s-ai-323475",
-      "published_utc": "2026-12-24T08:00:00Z",
-      "title_raw": "Upraví návrh zákona a sepíše projev. Jak poslanci pracují s umělou inteligencí",
-      "lead_raw": "„Dobrý pomocník, ale zlý pán,“ říká například šéf ODS Martin Kupka o umělé inteligenci. Poslanci k ní přistupují obezřetně, chválí si především automatizaci rutinních úkolů a kontrolu legislativy.",
-      "fingerprint": "2d48476c58bc1b75effe26faba18d334d9e537eaa71ac39ad7c664ba8212dd33",
-      "id": "2d48476c58bc1b75effe26faba18d334d9e537eaa71ac39ad7c664ba8212dd33",
-      "title_en": "He'll draft a bill and write a speech.",
-      "lead_en": "'A good helper, but a bad master,' says ODS chief Martin Kupka, for example, about artificial intelligence. MEPs are cautious about it, praising above all the automation of routine tasks and the control of legislation.",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 8,
         "security": 0,
         "foreign_affairs": 0
       },
