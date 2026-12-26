@@ -1,7 +1,32 @@
 {
-  "updated_at_utc": "2026-12-26T13:16:54Z",
-  "count": 630,
+  "updated_at_utc": "2026-12-26T18:55:47Z",
+  "count": 631,
   "articles": [
+    {
+      "source": "Seznam Zpravy",
+      "url": "https://www.seznamzpravy.cz/clanek/domaci-politika-premier-babis-vystoupi-s-vanocnim-projevem-sledujte-ho-zive-323747",
+      "published_utc": "2026-12-26T18:30:00Z",
+      "title_raw": "Premiér Babiš vystoupí s vánočním projevem. Sledujte ho živě",
+      "lead_raw": "Premiér Andrej Babiš ve 20 hodin vystoupí s vánočním projevem. V loňském roce promluvil pouze na svých sociálních sítích, letos bude hovořit z televizních obrazovek.",
+      "fingerprint": "5516206dfda6a8bc65b8a8314313397569484c2947a391a5bb9ba7d34a13a244",
+      "id": "5516206dfda6a8bc65b8a8314313397569484c2947a391a5bb9ba7d34a13a244",
+      "title_en": "Prime Minister Babiš is going to give a Christmas speech.",
+      "lead_en": "Prime Minister Andrej Babiš will deliver his Christmas address at 8pm.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 4,
+        "security": 0,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
     {
       "source": "iROZHLAS (Domestic)",
       "url": "https://www.irozhlas.cz/zpravy-domov/mlada-politika-do-poslanecke-snemovny-na-prvni-pokus-i-po-letech-snahy_2612261000_bva",
