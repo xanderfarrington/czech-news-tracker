@@ -1,8 +1,33 @@
 {
-  "updated_at_utc": "2026-12-25T19:55:24Z",
+  "updated_at_utc": "2026-12-26T00:08:43Z",
   "keep_hours": 48,
-  "count": 12,
+  "count": 11,
   "articles": [
+    {
+      "source": "iROZHLAS (Domestic)",
+      "url": "https://www.irozhlas.cz/zpravy-domov/influencery-darku-pro-putina-jsou-nekteri-clenove-vlady-a-donald-trump-glosuje_2612260010_tez",
+      "published_utc": "2026-12-25T23:10:00Z",
+      "title_raw": "Influencery Dárku pro Putina jsou někteří členové vlády a Donald Trump, glosuje zakladatel Ondráček",
+      "lead_raw": "Zbraně pro Ukrajinu začal shánět už skoro před pěti lety. To, že byl u vzniku občanské iniciativy Dárek pro Putina, mu prý tehdy pomohlo přetavit vztek ve smysluplnou energii.",
+      "fingerprint": "32ba66acd5aea2605bb88cccbd4cf55287f5f3102fbd69659ce69c4c6589dc06",
+      "id": "32ba66acd5aea2605bb88cccbd4cf55287f5f3102fbd69659ce69c4c6589dc06",
+      "title_en": "The influencers of the Donation for Putin are some members of the government and Donald Trump, says the founder of Ondraček",
+      "lead_en": "He began searching for weapons for Ukraine almost five years ago, and his involvement in the civil initiative \"Gifts for Putin\" helped turn his anger into meaningful energy.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 3,
+        "security": 0,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
     {
       "source": "Seznam Zpravy",
       "url": "https://www.seznamzpravy.cz/clanek/domaci-politika-prezident-pavel-dostal-830-zadosti-o-milost-vyhovel-trem-zenam-a-jednomu-muzi-323730",
@@ -248,56 +273,6 @@
         "security"
       ],
       "primary_topic": "security",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "iROZHLAS (World)",
-      "url": "https://www.irozhlas.cz/zpravy-svet/protesty-v-izraeli-nasili-a-vykriky-smrt-arabum-byly-vyrazne-mensinove-tvrdi_2612240010_jho",
-      "published_utc": "2026-12-23T23:10:00Z",
-      "title_raw": "Protesty v Izraeli? Násilí a výkřiky ‚smrt Arabům‘ byly výrazně menšinové, tvrdí česká velvyslankyně",
-      "lead_raw": "V Tel Avivu se v sobotu večer protestovalo proti nové vládě Gadiho Eisenkota, akce přerostla ve střety s policií. „Jsou to takové standardní větší demonstrace, které se podle mého názoru vytratí během několika týdnů,“ komentuje velvyslankyně České republiky v Izraeli Veronika Kuchyňová Šmigolová.",
-      "fingerprint": "96db0c4035736a6869f933535dfdf1da210662b92d5aed7bef747b036b240d7f",
-      "id": "96db0c4035736a6869f933535dfdf1da210662b92d5aed7bef747b036b240d7f",
-      "title_en": "Protests in Israel: Violence and cries of \"Death to the Arabs\" were markedly minor, says the Czech ambassador",
-      "lead_en": "Protests against the new government of Gadi Eisenkot took place in Tel Aviv on Saturday evening, escalating into clashes with police. \"These are the standard larger demonstrations that I think will disappear in a few weeks\", comments Veronika Kuchyňová Šmigolová, ambassador of the Czech Republic to Israel.",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 1,
-        "security": 0,
-        "foreign_affairs": 4
-      },
-      "topics": [
-        "foreign_affairs"
-      ],
-      "primary_topic": "foreign_affairs",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "Aktualne.cz",
-      "url": "https://zpravy.aktualne.cz/domaci/prezidenta-na-motorce-u-jezulatka-nekdo-polil-cervenou-barvou-incident-setri-policie/r~aaa2932a4318c3286c36cdec7ff3eae1",
-      "published_utc": "2026-12-23T21:02:00Z",
-      "title_raw": "Prezidenta na motorce u Jezulátka někdo polil červenou barvou. Incident šetří policie",
-      "lead_raw": "Jednu z mnoha postaviček v betlému v kostele Pražského Jezulátka představuje figurka muže na motorce, která nápadně připomíná prezidenta Petra Pavla. V posledních dnech se stala terčem kritiky některých lidí.",
-      "fingerprint": "9f19f4fe3354859b00ac17b8fe9f5897f1066b6e91c73dac26c852f6293a8ec3",
-      "id": "9f19f4fe3354859b00ac17b8fe9f5897f1066b6e91c73dac26c852f6293a8ec3",
-      "title_en": "The president was stained with red paint on a motorcycle near Jezoulak.",
-      "lead_en": "One of the many figures in the Bethlehem of the Church of the Jesuits in Prague is a figure of a man on a motorcycle reminiscent of President Peter Paul.",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 4,
-        "security": 0,
-        "foreign_affairs": 0
-      },
-      "topics": [
-        "politics"
-      ],
-      "primary_topic": "politics",
       "czech_related": true,
       "classification_version": "v3",
       "translation_provider": "nllb200",

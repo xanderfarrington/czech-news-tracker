@@ -1,7 +1,32 @@
 {
-  "updated_at_utc": "2026-12-25T19:55:24Z",
-  "count": 626,
+  "updated_at_utc": "2026-12-26T00:08:43Z",
+  "count": 627,
   "articles": [
+    {
+      "source": "iROZHLAS (Domestic)",
+      "url": "https://www.irozhlas.cz/zpravy-domov/influencery-darku-pro-putina-jsou-nekteri-clenove-vlady-a-donald-trump-glosuje_2612260010_tez",
+      "published_utc": "2026-12-25T23:10:00Z",
+      "title_raw": "Influencery Dárku pro Putina jsou někteří členové vlády a Donald Trump, glosuje zakladatel Ondráček",
+      "lead_raw": "Zbraně pro Ukrajinu začal shánět už skoro před pěti lety. To, že byl u vzniku občanské iniciativy Dárek pro Putina, mu prý tehdy pomohlo přetavit vztek ve smysluplnou energii.",
+      "fingerprint": "32ba66acd5aea2605bb88cccbd4cf55287f5f3102fbd69659ce69c4c6589dc06",
+      "id": "32ba66acd5aea2605bb88cccbd4cf55287f5f3102fbd69659ce69c4c6589dc06",
+      "title_en": "The influencers of the Donation for Putin are some members of the government and Donald Trump, says the founder of Ondraček",
+      "lead_en": "He began searching for weapons for Ukraine almost five years ago, and his involvement in the civil initiative \"Gifts for Putin\" helped turn his anger into meaningful energy.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 3,
+        "security": 0,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
     {
       "source": "Seznam Zpravy",
       "url": "https://www.seznamzpravy.cz/clanek/domaci-politika-prezident-pavel-dostal-830-zadosti-o-milost-vyhovel-trem-zenam-a-jednomu-muzi-323730",

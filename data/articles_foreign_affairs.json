@@ -1,32 +1,6 @@
 {
-  "updated_at_utc": "2026-12-25T19:55:24Z",
+  "updated_at_utc": "2026-12-26T00:08:43Z",
   "topic": "foreign_affairs",
-  "count": 1,
-  "articles": [
-    {
-      "source": "iROZHLAS (World)",
-      "url": "https://www.irozhlas.cz/zpravy-svet/protesty-v-izraeli-nasili-a-vykriky-smrt-arabum-byly-vyrazne-mensinove-tvrdi_2612240010_jho",
-      "published_utc": "2026-12-23T23:10:00Z",
-      "title_raw": "Protesty v Izraeli? Násilí a výkřiky ‚smrt Arabům‘ byly výrazně menšinové, tvrdí česká velvyslankyně",
-      "lead_raw": "V Tel Avivu se v sobotu večer protestovalo proti nové vládě Gadiho Eisenkota, akce přerostla ve střety s policií. „Jsou to takové standardní větší demonstrace, které se podle mého názoru vytratí během několika týdnů,“ komentuje velvyslankyně České republiky v Izraeli Veronika Kuchyňová Šmigolová.",
-      "fingerprint": "96db0c4035736a6869f933535dfdf1da210662b92d5aed7bef747b036b240d7f",
-      "id": "96db0c4035736a6869f933535dfdf1da210662b92d5aed7bef747b036b240d7f",
-      "title_en": "Protests in Israel: Violence and cries of \"Death to the Arabs\" were markedly minor, says the Czech ambassador",
-      "lead_en": "Protests against the new government of Gadi Eisenkot took place in Tel Aviv on Saturday evening, escalating into clashes with police. \"These are the standard larger demonstrations that I think will disappear in a few weeks\", comments Veronika Kuchyňová Šmigolová, ambassador of the Czech Republic to Israel.",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 1,
-        "security": 0,
-        "foreign_affairs": 4
-      },
-      "topics": [
-        "foreign_affairs"
-      ],
-      "primary_topic": "foreign_affairs",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    }
-  ]
+  "count": 0,
+  "articles": []
 }
