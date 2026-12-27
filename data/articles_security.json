@@ -1,32 +1,6 @@
 {
-  "updated_at_utc": "2026-12-27T05:53:59Z",
+  "updated_at_utc": "2026-12-27T13:29:06Z",
   "topic": "security",
-  "count": 1,
-  "articles": [
-    {
-      "source": "Seznam Zpravy",
-      "url": "https://www.seznamzpravy.cz/clanek/ekonomika-vcely-pod-posteli-rasy-v-kancelari-tohle-jsou-ceske-vynalezy-roku-322930",
-      "published_utc": "2026-12-25T10:18:15Z",
-      "title_raw": "Deset českých nápadů, které zlepšují svět. Od včelí postele po laserové drony",
-      "lead_raw": "Laser, který dobíjí drony za letu, mikrořasy čistící kancelářský vzduch nebo umělá inteligence, která pomáhá lékařům odhalit rakovinu. Vybrali jsme deset nových českých inovací, které řeší problémy kolem nás.",
-      "fingerprint": "7d289a3e072f15873467b3b0713ac251cc3b382d9e96237a8b5d658a156c79a7",
-      "id": "7d289a3e072f15873467b3b0713ac251cc3b382d9e96237a8b5d658a156c79a7",
-      "title_en": "Ten Czech ideas that make the world a better place, from bee beds to laser drones.",
-      "lead_en": "The laser that charges drones in flight, microwaves that purify the office air, or artificial intelligence that helps doctors detect cancer.",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 0,
-        "security": 4,
-        "foreign_affairs": 0
-      },
-      "topics": [
-        "security"
-      ],
-      "primary_topic": "security",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    }
-  ]
+  "count": 0,
+  "articles": []
 }

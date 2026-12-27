@@ -1,8 +1,135 @@
 {
-  "updated_at_utc": "2026-12-27T05:53:59Z",
+  "updated_at_utc": "2026-12-27T13:29:06Z",
   "keep_hours": 48,
   "count": 18,
   "articles": [
+    {
+      "source": "iROZHLAS (Domestic)",
+      "url": "https://www.irozhlas.cz/zpravy-domov/mlada-politika-jak-vyresit-krizi-bydleni-poslanci-vyrazili-do-usteckeho-kraje_2612271306_bva",
+      "published_utc": "2026-12-27T12:06:00Z",
+      "title_raw": "Mladá politika: Jak vyřešit krizi bydlení? Poslanci vyrazili do Ústeckého kraje",
+      "lead_raw": "Série Mladá politika sleduje první rok dvou poslaneckých nováčků. Do strany vstoupili hned po střední škole a shodně vsadili na právnické vzdělání.",
+      "fingerprint": "e9d99138fa8f57818d37cef57b1636ebfcc17108eafd71907377916b58fac969",
+      "id": "e9d99138fa8f57818d37cef57b1636ebfcc17108eafd71907377916b58fac969",
+      "title_en": "Young politician: How to solve the housing crisis?",
+      "lead_en": "The Young Politician series follows the first year of two new MPs who joined the party right out of high school and decided to go to law school.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 4,
+        "security": 0,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "Seznam Zpravy",
+      "url": "https://www.seznamzpravy.cz/clanek/domaci-politika-konec-klempire-a-plagy-cast-vladnich-volicu-chce-vymenit-ministry-323164",
+      "published_utc": "2026-12-27T11:42:04Z",
+      "title_raw": "Konec Klempíře a Plagy? Část vládních voličů chce vyměnit ministry",
+      "lead_raw": "Více než polovina voličů by premiéru Andreji Babišovi radila vyměnit některého z ministrů. Podporovatelé vlády nejčastěji chtějí konec šéfa kultury a školství.",
+      "fingerprint": "cc96676bdfbb37340ec4138e1ba4bc290995ed33b18baaf1d377675d7845140d",
+      "id": "cc96676bdfbb37340ec4138e1ba4bc290995ed33b18baaf1d377675d7845140d",
+      "title_en": "Some government voters want to change ministers.",
+      "lead_en": "More than half of the voters would like Prime Minister Andrei Babis to replace one of the ministers.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 9,
+        "security": 0,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "iROZHLAS (World)",
+      "url": "https://www.irozhlas.cz/zpravy-svet/izrael-utocil-v-libanonu-zduvodnil-aktivitou-hizballahu-libanonsky-prezident_2612271110_lhv",
+      "published_utc": "2026-12-27T10:10:00Z",
+      "title_raw": "Izrael útočil v Libanonu, zdůvodnil to aktivitou Hizballáhu. Libanonský prezident údery odsoudil",
+      "lead_raw": "Izraelská armáda provedla v neděli letecké údery na východě Libanonu, které opět zdůvodnila pokračující aktivitou militantního hnutí Hizballáh. Předtím vyzvala obyvatele jednoho z míst, kde pak zaútočila, k evakuaci, což bylo podle agentury AFP první takové varování civilistům od září.",
+      "fingerprint": "1205dea2b1272ddd0f7d2e72dfcb6f1496da516f3c02846db3c558e926853835",
+      "id": "1205dea2b1272ddd0f7d2e72dfcb6f1496da516f3c02846db3c558e926853835",
+      "title_en": "Israel has attacked Lebanon, justifying it with Hezbollah's activities.",
+      "lead_en": "The Israeli army carried out air strikes in eastern Lebanon on Sunday, again justifying the continued activity of the militant Hezbollah movement, and earlier called on residents of one of the sites where it attacked to evacuate, the first such warning to civilians since September, AFP said.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 3,
+        "security": 1,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics",
+        "foreign_affairs"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "Seznam Zpravy",
+      "url": "https://www.seznamzpravy.cz/clanek/zahranicni-izraelska-armada-po-vyzve-k-evakuaci-provedla-letecke-utoky-na-vychode-libanonu-323762",
+      "published_utc": "2026-12-27T09:31:12Z",
+      "title_raw": "Izrael provedl letecké útoky na východě Libanonu, jeho prezident to odsoudil",
+      "lead_raw": "I po sobotním útoku poblíž Bejrútu Izrael nadále pokračuje v postupu proti hnutí Hizballáh. Nyní provedla izraelská armáda několik leteckých úderů na východě Libanonu.",
+      "fingerprint": "0eeb938e46f59b508cc02c4551fdaf9886ead78091701dc3e926024d68128b24",
+      "id": "0eeb938e46f59b508cc02c4551fdaf9886ead78091701dc3e926024d68128b24",
+      "title_en": "Israel carried out airstrikes in eastern Lebanon, its president condemned it.",
+      "lead_en": "Even after Saturday's attack near Beirut, Israel continues to advance against Hezbollah, and now the Israeli army has carried out several airstrikes in eastern Lebanon.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 3,
+        "security": 1,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics",
+        "foreign_affairs"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "Seznam Zpravy",
+      "url": "https://www.seznamzpravy.cz/clanek/domaci-politika-my-nic-my-jen-plnici-babisova-vlada-jako-naprogramovany-robot-323054",
+      "published_utc": "2026-12-27T08:46:50Z",
+      "title_raw": "„My nic, my jen plniči.“ Babišova vláda jako naprogramovaný robot",
+      "lead_raw": "Je užitečné si připomínat, kam vede upevňování moci, když se prosazuje pomocí fikaně nastavených populistických slibů a potom i namixovaných programů.",
+      "fingerprint": "a9a208b9f47f41e1c5eb7b8e23743197e772dafcf7c5459317a1ccc6b1f236c9",
+      "id": "a9a208b9f47f41e1c5eb7b8e23743197e772dafcf7c5459317a1ccc6b1f236c9",
+      "title_en": "♪ We're nothing, we're just filling in. ♪ Grandma's government as a programmed robot",
+      "lead_en": "It's helpful to remember where consolidation of power leads when it's enforced through fancy populist promises and then mixed programs.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 3,
+        "security": 0,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
     {
       "source": "CT24",
       "url": "https://ct24.ceskatelevize.cz/clanek/domaci/chybela-sebereflexe-mini-zastupci-opozice-o-babisove-vanocnim-projevu-380768",
@@ -313,131 +440,6 @@
       "id": "2034b8c3d50030f77fa47e03272f72b62850c133286695133578dd141fe0f047",
       "title_en": "President Paul received 830 petitions for mercy.",
       "lead_en": "In 2026, the Office of the President of the Republic was considering more than eight hundred petitions for grace.",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 4,
-        "security": 0,
-        "foreign_affairs": 0
-      },
-      "topics": [
-        "politics"
-      ],
-      "primary_topic": "politics",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "iROZHLAS (Domestic)",
-      "url": "https://www.irozhlas.cz/zpravy-domov/do-katedraly-sv-vita-dorazily-na-pulnocni-msi-stovky-lidi-pro-nove-varhany-se_2612251119_vsn",
-      "published_utc": "2026-12-25T10:19:00Z",
-      "title_raw": "Do katedrály sv. Víta dorazily na půlnoční mši stovky lidí. Pro nové varhany se jednalo o vánoční premiéru",
-      "lead_raw": "Stovky věřících dorazily na půlnoční mši do katedrály svatého Víta v Praze. Tradiční vánoční bohoslužbu sloužil arcibiskup Stanislav Přibyl.",
-      "fingerprint": "0f2a2c8b87be156a742f02e06bd5fb1f93a459e183e63507022148a20aa4a297",
-      "id": "0f2a2c8b87be156a742f02e06bd5fb1f93a459e183e63507022148a20aa4a297",
-      "title_en": "Hundreds of people came to St. Vitus Cathedral for the midnight mass.",
-      "lead_en": "Hundreds of believers arrived at midnight Mass at St. Vitus Cathedral in Prague, where Archbishop Stanislav Přibyl held the traditional Christmas service.",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 3,
-        "security": 0,
-        "foreign_affairs": 0
-      },
-      "topics": [
-        "politics"
-      ],
-      "primary_topic": "politics",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "Seznam Zpravy",
-      "url": "https://www.seznamzpravy.cz/clanek/ekonomika-vcely-pod-posteli-rasy-v-kancelari-tohle-jsou-ceske-vynalezy-roku-322930",
-      "published_utc": "2026-12-25T10:18:15Z",
-      "title_raw": "Deset českých nápadů, které zlepšují svět. Od včelí postele po laserové drony",
-      "lead_raw": "Laser, který dobíjí drony za letu, mikrořasy čistící kancelářský vzduch nebo umělá inteligence, která pomáhá lékařům odhalit rakovinu. Vybrali jsme deset nových českých inovací, které řeší problémy kolem nás.",
-      "fingerprint": "7d289a3e072f15873467b3b0713ac251cc3b382d9e96237a8b5d658a156c79a7",
-      "id": "7d289a3e072f15873467b3b0713ac251cc3b382d9e96237a8b5d658a156c79a7",
-      "title_en": "Ten Czech ideas that make the world a better place, from bee beds to laser drones.",
-      "lead_en": "The laser that charges drones in flight, microwaves that purify the office air, or artificial intelligence that helps doctors detect cancer.",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 0,
-        "security": 4,
-        "foreign_affairs": 0
-      },
-      "topics": [
-        "security"
-      ],
-      "primary_topic": "security",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "Aktualne.cz",
-      "url": "https://zpravy.aktualne.cz/domaci/ministerstvo-vyplatilo-za-nezakonne-sterilizace-pres-400-milionu-korun/r~aaa29b714ec21d1f69f0e4650988b600",
-      "published_utc": "2026-12-25T07:00:00Z",
-      "title_raw": "Ministerstvo vyplatilo za nezákonné sterilizace přes 400 milionů korun",
-      "lead_raw": "Ministerstvo zdravotnictví (MZd) zatím vyplatilo za nezákonné sterilizace především romských žen za minulého režimu 403,5 milionu korun. O odškodné požádalo více než 3000 žen.",
-      "fingerprint": "548076de0e9050a83c7d52a53a80da8df7ad526b9ed74f6219edaa5aa5fa1c30",
-      "id": "548076de0e9050a83c7d52a53a80da8df7ad526b9ed74f6219edaa5aa5fa1c30",
-      "title_en": "The Ministry paid over 400 million crowns for illegal sterilization",
-      "lead_en": "The Ministry of Health (MZd) has so far paid 403.5 million crowns for the illegal sterilization of Roma women under the previous regime.",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 4,
-        "security": 0,
-        "foreign_affairs": 0
-      },
-      "topics": [
-        "politics"
-      ],
-      "primary_topic": "politics",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "Seznam Zpravy",
-      "url": "https://www.seznamzpravy.cz/clanek/domaci-zivot-v-cesku-ministerstvo-zdravotnictvi-vyplatilo-za-nezakonne-sterilizace-pres-400-milionu-323708",
-      "published_utc": "2026-12-25T06:23:57Z",
-      "title_raw": "Ministerstvo zdravotnictví vyplatilo za nezákonné sterilizace přes 400 milionů",
-      "lead_raw": "Nezákonně sterilizované ženy mohou podle odškodňovacího zákona získat jednorázovou částku 300 000 korun.",
-      "fingerprint": "28e7c5993f019a866460a29434911347557fbd802865b0124493d9d2ceb750cb",
-      "id": "28e7c5993f019a866460a29434911347557fbd802865b0124493d9d2ceb750cb",
-      "title_en": "The Ministry of Health paid over $400 million for illegal sterilization.",
-      "lead_en": "Under the Compensation Act, illegally sterilized women can receive a one-time payment of 300 000 crowns.",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 4,
-        "security": 0,
-        "foreign_affairs": 0
-      },
-      "topics": [
-        "politics"
-      ],
-      "primary_topic": "politics",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "iROZHLAS (Domestic)",
-      "url": "https://www.irozhlas.cz/zpravy-domov/o-odskodneni-za-nezakonne-sterilizace-pozadalo-3000-zen-ministerstvo_2612250716_tez",
-      "published_utc": "2026-12-25T06:16:00Z",
-      "title_raw": "O odškodnění za nezákonné sterilizace požádalo 3000 žen. Ministerstvo zdravotnictví vyplatilo 400 milionů",
-      "lead_raw": "Ministerstvo zdravotnictví zatím vyplatilo za nezákonné sterilizace především romských žen za minulého režimu 403,5 milionu korun. O odškodné požádalo více než tři tisíce žen.",
-      "fingerprint": "2ee9489849a345db2bf19652a9d7bf5918ecac819cb2177ad1ab2e0b178912e4",
-      "id": "2ee9489849a345db2bf19652a9d7bf5918ecac819cb2177ad1ab2e0b178912e4",
-      "title_en": "3,000 women have applied for compensation for illegal sterilization.",
-      "lead_en": "So far, the Ministry of Health has paid 403.5 million crowns for illegal sterilization of Roma women under the previous regime.",
       "translation_status": "translated",
       "topic_scores": {
         "politics": 4,

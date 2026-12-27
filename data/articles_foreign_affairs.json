@@ -1,6 +1,59 @@
 {
-  "updated_at_utc": "2026-12-27T05:53:59Z",
+  "updated_at_utc": "2026-12-27T13:29:06Z",
   "topic": "foreign_affairs",
-  "count": 0,
-  "articles": []
+  "count": 2,
+  "articles": [
+    {
+      "source": "iROZHLAS (World)",
+      "url": "https://www.irozhlas.cz/zpravy-svet/izrael-utocil-v-libanonu-zduvodnil-aktivitou-hizballahu-libanonsky-prezident_2612271110_lhv",
+      "published_utc": "2026-12-27T10:10:00Z",
+      "title_raw": "Izrael útočil v Libanonu, zdůvodnil to aktivitou Hizballáhu. Libanonský prezident údery odsoudil",
+      "lead_raw": "Izraelská armáda provedla v neděli letecké údery na východě Libanonu, které opět zdůvodnila pokračující aktivitou militantního hnutí Hizballáh. Předtím vyzvala obyvatele jednoho z míst, kde pak zaútočila, k evakuaci, což bylo podle agentury AFP první takové varování civilistům od září.",
+      "fingerprint": "1205dea2b1272ddd0f7d2e72dfcb6f1496da516f3c02846db3c558e926853835",
+      "id": "1205dea2b1272ddd0f7d2e72dfcb6f1496da516f3c02846db3c558e926853835",
+      "title_en": "Israel has attacked Lebanon, justifying it with Hezbollah's activities.",
+      "lead_en": "The Israeli army carried out air strikes in eastern Lebanon on Sunday, again justifying the continued activity of the militant Hezbollah movement, and earlier called on residents of one of the sites where it attacked to evacuate, the first such warning to civilians since September, AFP said.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 3,
+        "security": 1,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics",
+        "foreign_affairs"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "Seznam Zpravy",
+      "url": "https://www.seznamzpravy.cz/clanek/zahranicni-izraelska-armada-po-vyzve-k-evakuaci-provedla-letecke-utoky-na-vychode-libanonu-323762",
+      "published_utc": "2026-12-27T09:31:12Z",
+      "title_raw": "Izrael provedl letecké útoky na východě Libanonu, jeho prezident to odsoudil",
+      "lead_raw": "I po sobotním útoku poblíž Bejrútu Izrael nadále pokračuje v postupu proti hnutí Hizballáh. Nyní provedla izraelská armáda několik leteckých úderů na východě Libanonu.",
+      "fingerprint": "0eeb938e46f59b508cc02c4551fdaf9886ead78091701dc3e926024d68128b24",
+      "id": "0eeb938e46f59b508cc02c4551fdaf9886ead78091701dc3e926024d68128b24",
+      "title_en": "Israel carried out airstrikes in eastern Lebanon, its president condemned it.",
+      "lead_en": "Even after Saturday's attack near Beirut, Israel continues to advance against Hezbollah, and now the Israeli army has carried out several airstrikes in eastern Lebanon.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 3,
+        "security": 1,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics",
+        "foreign_affairs"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    }
+  ]
 }
