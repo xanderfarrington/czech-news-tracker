@@ -1,8 +1,33 @@
 {
-  "updated_at_utc": "2026-12-27T13:29:06Z",
+  "updated_at_utc": "2026-12-27T18:55:35Z",
   "topic": "politics",
-  "count": 18,
+  "count": 19,
   "articles": [
+    {
+      "source": "Seznam Zpravy",
+      "url": "https://www.seznamzpravy.cz/clanek/ekonomika-zpet-k-projevu-co-myslel-babis-solidarnim-balickem-323770",
+      "published_utc": "2026-12-27T14:18:00Z",
+      "title_raw": "Zpět k projevu. Co myslel Babiš „solidárním balíčkem“",
+      "lead_raw": "Vláda po Novém roce představí daňové změny, které mají pomoci snížit schodek státního rozpočtu. Premiér Andrej Babiš pro ně ve vánočním projevu použil označení solidární balíček.",
+      "fingerprint": "76aed7fef1f3c751f49b7066b642b4cc5a6cd146dcaeebc422ef048f60b9e862",
+      "id": "76aed7fef1f3c751f49b7066b642b4cc5a6cd146dcaeebc422ef048f60b9e862",
+      "title_en": "Back to the speech, what did Grandma think of the solidarity package?",
+      "lead_en": "The government will introduce tax changes after the New Year to help reduce the state budget deficit.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 3,
+        "security": 0,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
     {
       "source": "iROZHLAS (Domestic)",
       "url": "https://www.irozhlas.cz/zpravy-domov/mlada-politika-jak-vyresit-krizi-bydleni-poslanci-vyrazili-do-usteckeho-kraje_2612271306_bva",
