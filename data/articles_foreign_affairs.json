@@ -1,8 +1,33 @@
 {
-  "updated_at_utc": "2026-12-27T18:55:35Z",
+  "updated_at_utc": "2026-12-28T00:00:01Z",
   "topic": "foreign_affairs",
-  "count": 2,
+  "count": 3,
   "articles": [
+    {
+      "source": "Aktualne.cz",
+      "url": "https://zpravy.aktualne.cz/zahranici/k-nasim-sousedum-proudi-rusky-plyn-brusel-chce-zavrit-kohoutky-cesko-jde-prikladem/r~aaa296ec745433223ef3d3cccf01db8a",
+      "published_utc": "2026-12-27T18:53:00Z",
+      "title_raw": "K našim sousedům proudí ruský plyn. Brusel chce zavřít kohoutky, Česko jde příkladem",
+      "lead_raw": "Navzdory tomu, že zákaz dovozu ruského plynu potrubím do Evropské unie má vstoupit v platnost na podzim 2027 a od spuštění plánu REPowerEU uplynuly již více než čtyři roky, Maďarsko a Slovensko stále trvají na dodávkách z Ruska. Podle nové analýzy Centra pro výzkum energie a čistého vzduchu (CREA) zaplatily obě země za ruský plyn letos dokonce víc než loni.",
+      "fingerprint": "da68054332ea352535c8f469dbc5a72a1e7372da853f00bcd7109cc704debeb7",
+      "id": "da68054332ea352535c8f469dbc5a72a1e7372da853f00bcd7109cc704debeb7",
+      "title_en": "Russia's gas is pouring into our neighbors.",
+      "lead_en": "Despite the fact that a ban on the import of Russian gas through pipelines into the European Union is due to come into force in autumn 2027 and more than four years have passed since the REPowerEU plan was launched, Hungary and Slovakia are still insisting on supplies from Russia.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 0,
+        "security": 0,
+        "foreign_affairs": 4
+      },
+      "topics": [
+        "foreign_affairs"
+      ],
+      "primary_topic": "foreign_affairs",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
     {
       "source": "iROZHLAS (World)",
       "url": "https://www.irozhlas.cz/zpravy-svet/izrael-utocil-v-libanonu-zduvodnil-aktivitou-hizballahu-libanonsky-prezident_2612271110_lhv",
