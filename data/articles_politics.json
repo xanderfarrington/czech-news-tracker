@@ -1,8 +1,33 @@
 {
-  "updated_at_utc": "2026-12-28T00:00:01Z",
+  "updated_at_utc": "2026-12-28T06:48:39Z",
   "topic": "politics",
-  "count": 17,
+  "count": 18,
   "articles": [
+    {
+      "source": "iROZHLAS (Domestic)",
+      "url": "https://www.irozhlas.cz/zpravy-domov/vitezove-a-porazeni-volicskych-nalad-opozice-ma-noveho-lidra-ano-musi-zbystrit-a_2612280500_jgr",
+      "published_utc": "2026-12-28T04:00:00Z",
+      "title_raw": "Vítězové a poražení voličských nálad: opozice má nového lídra, ANO musí zbystřit a vzkřísili se lidovci?",
+      "lead_raw": "Rok 2026 z hlediska voličských nálad přinesl obměnu na pozici největšího vyzyvatele hnutí ANO. Prudce rostoucí Starostové stáhli náskok hnutí premiéra Andreje Babiše.",
+      "fingerprint": "85a6ab9abb674bb7d23f1b9eeeda081bcf40f1c9571dd0beddb4592d34e09ea0",
+      "id": "85a6ab9abb674bb7d23f1b9eeeda081bcf40f1c9571dd0beddb4592d34e09ea0",
+      "title_en": "Winner and defeat of voter moods: the opposition has a new leader, yes, the people must be smart and resurrected?",
+      "lead_en": "The year 2026 in terms of voter sentiment brought a change to the position of the biggest challenger of the ANO movement.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 4,
+        "security": 0,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
     {
       "source": "Seznam Zpravy",
       "url": "https://www.seznamzpravy.cz/clanek/ekonomika-zpet-k-projevu-co-myslel-babis-solidarnim-balickem-323770",

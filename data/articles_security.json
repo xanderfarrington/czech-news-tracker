@@ -1,6 +1,32 @@
 {
-  "updated_at_utc": "2026-12-28T00:00:01Z",
+  "updated_at_utc": "2026-12-28T06:48:39Z",
   "topic": "security",
-  "count": 0,
-  "articles": []
+  "count": 1,
+  "articles": [
+    {
+      "source": "Aktualne.cz",
+      "url": "https://zpravy.aktualne.cz/zahranici/zharske-utoky-dron-s-vybusninou-i-sabotazni-plany-evropa-celi-vlne-akci-rizenych-pres-telegram/r~aaa2920ae5d1c3ac24ffafc7e0a93ad6",
+      "published_utc": "2026-12-28T04:30:00Z",
+      "title_raw": "Žhářské útoky, dron s výbušninou i sabotážní plány. Evropa čelí vlně akcí řízených přes Telegram",
+      "lead_raw": "V Praze hořely autobusy, v Londýně sklad s vojenskou pomocí pro Ukrajinu. V Rumunsku měly přijít na řadu zbrojovky a energetická zařízení.",
+      "fingerprint": "7d4944f4e70dbebd432535fee65193a86a21eb16d2239f7908b71671a19e9f75",
+      "id": "7d4944f4e70dbebd432535fee65193a86a21eb16d2239f7908b71671a19e9f75",
+      "title_en": "Fire attacks, drone bombing and sabotage plans. Europe faces a wave of Telegram-led action",
+      "lead_en": "Buses were burning in Prague, a warehouse of military aid for Ukraine was burning in London, and a number of armaments and power supplies were due to arrive in Romania.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 0,
+        "security": 7,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "security"
+      ],
+      "primary_topic": "security",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    }
+  ]
 }
