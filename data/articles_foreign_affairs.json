@@ -1,8 +1,59 @@
 {
-  "updated_at_utc": "2026-12-28T06:48:39Z",
+  "updated_at_utc": "2026-12-28T19:10:37Z",
   "topic": "foreign_affairs",
-  "count": 3,
+  "count": 5,
   "articles": [
+    {
+      "source": "iROZHLAS (World)",
+      "url": "https://www.irozhlas.cz/zpravy-svet/fico-behem-navstevy-moskvy-odsoudil-americky-utok-na-kubu-od-silnych-se-ocekava_2612281730_bod",
+      "published_utc": "2026-12-28T16:30:00Z",
+      "title_raw": "Fico během návštěvy Moskvy odsoudil americký útok na Kubu. ‚Od silných se očekává garance míru,‘ uvedl",
+      "lead_raw": "Americký vojenský útok na Kubu označil slovenský premiér Robert Fico za důkaz rozpadu světového pořádku a hrubého porušování mezinárodního práva. Na sociálních sítích se tak vyjádřil v době své návštěvy Moskvy, kde se už popáté od začátku ruské invaze na Ukrajinu setkal s prezidentem Vladimirem Putinem.",
+      "fingerprint": "b4a42641d26228d253539180f70dc8a5c010b9f8d922097a0adc7d17be8b2dd4",
+      "id": "b4a42641d26228d253539180f70dc8a5c010b9f8d922097a0adc7d17be8b2dd4",
+      "title_en": "During his visit to Moscow, Fico condemned the U.S. attack on Cuba.",
+      "lead_en": "The U.S. military attack on Cuba was described by Slovak Prime Minister Robert Fico as evidence of the breakdown of world order and gross violations of international law, he said on social media during his visit to Moscow, where he met with President Vladimir Putin for the fifth time since the Russian invasion of Ukraine.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 3,
+        "security": 1,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics",
+        "foreign_affairs"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "Aktualne.cz",
+      "url": "https://zpravy.aktualne.cz/zahranici/uder-usa-na-kubu-je-dle-generalniho-tajemnika-osn-porusenim-mezinarodniho-prava/r~aaa29373c9fd550080853303d1d0e462",
+      "published_utc": "2026-12-28T16:09:00Z",
+      "title_raw": "Úder USA na Kubu je dle generálního tajemníka OSN porušením mezinárodního práva",
+      "lead_raw": "Generální tajemník OSN António Guterres odsoudil pondělní americký úder na Kubu a označil jej za porušení mezinárodního práva. Obě země podle agentury AFP vyzval, aby se zdržely jakýchkoli dalších vojenských akcí.",
+      "fingerprint": "3f28ade2a42781afd522088a5b76f11787b96e4d65c193655fe3207616a74fd9",
+      "id": "3f28ade2a42781afd522088a5b76f11787b96e4d65c193655fe3207616a74fd9",
+      "title_en": "The U.S. strike on Cuba is a violation of international law .",
+      "lead_en": "UN Secretary-General António Guterres condemned Monday's US strike on Cuba as a violation of international law and called on both countries to refrain from any further military action, AFP reported.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 0,
+        "security": 1,
+        "foreign_affairs": 4
+      },
+      "topics": [
+        "foreign_affairs"
+      ],
+      "primary_topic": "foreign_affairs",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
     {
       "source": "Aktualne.cz",
       "url": "https://zpravy.aktualne.cz/zahranici/k-nasim-sousedum-proudi-rusky-plyn-brusel-chce-zavrit-kohoutky-cesko-jde-prikladem/r~aaa296ec745433223ef3d3cccf01db8a",

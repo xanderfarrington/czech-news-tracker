@@ -1,8 +1,109 @@
 {
-  "updated_at_utc": "2026-12-28T06:48:39Z",
+  "updated_at_utc": "2026-12-28T19:10:37Z",
   "keep_hours": 48,
-  "count": 20,
+  "count": 19,
   "articles": [
+    {
+      "source": "iROZHLAS (World)",
+      "url": "https://www.irozhlas.cz/zpravy-svet/fico-behem-navstevy-moskvy-odsoudil-americky-utok-na-kubu-od-silnych-se-ocekava_2612281730_bod",
+      "published_utc": "2026-12-28T16:30:00Z",
+      "title_raw": "Fico během návštěvy Moskvy odsoudil americký útok na Kubu. ‚Od silných se očekává garance míru,‘ uvedl",
+      "lead_raw": "Americký vojenský útok na Kubu označil slovenský premiér Robert Fico za důkaz rozpadu světového pořádku a hrubého porušování mezinárodního práva. Na sociálních sítích se tak vyjádřil v době své návštěvy Moskvy, kde se už popáté od začátku ruské invaze na Ukrajinu setkal s prezidentem Vladimirem Putinem.",
+      "fingerprint": "b4a42641d26228d253539180f70dc8a5c010b9f8d922097a0adc7d17be8b2dd4",
+      "id": "b4a42641d26228d253539180f70dc8a5c010b9f8d922097a0adc7d17be8b2dd4",
+      "title_en": "During his visit to Moscow, Fico condemned the U.S. attack on Cuba.",
+      "lead_en": "The U.S. military attack on Cuba was described by Slovak Prime Minister Robert Fico as evidence of the breakdown of world order and gross violations of international law, he said on social media during his visit to Moscow, where he met with President Vladimir Putin for the fifth time since the Russian invasion of Ukraine.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 3,
+        "security": 1,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics",
+        "foreign_affairs"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "Aktualne.cz",
+      "url": "https://zpravy.aktualne.cz/zahranici/uder-usa-na-kubu-je-dle-generalniho-tajemnika-osn-porusenim-mezinarodniho-prava/r~aaa29373c9fd550080853303d1d0e462",
+      "published_utc": "2026-12-28T16:09:00Z",
+      "title_raw": "Úder USA na Kubu je dle generálního tajemníka OSN porušením mezinárodního práva",
+      "lead_raw": "Generální tajemník OSN António Guterres odsoudil pondělní americký úder na Kubu a označil jej za porušení mezinárodního práva. Obě země podle agentury AFP vyzval, aby se zdržely jakýchkoli dalších vojenských akcí.",
+      "fingerprint": "3f28ade2a42781afd522088a5b76f11787b96e4d65c193655fe3207616a74fd9",
+      "id": "3f28ade2a42781afd522088a5b76f11787b96e4d65c193655fe3207616a74fd9",
+      "title_en": "The U.S. strike on Cuba is a violation of international law .",
+      "lead_en": "UN Secretary-General António Guterres condemned Monday's US strike on Cuba as a violation of international law and called on both countries to refrain from any further military action, AFP reported.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 0,
+        "security": 1,
+        "foreign_affairs": 4
+      },
+      "topics": [
+        "foreign_affairs"
+      ],
+      "primary_topic": "foreign_affairs",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "iROZHLAS (Domestic)",
+      "url": "https://www.irozhlas.cz/zpravy-domov/mlada-politika-kdyz-se-poslanci-setkaji-se-zastupci-mladeznickych-organizaci_2612281213_bva",
+      "published_utc": "2026-12-28T11:13:00Z",
+      "title_raw": "Mladá politika: Když se poslanci setkají se zástupci mládežnických organizací názorového protipólu",
+      "lead_raw": "Jako opoziční poslankyni se mladé Katerině Demetrashvili (Piráti) daří realizovat jen minimum z vlastních cílů. Při některých misích si plní sny, ale také se setkává s prvními sexistickými poznámkami od kolegů z jiných stran.",
+      "fingerprint": "35d17990ed8d2f43ceefec518db5adce25617c1e6d97e113926acb00cbb5ae9d",
+      "id": "35d17990ed8d2f43ceefec518db5adce25617c1e6d97e113926acb00cbb5ae9d",
+      "title_en": "Young politicians: When MEPs meet with representatives of anti-opinion youth organisations",
+      "lead_en": "As an opposition MP, young Katerina Demetrashvili (Pirates) manages to achieve only a minimum of her own goals.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 5,
+        "security": 0,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "iROZHLAS (Domestic)",
+      "url": "https://www.irozhlas.cz/zpravy-domov/na-kube-ministerstvo-eviduje-sedm-cechu-jejich-preprava-zatim-neni-nutna-rekl_2612281045_vdv",
+      "published_utc": "2026-12-28T09:45:00Z",
+      "title_raw": "Na Kubě ministerstvo eviduje sedm Čechů. Jejich přeprava zatím není nutná, řekl Havlíček",
+      "lead_raw": "Přeprava českých občanů z Kuby zatím není nutná, v případě potřeby ji ale stát zajistí. Novinářům to v pondělí řekl vicepremiér Karel Havlíček (ANO).",
+      "fingerprint": "f910a74d5594a0687cff371ac6bf32963b0a6a4b3c19682514a9327861680c66",
+      "id": "f910a74d5594a0687cff371ac6bf32963b0a6a4b3c19682514a9327861680c66",
+      "title_en": "In Cuba, the Ministry has registered seven Czechs.",
+      "lead_en": "The transport of Czech citizens from Cuba is not yet necessary, but will be provided by the state if necessary, Deputy Prime Minister Karel Havlíček told reporters on Monday.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 3,
+        "security": 0,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
     {
       "source": "Aktualne.cz",
       "url": "https://zpravy.aktualne.cz/zahranici/zharske-utoky-dron-s-vybusninou-i-sabotazni-plany-evropa-celi-vlne-akci-rizenych-pres-telegram/r~aaa2920ae5d1c3ac24ffafc7e0a93ad6",
@@ -368,131 +469,6 @@
       "translation_status": "translated",
       "topic_scores": {
         "politics": 8,
-        "security": 0,
-        "foreign_affairs": 0
-      },
-      "topics": [
-        "politics"
-      ],
-      "primary_topic": "politics",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "CT24",
-      "url": "https://ct24.ceskatelevize.cz/clanek/domaci/vanocni-projev-predsedy-vlady-andreje-babise-380760",
-      "published_utc": "2026-12-26T18:59:06Z",
-      "title_raw": "Nesmíme spolu přestat mluvit, vyzval Babiš ve vánočním projevu",
-      "lead_raw": "Předseda vlády Andrej Babiš (ANO) ve vánočním projevu apeloval na soudržnost české společnosti a vyzval k vzájemnému dialogu navzdory rozdílným politickým názorům. Bilancoval také první rok svého kabinetu a nastínil jeho plány pro nadcházející období.",
-      "fingerprint": "6f4d3c4c327f8cd98c94d0bc46bcb394f5d7572d061499df3107741d729b39e2",
-      "id": "6f4d3c4c327f8cd98c94d0bc46bcb394f5d7572d061499df3107741d729b39e2",
-      "title_en": "We can't stop talking to each other, Grandma called out in the Christmas speech.",
-      "lead_en": "In his Christmas speech, Prime Minister Andrej Babiš (ANO) called for the cohesion of Czech society and called for dialogue, despite differing political views.",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 4,
-        "security": 0,
-        "foreign_affairs": 0
-      },
-      "topics": [
-        "politics"
-      ],
-      "primary_topic": "politics",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "Seznam Zpravy",
-      "url": "https://www.seznamzpravy.cz/clanek/domaci-politika-premier-babis-vystoupi-s-vanocnim-projevem-sledujte-ho-zive-323747",
-      "published_utc": "2026-12-26T18:30:00Z",
-      "title_raw": "Premiér Babiš vystoupí s vánočním projevem. Sledujte ho živě",
-      "lead_raw": "Premiér Andrej Babiš přednesl vánoční projev. Řekl, že jeho vláda začne od příštího roku snižovat schodky státního rozpočtu a brzdit zadlužování a představit chce i solidární balíček.",
-      "fingerprint": "5516206dfda6a8bc65b8a8314313397569484c2947a391a5bb9ba7d34a13a244",
-      "id": "5516206dfda6a8bc65b8a8314313397569484c2947a391a5bb9ba7d34a13a244",
-      "title_en": "Prime Minister Babiš is going to give a Christmas speech.",
-      "lead_en": "Prime Minister Andrej Babiš will deliver his Christmas address at 8pm.",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 6,
-        "security": 0,
-        "foreign_affairs": 0
-      },
-      "topics": [
-        "politics"
-      ],
-      "primary_topic": "politics",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "iROZHLAS (Domestic)",
-      "url": "https://www.irozhlas.cz/zpravy-domov/mlada-politika-do-poslanecke-snemovny-na-prvni-pokus-i-po-letech-snahy_2612261000_bva",
-      "published_utc": "2026-12-26T11:00:00Z",
-      "title_raw": "Mladá politika: Do Poslanecké sněmovny na první pokus i po létech snahy",
-      "lead_raw": "Proč jdou mladí lidé v Česku do politiky a co v ní chtějí dokázat? V časosběrné sérii Mladá politika Českého rozhlasu Plus poznáváme dvě nové tváře v Poslanecké sněmovně: Pirátku Katerinu Demetrashvili a Libora Vondráčka (Svobodní, za SPD).",
-      "fingerprint": "d6c9f246ea200ea23777883f64297b1b480b58e80859fade36dab972663d4728",
-      "id": "d6c9f246ea200ea23777883f64297b1b480b58e80859fade36dab972663d4728",
-      "title_en": "Young politician: To the Chamber of Deputies for the first time after years of effort",
-      "lead_en": "Why do young people in the Czech Republic go into politics and what do they want to prove in politics? In the Czech Radio's Young Politician Plus series, we meet two new faces in the Chamber of Deputies: Pirate Katerín Demetrashvili and Libor Vondráček (Free, SPD).",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 8,
-        "security": 0,
-        "foreign_affairs": 0
-      },
-      "topics": [
-        "politics"
-      ],
-      "primary_topic": "politics",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "iROZHLAS (Domestic)",
-      "url": "https://www.irozhlas.cz/zpravy-domov/pavel-ho-na-zacatku-roku-odmitl-jmenovat-ministrem-presto-turek-letos-plnil_2612261100_bva",
-      "published_utc": "2026-12-26T10:00:00Z",
-      "title_raw": "Pavel ho na začátku roku odmítl jmenovat ministrem. Přesto Turek letos plnil titulní strany českých médií",
-      "lead_raw": "Měl být jednou z tváří vlády. To se Filip Turkovi sice nepovedlo – nakonec se ale o něm mluvilo víc, než by možná sám chtěl.",
-      "fingerprint": "a89c9d44b9e4dc112ca5d7ec8674d16a618a9b9d1021eec2fae76a01b4b9e896",
-      "id": "a89c9d44b9e4dc112ca5d7ec8674d16a618a9b9d1021eec2fae76a01b4b9e896",
-      "title_en": "At the beginning of the year, Pavel refused to appoint him as minister.",
-      "lead_en": "He was supposed to be one of the faces of the government, and Philip Turk didn't succeed, but in the end, more people talked about him than he might have wanted.",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 4,
-        "security": 0,
-        "foreign_affairs": 0
-      },
-      "topics": [
-        "politics"
-      ],
-      "primary_topic": "politics",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "Aktualne.cz",
-      "url": "https://zpravy.aktualne.cz/domaci/pavel-je-dobry-prezident-v-necem-mozna-lepsi-nez-havel-rika-pisnickar-a-chartista-hutka/r~aaa297f2689236994354203f7bbe240e",
-      "published_utc": "2026-12-26T08:02:00Z",
-      "title_raw": "Známý písničkář a chartista překvapil. Řekl, v čem je Pavel lepší prezident než Havel",
-      "lead_raw": "Písničkář Jaroslav Hutka patřil v 70. letech k největším odpůrcům komunistického systému v bývalém Československu, jeho podpis přesto není mezi prvními 242 signatáři Charty 77, kteří prohlášení podepsali už koncem prosince 1976.",
-      "fingerprint": "3a5e03606a2a629292dbeff5f4f30a493718353b77344c6bf7db2c1e5f2cb080",
-      "id": "3a5e03606a2a629292dbeff5f4f30a493718353b77344c6bf7db2c1e5f2cb080",
-      "title_en": "A famous singer-songwriter and chartist surprised me, saying what makes Paul a better president than Havel",
-      "lead_en": "The composer Jaroslav Hutka was one of the greatest opponents of the communist system in the former Czechoslovakia in the 1970s, yet his signature is not among the first 242 signatories of Charter 77, who signed the declaration at the end of December 1976.",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 3,
         "security": 0,
         "foreign_affairs": 0
       },
