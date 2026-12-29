@@ -1,8 +1,58 @@
 {
-  "updated_at_utc": "2026-12-29T12:42:10Z",
+  "updated_at_utc": "2026-12-29T21:16:35Z",
   "topic": "politics",
-  "count": 13,
+  "count": 14,
   "articles": [
+    {
+      "source": "iROZHLAS (Domestic)",
+      "url": "https://www.irozhlas.cz/zpravy-domov/e-shopy-musi-od-ledna-usnadnit-vraceni-zbozi-zakon-jim-narizuje-mit-tlacitko-pro_2612292122_jkd",
+      "published_utc": "2026-12-29T20:22:00Z",
+      "title_raw": "E-shopy musí od ledna usnadnit vrácení zboží. Zákon jim nařizuje mít tlačítko pro odstoupení od smlouvy",
+      "lead_raw": "Na internetu si koupíte zboží na pár kliknutí, vrátit ho ale nemusí být vždy jednoduché. To by se od ledna mělo změnit.",
+      "fingerprint": "78a33fc37c0d02223f0682427d270109eabf76f130f5ec83b733b808fdc8d35b",
+      "id": "78a33fc37c0d02223f0682427d270109eabf76f130f5ec83b733b808fdc8d35b",
+      "title_en": "From January, e-shops must facilitate the return of goods.",
+      "lead_en": "You can buy goods online with a few clicks, but returning them doesn't always have to be easy.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 3,
+        "security": 0,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "CT24",
+      "url": "https://ct24.ceskatelevize.cz/clanek/domaci/osud-zemi-velikosti-ceska-zavisi-na-dodrzovani-mezinarodniho-prava-rekl-ke-kube-prezident-380829",
+      "published_utc": "2026-12-29T19:30:24Z",
+      "title_raw": "Osud zemí velikosti Česka závisí na dodržování mezinárodního práva, řekl ke Kubě prezident",
+      "lead_raw": "Osud zemí velikosti České republiky do značné míry závisí na dodržování mezinárodního práva, uvedl během úterka v reakci na americký úder vůči Kubě prezident Petr Pavel. Tento princip je proto podle něj třeba hájit za všech okolností.",
+      "fingerprint": "59937b5c21879a67d41dd0b38cbc5a1f948fc37f60e151d32648438ab842c6c7",
+      "id": "59937b5c21879a67d41dd0b38cbc5a1f948fc37f60e151d32648438ab842c6c7",
+      "title_en": "The fate of countries the size of the Czech Republic depends on compliance with international law, the president told Cuba",
+      "lead_en": "The fate of countries the size of the Czech Republic depends to a large extent on respecting international law, President Petr Pavel said on Tuesday in response to the US strike against Cuba.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 4,
+        "security": 0,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
     {
       "source": "iROZHLAS (Domestic)",
       "url": "https://www.irozhlas.cz/zpravy-domov/mlada-politika-neni-protimluv-novi-poslanci-pred-prazdninami-vyrazi-za-studenty_2612291320_bva",
@@ -293,31 +343,6 @@
       "translation_status": "translated",
       "topic_scores": {
         "politics": 4,
-        "security": 0,
-        "foreign_affairs": 0
-      },
-      "topics": [
-        "politics"
-      ],
-      "primary_topic": "politics",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "Seznam Zpravy",
-      "url": "https://www.seznamzpravy.cz/clanek/ekonomika-zpet-k-projevu-co-myslel-babis-solidarnim-balickem-323770",
-      "published_utc": "2026-12-27T14:18:00Z",
-      "title_raw": "Zpět k projevu. Co myslel Babiš „solidárním balíčkem“",
-      "lead_raw": "Vláda po Novém roce představí daňové změny, které mají pomoci snížit schodek státního rozpočtu. Premiér Andrej Babiš pro ně ve vánočním projevu použil označení solidární balíček.",
-      "fingerprint": "76aed7fef1f3c751f49b7066b642b4cc5a6cd146dcaeebc422ef048f60b9e862",
-      "id": "76aed7fef1f3c751f49b7066b642b4cc5a6cd146dcaeebc422ef048f60b9e862",
-      "title_en": "Back to the speech, what did Grandma think of the solidarity package?",
-      "lead_en": "The government will introduce tax changes after the New Year to help reduce the state budget deficit.",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 3,
         "security": 0,
         "foreign_affairs": 0
       },
