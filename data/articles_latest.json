@@ -1,8 +1,58 @@
 {
-  "updated_at_utc": "2026-12-28T19:10:37Z",
+  "updated_at_utc": "2026-12-29T03:02:21Z",
   "keep_hours": 48,
-  "count": 19,
+  "count": 15,
   "articles": [
+    {
+      "source": "Aktualne.cz",
+      "url": "https://zpravy.aktualne.cz/domaci/za-putinem-pres-cesko-fico-letel-do-moskvy-oklikou-nektere-zeme-obletl/r~aaa294a0f9c23691a9e2cf80cff04355",
+      "published_utc": "2026-12-28T20:28:00Z",
+      "title_raw": "Za Putinem přes Česko. Fico letěl do Moskvy oklikou, některé země oblétl",
+      "lead_raw": "Slovenský premiér Robert Fico se znovu vydal do Moskvy za ruským prezidentem Vladimirem Putinem. Cestu tam absolvoval vládním speciálem, který si při letu na východ zvolil poněkud neobvyklou trasu – nejprve zamířil na západ.",
+      "fingerprint": "2949e4a7b16a5f1f7db67649c94928bb7806dba9d6782fb3337dcd2311ed9e3c",
+      "id": "2949e4a7b16a5f1f7db67649c94928bb7806dba9d6782fb3337dcd2311ed9e3c",
+      "title_en": "Fico flew to Moscow by helicopter, circumnavigated some countries.",
+      "lead_en": "Slovak Prime Minister Robert Fico once again traveled to Moscow to meet Russian President Vladimir Putin.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 3,
+        "security": 0,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "Aktualne.cz",
+      "url": "https://zpravy.aktualne.cz/domaci/opozice-i-okamura-utok-na-kubu-odsoudili-babis-s-pavlem-zatim-mlci/r~aaa296c0732f832dd74e7ec6611a57a8",
+      "published_utc": "2026-12-28T19:15:00Z",
+      "title_raw": "Opozice i Okamura útok na Kubu odsoudili. Babiš s Pavlem zatím mlčí",
+      "lead_raw": "Pondělní americký úder vůči Kubě vyvolal v Česku kritickou reakci opozice, útok odsoudil i předseda Poslanecké sněmovny a vládního SPD Tomio Okamura. Ministr zahraničí Petr Macinka (Motoristé) uvedl, že Američané budou muset útok na vojenské zařízení a loděnici námořnictva v Havaně vysvětlovat z pohledu mezinárodního práva, důležitý je ale podle něj spíš pohled do budoucnosti.",
+      "fingerprint": "d91fb654e0dcb8917e36f20de460918c08f8dae299691ae0e86221693d3a91f2",
+      "id": "d91fb654e0dcb8917e36f20de460918c08f8dae299691ae0e86221693d3a91f2",
+      "title_en": "The opposition and the Okamura have condemned the attack on Cuba.",
+      "lead_en": "On Monday, the US strike on Cuba provoked a critical reaction from the opposition in the Czech Republic, condemned by the Speaker of the Chamber of Deputies and the SPD government, Tomio Okamura. Foreign Minister Petr Macinka (Motorists) said that the Americans would have to explain the attack on military installations and the naval shipyard in Havana from the perspective of international law, but that it is more important to look to the future.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 8,
+        "security": 1,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
     {
       "source": "iROZHLAS (World)",
       "url": "https://www.irozhlas.cz/zpravy-svet/fico-behem-navstevy-moskvy-odsoudil-americky-utok-na-kubu-od-silnych-se-ocekava_2612281730_bod",
@@ -319,156 +369,6 @@
       "translation_status": "translated",
       "topic_scores": {
         "politics": 3,
-        "security": 0,
-        "foreign_affairs": 0
-      },
-      "topics": [
-        "politics"
-      ],
-      "primary_topic": "politics",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "CT24",
-      "url": "https://ct24.ceskatelevize.cz/clanek/domaci/chybela-sebereflexe-mini-zastupci-opozice-o-babisove-vanocnim-projevu-380768",
-      "published_utc": "2026-12-26T20:38:30Z",
-      "title_raw": "Chyběla sebereflexe, míní zástupci opozice o Babišově vánočním projevu",
-      "lead_raw": "Opoziční politici postrádali v sobotním vánočním projevu premiéra Andreje Babiše (ANO) sebereflexi, vystoupení se podle nich nelišilo od běžných tiskových konferencí vlády. Vyplynulo to z vyjádření předsedů opozičních stran na dotaz ČTK a jejich prohlášení na sociálních sítích.",
-      "fingerprint": "a72b3c93d74c4a6f10b66370f968dd4755e7c2c74a661410bb9d4ec50bd821c7",
-      "id": "a72b3c93d74c4a6f10b66370f968dd4755e7c2c74a661410bb9d4ec50bd821c7",
-      "title_en": "There was a lack of self-reflection, opposition officials say, about Grandma's Christmas speech.",
-      "lead_en": "Opposition politicians lacked self-reflection in Prime Minister Andrey Babiš's (ANO) Christmas speech on Saturday, which they said was no different from the usual government press conferences.",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 6,
-        "security": 0,
-        "foreign_affairs": 0
-      },
-      "topics": [
-        "politics"
-      ],
-      "primary_topic": "politics",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "iROZHLAS (Domestic)",
-      "url": "https://www.irozhlas.cz/zpravy-domov/zbytecny-jako-volby-v-rusku-opozicni-politici-reaguji-na-vanocni-projev-premiera_2612262135_jho",
-      "published_utc": "2026-12-26T20:35:00Z",
-      "title_raw": "‚Zbytečný jako volby v Rusku.‘ Opoziční politici reagují na vánoční projev premiéra Babiše",
-      "lead_raw": "Předseda vlády Andrej Babiš (ANO) v sobotu večer před národem přednesl tradiční vánoční poselství. Mimo jiné v něm uvedl, že „Česko má obrovský potenciál“ a jeho vláda pracuje na tom, aby bylo „nejlepším místem pro život na planetě“.",
-      "fingerprint": "aa2541a2cdd7d7a6329b6f8d17c326edb49d8afcd3001c5b9a86e2bc0e9d8fdb",
-      "id": "aa2541a2cdd7d7a6329b6f8d17c326edb49d8afcd3001c5b9a86e2bc0e9d8fdb",
-      "title_en": "Necessary as elections in Russia. Opposition politicians react to Prime Minister Babiš' Christmas speech",
-      "lead_en": "Prime Minister Andrej Babiš (ANO) delivered a traditional Christmas message to the nation on Saturday evening, saying among other things that the Czech Republic has enormous potential and that his government is working to make it the best place to live on the planet.",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 11,
-        "security": 0,
-        "foreign_affairs": 0
-      },
-      "topics": [
-        "politics"
-      ],
-      "primary_topic": "politics",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "Aktualne.cz",
-      "url": "https://zpravy.aktualne.cz/domaci/vzpominky-na-jakese-opozici-v-babisove-projevu-chybela-sebereflexe/r~aaa29612d9f69f08ce140a7b8fb30397",
-      "published_utc": "2026-12-26T20:13:00Z",
-      "title_raw": "\"Vzpomínky na Jakeše.\" Opozici v Babišově projevu chyběla sebereflexe",
-      "lead_raw": "Opoziční politici postrádali v dnešním vánočním projevu premiéra Andreje Babiše (ANO) sebereflexi, vystoupení se podle nich nelišilo od běžných tiskových konferencí vlády. Vyplynulo to z vyjádření předsedů opozičních stran na dotaz ČTK a na sociálních sítích.",
-      "fingerprint": "692b8060d936b0e170c18b0366d84b2a17a5e48029a7d11f1ac2176d0b4bd532",
-      "id": "692b8060d936b0e170c18b0366d84b2a17a5e48029a7d11f1ac2176d0b4bd532",
-      "title_en": "\"Memories of Jake\". The opposition in Grandma's speech lacked self-reflection.",
-      "lead_en": "Opposition politicians lacked self-reflection in Prime Minister Andrey Babiš's (ANO) Christmas speech today, which they said was no different from the usual government press conferences.",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 6,
-        "security": 0,
-        "foreign_affairs": 0
-      },
-      "topics": [
-        "politics"
-      ],
-      "primary_topic": "politics",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "Seznam Zpravy",
-      "url": "https://www.seznamzpravy.cz/clanek/domaci-politika-vyvolal-vzpominky-na-milouse-jakese-opozice-zkritizovala-babisuv-projev-323752",
-      "published_utc": "2026-12-26T20:03:32Z",
-      "title_raw": "„Vyvolalo to vzpomínky na Milouše Jakeše.“ Opozice zkritizovala Babišův projev",
-      "lead_raw": "Opoziční politici postrádali ve vánočním projevu premiéra Andreje Babiše (ANO) sebereflexi, vystoupení se podle nich nelišilo od běžných tiskových konferencí vlády.",
-      "fingerprint": "a929199cf054b3161f5bfa86d7259dca113f3104664e80b71c7a6474329e26dd",
-      "id": "a929199cf054b3161f5bfa86d7259dca113f3104664e80b71c7a6474329e26dd",
-      "title_en": "It brought back memories of Love Jake. The opposition criticized Babiš' speech.",
-      "lead_en": "Opposition politicians lacked self-reflection in Prime Minister Andrey Babiš's (ANO) Christmas speech, which they said was no different from the usual government press conferences.",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 6,
-        "security": 0,
-        "foreign_affairs": 0
-      },
-      "topics": [
-        "politics"
-      ],
-      "primary_topic": "politics",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "Seznam Zpravy",
-      "url": "https://www.seznamzpravy.cz/clanek/domaci-politika-dokument-vanocni-projev-premiera-andreje-babise-323751",
-      "published_utc": "2026-12-26T19:32:52Z",
-      "title_raw": "Dokument: Vánoční projev premiéra Andreje Babiše",
-      "lead_raw": "Premiér Andrej Babiš (ANO) vystoupil s vánočním projevem. Seznam Zprávy přinášejí jeho přepis.",
-      "fingerprint": "81fa1900afa870aafb62b1b73ad3984a3c918302da61302fd2b9f7a7813a010b",
-      "id": "81fa1900afa870aafb62b1b73ad3984a3c918302da61302fd2b9f7a7813a010b",
-      "title_en": "Documentary: Christmas speech by Prime Minister Andrey Babiš",
-      "lead_en": "Prime Minister Andrej Babiš (ANO) delivered his Christmas speech.",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 4,
-        "security": 0,
-        "foreign_affairs": 0
-      },
-      "topics": [
-        "politics"
-      ],
-      "primary_topic": "politics",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "Aktualne.cz",
-      "url": "https://zpravy.aktualne.cz/domaci/babis-vlada-zacne-od-pristiho-roku-snizovat-schodky-statniho-rozpoctu/r~aaa29365b1ff897c20afcd2e5265ddda",
-      "published_utc": "2026-12-26T19:12:00Z",
-      "title_raw": "Babiš slibuje brzdit zadlužování. Ve vánočním projevu nastínil plány vlády",
-      "lead_raw": "Koaliční vláda ANO, SPD a Motoristů začne od příštího roku snižovat schodky státního rozpočtu a brzdit zadlužování, řekl v sobotním vánočním projevu premiér Andrej Babiš (ANO). Úsporný balíček o objemu asi 100 miliard, který plánuje kabinet představit v lednu, podle něj zajistí větší solidaritu mezi těmi, kdo na krizích vydělávají, a těmi, kdo vše platí.",
-      "fingerprint": "6684d7574db85d807ce9f659ba22601b8ef7dbcbbf4e166a57efee3fb4832a25",
-      "id": "6684d7574db85d807ce9f659ba22601b8ef7dbcbbf4e166a57efee3fb4832a25",
-      "title_en": "Grandma promises to slow down the debt.",
-      "lead_en": "The coalition government of the ANO, SPD and Motorists will begin next year to reduce government deficits and curb debt, Prime Minister Andrej Babiš (ANO) said in a Christmas speech on Saturday.",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 8,
         "security": 0,
         "foreign_affairs": 0
       },

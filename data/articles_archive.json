@@ -1,7 +1,57 @@
 {
-  "updated_at_utc": "2026-12-28T19:10:37Z",
-  "count": 651,
+  "updated_at_utc": "2026-12-29T03:02:21Z",
+  "count": 653,
   "articles": [
+    {
+      "source": "Aktualne.cz",
+      "url": "https://zpravy.aktualne.cz/domaci/za-putinem-pres-cesko-fico-letel-do-moskvy-oklikou-nektere-zeme-obletl/r~aaa294a0f9c23691a9e2cf80cff04355",
+      "published_utc": "2026-12-28T20:28:00Z",
+      "title_raw": "Za Putinem přes Česko. Fico letěl do Moskvy oklikou, některé země oblétl",
+      "lead_raw": "Slovenský premiér Robert Fico se znovu vydal do Moskvy za ruským prezidentem Vladimirem Putinem. Cestu tam absolvoval vládním speciálem, který si při letu na východ zvolil poněkud neobvyklou trasu – nejprve zamířil na západ.",
+      "fingerprint": "2949e4a7b16a5f1f7db67649c94928bb7806dba9d6782fb3337dcd2311ed9e3c",
+      "id": "2949e4a7b16a5f1f7db67649c94928bb7806dba9d6782fb3337dcd2311ed9e3c",
+      "title_en": "Fico flew to Moscow by helicopter, circumnavigated some countries.",
+      "lead_en": "Slovak Prime Minister Robert Fico once again traveled to Moscow to meet Russian President Vladimir Putin.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 3,
+        "security": 0,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "Aktualne.cz",
+      "url": "https://zpravy.aktualne.cz/domaci/opozice-i-okamura-utok-na-kubu-odsoudili-babis-s-pavlem-zatim-mlci/r~aaa296c0732f832dd74e7ec6611a57a8",
+      "published_utc": "2026-12-28T19:15:00Z",
+      "title_raw": "Opozice i Okamura útok na Kubu odsoudili. Babiš s Pavlem zatím mlčí",
+      "lead_raw": "Pondělní americký úder vůči Kubě vyvolal v Česku kritickou reakci opozice, útok odsoudil i předseda Poslanecké sněmovny a vládního SPD Tomio Okamura. Ministr zahraničí Petr Macinka (Motoristé) uvedl, že Američané budou muset útok na vojenské zařízení a loděnici námořnictva v Havaně vysvětlovat z pohledu mezinárodního práva, důležitý je ale podle něj spíš pohled do budoucnosti.",
+      "fingerprint": "d91fb654e0dcb8917e36f20de460918c08f8dae299691ae0e86221693d3a91f2",
+      "id": "d91fb654e0dcb8917e36f20de460918c08f8dae299691ae0e86221693d3a91f2",
+      "title_en": "The opposition and the Okamura have condemned the attack on Cuba.",
+      "lead_en": "On Monday, the US strike on Cuba provoked a critical reaction from the opposition in the Czech Republic, condemned by the Speaker of the Chamber of Deputies and the SPD government, Tomio Okamura. Foreign Minister Petr Macinka (Motorists) said that the Americans would have to explain the attack on military installations and the naval shipyard in Havana from the perspective of international law, but that it is more important to look to the future.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 8,
+        "security": 1,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
     {
       "source": "iROZHLAS (World)",
       "url": "https://www.irozhlas.cz/zpravy-svet/fico-behem-navstevy-moskvy-odsoudil-americky-utok-na-kubu-od-silnych-se-ocekava_2612281730_bod",
