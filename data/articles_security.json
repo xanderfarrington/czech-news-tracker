@@ -1,8 +1,84 @@
 {
-  "updated_at_utc": "2026-12-29T03:02:21Z",
+  "updated_at_utc": "2026-12-29T12:42:10Z",
   "topic": "security",
-  "count": 1,
+  "count": 4,
   "articles": [
+    {
+      "source": "Aktualne.cz",
+      "url": "https://zpravy.aktualne.cz/domaci/do-pripravy-obcanu-k-obrane-statu-se-letos-zapojilo-pres-150-tisic-lidi-uvedl-zuna/r~aaa29421833239a330cafafe18fb3bde",
+      "published_utc": "2026-12-29T10:18:00Z",
+      "title_raw": "Do přípravy občanů k obraně státu se letos zapojilo přes 150 tisíc lidí, uvedl Zůna",
+      "lead_raw": "Do akcí programu Příprava občanů k obraně státu (POKOS) se za první tři čtvrtletí letošního roku zapojilo více než 150 tisíc lidí. Ve videu na síti X to v úterý uvedl ministr obrany Jaromír Zůna (za SPD).",
+      "fingerprint": "879bfa6d0eb7798352827584e23449702eb9f77dd9d46d891ed21a8ffb4ef920",
+      "id": "879bfa6d0eb7798352827584e23449702eb9f77dd9d46d891ed21a8ffb4ef920",
+      "title_en": "More than 150,000 people have been involved in preparing citizens to defend the state this year, Zuna said.",
+      "lead_en": "More than 150,000 people took part in the Preparation of Citizens for State Defence (POKOS) programme in the first three quarters of this year, Defence Minister Jaromír Zóna (for the SPD) said in a video on Network X on Tuesday.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 1,
+        "security": 4,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "security"
+      ],
+      "primary_topic": "security",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "iROZHLAS (Domestic)",
+      "url": "https://www.irozhlas.cz/zpravy-domov/vrazda-teror-nebo-utok-na-ustavni-zrizeni-snizeni-veku-na-13-let-prijde-za-dva_2612291045_hrk",
+      "published_utc": "2026-12-29T09:45:00Z",
+      "title_raw": "Vražda, teror nebo útok na ústavní zřízení. Snížení věku na 13 let přijde za dva roky, diskuse bude jiskřivá",
+      "lead_raw": "Hranice trestní odpovědnosti u nejzávažnějších trestných činů včetně vraždy se sníží na 13 let. Avizovaný záměr ministra spravedlnosti Jeronýma Tejce (za ANO) získal první písemnou podobu, iROZHLAS.cz se s interním materiálem resortu seznámil.",
+      "fingerprint": "0c96cd441c47176c967dbaf3d2ce8a00d91219c52ad7cc1265d7af3b13e17ed5",
+      "id": "0c96cd441c47176c967dbaf3d2ce8a00d91219c52ad7cc1265d7af3b13e17ed5",
+      "title_en": "Murder, terrorism, or an attack on a constitutional institution.",
+      "lead_en": "The limit of criminal responsibility for the most serious crimes, including murder, will be reduced to 13 years.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 4,
+        "security": 3,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics",
+        "security"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "CT24",
+      "url": "https://ct24.ceskatelevize.cz/clanek/domaci/rada-firem-v-cesku-celila-v-poslednich-dnech-kybernetickym-utokum-380808",
+      "published_utc": "2026-12-29T07:17:01Z",
+      "title_raw": "Řada firem v Česku čelí v posledních dnech kybernetickým útokům",
+      "lead_raw": "Řada finančních společností čelila v posledních dnech kybernetickým útokům, kvůli kterým musely omezit své služby. Vedle J&T Banky a skupiny Roklen šlo například také o společnosti Patria Finance, která patří do skupiny ČSOB, či Penta Bank.",
+      "fingerprint": "f59487db729f91f7bbf12cf8d0141ae5e5b63af21335f26722672fe1d4ba414c",
+      "id": "f59487db729f91f7bbf12cf8d0141ae5e5b63af21335f26722672fe1d4ba414c",
+      "title_en": "A number of companies in the Czech Republic are facing cyberattacks in recent days",
+      "lead_en": "A number of financial firms have faced cyberattacks in recent days, which have led to restrictions on their services, such as J&T Bank and Roklen Group's Patria Finance, a member of the ČSOB Group, and Penta Bank.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 0,
+        "security": 4,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "security"
+      ],
+      "primary_topic": "security",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
     {
       "source": "Aktualne.cz",
       "url": "https://zpravy.aktualne.cz/zahranici/zharske-utoky-dron-s-vybusninou-i-sabotazni-plany-evropa-celi-vlne-akci-rizenych-pres-telegram/r~aaa2920ae5d1c3ac24ffafc7e0a93ad6",

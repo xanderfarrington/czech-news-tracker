@@ -1,8 +1,159 @@
 {
-  "updated_at_utc": "2026-12-29T03:02:21Z",
+  "updated_at_utc": "2026-12-29T12:42:10Z",
   "topic": "politics",
-  "count": 12,
+  "count": 13,
   "articles": [
+    {
+      "source": "iROZHLAS (Domestic)",
+      "url": "https://www.irozhlas.cz/zpravy-domov/mlada-politika-neni-protimluv-novi-poslanci-pred-prazdninami-vyrazi-za-studenty_2612291320_bva",
+      "published_utc": "2026-12-29T12:20:00Z",
+      "title_raw": "Mladá politika: ‚Není to protimluv?‘ Noví poslanci před prázdninami vyráží za studenty",
+      "lead_raw": "K tématům Pirátky Kateriny Demetrashvili patří duševní zdraví a zahraniční politika, má proevropské a proukrajinské postoje. Předseda Svobodných Libor Vondráček zvedá témata, jako je remigrace, a vymezuje se vůči environmentální a migrační politice EU.",
+      "fingerprint": "d4e2cce9a7674038535275117c13102e17037dd46e7e170a3630d6bdd63115d2",
+      "id": "d4e2cce9a7674038535275117c13102e17037dd46e7e170a3630d6bdd63115d2",
+      "title_en": "Young politician: Isn't that a contradiction? New MPs are coming out for students before the holidays",
+      "lead_en": "Katerina Demetrashvili's Pirate Themes include mental health and foreign policy, pro-European and pro-Ukrainian positions.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 3,
+        "security": 0,
+        "foreign_affairs": 1
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "Aktualne.cz",
+      "url": "https://zpravy.aktualne.cz/domaci/ministerstvo-varuje-pred-cestami-na-kubu-v-systemu-drozd-je-zaregistrovano-osm-cechu/r~aaa293d1d254e5ffe6c66961e0394b3d",
+      "published_utc": "2026-12-29T10:07:00Z",
+      "title_raw": "Na Kubě je nejméně deset Čechů, repatriace zatím není nutná, míní ministerstvo",
+      "lead_raw": "Na Kubě je v dobrovolném cestovatelském systému Drozd k úternímu dopoledni zaregistrovaných osm českých občanů, uvedl mluvčí ministerstva zahraničí Adam Čörgő. V Havaně jsou také tři zaměstnanci českého velvyslanectví.",
+      "fingerprint": "60f837ebc714de7c54a3bc483c977ee4a810b608a98f25ff1894b12be0587a07",
+      "id": "60f837ebc714de7c54a3bc483c977ee4a810b608a98f25ff1894b12be0587a07",
+      "title_en": "There are at least 10 Czechs in Cuba, repatriation is not yet necessary, the ministry said.",
+      "lead_en": "Eight Czech citizens were registered in the voluntary travel system Drozd in Cuba on Tuesday morning, Foreign Ministry spokesman Adam Čörgő said.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 4,
+        "security": 0,
+        "foreign_affairs": 1
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "iROZHLAS (Domestic)",
+      "url": "https://www.irozhlas.cz/zpravy-domov/vrazda-teror-nebo-utok-na-ustavni-zrizeni-snizeni-veku-na-13-let-prijde-za-dva_2612291045_hrk",
+      "published_utc": "2026-12-29T09:45:00Z",
+      "title_raw": "Vražda, teror nebo útok na ústavní zřízení. Snížení věku na 13 let přijde za dva roky, diskuse bude jiskřivá",
+      "lead_raw": "Hranice trestní odpovědnosti u nejzávažnějších trestných činů včetně vraždy se sníží na 13 let. Avizovaný záměr ministra spravedlnosti Jeronýma Tejce (za ANO) získal první písemnou podobu, iROZHLAS.cz se s interním materiálem resortu seznámil.",
+      "fingerprint": "0c96cd441c47176c967dbaf3d2ce8a00d91219c52ad7cc1265d7af3b13e17ed5",
+      "id": "0c96cd441c47176c967dbaf3d2ce8a00d91219c52ad7cc1265d7af3b13e17ed5",
+      "title_en": "Murder, terrorism, or an attack on a constitutional institution.",
+      "lead_en": "The limit of criminal responsibility for the most serious crimes, including murder, will be reduced to 13 years.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 4,
+        "security": 3,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics",
+        "security"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "iROZHLAS (Domestic)",
+      "url": "https://www.irozhlas.cz/zpravy-domov/olomoucky-zachranarsky-vrtulnik-ma-od-roku-2029-letat-i-v-noci-ministerstvo_2612290600_zfr",
+      "published_utc": "2026-12-29T06:38:00Z",
+      "title_raw": "Olomoucký záchranářský vrtulník má od roku 2029 létat i v noci. Ministerstvo hledá provozovatele na 15 let",
+      "lead_raw": "Olomoucká letecká záchranná služba zasahuje několikrát do týdne, někdy i v sousedních krajích. Vrtulník je teď k dispozici od východu do západu slunce, od roku 2029 má sloužit nepřetržitě.",
+      "fingerprint": "f0418b106228e786aad36b434df241af658162baf62d4113e971bb85cc7439eb",
+      "id": "f0418b106228e786aad36b434df241af658162baf62d4113e971bb85cc7439eb",
+      "title_en": "The Olomouc rescue helicopter will continue to fly at night from 2029 onwards.",
+      "lead_en": "The Olomouc air rescue service operates several times a week, sometimes in neighboring counties, and the helicopter is now available from sunrise to sunset, and is scheduled to be in continuous service from 2029.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 3,
+        "security": 0,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "CT24",
+      "url": "https://ct24.ceskatelevize.cz/clanek/ekonomika/vlada-dle-babise-dodrzi-letosni-planovany-schodek-rozpoctu-pomohou-i-penize-z-eu-380803",
+      "published_utc": "2026-12-29T05:00:00Z",
+      "title_raw": "Vláda dle Babiše dodrží letošní plánovaný schodek rozpočtu, pomohou i peníze z EU",
+      "lead_raw": "Vláda hodlá dodržet letošní plánovaný schodek státního rozpočtu ve výši 310 miliard korun, řekl České televizi premiér Andrej Babiš (ANO). K 20.",
+      "fingerprint": "3a066bcd9226306deba8602afdb796eb1ed8481cba81c661949cf578bb9a8e61",
+      "id": "3a066bcd9226306deba8602afdb796eb1ed8481cba81c661949cf578bb9a8e61",
+      "title_en": "According to Babiš, the government will meet this year's planned budget deficit, and EU money will help.",
+      "lead_en": "The government intends to meet this year's planned state budget deficit of 310 billion crowns, Prime Minister Andrej Babiš (ANO) told Czech TV.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 9,
+        "security": 0,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "iROZHLAS (Domestic)",
+      "url": "https://www.irozhlas.cz/zpravy-domov/2027-zmeny-prehled-duchody-osvc-rodice-dane_2612290500_vdv",
+      "published_utc": "2026-12-29T04:00:00Z",
+      "title_raw": "Velký přehled změn 2027: EET se vrací, stejně jako slevy na studenty, a bude nový stavební zákon",
+      "lead_raw": "Česko s novým rokem čeká řada změn. Na webu iROZHLAS.cz vám přinášíme přehled těch nejdůležitějších.",
+      "fingerprint": "89a3191eb7fd6ad5152465dd6f30118acdb6d2b72c0991e8342158de23bd6a81",
+      "id": "89a3191eb7fd6ad5152465dd6f30118acdb6d2b72c0991e8342158de23bd6a81",
+      "title_en": "Overview of changes 2027: EET returns, as well as student discounts, and there will be a new building code",
+      "lead_en": "The Czech Republic is facing a series of changes in the new year, and on the website iROZHLAS.cz we present an overview of the most important ones.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 3,
+        "security": 0,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
     {
       "source": "Aktualne.cz",
       "url": "https://zpravy.aktualne.cz/domaci/za-putinem-pres-cesko-fico-letel-do-moskvy-oklikou-nektere-zeme-obletl/r~aaa294a0f9c23691a9e2cf80cff04355",
@@ -164,133 +315,6 @@
       "id": "76aed7fef1f3c751f49b7066b642b4cc5a6cd146dcaeebc422ef048f60b9e862",
       "title_en": "Back to the speech, what did Grandma think of the solidarity package?",
       "lead_en": "The government will introduce tax changes after the New Year to help reduce the state budget deficit.",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 3,
-        "security": 0,
-        "foreign_affairs": 0
-      },
-      "topics": [
-        "politics"
-      ],
-      "primary_topic": "politics",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "iROZHLAS (Domestic)",
-      "url": "https://www.irozhlas.cz/zpravy-domov/mlada-politika-jak-vyresit-krizi-bydleni-poslanci-vyrazili-do-usteckeho-kraje_2612271306_bva",
-      "published_utc": "2026-12-27T12:06:00Z",
-      "title_raw": "Mladá politika: Jak vyřešit krizi bydlení? Poslanci vyrazili do Ústeckého kraje",
-      "lead_raw": "Série Mladá politika sleduje první rok dvou poslaneckých nováčků. Do strany vstoupili hned po střední škole a shodně vsadili na právnické vzdělání.",
-      "fingerprint": "e9d99138fa8f57818d37cef57b1636ebfcc17108eafd71907377916b58fac969",
-      "id": "e9d99138fa8f57818d37cef57b1636ebfcc17108eafd71907377916b58fac969",
-      "title_en": "Young politician: How to solve the housing crisis?",
-      "lead_en": "The Young Politician series follows the first year of two new MPs who joined the party right out of high school and decided to go to law school.",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 4,
-        "security": 0,
-        "foreign_affairs": 0
-      },
-      "topics": [
-        "politics"
-      ],
-      "primary_topic": "politics",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "Seznam Zpravy",
-      "url": "https://www.seznamzpravy.cz/clanek/domaci-politika-konec-klempire-a-plagy-cast-vladnich-volicu-chce-vymenit-ministry-323164",
-      "published_utc": "2026-12-27T11:42:04Z",
-      "title_raw": "Konec Klempíře a Plagy? Část vládních voličů chce vyměnit ministry",
-      "lead_raw": "Více než polovina voličů by premiéru Andreji Babišovi radila vyměnit některého z ministrů. Podporovatelé vlády nejčastěji chtějí konec šéfa kultury a školství.",
-      "fingerprint": "cc96676bdfbb37340ec4138e1ba4bc290995ed33b18baaf1d377675d7845140d",
-      "id": "cc96676bdfbb37340ec4138e1ba4bc290995ed33b18baaf1d377675d7845140d",
-      "title_en": "Some government voters want to change ministers.",
-      "lead_en": "More than half of the voters would like Prime Minister Andrei Babis to replace one of the ministers.",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 9,
-        "security": 0,
-        "foreign_affairs": 0
-      },
-      "topics": [
-        "politics"
-      ],
-      "primary_topic": "politics",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "iROZHLAS (World)",
-      "url": "https://www.irozhlas.cz/zpravy-svet/izrael-utocil-v-libanonu-zduvodnil-aktivitou-hizballahu-libanonsky-prezident_2612271110_lhv",
-      "published_utc": "2026-12-27T10:10:00Z",
-      "title_raw": "Izrael útočil v Libanonu, zdůvodnil to aktivitou Hizballáhu. Libanonský prezident údery odsoudil",
-      "lead_raw": "Izraelská armáda provedla v neděli letecké údery na východě Libanonu, které opět zdůvodnila pokračující aktivitou militantního hnutí Hizballáh. Předtím vyzvala obyvatele jednoho z míst, kde pak zaútočila, k evakuaci, což bylo podle agentury AFP první takové varování civilistům od září.",
-      "fingerprint": "1205dea2b1272ddd0f7d2e72dfcb6f1496da516f3c02846db3c558e926853835",
-      "id": "1205dea2b1272ddd0f7d2e72dfcb6f1496da516f3c02846db3c558e926853835",
-      "title_en": "Israel has attacked Lebanon, justifying it with Hezbollah's activities.",
-      "lead_en": "The Israeli army carried out air strikes in eastern Lebanon on Sunday, again justifying the continued activity of the militant Hezbollah movement, and earlier called on residents of one of the sites where it attacked to evacuate, the first such warning to civilians since September, AFP said.",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 3,
-        "security": 1,
-        "foreign_affairs": 0
-      },
-      "topics": [
-        "politics",
-        "foreign_affairs"
-      ],
-      "primary_topic": "politics",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "Seznam Zpravy",
-      "url": "https://www.seznamzpravy.cz/clanek/zahranicni-izraelska-armada-po-vyzve-k-evakuaci-provedla-letecke-utoky-na-vychode-libanonu-323762",
-      "published_utc": "2026-12-27T09:31:12Z",
-      "title_raw": "Izrael provedl letecké útoky na východě Libanonu, jeho prezident to odsoudil",
-      "lead_raw": "I po sobotním útoku poblíž Bejrútu Izrael nadále pokračuje v postupu proti hnutí Hizballáh. Nyní provedla izraelská armáda několik leteckých úderů na východě Libanonu.",
-      "fingerprint": "0eeb938e46f59b508cc02c4551fdaf9886ead78091701dc3e926024d68128b24",
-      "id": "0eeb938e46f59b508cc02c4551fdaf9886ead78091701dc3e926024d68128b24",
-      "title_en": "Israel carried out airstrikes in eastern Lebanon, its president condemned it.",
-      "lead_en": "Even after Saturday's attack near Beirut, Israel continues to advance against Hezbollah, and now the Israeli army has carried out several airstrikes in eastern Lebanon.",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 3,
-        "security": 1,
-        "foreign_affairs": 0
-      },
-      "topics": [
-        "politics",
-        "foreign_affairs"
-      ],
-      "primary_topic": "politics",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "Seznam Zpravy",
-      "url": "https://www.seznamzpravy.cz/clanek/domaci-politika-my-nic-my-jen-plnici-babisova-vlada-jako-naprogramovany-robot-323054",
-      "published_utc": "2026-12-27T08:46:50Z",
-      "title_raw": "„My nic, my jen plniči.“ Babišova vláda jako naprogramovaný robot",
-      "lead_raw": "Je užitečné si připomínat, kam vede upevňování moci, když se prosazuje pomocí fikaně nastavených populistických slibů a potom i namixovaných programů.",
-      "fingerprint": "a9a208b9f47f41e1c5eb7b8e23743197e772dafcf7c5459317a1ccc6b1f236c9",
-      "id": "a9a208b9f47f41e1c5eb7b8e23743197e772dafcf7c5459317a1ccc6b1f236c9",
-      "title_en": "♪ We're nothing, we're just filling in. ♪ Grandma's government as a programmed robot",
-      "lead_en": "It's helpful to remember where consolidation of power leads when it's enforced through fancy populist promises and then mixed programs.",
       "translation_status": "translated",
       "topic_scores": {
         "politics": 3,

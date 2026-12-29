@@ -1,7 +1,208 @@
 {
-  "updated_at_utc": "2026-12-29T03:02:21Z",
-  "count": 653,
+  "updated_at_utc": "2026-12-29T12:42:10Z",
+  "count": 661,
   "articles": [
+    {
+      "source": "iROZHLAS (Domestic)",
+      "url": "https://www.irozhlas.cz/zpravy-domov/mlada-politika-neni-protimluv-novi-poslanci-pred-prazdninami-vyrazi-za-studenty_2612291320_bva",
+      "published_utc": "2026-12-29T12:20:00Z",
+      "title_raw": "Mladá politika: ‚Není to protimluv?‘ Noví poslanci před prázdninami vyráží za studenty",
+      "lead_raw": "K tématům Pirátky Kateriny Demetrashvili patří duševní zdraví a zahraniční politika, má proevropské a proukrajinské postoje. Předseda Svobodných Libor Vondráček zvedá témata, jako je remigrace, a vymezuje se vůči environmentální a migrační politice EU.",
+      "fingerprint": "d4e2cce9a7674038535275117c13102e17037dd46e7e170a3630d6bdd63115d2",
+      "id": "d4e2cce9a7674038535275117c13102e17037dd46e7e170a3630d6bdd63115d2",
+      "title_en": "Young politician: Isn't that a contradiction? New MPs are coming out for students before the holidays",
+      "lead_en": "Katerina Demetrashvili's Pirate Themes include mental health and foreign policy, pro-European and pro-Ukrainian positions.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 3,
+        "security": 0,
+        "foreign_affairs": 1
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "Aktualne.cz",
+      "url": "https://zpravy.aktualne.cz/domaci/do-pripravy-obcanu-k-obrane-statu-se-letos-zapojilo-pres-150-tisic-lidi-uvedl-zuna/r~aaa29421833239a330cafafe18fb3bde",
+      "published_utc": "2026-12-29T10:18:00Z",
+      "title_raw": "Do přípravy občanů k obraně státu se letos zapojilo přes 150 tisíc lidí, uvedl Zůna",
+      "lead_raw": "Do akcí programu Příprava občanů k obraně státu (POKOS) se za první tři čtvrtletí letošního roku zapojilo více než 150 tisíc lidí. Ve videu na síti X to v úterý uvedl ministr obrany Jaromír Zůna (za SPD).",
+      "fingerprint": "879bfa6d0eb7798352827584e23449702eb9f77dd9d46d891ed21a8ffb4ef920",
+      "id": "879bfa6d0eb7798352827584e23449702eb9f77dd9d46d891ed21a8ffb4ef920",
+      "title_en": "More than 150,000 people have been involved in preparing citizens to defend the state this year, Zuna said.",
+      "lead_en": "More than 150,000 people took part in the Preparation of Citizens for State Defence (POKOS) programme in the first three quarters of this year, Defence Minister Jaromír Zóna (for the SPD) said in a video on Network X on Tuesday.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 1,
+        "security": 4,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "security"
+      ],
+      "primary_topic": "security",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "Aktualne.cz",
+      "url": "https://zpravy.aktualne.cz/domaci/ministerstvo-varuje-pred-cestami-na-kubu-v-systemu-drozd-je-zaregistrovano-osm-cechu/r~aaa293d1d254e5ffe6c66961e0394b3d",
+      "published_utc": "2026-12-29T10:07:00Z",
+      "title_raw": "Na Kubě je nejméně deset Čechů, repatriace zatím není nutná, míní ministerstvo",
+      "lead_raw": "Na Kubě je v dobrovolném cestovatelském systému Drozd k úternímu dopoledni zaregistrovaných osm českých občanů, uvedl mluvčí ministerstva zahraničí Adam Čörgő. V Havaně jsou také tři zaměstnanci českého velvyslanectví.",
+      "fingerprint": "60f837ebc714de7c54a3bc483c977ee4a810b608a98f25ff1894b12be0587a07",
+      "id": "60f837ebc714de7c54a3bc483c977ee4a810b608a98f25ff1894b12be0587a07",
+      "title_en": "There are at least 10 Czechs in Cuba, repatriation is not yet necessary, the ministry said.",
+      "lead_en": "Eight Czech citizens were registered in the voluntary travel system Drozd in Cuba on Tuesday morning, Foreign Ministry spokesman Adam Čörgő said.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 4,
+        "security": 0,
+        "foreign_affairs": 1
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "iROZHLAS (Domestic)",
+      "url": "https://www.irozhlas.cz/zpravy-domov/vrazda-teror-nebo-utok-na-ustavni-zrizeni-snizeni-veku-na-13-let-prijde-za-dva_2612291045_hrk",
+      "published_utc": "2026-12-29T09:45:00Z",
+      "title_raw": "Vražda, teror nebo útok na ústavní zřízení. Snížení věku na 13 let přijde za dva roky, diskuse bude jiskřivá",
+      "lead_raw": "Hranice trestní odpovědnosti u nejzávažnějších trestných činů včetně vraždy se sníží na 13 let. Avizovaný záměr ministra spravedlnosti Jeronýma Tejce (za ANO) získal první písemnou podobu, iROZHLAS.cz se s interním materiálem resortu seznámil.",
+      "fingerprint": "0c96cd441c47176c967dbaf3d2ce8a00d91219c52ad7cc1265d7af3b13e17ed5",
+      "id": "0c96cd441c47176c967dbaf3d2ce8a00d91219c52ad7cc1265d7af3b13e17ed5",
+      "title_en": "Murder, terrorism, or an attack on a constitutional institution.",
+      "lead_en": "The limit of criminal responsibility for the most serious crimes, including murder, will be reduced to 13 years.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 4,
+        "security": 3,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics",
+        "security"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "CT24",
+      "url": "https://ct24.ceskatelevize.cz/clanek/domaci/rada-firem-v-cesku-celila-v-poslednich-dnech-kybernetickym-utokum-380808",
+      "published_utc": "2026-12-29T07:17:01Z",
+      "title_raw": "Řada firem v Česku čelí v posledních dnech kybernetickým útokům",
+      "lead_raw": "Řada finančních společností čelila v posledních dnech kybernetickým útokům, kvůli kterým musely omezit své služby. Vedle J&T Banky a skupiny Roklen šlo například také o společnosti Patria Finance, která patří do skupiny ČSOB, či Penta Bank.",
+      "fingerprint": "f59487db729f91f7bbf12cf8d0141ae5e5b63af21335f26722672fe1d4ba414c",
+      "id": "f59487db729f91f7bbf12cf8d0141ae5e5b63af21335f26722672fe1d4ba414c",
+      "title_en": "A number of companies in the Czech Republic are facing cyberattacks in recent days",
+      "lead_en": "A number of financial firms have faced cyberattacks in recent days, which have led to restrictions on their services, such as J&T Bank and Roklen Group's Patria Finance, a member of the ČSOB Group, and Penta Bank.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 0,
+        "security": 4,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "security"
+      ],
+      "primary_topic": "security",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "iROZHLAS (Domestic)",
+      "url": "https://www.irozhlas.cz/zpravy-domov/olomoucky-zachranarsky-vrtulnik-ma-od-roku-2029-letat-i-v-noci-ministerstvo_2612290600_zfr",
+      "published_utc": "2026-12-29T06:38:00Z",
+      "title_raw": "Olomoucký záchranářský vrtulník má od roku 2029 létat i v noci. Ministerstvo hledá provozovatele na 15 let",
+      "lead_raw": "Olomoucká letecká záchranná služba zasahuje několikrát do týdne, někdy i v sousedních krajích. Vrtulník je teď k dispozici od východu do západu slunce, od roku 2029 má sloužit nepřetržitě.",
+      "fingerprint": "f0418b106228e786aad36b434df241af658162baf62d4113e971bb85cc7439eb",
+      "id": "f0418b106228e786aad36b434df241af658162baf62d4113e971bb85cc7439eb",
+      "title_en": "The Olomouc rescue helicopter will continue to fly at night from 2029 onwards.",
+      "lead_en": "The Olomouc air rescue service operates several times a week, sometimes in neighboring counties, and the helicopter is now available from sunrise to sunset, and is scheduled to be in continuous service from 2029.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 3,
+        "security": 0,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "CT24",
+      "url": "https://ct24.ceskatelevize.cz/clanek/ekonomika/vlada-dle-babise-dodrzi-letosni-planovany-schodek-rozpoctu-pomohou-i-penize-z-eu-380803",
+      "published_utc": "2026-12-29T05:00:00Z",
+      "title_raw": "Vláda dle Babiše dodrží letošní plánovaný schodek rozpočtu, pomohou i peníze z EU",
+      "lead_raw": "Vláda hodlá dodržet letošní plánovaný schodek státního rozpočtu ve výši 310 miliard korun, řekl České televizi premiér Andrej Babiš (ANO). K 20.",
+      "fingerprint": "3a066bcd9226306deba8602afdb796eb1ed8481cba81c661949cf578bb9a8e61",
+      "id": "3a066bcd9226306deba8602afdb796eb1ed8481cba81c661949cf578bb9a8e61",
+      "title_en": "According to Babiš, the government will meet this year's planned budget deficit, and EU money will help.",
+      "lead_en": "The government intends to meet this year's planned state budget deficit of 310 billion crowns, Prime Minister Andrej Babiš (ANO) told Czech TV.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 9,
+        "security": 0,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "iROZHLAS (Domestic)",
+      "url": "https://www.irozhlas.cz/zpravy-domov/2027-zmeny-prehled-duchody-osvc-rodice-dane_2612290500_vdv",
+      "published_utc": "2026-12-29T04:00:00Z",
+      "title_raw": "Velký přehled změn 2027: EET se vrací, stejně jako slevy na studenty, a bude nový stavební zákon",
+      "lead_raw": "Česko s novým rokem čeká řada změn. Na webu iROZHLAS.cz vám přinášíme přehled těch nejdůležitějších.",
+      "fingerprint": "89a3191eb7fd6ad5152465dd6f30118acdb6d2b72c0991e8342158de23bd6a81",
+      "id": "89a3191eb7fd6ad5152465dd6f30118acdb6d2b72c0991e8342158de23bd6a81",
+      "title_en": "Overview of changes 2027: EET returns, as well as student discounts, and there will be a new building code",
+      "lead_en": "The Czech Republic is facing a series of changes in the new year, and on the website iROZHLAS.cz we present an overview of the most important ones.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 3,
+        "security": 0,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
     {
       "source": "Aktualne.cz",
       "url": "https://zpravy.aktualne.cz/domaci/za-putinem-pres-cesko-fico-letel-do-moskvy-oklikou-nektere-zeme-obletl/r~aaa294a0f9c23691a9e2cf80cff04355",
