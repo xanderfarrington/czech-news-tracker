@@ -1,8 +1,234 @@
 {
-  "updated_at_utc": "2026-12-30T02:46:02Z",
+  "updated_at_utc": "2026-12-30T11:58:10Z",
   "keep_hours": 48,
-  "count": 20,
+  "count": 25,
   "articles": [
+    {
+      "source": "Seznam Zpravy",
+      "url": "https://www.seznamzpravy.cz/clanek/domaci-politika-ustavni-soud-za-tyden-vyhlasi-jak-rozhodl-o-pavlove-kompetencni-zalobe-323962",
+      "published_utc": "2026-12-30T11:37:08Z",
+      "title_raw": "Ústavní soud za týden vyhlásí, jak rozhodl o Pavlově kompetenční žalobě",
+      "lead_raw": "Spory o rozsah kompetencí jsou v agendě ÚS poměrně vzácné. V minulosti se zabýval například tím, zda prezident potřebuje kontrasignaci premiéra při jmenování guvernéra a viceguvernérů České národní banky.",
+      "fingerprint": "44e19ab157973a12f01552d1e545732cd909a1b5e67970941b938d5cacbb42b0",
+      "id": "44e19ab157973a12f01552d1e545732cd909a1b5e67970941b938d5cacbb42b0",
+      "title_en": "In a week's time, the Constitutional Court will rule on Pavlov's jurisdictional action.",
+      "lead_en": "Disputes over the scope of competence are relatively rare on the agenda of the Central Bank.In the past, for example, he has addressed whether the President needs the counter-appointment of the Prime Minister when appointing the Governor and Deputy Governors of the Czech National Bank.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 8,
+        "security": 0,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "Seznam Zpravy",
+      "url": "https://www.seznamzpravy.cz/clanek/domaci-politika-stan-sve-mlade-kroti-pirati-z-nich-tezi-jak-se-vede-snemovnim-novackum-322323",
+      "published_utc": "2026-12-30T11:15:00Z",
+      "title_raw": "STAN své mladé krotí, Piráti z nich těží. Jak se vede sněmovním nováčkům",
+      "lead_raw": "Sněmovní sbor se od svého zvolení stihl sejít už skoro čtyřicetkrát. A to navzdory skutečnosti, kterou mnozí označovali za potenciální zhoubu českého parlamentarismu.",
+      "fingerprint": "01117ed09fdaca905e1e23622afb822473b59f6e488ba2ec73467599c156e8ed",
+      "id": "01117ed09fdaca905e1e23622afb822473b59f6e488ba2ec73467599c156e8ed",
+      "title_en": "STAN's got its young hands, the Pirates are taking advantage of them.",
+      "lead_en": "The Chamber of Deputies has met almost 40 times since its election, despite what many described as a potential failure of Czech parliamentarism.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 5,
+        "security": 0,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "Seznam Zpravy",
+      "url": "https://www.seznamzpravy.cz/clanek/audio-podcast-vlevo-dole-macinka-bude-kandidovat-na-prezidenta-silene-prognozy-vlevo-dole-323129",
+      "published_utc": "2026-12-30T11:00:00Z",
+      "title_raw": "Macinka bude kandidovat na prezidenta. Šílené prognózy Vlevo dole",
+      "lead_raw": "Co v novém roce čeká lídry parlamentních stran, a to jak vládních, tak opozičních? Domácí politika má tradičně dynamický vývoj, kdy překvapivé události převažují nad těmi očekávanými nebo předvídatelnými.",
+      "fingerprint": "460b22c39372bd8f3b9d0d7f9229eec48128b0f03c6c4c1a8124413e967d1584",
+      "id": "460b22c39372bd8f3b9d0d7f9229eec48128b0f03c6c4c1a8124413e967d1584",
+      "title_en": "Macinka is running for president.",
+      "lead_en": "What awaits parliamentary party leaders in the new year, both government and opposition?Domestic politics has traditionally been dynamic, with surprises outweighing those expected or predictable.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 6,
+        "security": 0,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "Aktualne.cz",
+      "url": "https://zpravy.aktualne.cz/zahranici/uplny-blackout-ruske-rakety-zhasly-zelenskeho-rodne-mesto-pod-zemi-uvizlo-223-horniku/r~aaa29c6856bf7f05b8ed404bef64f811",
+      "published_utc": "2026-12-30T10:21:00Z",
+      "title_raw": "„Úplný blackout“. Ruské rakety zhasly Zelenského rodné město. Pod zemí uvízlo 223 horníků",
+      "lead_raw": "Přes dvě stě horníků uvězněných pod zemí a celé město bez proudu. Ruský útok na ukrajinskou energetickou soustavu v noci na středu odstřihl od elektřiny Kryvyj Rih, rodné město prezidenta Volodymyra Zelenského.",
+      "fingerprint": "fc9b782d52c5ba93222eebcfd626856ac74a9d2802d138a641bf3e02ef37386f",
+      "id": "fc9b782d52c5ba93222eebcfd626856ac74a9d2802d138a641bf3e02ef37386f",
+      "title_en": "A total blackout. Russian missiles have destroyed Zelensky's hometown. 223 miners are trapped underground",
+      "lead_en": "More than two hundred miners trapped underground and the entire city without power, a Russian attack on Ukraine's energy system on Wednesday night cut off power in Kryvy Rih, the birthplace of President Volodymyr Zelensky.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 1,
+        "security": 3,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "security",
+        "foreign_affairs"
+      ],
+      "primary_topic": "security",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "iROZHLAS (Domestic)",
+      "url": "https://www.irozhlas.cz/zpravy-domov/rocni-litacka-po-prazdninach-mohla-zdrazit-asi-o-tisic-korun-prazska-koalice_2612301115_brz",
+      "published_utc": "2026-12-30T10:15:00Z",
+      "title_raw": "Roční lítačka by po prázdninách mohla zdražit asi o tisíc korun. Pražská koalice nemá jednotný názor",
+      "lead_raw": "Roční kupón na hromadnou dopravu v Praze by mohl být od září příštího roku dražší. Navýšení ze 3650 korun na 4750 chystá nové vedení města.",
+      "fingerprint": "f164f7a6098f0cb6d7336f3f5b6b87aa0ff73734bf83869b44826e34c336856f",
+      "id": "f164f7a6098f0cb6d7336f3f5b6b87aa0ff73734bf83869b44826e34c336856f",
+      "title_en": "After the holidays, the annual ticket could sell for about a thousand crowns.",
+      "lead_en": "The annual coupon for public transport in Prague could be more expensive from September next year.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 3,
+        "security": 0,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "iROZHLAS (Domestic)",
+      "url": "https://www.irozhlas.cz/zpravy-domov/za-usmrceni-z-nedbalosti-dostal-policista-podminku-se-stiznosti-u-ustavniho_2612301040_tez",
+      "published_utc": "2026-12-30T09:40:00Z",
+      "title_raw": "Za usmrcení z nedbalosti dostal policista podmínku. Se stížností u Ústavního soudu neuspěl",
+      "lead_raw": "Ústavní soud odmítl stížnost bývalého policisty, jenž dostal podmíněný trest a zákaz činnosti za usmrcení zdrogovaného mladíka v Uherském Brodě na Uherskohradišťsku. Sedmnáctiletý mladík na jaře 2022 skákal do řeky a po autě.",
+      "fingerprint": "ae9202e6fb09f533c0c825bd0de4813512dcbf4e8c8c0744c06f1ac579ba4b5f",
+      "id": "ae9202e6fb09f533c0c825bd0de4813512dcbf4e8c8c0744c06f1ac579ba4b5f",
+      "title_en": "A police officer was given parole for negligent homicide.",
+      "lead_en": "The Constitutional Court rejected the complaint of a former police officer who received a conditional sentence and a ban for killing a drug-addicted youth in Uhersk Brodě in Uherskohradišťšť.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 5,
+        "security": 0,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "iROZHLAS (Domestic)",
+      "url": "https://www.irozhlas.cz/zpravy-domov/z-hejtmana-predsedou-lidovcu-i-mistopredsedou-senatu-grolich-letos-vstoupil-do_2612300907_med",
+      "published_utc": "2026-12-30T08:07:00Z",
+      "title_raw": "Z hejtmana předsedou lidovců i místopředsedou Senátu. Grolich letos vstoupil do celostátní politiky",
+      "lead_raw": "Jako kometa letos zazářil na politickém nebi lidovec Jan Grolich. Když přede dvěma lety jeho strana zvítězila v krajských volbách a on obhájil mandát hejtmana, vstup do celostátní politiky odmítal.",
+      "fingerprint": "a905f81edc2a75afb3774dbc8b0a00d6930c802e0b6b4e17d0238c9af7d0fac9",
+      "id": "a905f81edc2a75afb3774dbc8b0a00d6930c802e0b6b4e17d0238c9af7d0fac9",
+      "title_en": "From Heitman to Speaker of the House and Vice President of the Senate, Grolich entered national politics this year",
+      "lead_en": "When his party won the regional elections two years ago and he defended the Heitman's mandate, he refused to enter national politics.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 5,
+        "security": 0,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "Aktualne.cz",
+      "url": "https://zpravy.aktualne.cz/zahranici/z-ceska-rovnou-na-ukrajinu-sest-vyrazenych-bananu-pomuze-tamni-zeleznici/r~aaa29045424f1947e75f71231fbead05",
+      "published_utc": "2026-12-30T06:22:00Z",
+      "title_raw": "Z Česka rovnou na Ukrajinu. Šest vyřazených „banánů“ pomůže tamní železnici",
+      "lead_raw": "Na ukrajinskou železniční stanici ve městě Čop v úterý dorazilo šest elektrických lokomotiv z Česka, oznámil premiér Ukrajiny Serhij Koreckyj. České vládě, firmám i českým občanům poděkoval za podporu.",
+      "fingerprint": "2a8ed4433147b564bc7d06e63fa760d8d96e89b8151b5f060a9cc877e95639bc",
+      "id": "2a8ed4433147b564bc7d06e63fa760d8d96e89b8151b5f060a9cc877e95639bc",
+      "title_en": "From the Czech Republic to Ukraine, six displaced people will help the railway there.",
+      "lead_en": "Six electric locomotives from the Czech Republic arrived at the Ukrainian railway station in the city of Chop on Tuesday, Prime Minister Serhiy Korey announced.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 2,
+        "security": 0,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "foreign_affairs"
+      ],
+      "primary_topic": "foreign_affairs",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "iROZHLAS (Domestic)",
+      "url": "https://www.irozhlas.cz/zpravy-domov/nekteri-volici-se-divili-kdyz-jim-prisel-listek-ucast-v-opakovanem-kole-voleb-na_2612300600_brz",
+      "published_utc": "2026-12-30T05:00:00Z",
+      "title_raw": "Někteří voliči se divili, když jim přišel lístek. Účast v opakovaném kole voleb na Žďársku bude zřejmě nižší",
+      "lead_raw": "Celostátní volby Česko v příštím roce nečekají. Už v pátek osmého a v sobotu devátého ledna se ale k hlasovacím urnám vrátí lidé na Žďársku.",
+      "fingerprint": "7b8063cdb20ab75895505858cb9200a28ad3215296f8b934dfb8152ec13a1f1d",
+      "id": "7b8063cdb20ab75895505858cb9200a28ad3215296f8b934dfb8152ec13a1f1d",
+      "title_en": "Some voters were surprised when they got the ticket.",
+      "lead_en": "The national elections in the Czech Republic are not expected next year, but on Friday the 8th and Saturday the 9th of January people will return to the ballot box in Žďársko.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 4,
+        "security": 0,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
     {
       "source": "iROZHLAS (Domestic)",
       "url": "https://www.irozhlas.cz/zpravy-domov/novela-stavebniho-zakona-se-schvalila-narychlo-nikdo-nic-nevi-kritizuje_2612300010_jar",
@@ -400,106 +626,6 @@
         "foreign_affairs"
       ],
       "primary_topic": "foreign_affairs",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "iROZHLAS (Domestic)",
-      "url": "https://www.irozhlas.cz/zpravy-domov/mlada-politika-kdyz-se-poslanci-setkaji-se-zastupci-mladeznickych-organizaci_2612281213_bva",
-      "published_utc": "2026-12-28T11:13:00Z",
-      "title_raw": "Mladá politika: Když se poslanci setkají se zástupci mládežnických organizací názorového protipólu",
-      "lead_raw": "Jako opoziční poslankyni se mladé Katerině Demetrashvili (Piráti) daří realizovat jen minimum z vlastních cílů. Při některých misích si plní sny, ale také se setkává s prvními sexistickými poznámkami od kolegů z jiných stran.",
-      "fingerprint": "35d17990ed8d2f43ceefec518db5adce25617c1e6d97e113926acb00cbb5ae9d",
-      "id": "35d17990ed8d2f43ceefec518db5adce25617c1e6d97e113926acb00cbb5ae9d",
-      "title_en": "Young politicians: When MEPs meet with representatives of anti-opinion youth organisations",
-      "lead_en": "As an opposition MP, young Katerina Demetrashvili (Pirates) manages to achieve only a minimum of her own goals.",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 5,
-        "security": 0,
-        "foreign_affairs": 0
-      },
-      "topics": [
-        "politics"
-      ],
-      "primary_topic": "politics",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "iROZHLAS (Domestic)",
-      "url": "https://www.irozhlas.cz/zpravy-domov/na-kube-ministerstvo-eviduje-sedm-cechu-jejich-preprava-zatim-neni-nutna-rekl_2612281045_vdv",
-      "published_utc": "2026-12-28T09:45:00Z",
-      "title_raw": "Na Kubě ministerstvo eviduje sedm Čechů. Jejich přeprava zatím není nutná, řekl Havlíček",
-      "lead_raw": "Přeprava českých občanů z Kuby zatím není nutná, v případě potřeby ji ale stát zajistí. Novinářům to v pondělí řekl vicepremiér Karel Havlíček (ANO).",
-      "fingerprint": "f910a74d5594a0687cff371ac6bf32963b0a6a4b3c19682514a9327861680c66",
-      "id": "f910a74d5594a0687cff371ac6bf32963b0a6a4b3c19682514a9327861680c66",
-      "title_en": "In Cuba, the Ministry has registered seven Czechs.",
-      "lead_en": "The transport of Czech citizens from Cuba is not yet necessary, but will be provided by the state if necessary, Deputy Prime Minister Karel Havlíček told reporters on Monday.",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 3,
-        "security": 0,
-        "foreign_affairs": 0
-      },
-      "topics": [
-        "politics"
-      ],
-      "primary_topic": "politics",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "Aktualne.cz",
-      "url": "https://zpravy.aktualne.cz/zahranici/zharske-utoky-dron-s-vybusninou-i-sabotazni-plany-evropa-celi-vlne-akci-rizenych-pres-telegram/r~aaa2920ae5d1c3ac24ffafc7e0a93ad6",
-      "published_utc": "2026-12-28T04:30:00Z",
-      "title_raw": "Žhářské útoky, dron s výbušninou i sabotážní plány. Evropa čelí vlně akcí řízených přes Telegram",
-      "lead_raw": "V Praze hořely autobusy, v Londýně sklad s vojenskou pomocí pro Ukrajinu. V Rumunsku měly přijít na řadu zbrojovky a energetická zařízení.",
-      "fingerprint": "7d4944f4e70dbebd432535fee65193a86a21eb16d2239f7908b71671a19e9f75",
-      "id": "7d4944f4e70dbebd432535fee65193a86a21eb16d2239f7908b71671a19e9f75",
-      "title_en": "Fire attacks, drone bombing and sabotage plans. Europe faces a wave of Telegram-led action",
-      "lead_en": "Buses were burning in Prague, a warehouse of military aid for Ukraine was burning in London, and a number of armaments and power supplies were due to arrive in Romania.",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 0,
-        "security": 7,
-        "foreign_affairs": 0
-      },
-      "topics": [
-        "security"
-      ],
-      "primary_topic": "security",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "iROZHLAS (Domestic)",
-      "url": "https://www.irozhlas.cz/zpravy-domov/vitezove-a-porazeni-volicskych-nalad-opozice-ma-noveho-lidra-ano-musi-zbystrit-a_2612280500_jgr",
-      "published_utc": "2026-12-28T04:00:00Z",
-      "title_raw": "Vítězové a poražení voličských nálad: opozice má nového lídra, ANO musí zbystřit a vzkřísili se lidovci?",
-      "lead_raw": "Rok 2026 z hlediska voličských nálad přinesl obměnu na pozici největšího vyzyvatele hnutí ANO. Prudce rostoucí Starostové stáhli náskok hnutí premiéra Andreje Babiše.",
-      "fingerprint": "85a6ab9abb674bb7d23f1b9eeeda081bcf40f1c9571dd0beddb4592d34e09ea0",
-      "id": "85a6ab9abb674bb7d23f1b9eeeda081bcf40f1c9571dd0beddb4592d34e09ea0",
-      "title_en": "Winner and defeat of voter moods: the opposition has a new leader, yes, the people must be smart and resurrected?",
-      "lead_en": "The year 2026 in terms of voter sentiment brought a change to the position of the biggest challenger of the ANO movement.",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 4,
-        "security": 0,
-        "foreign_affairs": 0
-      },
-      "topics": [
-        "politics"
-      ],
-      "primary_topic": "politics",
       "czech_related": true,
       "classification_version": "v3",
       "translation_provider": "nllb200",
