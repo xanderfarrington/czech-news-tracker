@@ -1,8 +1,84 @@
 {
-  "updated_at_utc": "2026-12-30T11:58:10Z",
+  "updated_at_utc": "2026-12-30T23:17:49Z",
   "topic": "politics",
   "count": 19,
   "articles": [
+    {
+      "source": "iROZHLAS (Domestic)",
+      "url": "https://www.irozhlas.cz/zpravy-domov/pristi-rok-bez-voleb-ten-dalsi-cesko-najde-prezidenta-pavel-zatim-nema-jasno_2612301717_brz",
+      "published_utc": "2026-12-30T16:17:00Z",
+      "title_raw": "Příští rok bez voleb, ten další Česko najde prezidenta. Pavel zatím nemá jasno, Babiš kandidovat nebude",
+      "lead_raw": "Blíží se historicky čtvrtá přímá volba prezidenta republiky, která proběhne v lednu 2028. Během příštího roku se tak Česko dozví, kdo se bude tentokrát o nejvyšší ústavní funkci ucházet.",
+      "fingerprint": "e58f7ab11b98a37586ddaf3ea520e4950162a5fc2256f530a0a6405ce74061df",
+      "id": "e58f7ab11b98a37586ddaf3ea520e4950162a5fc2256f530a0a6405ce74061df",
+      "title_en": "Next year without an election, the next Czech Republic will find a president.",
+      "lead_en": "The fourth direct presidential election of the Czech Republic, which will take place in January 2028, is approaching.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 9,
+        "security": 0,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "iROZHLAS (Domestic)",
+      "url": "https://www.irozhlas.cz/zpravy-domov/rusky-podnikatel-s-vazbou-na-obnosova-podal-ustavni-stiznost-chce-byt-vyskrtnut_2612301601_jar",
+      "published_utc": "2026-12-30T15:01:00Z",
+      "title_raw": "Ruský podnikatel s vazbou na Obnosova podal ústavní stížnost. Chce být vyškrtnut ze sankčního seznamu",
+      "lead_raw": "Ruský podnikatel Rostislav Zorikov se kvůli zařazení na český vnitrostátní sankční seznam obrátil na Ústavní soud. Proti rozhodnutí vlády už dříve podal správní žalobu, avšak neuspěl.",
+      "fingerprint": "20c443a6770e403c88512cefa06bf209aa9705bf532e12bd04c060f890b46383",
+      "id": "20c443a6770e403c88512cefa06bf209aa9705bf532e12bd04c060f890b46383",
+      "title_en": "A Russian businessman with ties to Obnosov has filed a constitutional complaint seeking to be removed from the sanctions list.",
+      "lead_en": "Russian businessman Rostislav Zorikov has applied to the Constitutional Court for inclusion on the Czech National Sanctions List.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 6,
+        "security": 0,
+        "foreign_affairs": 4
+      },
+      "topics": [
+        "politics",
+        "foreign_affairs"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "iROZHLAS (Domestic)",
+      "url": "https://www.irozhlas.cz/zpravy-domov/mlada-politika-po-uspechu-ve-snemovne-prichazi-kandidatura-v-komunalnich-volbach_2612301308_bva",
+      "published_utc": "2026-12-30T12:08:00Z",
+      "title_raw": "Mladá politika: Po úspěchu ve Sněmovně přichází kandidatura v komunálních volbách",
+      "lead_raw": "„Nikdy by mě nenapadlo kandidovat, kdyby mě neoslovil kamarád. Nečekala jsem, že mě lidé zvolí,“ přiznávala po volbách v roce 2025 Pirátka Katerina Demetrashvili.",
+      "fingerprint": "7e3165d106e77dd7c75220b8b7e81df0b72b332c050cfff41d73e8f42e9af07a",
+      "id": "7e3165d106e77dd7c75220b8b7e81df0b72b332c050cfff41d73e8f42e9af07a",
+      "title_en": "Young politician: After success in the House of Representatives comes the candidacy in the municipal elections",
+      "lead_en": "\"I never thought I'd run for office if I wasn't approached by a friend, and I didn't expect people to vote for me\".",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 7,
+        "security": 0,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
     {
       "source": "Seznam Zpravy",
       "url": "https://www.seznamzpravy.cz/clanek/domaci-politika-ustavni-soud-za-tyden-vyhlasi-jak-rozhodl-o-pavlove-kompetencni-zalobe-323962",
@@ -397,82 +473,6 @@
       },
       "topics": [
         "politics"
-      ],
-      "primary_topic": "politics",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "Aktualne.cz",
-      "url": "https://zpravy.aktualne.cz/domaci/za-putinem-pres-cesko-fico-letel-do-moskvy-oklikou-nektere-zeme-obletl/r~aaa294a0f9c23691a9e2cf80cff04355",
-      "published_utc": "2026-12-28T20:28:00Z",
-      "title_raw": "Za Putinem přes Česko. Fico letěl do Moskvy oklikou, některé země oblétl",
-      "lead_raw": "Slovenský premiér Robert Fico se znovu vydal do Moskvy za ruským prezidentem Vladimirem Putinem. Cestu tam absolvoval vládním speciálem, který si při letu na východ zvolil poněkud neobvyklou trasu – nejprve zamířil na západ.",
-      "fingerprint": "2949e4a7b16a5f1f7db67649c94928bb7806dba9d6782fb3337dcd2311ed9e3c",
-      "id": "2949e4a7b16a5f1f7db67649c94928bb7806dba9d6782fb3337dcd2311ed9e3c",
-      "title_en": "Fico flew to Moscow by helicopter, circumnavigated some countries.",
-      "lead_en": "Slovak Prime Minister Robert Fico once again traveled to Moscow to meet Russian President Vladimir Putin.",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 3,
-        "security": 0,
-        "foreign_affairs": 0
-      },
-      "topics": [
-        "politics"
-      ],
-      "primary_topic": "politics",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "Aktualne.cz",
-      "url": "https://zpravy.aktualne.cz/domaci/opozice-i-okamura-utok-na-kubu-odsoudili-babis-s-pavlem-zatim-mlci/r~aaa296c0732f832dd74e7ec6611a57a8",
-      "published_utc": "2026-12-28T19:15:00Z",
-      "title_raw": "Opozice i Okamura útok na Kubu odsoudili. Babiš s Pavlem zatím mlčí",
-      "lead_raw": "Pondělní americký úder vůči Kubě vyvolal v Česku kritickou reakci opozice, útok odsoudil i předseda Poslanecké sněmovny a vládního SPD Tomio Okamura. Ministr zahraničí Petr Macinka (Motoristé) uvedl, že Američané budou muset útok na vojenské zařízení a loděnici námořnictva v Havaně vysvětlovat z pohledu mezinárodního práva, důležitý je ale podle něj spíš pohled do budoucnosti.",
-      "fingerprint": "d91fb654e0dcb8917e36f20de460918c08f8dae299691ae0e86221693d3a91f2",
-      "id": "d91fb654e0dcb8917e36f20de460918c08f8dae299691ae0e86221693d3a91f2",
-      "title_en": "The opposition and the Okamura have condemned the attack on Cuba.",
-      "lead_en": "On Monday, the US strike on Cuba provoked a critical reaction from the opposition in the Czech Republic, condemned by the Speaker of the Chamber of Deputies and the SPD government, Tomio Okamura. Foreign Minister Petr Macinka (Motorists) said that the Americans would have to explain the attack on military installations and the naval shipyard in Havana from the perspective of international law, but that it is more important to look to the future.",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 8,
-        "security": 1,
-        "foreign_affairs": 0
-      },
-      "topics": [
-        "politics"
-      ],
-      "primary_topic": "politics",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "iROZHLAS (World)",
-      "url": "https://www.irozhlas.cz/zpravy-svet/fico-behem-navstevy-moskvy-odsoudil-americky-utok-na-kubu-od-silnych-se-ocekava_2612281730_bod",
-      "published_utc": "2026-12-28T16:30:00Z",
-      "title_raw": "Fico během návštěvy Moskvy odsoudil americký útok na Kubu. ‚Od silných se očekává garance míru,‘ uvedl",
-      "lead_raw": "Americký vojenský útok na Kubu označil slovenský premiér Robert Fico za důkaz rozpadu světového pořádku a hrubého porušování mezinárodního práva. Na sociálních sítích se tak vyjádřil v době své návštěvy Moskvy, kde se už popáté od začátku ruské invaze na Ukrajinu setkal s prezidentem Vladimirem Putinem.",
-      "fingerprint": "b4a42641d26228d253539180f70dc8a5c010b9f8d922097a0adc7d17be8b2dd4",
-      "id": "b4a42641d26228d253539180f70dc8a5c010b9f8d922097a0adc7d17be8b2dd4",
-      "title_en": "During his visit to Moscow, Fico condemned the U.S. attack on Cuba.",
-      "lead_en": "The U.S. military attack on Cuba was described by Slovak Prime Minister Robert Fico as evidence of the breakdown of world order and gross violations of international law, he said on social media during his visit to Moscow, where he met with President Vladimir Putin for the fifth time since the Russian invasion of Ukraine.",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 3,
-        "security": 1,
-        "foreign_affairs": 0
-      },
-      "topics": [
-        "politics",
-        "foreign_affairs"
       ],
       "primary_topic": "politics",
       "czech_related": true,
