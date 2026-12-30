@@ -1,8 +1,33 @@
 {
-  "updated_at_utc": "2026-12-29T21:16:35Z",
+  "updated_at_utc": "2026-12-30T02:46:02Z",
   "topic": "politics",
-  "count": 14,
+  "count": 15,
   "articles": [
+    {
+      "source": "iROZHLAS (Domestic)",
+      "url": "https://www.irozhlas.cz/zpravy-domov/novela-stavebniho-zakona-se-schvalila-narychlo-nikdo-nic-nevi-kritizuje_2612300010_jar",
+      "published_utc": "2026-12-29T23:10:00Z",
+      "title_raw": "Novela stavebního zákona se schválila narychlo. Nikdo nic neví, kritizuje starostka Váňová",
+      "lead_raw": "„Je to v podstatě celý nový zákon, ale systém projednávání vypadal tak, že to bylo podané jako poslanecký návrh a připomínky Sdružení místních samospráv většinou nebyly vypořádány. Vůbec nevíme, jak to bude fungovat,“ říká ve Dvaceti minutách Radiožurnálu starostka obce Nišovice na Strakonicku a druhá místopředsedkyně Sdružení místních samospráv Hana Váňová (STAN).",
+      "fingerprint": "74f58eee0fdb7689da7125568a35490247756048a75dee0bc1da11ce5efa2b18",
+      "id": "74f58eee0fdb7689da7125568a35490247756048a75dee0bc1da11ce5efa2b18",
+      "title_en": "The new building code was quickly approved.",
+      "lead_en": "It is essentially a whole new law, but the negotiation system looked like it was submitted as a parliamentary proposal and the comments of the Association of Local Authorities were mostly not settled.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 5,
+        "security": 0,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
     {
       "source": "iROZHLAS (Domestic)",
       "url": "https://www.irozhlas.cz/zpravy-domov/e-shopy-musi-od-ledna-usnadnit-vraceni-zbozi-zakon-jim-narizuje-mit-tlacitko-pro_2612292122_jkd",
