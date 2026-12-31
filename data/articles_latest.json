@@ -1,7 +1,7 @@
 {
-  "updated_at_utc": "2026-12-31T17:57:41Z",
+  "updated_at_utc": "2026-12-31T23:41:18Z",
   "keep_hours": 48,
-  "count": 22,
+  "count": 19,
   "articles": [
     {
       "source": "iROZHLAS (Domestic)",
@@ -465,81 +465,6 @@
       "id": "7b8063cdb20ab75895505858cb9200a28ad3215296f8b934dfb8152ec13a1f1d",
       "title_en": "Some voters were surprised when they got the ticket.",
       "lead_en": "The national elections in the Czech Republic are not expected next year, but on Friday the 8th and Saturday the 9th of January people will return to the ballot box in Žďársko.",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 4,
-        "security": 0,
-        "foreign_affairs": 0
-      },
-      "topics": [
-        "politics"
-      ],
-      "primary_topic": "politics",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "iROZHLAS (Domestic)",
-      "url": "https://www.irozhlas.cz/zpravy-domov/novela-stavebniho-zakona-se-schvalila-narychlo-nikdo-nic-nevi-kritizuje_2612300010_jar",
-      "published_utc": "2026-12-29T23:10:00Z",
-      "title_raw": "Novela stavebního zákona se schválila narychlo. Nikdo nic neví, kritizuje starostka Váňová",
-      "lead_raw": "„Je to v podstatě celý nový zákon, ale systém projednávání vypadal tak, že to bylo podané jako poslanecký návrh a připomínky Sdružení místních samospráv většinou nebyly vypořádány. Vůbec nevíme, jak to bude fungovat,“ říká ve Dvaceti minutách Radiožurnálu starostka obce Nišovice na Strakonicku a druhá místopředsedkyně Sdružení místních samospráv Hana Váňová (STAN).",
-      "fingerprint": "74f58eee0fdb7689da7125568a35490247756048a75dee0bc1da11ce5efa2b18",
-      "id": "74f58eee0fdb7689da7125568a35490247756048a75dee0bc1da11ce5efa2b18",
-      "title_en": "The new building code was quickly approved.",
-      "lead_en": "It is essentially a whole new law, but the negotiation system looked like it was submitted as a parliamentary proposal and the comments of the Association of Local Authorities were mostly not settled.",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 5,
-        "security": 0,
-        "foreign_affairs": 0
-      },
-      "topics": [
-        "politics"
-      ],
-      "primary_topic": "politics",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "iROZHLAS (Domestic)",
-      "url": "https://www.irozhlas.cz/zpravy-domov/e-shopy-musi-od-ledna-usnadnit-vraceni-zbozi-zakon-jim-narizuje-mit-tlacitko-pro_2612292122_jkd",
-      "published_utc": "2026-12-29T20:22:00Z",
-      "title_raw": "E-shopy musí od ledna usnadnit vrácení zboží. Zákon jim nařizuje mít tlačítko pro odstoupení od smlouvy",
-      "lead_raw": "Na internetu si koupíte zboží na pár kliknutí, vrátit ho ale nemusí být vždy jednoduché. To by se od ledna mělo změnit.",
-      "fingerprint": "78a33fc37c0d02223f0682427d270109eabf76f130f5ec83b733b808fdc8d35b",
-      "id": "78a33fc37c0d02223f0682427d270109eabf76f130f5ec83b733b808fdc8d35b",
-      "title_en": "From January, e-shops must facilitate the return of goods.",
-      "lead_en": "You can buy goods online with a few clicks, but returning them doesn't always have to be easy.",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 3,
-        "security": 0,
-        "foreign_affairs": 0
-      },
-      "topics": [
-        "politics"
-      ],
-      "primary_topic": "politics",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "CT24",
-      "url": "https://ct24.ceskatelevize.cz/clanek/domaci/osud-zemi-velikosti-ceska-zavisi-na-dodrzovani-mezinarodniho-prava-rekl-ke-kube-prezident-380829",
-      "published_utc": "2026-12-29T19:30:24Z",
-      "title_raw": "Osud zemí velikosti Česka závisí na dodržování mezinárodního práva, řekl ke Kubě prezident",
-      "lead_raw": "Osud zemí velikosti České republiky do značné míry závisí na dodržování mezinárodního práva, uvedl během úterka v reakci na americký úder vůči Kubě prezident Petr Pavel. Tento princip je proto podle něj třeba hájit za všech okolností.",
-      "fingerprint": "59937b5c21879a67d41dd0b38cbc5a1f948fc37f60e151d32648438ab842c6c7",
-      "id": "59937b5c21879a67d41dd0b38cbc5a1f948fc37f60e151d32648438ab842c6c7",
-      "title_en": "The fate of countries the size of the Czech Republic depends on compliance with international law, the president told Cuba",
-      "lead_en": "The fate of countries the size of the Czech Republic depends to a large extent on respecting international law, President Petr Pavel said on Tuesday in response to the US strike against Cuba.",
       "translation_status": "translated",
       "topic_scores": {
         "politics": 4,
