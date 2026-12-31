@@ -1,7 +1,7 @@
 {
-  "updated_at_utc": "2026-12-31T09:31:44Z",
+  "updated_at_utc": "2026-12-31T17:57:41Z",
   "topic": "foreign_affairs",
-  "count": 5,
+  "count": 4,
   "articles": [
     {
       "source": "Aktualne.cz",
@@ -95,31 +95,6 @@
         "politics": 2,
         "security": 0,
         "foreign_affairs": 0
-      },
-      "topics": [
-        "foreign_affairs"
-      ],
-      "primary_topic": "foreign_affairs",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "Aktualne.cz",
-      "url": "https://zpravy.aktualne.cz/domaci/kvuli-kube-jdou-cesi-protestovat-pred-ambasadu-usa-vede-je-politik-ktery-si-vysvetluje-mir-po-svem/r~aaa298ea1a619a1cf116605102e07d9d",
-      "published_utc": "2026-12-29T13:32:00Z",
-      "title_raw": "Kvůli Kubě Češi protestovali před ambasádou USA. Vedl je politik, který si vysvětluje mír po svém",
-      "lead_raw": "Před velvyslanectvím USA v Praze se v úterý odpoledne konala zhruba hodinová demonstrace, kterou organizovalo České mírové hnutí. Ze samotného názvu by se mohlo zdát, že jde o akci, která nemá nic společného s vládními či opozičními stranami.",
-      "fingerprint": "ab9fbf68e1c0a2407a1a8a3f7adbe026583278e4469cb3900b2943d5e600d3fc",
-      "id": "ab9fbf68e1c0a2407a1a8a3f7adbe026583278e4469cb3900b2943d5e600d3fc",
-      "title_en": "Because of Cuba, the Czechs protested outside the US embassy, led by a politician who explains peace in his own way.",
-      "lead_en": "An hour-long demonstration was held outside the U.S. Embassy in Prague on Tuesday afternoon, organized by the Czech Peace Movement.",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 2,
-        "security": 0,
-        "foreign_affairs": 4
       },
       "topics": [
         "foreign_affairs"

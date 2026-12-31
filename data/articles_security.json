@@ -1,7 +1,7 @@
 {
-  "updated_at_utc": "2026-12-31T09:31:44Z",
+  "updated_at_utc": "2026-12-31T17:57:41Z",
   "topic": "security",
-  "count": 5,
+  "count": 3,
   "articles": [
     {
       "source": "CT24",
@@ -74,57 +74,6 @@
         "foreign_affairs"
       ],
       "primary_topic": "security",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "Aktualne.cz",
-      "url": "https://zpravy.aktualne.cz/domaci/do-pripravy-obcanu-k-obrane-statu-se-letos-zapojilo-pres-150-tisic-lidi-uvedl-zuna/r~aaa29421833239a330cafafe18fb3bde",
-      "published_utc": "2026-12-29T10:18:00Z",
-      "title_raw": "Do přípravy občanů k obraně státu se letos zapojilo přes 150 tisíc lidí, uvedl Zůna",
-      "lead_raw": "Do akcí programu Příprava občanů k obraně státu (POKOS) se za první tři čtvrtletí letošního roku zapojilo více než 150 tisíc lidí. Ve videu na síti X to v úterý uvedl ministr obrany Jaromír Zůna (za SPD).",
-      "fingerprint": "879bfa6d0eb7798352827584e23449702eb9f77dd9d46d891ed21a8ffb4ef920",
-      "id": "879bfa6d0eb7798352827584e23449702eb9f77dd9d46d891ed21a8ffb4ef920",
-      "title_en": "More than 150,000 people have been involved in preparing citizens to defend the state this year, Zuna said.",
-      "lead_en": "More than 150,000 people took part in the Preparation of Citizens for State Defence (POKOS) programme in the first three quarters of this year, Defence Minister Jaromír Zóna (for the SPD) said in a video on Network X on Tuesday.",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 1,
-        "security": 4,
-        "foreign_affairs": 0
-      },
-      "topics": [
-        "security"
-      ],
-      "primary_topic": "security",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "iROZHLAS (Domestic)",
-      "url": "https://www.irozhlas.cz/zpravy-domov/vrazda-teror-nebo-utok-na-ustavni-zrizeni-snizeni-veku-na-13-let-prijde-za-dva_2612291045_hrk",
-      "published_utc": "2026-12-29T09:45:00Z",
-      "title_raw": "Vražda, teror nebo útok na ústavní zřízení. Snížení věku na 13 let přijde za dva roky, diskuse bude jiskřivá",
-      "lead_raw": "Hranice trestní odpovědnosti u nejzávažnějších trestných činů včetně vraždy se sníží na 13 let. Avizovaný záměr ministra spravedlnosti Jeronýma Tejce (za ANO) získal první písemnou podobu, iROZHLAS.cz se s interním materiálem resortu seznámil.",
-      "fingerprint": "0c96cd441c47176c967dbaf3d2ce8a00d91219c52ad7cc1265d7af3b13e17ed5",
-      "id": "0c96cd441c47176c967dbaf3d2ce8a00d91219c52ad7cc1265d7af3b13e17ed5",
-      "title_en": "Murder, terrorism, or an attack on a constitutional institution.",
-      "lead_en": "The limit of criminal responsibility for the most serious crimes, including murder, will be reduced to 13 years.",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 4,
-        "security": 3,
-        "foreign_affairs": 0
-      },
-      "topics": [
-        "politics",
-        "security"
-      ],
-      "primary_topic": "politics",
       "czech_related": true,
       "classification_version": "v3",
       "translation_provider": "nllb200",

@@ -1,8 +1,83 @@
 {
-  "updated_at_utc": "2026-12-31T09:31:44Z",
+  "updated_at_utc": "2026-12-31T17:57:41Z",
   "keep_hours": 48,
-  "count": 24,
+  "count": 22,
   "articles": [
+    {
+      "source": "iROZHLAS (Domestic)",
+      "url": "https://www.irozhlas.cz/zpravy-domov/mlada-politika-v-opozici-casto-chybi-naplneni-z-prace-novi-poslanci-hodnoti-rok_2612311349_bva",
+      "published_utc": "2026-12-31T12:49:00Z",
+      "title_raw": "Mladá politika: ‚V opozici často chybí naplnění z práce.‘ Noví poslanci hodnotí rok ve Sněmovně",
+      "lead_raw": "První rok dvou poslaneckých nováčků uzavírá šestý díl časosběrné série Českého rozhlasu Plus Mladá politika. Pirátka Katerina Demetrashvili a Libor Vondráček (Svobodní, za SPD) se vyrovnávají se zklamáním v komunálních volbách.",
+      "fingerprint": "b44cc76ac1473f132fce985d6e4cd32ee2cd61f4a2f09a0b635c7c073a5433d7",
+      "id": "b44cc76ac1473f132fce985d6e4cd32ee2cd61f4a2f09a0b635c7c073a5433d7",
+      "title_en": "Young politician: Opposition often lacks job satisfaction. New MPs evaluate a year in the House",
+      "lead_en": "The first year of the two new Members of Parliament concludes the sixth part of the Czech Radio Plus Young Politics series.Pirate Katerina Demetrashvili and Libor Vondráček (Liberal, SPD) face disappointment in the municipal elections.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 11,
+        "security": 0,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "Aktualne.cz",
+      "url": "https://zpravy.aktualne.cz/domaci/babis-hleda-miliardy-pavel-ceka-na-soud-pet-sporu-ktere-ovladnou-rok-2027/r~aaa29e3e16e0d899e28e9010bb22824b",
+      "published_utc": "2026-12-31T12:28:00Z",
+      "title_raw": "Pět nevyřízených účtů na rok 2027. Babiš je bude muset řešit už v lednu",
+      "lead_raw": "Nový rok přinese vládě Andreje Babiše (ANO) několik zásadních zkoušek. Prezident Petr Pavel pak čeká na verdikt Ústavního soudu a ve sněmovně se znovu rozhoří boj o pravidla i zákony, které mají změnit život milionům lidí.",
+      "fingerprint": "ffda916e75826edf521a6bd77fc63b595e98c48fd4d6421818982c96f29187f5",
+      "id": "ffda916e75826edf521a6bd77fc63b595e98c48fd4d6421818982c96f29187f5",
+      "title_en": "Five unfinished bills for 2027, Grandma's gonna have to settle them in January.",
+      "lead_en": "The new year will bring a number of fundamental tests to the government of Andrej Babiš (ANO). President Petr Pavel is waiting for the verdict of the Constitutional Court and the struggle for rules and laws to change the lives of millions of people is once again raging in Parliament.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 5,
+        "security": 0,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "Aktualne.cz",
+      "url": "https://zpravy.aktualne.cz/domaci/okamuruv-poslanec-sdilel-ruskou-propagandu-prodal-ji-jako-zpravu-ze-srbskeho-tisku/r~aaa299ab6c722d6e8db757415343ace5",
+      "published_utc": "2026-12-31T11:05:00Z",
+      "title_raw": "Okamurův poslanec sdílel ruskou propagandu. Prodal ji jako zprávu ze srbského tisku",
+      "lead_raw": "Stačilo několik mediálních zastávek a ruské sdělení se dostalo až na Facebook českého poslance za SPD. Jaroslav Foldyna ho prezentoval jako zprávu ze srbského tisku.",
+      "fingerprint": "373e018d2145a31b4f0e3a43a7e08cfca6525f7da2479686c8850b71d025248f",
+      "id": "373e018d2145a31b4f0e3a43a7e08cfca6525f7da2479686c8850b71d025248f",
+      "title_en": "Okamur's deputy shared Russian propaganda, sold it as a report from the Serbian press.",
+      "lead_en": "Several media stops were enough and the Russian message reached the Facebook of the Czech MP for the SPD. Jaroslav Foldyna presented it as a report from the Serbian press.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 4,
+        "security": 0,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
     {
       "source": "Seznam Zpravy",
       "url": "https://www.seznamzpravy.cz/clanek/audio-podcast-5-59-babis-obalamutil-prezidenta-i-verejnost-rika-reporter-ke-kauze-stretu-zajmu-323836",
@@ -473,132 +548,6 @@
       },
       "topics": [
         "politics"
-      ],
-      "primary_topic": "politics",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "Aktualne.cz",
-      "url": "https://zpravy.aktualne.cz/domaci/kvuli-kube-jdou-cesi-protestovat-pred-ambasadu-usa-vede-je-politik-ktery-si-vysvetluje-mir-po-svem/r~aaa298ea1a619a1cf116605102e07d9d",
-      "published_utc": "2026-12-29T13:32:00Z",
-      "title_raw": "Kvůli Kubě Češi protestovali před ambasádou USA. Vedl je politik, který si vysvětluje mír po svém",
-      "lead_raw": "Před velvyslanectvím USA v Praze se v úterý odpoledne konala zhruba hodinová demonstrace, kterou organizovalo České mírové hnutí. Ze samotného názvu by se mohlo zdát, že jde o akci, která nemá nic společného s vládními či opozičními stranami.",
-      "fingerprint": "ab9fbf68e1c0a2407a1a8a3f7adbe026583278e4469cb3900b2943d5e600d3fc",
-      "id": "ab9fbf68e1c0a2407a1a8a3f7adbe026583278e4469cb3900b2943d5e600d3fc",
-      "title_en": "Because of Cuba, the Czechs protested outside the US embassy, led by a politician who explains peace in his own way.",
-      "lead_en": "An hour-long demonstration was held outside the U.S. Embassy in Prague on Tuesday afternoon, organized by the Czech Peace Movement.",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 2,
-        "security": 0,
-        "foreign_affairs": 4
-      },
-      "topics": [
-        "foreign_affairs"
-      ],
-      "primary_topic": "foreign_affairs",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "iROZHLAS (Domestic)",
-      "url": "https://www.irozhlas.cz/zpravy-domov/mlada-politika-neni-protimluv-novi-poslanci-pred-prazdninami-vyrazi-za-studenty_2612291320_bva",
-      "published_utc": "2026-12-29T12:20:00Z",
-      "title_raw": "Mladá politika: ‚Není to protimluv?‘ Noví poslanci před prázdninami vyráží za studenty",
-      "lead_raw": "K tématům Pirátky Kateriny Demetrashvili patří duševní zdraví a zahraniční politika, má proevropské a proukrajinské postoje. Předseda Svobodných Libor Vondráček zvedá témata, jako je remigrace, a vymezuje se vůči environmentální a migrační politice EU.",
-      "fingerprint": "d4e2cce9a7674038535275117c13102e17037dd46e7e170a3630d6bdd63115d2",
-      "id": "d4e2cce9a7674038535275117c13102e17037dd46e7e170a3630d6bdd63115d2",
-      "title_en": "Young politician: Isn't that a contradiction? New MPs are coming out for students before the holidays",
-      "lead_en": "Katerina Demetrashvili's Pirate Themes include mental health and foreign policy, pro-European and pro-Ukrainian positions.",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 3,
-        "security": 0,
-        "foreign_affairs": 1
-      },
-      "topics": [
-        "politics"
-      ],
-      "primary_topic": "politics",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "Aktualne.cz",
-      "url": "https://zpravy.aktualne.cz/domaci/do-pripravy-obcanu-k-obrane-statu-se-letos-zapojilo-pres-150-tisic-lidi-uvedl-zuna/r~aaa29421833239a330cafafe18fb3bde",
-      "published_utc": "2026-12-29T10:18:00Z",
-      "title_raw": "Do přípravy občanů k obraně státu se letos zapojilo přes 150 tisíc lidí, uvedl Zůna",
-      "lead_raw": "Do akcí programu Příprava občanů k obraně státu (POKOS) se za první tři čtvrtletí letošního roku zapojilo více než 150 tisíc lidí. Ve videu na síti X to v úterý uvedl ministr obrany Jaromír Zůna (za SPD).",
-      "fingerprint": "879bfa6d0eb7798352827584e23449702eb9f77dd9d46d891ed21a8ffb4ef920",
-      "id": "879bfa6d0eb7798352827584e23449702eb9f77dd9d46d891ed21a8ffb4ef920",
-      "title_en": "More than 150,000 people have been involved in preparing citizens to defend the state this year, Zuna said.",
-      "lead_en": "More than 150,000 people took part in the Preparation of Citizens for State Defence (POKOS) programme in the first three quarters of this year, Defence Minister Jaromír Zóna (for the SPD) said in a video on Network X on Tuesday.",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 1,
-        "security": 4,
-        "foreign_affairs": 0
-      },
-      "topics": [
-        "security"
-      ],
-      "primary_topic": "security",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "Aktualne.cz",
-      "url": "https://zpravy.aktualne.cz/domaci/ministerstvo-varuje-pred-cestami-na-kubu-v-systemu-drozd-je-zaregistrovano-osm-cechu/r~aaa293d1d254e5ffe6c66961e0394b3d",
-      "published_utc": "2026-12-29T10:07:00Z",
-      "title_raw": "Na Kubě je nejméně deset Čechů, repatriace zatím není nutná, míní ministerstvo",
-      "lead_raw": "Na Kubě je v dobrovolném cestovatelském systému Drozd k úternímu dopoledni zaregistrovaných osm českých občanů, uvedl mluvčí ministerstva zahraničí Adam Čörgő. V Havaně jsou také tři zaměstnanci českého velvyslanectví.",
-      "fingerprint": "60f837ebc714de7c54a3bc483c977ee4a810b608a98f25ff1894b12be0587a07",
-      "id": "60f837ebc714de7c54a3bc483c977ee4a810b608a98f25ff1894b12be0587a07",
-      "title_en": "There are at least 10 Czechs in Cuba, repatriation is not yet necessary, the ministry said.",
-      "lead_en": "Eight Czech citizens were registered in the voluntary travel system Drozd in Cuba on Tuesday morning, Foreign Ministry spokesman Adam Čörgő said.",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 4,
-        "security": 0,
-        "foreign_affairs": 1
-      },
-      "topics": [
-        "politics"
-      ],
-      "primary_topic": "politics",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "iROZHLAS (Domestic)",
-      "url": "https://www.irozhlas.cz/zpravy-domov/vrazda-teror-nebo-utok-na-ustavni-zrizeni-snizeni-veku-na-13-let-prijde-za-dva_2612291045_hrk",
-      "published_utc": "2026-12-29T09:45:00Z",
-      "title_raw": "Vražda, teror nebo útok na ústavní zřízení. Snížení věku na 13 let přijde za dva roky, diskuse bude jiskřivá",
-      "lead_raw": "Hranice trestní odpovědnosti u nejzávažnějších trestných činů včetně vraždy se sníží na 13 let. Avizovaný záměr ministra spravedlnosti Jeronýma Tejce (za ANO) získal první písemnou podobu, iROZHLAS.cz se s interním materiálem resortu seznámil.",
-      "fingerprint": "0c96cd441c47176c967dbaf3d2ce8a00d91219c52ad7cc1265d7af3b13e17ed5",
-      "id": "0c96cd441c47176c967dbaf3d2ce8a00d91219c52ad7cc1265d7af3b13e17ed5",
-      "title_en": "Murder, terrorism, or an attack on a constitutional institution.",
-      "lead_en": "The limit of criminal responsibility for the most serious crimes, including murder, will be reduced to 13 years.",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 4,
-        "security": 3,
-        "foreign_affairs": 0
-      },
-      "topics": [
-        "politics",
-        "security"
       ],
       "primary_topic": "politics",
       "czech_related": true,

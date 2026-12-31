@@ -1,7 +1,82 @@
 {
-  "updated_at_utc": "2026-12-31T09:31:44Z",
-  "count": 681,
+  "updated_at_utc": "2026-12-31T17:57:41Z",
+  "count": 684,
   "articles": [
+    {
+      "source": "iROZHLAS (Domestic)",
+      "url": "https://www.irozhlas.cz/zpravy-domov/mlada-politika-v-opozici-casto-chybi-naplneni-z-prace-novi-poslanci-hodnoti-rok_2612311349_bva",
+      "published_utc": "2026-12-31T12:49:00Z",
+      "title_raw": "Mladá politika: ‚V opozici často chybí naplnění z práce.‘ Noví poslanci hodnotí rok ve Sněmovně",
+      "lead_raw": "První rok dvou poslaneckých nováčků uzavírá šestý díl časosběrné série Českého rozhlasu Plus Mladá politika. Pirátka Katerina Demetrashvili a Libor Vondráček (Svobodní, za SPD) se vyrovnávají se zklamáním v komunálních volbách.",
+      "fingerprint": "b44cc76ac1473f132fce985d6e4cd32ee2cd61f4a2f09a0b635c7c073a5433d7",
+      "id": "b44cc76ac1473f132fce985d6e4cd32ee2cd61f4a2f09a0b635c7c073a5433d7",
+      "title_en": "Young politician: Opposition often lacks job satisfaction. New MPs evaluate a year in the House",
+      "lead_en": "The first year of the two new Members of Parliament concludes the sixth part of the Czech Radio Plus Young Politics series.Pirate Katerina Demetrashvili and Libor Vondráček (Liberal, SPD) face disappointment in the municipal elections.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 11,
+        "security": 0,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "Aktualne.cz",
+      "url": "https://zpravy.aktualne.cz/domaci/babis-hleda-miliardy-pavel-ceka-na-soud-pet-sporu-ktere-ovladnou-rok-2027/r~aaa29e3e16e0d899e28e9010bb22824b",
+      "published_utc": "2026-12-31T12:28:00Z",
+      "title_raw": "Pět nevyřízených účtů na rok 2027. Babiš je bude muset řešit už v lednu",
+      "lead_raw": "Nový rok přinese vládě Andreje Babiše (ANO) několik zásadních zkoušek. Prezident Petr Pavel pak čeká na verdikt Ústavního soudu a ve sněmovně se znovu rozhoří boj o pravidla i zákony, které mají změnit život milionům lidí.",
+      "fingerprint": "ffda916e75826edf521a6bd77fc63b595e98c48fd4d6421818982c96f29187f5",
+      "id": "ffda916e75826edf521a6bd77fc63b595e98c48fd4d6421818982c96f29187f5",
+      "title_en": "Five unfinished bills for 2027, Grandma's gonna have to settle them in January.",
+      "lead_en": "The new year will bring a number of fundamental tests to the government of Andrej Babiš (ANO). President Petr Pavel is waiting for the verdict of the Constitutional Court and the struggle for rules and laws to change the lives of millions of people is once again raging in Parliament.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 5,
+        "security": 0,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "Aktualne.cz",
+      "url": "https://zpravy.aktualne.cz/domaci/okamuruv-poslanec-sdilel-ruskou-propagandu-prodal-ji-jako-zpravu-ze-srbskeho-tisku/r~aaa299ab6c722d6e8db757415343ace5",
+      "published_utc": "2026-12-31T11:05:00Z",
+      "title_raw": "Okamurův poslanec sdílel ruskou propagandu. Prodal ji jako zprávu ze srbského tisku",
+      "lead_raw": "Stačilo několik mediálních zastávek a ruské sdělení se dostalo až na Facebook českého poslance za SPD. Jaroslav Foldyna ho prezentoval jako zprávu ze srbského tisku.",
+      "fingerprint": "373e018d2145a31b4f0e3a43a7e08cfca6525f7da2479686c8850b71d025248f",
+      "id": "373e018d2145a31b4f0e3a43a7e08cfca6525f7da2479686c8850b71d025248f",
+      "title_en": "Okamur's deputy shared Russian propaganda, sold it as a report from the Serbian press.",
+      "lead_en": "Several media stops were enough and the Russian message reached the Facebook of the Czech MP for the SPD. Jaroslav Foldyna presented it as a report from the Serbian press.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 4,
+        "security": 0,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
     {
       "source": "Seznam Zpravy",
       "url": "https://www.seznamzpravy.cz/clanek/audio-podcast-5-59-babis-obalamutil-prezidenta-i-verejnost-rika-reporter-ke-kauze-stretu-zajmu-323836",
