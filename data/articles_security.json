@@ -1,7 +1,7 @@
 {
-  "updated_at_utc": "2026-12-31T01:06:27Z",
+  "updated_at_utc": "2026-12-31T09:31:44Z",
   "topic": "security",
-  "count": 6,
+  "count": 5,
   "articles": [
     {
       "source": "CT24",
@@ -125,31 +125,6 @@
         "security"
       ],
       "primary_topic": "politics",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "CT24",
-      "url": "https://ct24.ceskatelevize.cz/clanek/domaci/rada-firem-v-cesku-celila-v-poslednich-dnech-kybernetickym-utokum-380808",
-      "published_utc": "2026-12-29T07:17:01Z",
-      "title_raw": "Řada firem v Česku čelí v posledních dnech kybernetickým útokům",
-      "lead_raw": "Řada finančních společností čelila v posledních dnech kybernetickým útokům, kvůli kterým musely omezit své služby. Vedle J&T Banky a skupiny Roklen šlo například také o společnosti Patria Finance, která patří do skupiny ČSOB, či Penta Bank.",
-      "fingerprint": "f59487db729f91f7bbf12cf8d0141ae5e5b63af21335f26722672fe1d4ba414c",
-      "id": "f59487db729f91f7bbf12cf8d0141ae5e5b63af21335f26722672fe1d4ba414c",
-      "title_en": "A number of companies in the Czech Republic are facing cyberattacks in recent days",
-      "lead_en": "A number of financial firms have faced cyberattacks in recent days, which have led to restrictions on their services, such as J&T Bank and Roklen Group's Patria Finance, a member of the ČSOB Group, and Penta Bank.",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 0,
-        "security": 4,
-        "foreign_affairs": 0
-      },
-      "topics": [
-        "security"
-      ],
-      "primary_topic": "security",
       "czech_related": true,
       "classification_version": "v3",
       "translation_provider": "nllb200",

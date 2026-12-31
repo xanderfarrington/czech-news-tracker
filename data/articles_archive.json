@@ -1,7 +1,32 @@
 {
-  "updated_at_utc": "2026-12-31T01:06:27Z",
-  "count": 680,
+  "updated_at_utc": "2026-12-31T09:31:44Z",
+  "count": 681,
   "articles": [
+    {
+      "source": "Seznam Zpravy",
+      "url": "https://www.seznamzpravy.cz/clanek/audio-podcast-5-59-babis-obalamutil-prezidenta-i-verejnost-rika-reporter-ke-kauze-stretu-zajmu-323836",
+      "published_utc": "2026-12-31T04:59:00Z",
+      "title_raw": "Babiš obalamutil prezidenta i veřejnost, říká reportér ke kauze střetu zájmů",
+      "lead_raw": "Kauza střetu zájmů Andreje Babiše navzdory jeho prohlášením a příslibům nepominula ani v roce 2026. Právě naopak - jak upozorňuje reportér SZ Lukáš Valášek, teprve v nadcházejících letech hrozí, že na Česko dopadnou následky.",
+      "fingerprint": "4f49bfac536356f46b217d98264719da26b49afe1957f8a1b0db050db85fc68d",
+      "id": "4f49bfac536356f46b217d98264719da26b49afe1957f8a1b0db050db85fc68d",
+      "title_en": "Grandma deceived the president and the public, says a reporter on a case of conflict of interest",
+      "lead_en": "The cause of the conflict of interests of Andreje Babiš, despite his declarations and promises, has not gone away even in 2026. On the contrary - as SZ reporter Lukáš Valášek points out, only in the coming years is there a risk of consequences for the Czech Republic.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 3,
+        "security": 0,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
     {
       "source": "Aktualne.cz",
       "url": "https://zpravy.aktualne.cz/domaci/pryc-ruce-od-kuby-pred-americkym-velvyslanectvim-v-praze-se-opet-protestovalo/r~aaa299b0726b7a34ecf0426a06e65590",

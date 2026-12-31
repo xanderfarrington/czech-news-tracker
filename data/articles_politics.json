@@ -1,8 +1,33 @@
 {
-  "updated_at_utc": "2026-12-31T01:06:27Z",
+  "updated_at_utc": "2026-12-31T09:31:44Z",
   "topic": "politics",
-  "count": 19,
+  "count": 17,
   "articles": [
+    {
+      "source": "Seznam Zpravy",
+      "url": "https://www.seznamzpravy.cz/clanek/audio-podcast-5-59-babis-obalamutil-prezidenta-i-verejnost-rika-reporter-ke-kauze-stretu-zajmu-323836",
+      "published_utc": "2026-12-31T04:59:00Z",
+      "title_raw": "Babiš obalamutil prezidenta i veřejnost, říká reportér ke kauze střetu zájmů",
+      "lead_raw": "Kauza střetu zájmů Andreje Babiše navzdory jeho prohlášením a příslibům nepominula ani v roce 2026. Právě naopak - jak upozorňuje reportér SZ Lukáš Valášek, teprve v nadcházejících letech hrozí, že na Česko dopadnou následky.",
+      "fingerprint": "4f49bfac536356f46b217d98264719da26b49afe1957f8a1b0db050db85fc68d",
+      "id": "4f49bfac536356f46b217d98264719da26b49afe1957f8a1b0db050db85fc68d",
+      "title_en": "Grandma deceived the president and the public, says a reporter on a case of conflict of interest",
+      "lead_en": "The cause of the conflict of interests of Andreje Babiš, despite his declarations and promises, has not gone away even in 2026. On the contrary - as SZ reporter Lukáš Valášek points out, only in the coming years is there a risk of consequences for the Czech Republic.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 3,
+        "security": 0,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
     {
       "source": "iROZHLAS (Domestic)",
       "url": "https://www.irozhlas.cz/zpravy-domov/pristi-rok-bez-voleb-ten-dalsi-cesko-najde-prezidenta-pavel-zatim-nema-jasno_2612301717_brz",
@@ -398,81 +423,6 @@
       "topics": [
         "politics",
         "security"
-      ],
-      "primary_topic": "politics",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "iROZHLAS (Domestic)",
-      "url": "https://www.irozhlas.cz/zpravy-domov/olomoucky-zachranarsky-vrtulnik-ma-od-roku-2029-letat-i-v-noci-ministerstvo_2612290600_zfr",
-      "published_utc": "2026-12-29T06:38:00Z",
-      "title_raw": "Olomoucký záchranářský vrtulník má od roku 2029 létat i v noci. Ministerstvo hledá provozovatele na 15 let",
-      "lead_raw": "Olomoucká letecká záchranná služba zasahuje několikrát do týdne, někdy i v sousedních krajích. Vrtulník je teď k dispozici od východu do západu slunce, od roku 2029 má sloužit nepřetržitě.",
-      "fingerprint": "f0418b106228e786aad36b434df241af658162baf62d4113e971bb85cc7439eb",
-      "id": "f0418b106228e786aad36b434df241af658162baf62d4113e971bb85cc7439eb",
-      "title_en": "The Olomouc rescue helicopter will continue to fly at night from 2029 onwards.",
-      "lead_en": "The Olomouc air rescue service operates several times a week, sometimes in neighboring counties, and the helicopter is now available from sunrise to sunset, and is scheduled to be in continuous service from 2029.",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 3,
-        "security": 0,
-        "foreign_affairs": 0
-      },
-      "topics": [
-        "politics"
-      ],
-      "primary_topic": "politics",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "CT24",
-      "url": "https://ct24.ceskatelevize.cz/clanek/ekonomika/vlada-dle-babise-dodrzi-letosni-planovany-schodek-rozpoctu-pomohou-i-penize-z-eu-380803",
-      "published_utc": "2026-12-29T05:00:00Z",
-      "title_raw": "Vláda dle Babiše dodrží letošní plánovaný schodek rozpočtu, pomohou i peníze z EU",
-      "lead_raw": "Vláda hodlá dodržet letošní plánovaný schodek státního rozpočtu ve výši 310 miliard korun, řekl České televizi premiér Andrej Babiš (ANO). K 20.",
-      "fingerprint": "3a066bcd9226306deba8602afdb796eb1ed8481cba81c661949cf578bb9a8e61",
-      "id": "3a066bcd9226306deba8602afdb796eb1ed8481cba81c661949cf578bb9a8e61",
-      "title_en": "According to Babiš, the government will meet this year's planned budget deficit, and EU money will help.",
-      "lead_en": "The government intends to meet this year's planned state budget deficit of 310 billion crowns, Prime Minister Andrej Babiš (ANO) told Czech TV.",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 9,
-        "security": 0,
-        "foreign_affairs": 0
-      },
-      "topics": [
-        "politics"
-      ],
-      "primary_topic": "politics",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "iROZHLAS (Domestic)",
-      "url": "https://www.irozhlas.cz/zpravy-domov/2027-zmeny-prehled-duchody-osvc-rodice-dane_2612290500_vdv",
-      "published_utc": "2026-12-29T04:00:00Z",
-      "title_raw": "Velký přehled změn 2027: EET se vrací, stejně jako slevy na studenty, a bude nový stavební zákon",
-      "lead_raw": "Česko s novým rokem čeká řada změn. Na webu iROZHLAS.cz vám přinášíme přehled těch nejdůležitějších.",
-      "fingerprint": "89a3191eb7fd6ad5152465dd6f30118acdb6d2b72c0991e8342158de23bd6a81",
-      "id": "89a3191eb7fd6ad5152465dd6f30118acdb6d2b72c0991e8342158de23bd6a81",
-      "title_en": "Overview of changes 2027: EET returns, as well as student discounts, and there will be a new building code",
-      "lead_en": "The Czech Republic is facing a series of changes in the new year, and on the website iROZHLAS.cz we present an overview of the most important ones.",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 3,
-        "security": 0,
-        "foreign_affairs": 0
-      },
-      "topics": [
-        "politics"
       ],
       "primary_topic": "politics",
       "czech_related": true,
