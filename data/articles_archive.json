@@ -1,7 +1,182 @@
 {
-  "updated_at_utc": "2027-01-01T07:04:29Z",
-  "count": 685,
+  "updated_at_utc": "2027-01-01T16:47:02Z",
+  "count": 692,
   "articles": [
+    {
+      "source": "Aktualne.cz",
+      "url": "https://zpravy.aktualne.cz/domaci/havlicek-ocenil-prezidentuv-apel-na-solidaritu-chybelo-mu-slovo-mir/r~aaa29ad7d73b839a8d508a2bf7c4774e",
+      "published_utc": "2027-01-01T16:04:00Z",
+      "title_raw": "Havlíček ocenil prezidentův apel na solidaritu, chybělo mu slovo mír",
+      "lead_raw": "Vicepremiér a ministr hospodářství Karel Havlíček (ANO) považuje za správné, že prezident Petr Pavel ve svém letošním novoročním projevu hovořil o solidaritě. V prezidentově projevu mu ale chybělo zhodnocení mezinárodní situace a jejích dopadů na Česko.",
+      "fingerprint": "26a26b2247c002f6c4fd6dcb5ab9df411e0212c6914e4e1aa2055d9267395ed8",
+      "id": "26a26b2247c002f6c4fd6dcb5ab9df411e0212c6914e4e1aa2055d9267395ed8",
+      "title_en": "Hawk appreciated the president's appeal for solidarity, he lacked the word peace",
+      "lead_en": "The Deputy Prime Minister and Minister of Economy Karel Havlíček (ANO) considers it correct that President Petr Pavel spoke about solidarity in his New Year's speech this year, but he lacked an assessment of the international situation and its impact on the Czech Republic.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 5,
+        "security": 0,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "Seznam Zpravy",
+      "url": "https://www.seznamzpravy.cz/clanek/domaci-politika-docela-silny-vyrok-hodnoti-politolog-pavlovu-kritiku-vlady-324025",
+      "published_utc": "2027-01-01T15:15:00Z",
+      "title_raw": "Docela silný výrok, hodnotí politolog Pavlovu kritiku vlády",
+      "lead_raw": "Petr Pavel jasně kritizoval současnou vládu, byť to formuloval opatrně, hodnotí novoroční projev prezidenta politolog Lubomír Kopeček z Masarykovy univerzity. Pavel mluvil o zadlužování Česka pro mladší generace.",
+      "fingerprint": "67249c70988aacf01cc32e5d768c476f840c5eb5ad894f2a725c1458d51ca382",
+      "id": "67249c70988aacf01cc32e5d768c476f840c5eb5ad894f2a725c1458d51ca382",
+      "title_en": "Quite a powerful statement, political analyst Pavlov's criticism of the government",
+      "lead_en": "Petr Pavel clearly criticized the current government, although he formulated it carefully, the New Year's speech of President Lubomír Kopeček from Masaryk University.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 5,
+        "security": 0,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "iROZHLAS (Domestic)",
+      "url": "https://www.irozhlas.cz/zpravy-domov/havlickovi-v-pavlove-projevu-chybelo-slovo-mir-opozice-ocenila-prezidentuv-apel_2701011532_vaa",
+      "published_utc": "2027-01-01T14:32:00Z",
+      "title_raw": "Havlíčkovi v Pavlově projevu chybělo slovo ‚mír‘. Opozice ocenila prezidentův apel na solidaritu",
+      "lead_raw": "Vicepremiér a ministr hospodářství Karel Havlíček (ANO) považuje za správné, že prezident Petr Pavel ve svém letošním novoročním projevu hovořil o solidaritě. V prezidentově projevu mu ale chybělo zhodnocení mezinárodní situace a jejích dopadů na Česko.",
+      "fingerprint": "f6c1fdb285da6aac7073d462acc5519d39feb09b0c8f356d94348612a94b9839",
+      "id": "f6c1fdb285da6aac7073d462acc5519d39feb09b0c8f356d94348612a94b9839",
+      "title_en": "The opposition appreciated the President's appeal for solidarity",
+      "lead_en": "The Deputy Prime Minister and Minister of Economy Karel Havlíček (ANO) considers it correct that President Petr Pavel spoke about solidarity in his New Year's speech this year, but he lacked an assessment of the international situation and its impact on the Czech Republic.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 8,
+        "security": 0,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "Seznam Zpravy",
+      "url": "https://www.seznamzpravy.cz/clanek/domaci-politika-dokument-novorocni-projev-prezidenta-petra-pavla-324024",
+      "published_utc": "2027-01-01T12:40:46Z",
+      "title_raw": "Dokument: Novoroční projev prezidenta Petra Pavla",
+      "lead_raw": "Prezident Petr Pavel přednesl novoroční projev. Seznam Zprávy přinášejí jeho přepis.",
+      "fingerprint": "752286830e3ff7b134c5b4d300b2071deebd94803fbb5045ec5e84c9684d8d70",
+      "id": "752286830e3ff7b134c5b4d300b2071deebd94803fbb5045ec5e84c9684d8d70",
+      "title_en": "Documentary: New Year's speech by President Peter Paul",
+      "lead_en": "President Petr Pavel delivered his New Year's speech, and the Newsletter brings his transcript.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 4,
+        "security": 0,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "Seznam Zpravy",
+      "url": "https://www.seznamzpravy.cz/clanek/domaci-politika-obrazem-ze-zakulisi-nataceni-novorocniho-projevu-prezidenta-pavla-324021",
+      "published_utc": "2027-01-01T12:30:00Z",
+      "title_raw": "Obrazem: Ze zákulisí natáčení novoročního projevu prezidenta Pavla",
+      "lead_raw": "Prezident Petr Pavel pronesl tradiční novoroční projev. Fotoreportér Seznam Zpráv byl při jeho natáčení.",
+      "fingerprint": "abba9d53f963b0c0c242ed50c7037bf3c6a316cbbb9b73170f301fb29d7366b4",
+      "id": "abba9d53f963b0c0c242ed50c7037bf3c6a316cbbb9b73170f301fb29d7366b4",
+      "title_en": "Picture: behind the scenes footage of President Paul's New Year's speech",
+      "lead_en": "President Petr Pavel delivered the traditional New Year's speech.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 4,
+        "security": 0,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "iROZHLAS (Domestic)",
+      "url": "https://www.irozhlas.cz/zpravy-domov/petr-pavel-novorocni-projev-2027-prezident-novy-rok-proslov-dnes-cely_2701011310_ako",
+      "published_utc": "2027-01-01T12:10:00Z",
+      "title_raw": "Novoroční projev Petra Pavla: Pokud se vláda odhodlá k nepopulárním krokům, měli bychom ji podpořit",
+      "lead_raw": "Prezident Petr Pavel pronesl v pátek hodinu po poledni svůj novoroční projev. V úvodu vyzdvihl úspěchy Čechů a Češek v letošním roce.",
+      "fingerprint": "84730ca964664edaa836db767ea9cc02d4591646318148c12fd95ba05d875802",
+      "id": "84730ca964664edaa836db767ea9cc02d4591646318148c12fd95ba05d875802",
+      "title_en": "Peter Paul's New Year's Speech: If the government is determined to take unpopular steps, we should support it",
+      "lead_en": "President Petr Pavel delivered his New Year's speech at noon on Friday, highlighting the achievements of the Czechs and Czechs this year.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 4,
+        "security": 0,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "iROZHLAS (Domestic)",
+      "url": "https://www.irozhlas.cz/zpravy-domov/v-cele-libereckeho-kraje-skoncil-martin-puta-ze-starostu-pro-liberecky-kraj-miri_2701010600_mkm",
+      "published_utc": "2027-01-01T10:30:00Z",
+      "title_raw": "V čele Libereckého kraje skončil Martin Půta ze Starostů pro Liberecký kraj, míří do Senátu",
+      "lead_raw": "S posledním dnem roku 2026 skončil v čele Libereckého kraje Martin Půta ze Starostů pro Liberecký kraj (SLK). Od Nového roku ho nahradí stranický kolega – poslanec Jan Sviták, který chce v lednu Sněmovnu opustit.",
+      "fingerprint": "22ebe9fbc6d5705abdba1aaf88ebcfca772d289522de702536421977b6909977",
+      "id": "22ebe9fbc6d5705abdba1aaf88ebcfca772d289522de702536421977b6909977",
+      "title_en": "The leader of the Liberec county has ended up being Martin Potta, the mayor of the Liberec county, heading to the Senate.",
+      "lead_en": "As of the last day of 2026, Martin Půta of the Municipalities for the Liberec Region (SLK) has ceased to be the leader of the Liberec region.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 5,
+        "security": 0,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
     {
       "source": "iROZHLAS (Domestic)",
       "url": "https://www.irozhlas.cz/zpravy-domov/prelomovy-rok-petra-pavla-nejmenoval-turka-dostal-se-na-summit-nato-a-u_2701010600_mst",

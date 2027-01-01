@@ -1,8 +1,183 @@
 {
-  "updated_at_utc": "2027-01-01T07:04:29Z",
+  "updated_at_utc": "2027-01-01T16:47:02Z",
   "keep_hours": 48,
-  "count": 18,
+  "count": 13,
   "articles": [
+    {
+      "source": "Aktualne.cz",
+      "url": "https://zpravy.aktualne.cz/domaci/havlicek-ocenil-prezidentuv-apel-na-solidaritu-chybelo-mu-slovo-mir/r~aaa29ad7d73b839a8d508a2bf7c4774e",
+      "published_utc": "2027-01-01T16:04:00Z",
+      "title_raw": "Havlíček ocenil prezidentův apel na solidaritu, chybělo mu slovo mír",
+      "lead_raw": "Vicepremiér a ministr hospodářství Karel Havlíček (ANO) považuje za správné, že prezident Petr Pavel ve svém letošním novoročním projevu hovořil o solidaritě. V prezidentově projevu mu ale chybělo zhodnocení mezinárodní situace a jejích dopadů na Česko.",
+      "fingerprint": "26a26b2247c002f6c4fd6dcb5ab9df411e0212c6914e4e1aa2055d9267395ed8",
+      "id": "26a26b2247c002f6c4fd6dcb5ab9df411e0212c6914e4e1aa2055d9267395ed8",
+      "title_en": "Hawk appreciated the president's appeal for solidarity, he lacked the word peace",
+      "lead_en": "The Deputy Prime Minister and Minister of Economy Karel Havlíček (ANO) considers it correct that President Petr Pavel spoke about solidarity in his New Year's speech this year, but he lacked an assessment of the international situation and its impact on the Czech Republic.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 5,
+        "security": 0,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "Seznam Zpravy",
+      "url": "https://www.seznamzpravy.cz/clanek/domaci-politika-docela-silny-vyrok-hodnoti-politolog-pavlovu-kritiku-vlady-324025",
+      "published_utc": "2027-01-01T15:15:00Z",
+      "title_raw": "Docela silný výrok, hodnotí politolog Pavlovu kritiku vlády",
+      "lead_raw": "Petr Pavel jasně kritizoval současnou vládu, byť to formuloval opatrně, hodnotí novoroční projev prezidenta politolog Lubomír Kopeček z Masarykovy univerzity. Pavel mluvil o zadlužování Česka pro mladší generace.",
+      "fingerprint": "67249c70988aacf01cc32e5d768c476f840c5eb5ad894f2a725c1458d51ca382",
+      "id": "67249c70988aacf01cc32e5d768c476f840c5eb5ad894f2a725c1458d51ca382",
+      "title_en": "Quite a powerful statement, political analyst Pavlov's criticism of the government",
+      "lead_en": "Petr Pavel clearly criticized the current government, although he formulated it carefully, the New Year's speech of President Lubomír Kopeček from Masaryk University.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 5,
+        "security": 0,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "iROZHLAS (Domestic)",
+      "url": "https://www.irozhlas.cz/zpravy-domov/havlickovi-v-pavlove-projevu-chybelo-slovo-mir-opozice-ocenila-prezidentuv-apel_2701011532_vaa",
+      "published_utc": "2027-01-01T14:32:00Z",
+      "title_raw": "Havlíčkovi v Pavlově projevu chybělo slovo ‚mír‘. Opozice ocenila prezidentův apel na solidaritu",
+      "lead_raw": "Vicepremiér a ministr hospodářství Karel Havlíček (ANO) považuje za správné, že prezident Petr Pavel ve svém letošním novoročním projevu hovořil o solidaritě. V prezidentově projevu mu ale chybělo zhodnocení mezinárodní situace a jejích dopadů na Česko.",
+      "fingerprint": "f6c1fdb285da6aac7073d462acc5519d39feb09b0c8f356d94348612a94b9839",
+      "id": "f6c1fdb285da6aac7073d462acc5519d39feb09b0c8f356d94348612a94b9839",
+      "title_en": "The opposition appreciated the President's appeal for solidarity",
+      "lead_en": "The Deputy Prime Minister and Minister of Economy Karel Havlíček (ANO) considers it correct that President Petr Pavel spoke about solidarity in his New Year's speech this year, but he lacked an assessment of the international situation and its impact on the Czech Republic.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 8,
+        "security": 0,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "Seznam Zpravy",
+      "url": "https://www.seznamzpravy.cz/clanek/domaci-politika-dokument-novorocni-projev-prezidenta-petra-pavla-324024",
+      "published_utc": "2027-01-01T12:40:46Z",
+      "title_raw": "Dokument: Novoroční projev prezidenta Petra Pavla",
+      "lead_raw": "Prezident Petr Pavel přednesl novoroční projev. Seznam Zprávy přinášejí jeho přepis.",
+      "fingerprint": "752286830e3ff7b134c5b4d300b2071deebd94803fbb5045ec5e84c9684d8d70",
+      "id": "752286830e3ff7b134c5b4d300b2071deebd94803fbb5045ec5e84c9684d8d70",
+      "title_en": "Documentary: New Year's speech by President Peter Paul",
+      "lead_en": "President Petr Pavel delivered his New Year's speech, and the Newsletter brings his transcript.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 4,
+        "security": 0,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "Seznam Zpravy",
+      "url": "https://www.seznamzpravy.cz/clanek/domaci-politika-obrazem-ze-zakulisi-nataceni-novorocniho-projevu-prezidenta-pavla-324021",
+      "published_utc": "2027-01-01T12:30:00Z",
+      "title_raw": "Obrazem: Ze zákulisí natáčení novoročního projevu prezidenta Pavla",
+      "lead_raw": "Prezident Petr Pavel pronesl tradiční novoroční projev. Fotoreportér Seznam Zpráv byl při jeho natáčení.",
+      "fingerprint": "abba9d53f963b0c0c242ed50c7037bf3c6a316cbbb9b73170f301fb29d7366b4",
+      "id": "abba9d53f963b0c0c242ed50c7037bf3c6a316cbbb9b73170f301fb29d7366b4",
+      "title_en": "Picture: behind the scenes footage of President Paul's New Year's speech",
+      "lead_en": "President Petr Pavel delivered the traditional New Year's speech.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 4,
+        "security": 0,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "iROZHLAS (Domestic)",
+      "url": "https://www.irozhlas.cz/zpravy-domov/petr-pavel-novorocni-projev-2027-prezident-novy-rok-proslov-dnes-cely_2701011310_ako",
+      "published_utc": "2027-01-01T12:10:00Z",
+      "title_raw": "Novoroční projev Petra Pavla: Pokud se vláda odhodlá k nepopulárním krokům, měli bychom ji podpořit",
+      "lead_raw": "Prezident Petr Pavel pronesl v pátek hodinu po poledni svůj novoroční projev. V úvodu vyzdvihl úspěchy Čechů a Češek v letošním roce.",
+      "fingerprint": "84730ca964664edaa836db767ea9cc02d4591646318148c12fd95ba05d875802",
+      "id": "84730ca964664edaa836db767ea9cc02d4591646318148c12fd95ba05d875802",
+      "title_en": "Peter Paul's New Year's Speech: If the government is determined to take unpopular steps, we should support it",
+      "lead_en": "President Petr Pavel delivered his New Year's speech at noon on Friday, highlighting the achievements of the Czechs and Czechs this year.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 4,
+        "security": 0,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "iROZHLAS (Domestic)",
+      "url": "https://www.irozhlas.cz/zpravy-domov/v-cele-libereckeho-kraje-skoncil-martin-puta-ze-starostu-pro-liberecky-kraj-miri_2701010600_mkm",
+      "published_utc": "2027-01-01T10:30:00Z",
+      "title_raw": "V čele Libereckého kraje skončil Martin Půta ze Starostů pro Liberecký kraj, míří do Senátu",
+      "lead_raw": "S posledním dnem roku 2026 skončil v čele Libereckého kraje Martin Půta ze Starostů pro Liberecký kraj (SLK). Od Nového roku ho nahradí stranický kolega – poslanec Jan Sviták, který chce v lednu Sněmovnu opustit.",
+      "fingerprint": "22ebe9fbc6d5705abdba1aaf88ebcfca772d289522de702536421977b6909977",
+      "id": "22ebe9fbc6d5705abdba1aaf88ebcfca772d289522de702536421977b6909977",
+      "title_en": "The leader of the Liberec county has ended up being Martin Potta, the mayor of the Liberec county, heading to the Senate.",
+      "lead_en": "As of the last day of 2026, Martin Půta of the Municipalities for the Liberec Region (SLK) has ceased to be the leader of the Liberec region.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 5,
+        "security": 0,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
     {
       "source": "iROZHLAS (Domestic)",
       "url": "https://www.irozhlas.cz/zpravy-domov/prelomovy-rok-petra-pavla-nejmenoval-turka-dostal-se-na-summit-nato-a-u_2701010600_mst",
@@ -149,308 +324,6 @@
         "foreign_affairs"
       ],
       "primary_topic": "foreign_affairs",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "iROZHLAS (Domestic)",
-      "url": "https://www.irozhlas.cz/zpravy-domov/pristi-rok-bez-voleb-ten-dalsi-cesko-najde-prezidenta-pavel-zatim-nema-jasno_2612301717_brz",
-      "published_utc": "2026-12-30T16:17:00Z",
-      "title_raw": "Příští rok bez voleb, ten další Česko najde prezidenta. Pavel zatím nemá jasno, Babiš kandidovat nebude",
-      "lead_raw": "Blíží se historicky čtvrtá přímá volba prezidenta republiky, která proběhne v lednu 2028. Během příštího roku se tak Česko dozví, kdo se bude tentokrát o nejvyšší ústavní funkci ucházet.",
-      "fingerprint": "e58f7ab11b98a37586ddaf3ea520e4950162a5fc2256f530a0a6405ce74061df",
-      "id": "e58f7ab11b98a37586ddaf3ea520e4950162a5fc2256f530a0a6405ce74061df",
-      "title_en": "Next year without an election, the next Czech Republic will find a president.",
-      "lead_en": "The fourth direct presidential election of the Czech Republic, which will take place in January 2028, is approaching.",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 9,
-        "security": 0,
-        "foreign_affairs": 0
-      },
-      "topics": [
-        "politics"
-      ],
-      "primary_topic": "politics",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "CT24",
-      "url": "https://ct24.ceskatelevize.cz/clanek/domaci/cinsky-obcan-ktereho-soud-zprostil-obzaloby-ze-spionaze-se-proti-verdiktu-odvolal-380844",
-      "published_utc": "2026-12-30T15:19:02Z",
-      "title_raw": "Čínský občan, kterého soud zprostil obžaloby ze špionáže, se proti verdiktu odvolal",
-      "lead_raw": "Čínský občan, kterého pražský městský soud nepravomocně zprostil obžaloby ze špionáže, se proti tomuto rozhodnutí odvolal. České televizi to sdělila mluvčí soudu Kateřina Eliášová.",
-      "fingerprint": "bfc6f1e06065fb35ca5f1266d72120e9a27006c5afe55cd39677878e85abeafd",
-      "id": "bfc6f1e06065fb35ca5f1266d72120e9a27006c5afe55cd39677878e85abeafd",
-      "title_en": "Chinese citizen acquitted of espionage charges appealed the verdict",
-      "lead_en": "A Chinese citizen who was wrongfully acquitted of espionage charges by the Prague city court has appealed against the decision, court spokeswoman Katerina Eliáš told Czech television.",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 0,
-        "security": 4,
-        "foreign_affairs": 0
-      },
-      "topics": [
-        "security"
-      ],
-      "primary_topic": "security",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "iROZHLAS (Domestic)",
-      "url": "https://www.irozhlas.cz/zpravy-domov/rusky-podnikatel-s-vazbou-na-obnosova-podal-ustavni-stiznost-chce-byt-vyskrtnut_2612301601_jar",
-      "published_utc": "2026-12-30T15:01:00Z",
-      "title_raw": "Ruský podnikatel s vazbou na Obnosova podal ústavní stížnost. Chce být vyškrtnut ze sankčního seznamu",
-      "lead_raw": "Ruský podnikatel Rostislav Zorikov se kvůli zařazení na český vnitrostátní sankční seznam obrátil na Ústavní soud. Proti rozhodnutí vlády už dříve podal správní žalobu, avšak neuspěl.",
-      "fingerprint": "20c443a6770e403c88512cefa06bf209aa9705bf532e12bd04c060f890b46383",
-      "id": "20c443a6770e403c88512cefa06bf209aa9705bf532e12bd04c060f890b46383",
-      "title_en": "A Russian businessman with ties to Obnosov has filed a constitutional complaint seeking to be removed from the sanctions list.",
-      "lead_en": "Russian businessman Rostislav Zorikov has applied to the Constitutional Court for inclusion on the Czech National Sanctions List.",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 6,
-        "security": 0,
-        "foreign_affairs": 4
-      },
-      "topics": [
-        "politics",
-        "foreign_affairs"
-      ],
-      "primary_topic": "politics",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "Seznam Zpravy",
-      "url": "https://www.seznamzpravy.cz/clanek/domaci-zivot-v-cesku-korupci-v-armade-ma-vysetrovat-statni-policie-vycleni-na-to-tricet-lidi-323306",
-      "published_utc": "2026-12-30T13:04:47Z",
-      "title_raw": "Korupci v armádě má vyšetřovat státní policie, vyčlení na to třicet lidí",
-      "lead_raw": "Korupci spojenou s armádními zakázkami mají namísto Vojenské policie vyšetřovat detektivové státní policie, navrhuje vláda Andreje Babiše. Cílem má být větší efektivita a nezávislost.",
-      "fingerprint": "231409c714ea0fee139bb026ebd8ab6f50b599c8694ada13a9f3e875778448d5",
-      "id": "231409c714ea0fee139bb026ebd8ab6f50b599c8694ada13a9f3e875778448d5",
-      "title_en": "Corruption in the army is being investigated by the state police, assigned 30 people.",
-      "lead_en": "The government of Andrej Babiš proposes that corrupt military contractors should investigate state police detectives instead of the military police, with the aim of increasing efficiency and independence.",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 1,
-        "security": 5,
-        "foreign_affairs": 0
-      },
-      "topics": [
-        "security"
-      ],
-      "primary_topic": "security",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "iROZHLAS (Domestic)",
-      "url": "https://www.irozhlas.cz/zpravy-domov/mlada-politika-po-uspechu-ve-snemovne-prichazi-kandidatura-v-komunalnich-volbach_2612301308_bva",
-      "published_utc": "2026-12-30T12:08:00Z",
-      "title_raw": "Mladá politika: Po úspěchu ve Sněmovně přichází kandidatura v komunálních volbách",
-      "lead_raw": "„Nikdy by mě nenapadlo kandidovat, kdyby mě neoslovil kamarád. Nečekala jsem, že mě lidé zvolí,“ přiznávala po volbách v roce 2025 Pirátka Katerina Demetrashvili.",
-      "fingerprint": "7e3165d106e77dd7c75220b8b7e81df0b72b332c050cfff41d73e8f42e9af07a",
-      "id": "7e3165d106e77dd7c75220b8b7e81df0b72b332c050cfff41d73e8f42e9af07a",
-      "title_en": "Young politician: After success in the House of Representatives comes the candidacy in the municipal elections",
-      "lead_en": "\"I never thought I'd run for office if I wasn't approached by a friend, and I didn't expect people to vote for me\".",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 7,
-        "security": 0,
-        "foreign_affairs": 0
-      },
-      "topics": [
-        "politics"
-      ],
-      "primary_topic": "politics",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "Seznam Zpravy",
-      "url": "https://www.seznamzpravy.cz/clanek/domaci-politika-ustavni-soud-za-tyden-vyhlasi-jak-rozhodl-o-pavlove-kompetencni-zalobe-323962",
-      "published_utc": "2026-12-30T11:37:08Z",
-      "title_raw": "Ústavní soud za týden vyhlásí, jak rozhodl o Pavlově kompetenční žalobě",
-      "lead_raw": "Spory o rozsah kompetencí jsou v agendě ÚS poměrně vzácné. V minulosti se zabýval například tím, zda prezident potřebuje kontrasignaci premiéra při jmenování guvernéra a viceguvernérů České národní banky.",
-      "fingerprint": "44e19ab157973a12f01552d1e545732cd909a1b5e67970941b938d5cacbb42b0",
-      "id": "44e19ab157973a12f01552d1e545732cd909a1b5e67970941b938d5cacbb42b0",
-      "title_en": "In a week's time, the Constitutional Court will rule on Pavlov's jurisdictional action.",
-      "lead_en": "Disputes over the scope of competence are relatively rare on the agenda of the Central Bank.In the past, for example, he has addressed whether the President needs the counter-appointment of the Prime Minister when appointing the Governor and Deputy Governors of the Czech National Bank.",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 8,
-        "security": 0,
-        "foreign_affairs": 0
-      },
-      "topics": [
-        "politics"
-      ],
-      "primary_topic": "politics",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "Seznam Zpravy",
-      "url": "https://www.seznamzpravy.cz/clanek/domaci-politika-stan-sve-mlade-kroti-pirati-z-nich-tezi-jak-se-vede-snemovnim-novackum-322323",
-      "published_utc": "2026-12-30T11:15:00Z",
-      "title_raw": "STAN své mladé krotí, Piráti z nich těží. Jak se vede sněmovním nováčkům",
-      "lead_raw": "Sněmovní sbor se od svého zvolení stihl sejít už skoro čtyřicetkrát. A to navzdory skutečnosti, kterou mnozí označovali za potenciální zhoubu českého parlamentarismu.",
-      "fingerprint": "01117ed09fdaca905e1e23622afb822473b59f6e488ba2ec73467599c156e8ed",
-      "id": "01117ed09fdaca905e1e23622afb822473b59f6e488ba2ec73467599c156e8ed",
-      "title_en": "STAN's got its young hands, the Pirates are taking advantage of them.",
-      "lead_en": "The Chamber of Deputies has met almost 40 times since its election, despite what many described as a potential failure of Czech parliamentarism.",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 5,
-        "security": 0,
-        "foreign_affairs": 0
-      },
-      "topics": [
-        "politics"
-      ],
-      "primary_topic": "politics",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "Seznam Zpravy",
-      "url": "https://www.seznamzpravy.cz/clanek/audio-podcast-vlevo-dole-macinka-bude-kandidovat-na-prezidenta-silene-prognozy-vlevo-dole-323129",
-      "published_utc": "2026-12-30T11:00:00Z",
-      "title_raw": "Macinka bude kandidovat na prezidenta. Šílené prognózy Vlevo dole",
-      "lead_raw": "Co v novém roce čeká lídry parlamentních stran, a to jak vládních, tak opozičních? Domácí politika má tradičně dynamický vývoj, kdy překvapivé události převažují nad těmi očekávanými nebo předvídatelnými.",
-      "fingerprint": "460b22c39372bd8f3b9d0d7f9229eec48128b0f03c6c4c1a8124413e967d1584",
-      "id": "460b22c39372bd8f3b9d0d7f9229eec48128b0f03c6c4c1a8124413e967d1584",
-      "title_en": "Macinka is running for president.",
-      "lead_en": "What awaits parliamentary party leaders in the new year, both government and opposition?Domestic politics has traditionally been dynamic, with surprises outweighing those expected or predictable.",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 6,
-        "security": 0,
-        "foreign_affairs": 0
-      },
-      "topics": [
-        "politics"
-      ],
-      "primary_topic": "politics",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "Aktualne.cz",
-      "url": "https://zpravy.aktualne.cz/zahranici/uplny-blackout-ruske-rakety-zhasly-zelenskeho-rodne-mesto-pod-zemi-uvizlo-223-horniku/r~aaa29c6856bf7f05b8ed404bef64f811",
-      "published_utc": "2026-12-30T10:21:00Z",
-      "title_raw": "„Úplný blackout“. Ruské rakety zhasly Zelenského rodné město. Pod zemí uvízlo 223 horníků",
-      "lead_raw": "Přes dvě stě horníků uvězněných pod zemí a celé město bez proudu. Ruský útok na ukrajinskou energetickou soustavu v noci na středu odstřihl od elektřiny Kryvyj Rih, rodné město prezidenta Volodymyra Zelenského.",
-      "fingerprint": "fc9b782d52c5ba93222eebcfd626856ac74a9d2802d138a641bf3e02ef37386f",
-      "id": "fc9b782d52c5ba93222eebcfd626856ac74a9d2802d138a641bf3e02ef37386f",
-      "title_en": "A total blackout. Russian missiles have destroyed Zelensky's hometown. 223 miners are trapped underground",
-      "lead_en": "More than two hundred miners trapped underground and the entire city without power, a Russian attack on Ukraine's energy system on Wednesday night cut off power in Kryvy Rih, the birthplace of President Volodymyr Zelensky.",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 1,
-        "security": 3,
-        "foreign_affairs": 0
-      },
-      "topics": [
-        "security",
-        "foreign_affairs"
-      ],
-      "primary_topic": "security",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "iROZHLAS (Domestic)",
-      "url": "https://www.irozhlas.cz/zpravy-domov/rocni-litacka-po-prazdninach-mohla-zdrazit-asi-o-tisic-korun-prazska-koalice_2612301115_brz",
-      "published_utc": "2026-12-30T10:15:00Z",
-      "title_raw": "Roční lítačka by po prázdninách mohla zdražit asi o tisíc korun. Pražská koalice nemá jednotný názor",
-      "lead_raw": "Roční kupón na hromadnou dopravu v Praze by mohl být od září příštího roku dražší. Navýšení ze 3650 korun na 4750 chystá nové vedení města.",
-      "fingerprint": "f164f7a6098f0cb6d7336f3f5b6b87aa0ff73734bf83869b44826e34c336856f",
-      "id": "f164f7a6098f0cb6d7336f3f5b6b87aa0ff73734bf83869b44826e34c336856f",
-      "title_en": "After the holidays, the annual ticket could sell for about a thousand crowns.",
-      "lead_en": "The annual coupon for public transport in Prague could be more expensive from September next year.",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 3,
-        "security": 0,
-        "foreign_affairs": 0
-      },
-      "topics": [
-        "politics"
-      ],
-      "primary_topic": "politics",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "iROZHLAS (Domestic)",
-      "url": "https://www.irozhlas.cz/zpravy-domov/za-usmrceni-z-nedbalosti-dostal-policista-podminku-se-stiznosti-u-ustavniho_2612301040_tez",
-      "published_utc": "2026-12-30T09:40:00Z",
-      "title_raw": "Za usmrcení z nedbalosti dostal policista podmínku. Se stížností u Ústavního soudu neuspěl",
-      "lead_raw": "Ústavní soud odmítl stížnost bývalého policisty, jenž dostal podmíněný trest a zákaz činnosti za usmrcení zdrogovaného mladíka v Uherském Brodě na Uherskohradišťsku. Sedmnáctiletý mladík na jaře 2022 skákal do řeky a po autě.",
-      "fingerprint": "ae9202e6fb09f533c0c825bd0de4813512dcbf4e8c8c0744c06f1ac579ba4b5f",
-      "id": "ae9202e6fb09f533c0c825bd0de4813512dcbf4e8c8c0744c06f1ac579ba4b5f",
-      "title_en": "A police officer was given parole for negligent homicide.",
-      "lead_en": "The Constitutional Court rejected the complaint of a former police officer who received a conditional sentence and a ban for killing a drug-addicted youth in Uhersk Brodě in Uherskohradišťšť.",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 5,
-        "security": 0,
-        "foreign_affairs": 0
-      },
-      "topics": [
-        "politics"
-      ],
-      "primary_topic": "politics",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "iROZHLAS (Domestic)",
-      "url": "https://www.irozhlas.cz/zpravy-domov/z-hejtmana-predsedou-lidovcu-i-mistopredsedou-senatu-grolich-letos-vstoupil-do_2612300907_med",
-      "published_utc": "2026-12-30T08:07:00Z",
-      "title_raw": "Z hejtmana předsedou lidovců i místopředsedou Senátu. Grolich letos vstoupil do celostátní politiky",
-      "lead_raw": "Jako kometa letos zazářil na politickém nebi lidovec Jan Grolich. Když přede dvěma lety jeho strana zvítězila v krajských volbách a on obhájil mandát hejtmana, vstup do celostátní politiky odmítal.",
-      "fingerprint": "a905f81edc2a75afb3774dbc8b0a00d6930c802e0b6b4e17d0238c9af7d0fac9",
-      "id": "a905f81edc2a75afb3774dbc8b0a00d6930c802e0b6b4e17d0238c9af7d0fac9",
-      "title_en": "From Heitman to Speaker of the House and Vice President of the Senate, Grolich entered national politics this year",
-      "lead_en": "When his party won the regional elections two years ago and he defended the Heitman's mandate, he refused to enter national politics.",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 5,
-        "security": 0,
-        "foreign_affairs": 0
-      },
-      "topics": [
-        "politics"
-      ],
-      "primary_topic": "politics",
       "czech_related": true,
       "classification_version": "v3",
       "translation_provider": "nllb200",
