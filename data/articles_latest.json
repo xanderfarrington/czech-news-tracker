@@ -1,7 +1,7 @@
 {
-  "updated_at_utc": "2027-01-01T16:47:02Z",
+  "updated_at_utc": "2027-01-01T23:47:11Z",
   "keep_hours": 48,
-  "count": 13,
+  "count": 12,
   "articles": [
     {
       "source": "Aktualne.cz",
@@ -299,31 +299,6 @@
         "politics"
       ],
       "primary_topic": "politics",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "Aktualne.cz",
-      "url": "https://zpravy.aktualne.cz/domaci/pryc-ruce-od-kuby-pred-americkym-velvyslanectvim-v-praze-se-opet-protestovalo/r~aaa299b0726b7a34ecf0426a06e65590",
-      "published_utc": "2026-12-30T17:50:00Z",
-      "title_raw": "„Ruce pryč od Kuby.“ Před americkým velvyslanectvím v Praze se opět protestovalo",
-      "lead_raw": "Před budovou velvyslanectví USA na pražské Malé Straně ve středu vpodvečer znovu protestovalo několik desítek lidí proti americkému zásahu vůči Kubě. Zatímco v úterý tam pořádali demonstraci pražští komunisté spolu s Českým mírovým hnutím, ve středu svolala protest na stejné místo Iniciativa proti válce.",
-      "fingerprint": "1c466dea7c378241e6cfb58b34e750ef89519f4d5bdf1f59b9931f69bd8995df",
-      "id": "1c466dea7c378241e6cfb58b34e750ef89519f4d5bdf1f59b9931f69bd8995df",
-      "title_en": "Hands off Cuba. There was another protest outside the US Embassy in Prague",
-      "lead_en": "Several dozen people again protested outside the U.S. Embassy in Prague's Little Party on Wednesday evening against the U.S. intervention in Cuba, while on Tuesday the Prague Communists held a demonstration there along with the Czech Peace Movement.",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 0,
-        "security": 0,
-        "foreign_affairs": 4
-      },
-      "topics": [
-        "foreign_affairs"
-      ],
-      "primary_topic": "foreign_affairs",
       "czech_related": true,
       "classification_version": "v3",
       "translation_provider": "nllb200",
