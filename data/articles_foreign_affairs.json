@@ -1,8 +1,34 @@
 {
-  "updated_at_utc": "2026-12-31T23:41:18Z",
+  "updated_at_utc": "2027-01-01T07:04:29Z",
   "topic": "foreign_affairs",
   "count": 4,
   "articles": [
+    {
+      "source": "iROZHLAS (Domestic)",
+      "url": "https://www.irozhlas.cz/zpravy-domov/prelomovy-rok-petra-pavla-nejmenoval-turka-dostal-se-na-summit-nato-a-u_2701010600_mst",
+      "published_utc": "2027-01-01T05:00:00Z",
+      "title_raw": "‚Přelomový rok‘ Petra Pavla. Nejmenoval Turka, dostal se na summit NATO a u veřejnosti dál boduje",
+      "lead_raw": "Rok 2026 přinesl Petru Pavlovi dosud nejvyhrocenější střety s vládou. Prezident si navzdory sporům o Filipa Turka či účast na summitu NATO udržel vysokou důvěru veřejnosti i pozici možného favorita příštích prezidentských voleb.",
+      "fingerprint": "dfb14579d19a81167ffb6bf818d3ba0ba90a7e8722a0f5d52ec3c85617da57be",
+      "id": "dfb14579d19a81167ffb6bf818d3ba0ba90a7e8722a0f5d52ec3c85617da57be",
+      "title_en": "He didn't name Turkey, he went to the NATO summit, and he's still publicly pointing.",
+      "lead_en": "The year 2026 brought Petru Pavlov the hottest clash with the government to date, and despite disputes over Philip Turk or participation in the NATO summit, the president maintained high public confidence and his position as a possible favorite in the upcoming presidential election.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 3,
+        "security": 0,
+        "foreign_affairs": 8
+      },
+      "topics": [
+        "foreign_affairs",
+        "politics"
+      ],
+      "primary_topic": "foreign_affairs",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
     {
       "source": "Aktualne.cz",
       "url": "https://zpravy.aktualne.cz/domaci/pryc-ruce-od-kuby-pred-americkym-velvyslanectvim-v-praze-se-opet-protestovalo/r~aaa299b0726b7a34ecf0426a06e65590",
@@ -75,31 +101,6 @@
         "foreign_affairs"
       ],
       "primary_topic": "security",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "Aktualne.cz",
-      "url": "https://zpravy.aktualne.cz/zahranici/z-ceska-rovnou-na-ukrajinu-sest-vyrazenych-bananu-pomuze-tamni-zeleznici/r~aaa29045424f1947e75f71231fbead05",
-      "published_utc": "2026-12-30T06:22:00Z",
-      "title_raw": "Z Česka rovnou na Ukrajinu. Šest vyřazených „banánů“ pomůže tamní železnici",
-      "lead_raw": "Na ukrajinskou železniční stanici ve městě Čop v úterý dorazilo šest elektrických lokomotiv z Česka, oznámil premiér Ukrajiny Serhij Koreckyj. České vládě, firmám i českým občanům poděkoval za podporu.",
-      "fingerprint": "2a8ed4433147b564bc7d06e63fa760d8d96e89b8151b5f060a9cc877e95639bc",
-      "id": "2a8ed4433147b564bc7d06e63fa760d8d96e89b8151b5f060a9cc877e95639bc",
-      "title_en": "From the Czech Republic to Ukraine, six displaced people will help the railway there.",
-      "lead_en": "Six electric locomotives from the Czech Republic arrived at the Ukrainian railway station in the city of Chop on Tuesday, Prime Minister Serhiy Korey announced.",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 2,
-        "security": 0,
-        "foreign_affairs": 0
-      },
-      "topics": [
-        "foreign_affairs"
-      ],
-      "primary_topic": "foreign_affairs",
       "czech_related": true,
       "classification_version": "v3",
       "translation_provider": "nllb200",

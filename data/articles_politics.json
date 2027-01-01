@@ -1,8 +1,34 @@
 {
-  "updated_at_utc": "2026-12-31T23:41:18Z",
+  "updated_at_utc": "2027-01-01T07:04:29Z",
   "topic": "politics",
   "count": 14,
   "articles": [
+    {
+      "source": "iROZHLAS (Domestic)",
+      "url": "https://www.irozhlas.cz/zpravy-domov/prelomovy-rok-petra-pavla-nejmenoval-turka-dostal-se-na-summit-nato-a-u_2701010600_mst",
+      "published_utc": "2027-01-01T05:00:00Z",
+      "title_raw": "‚Přelomový rok‘ Petra Pavla. Nejmenoval Turka, dostal se na summit NATO a u veřejnosti dál boduje",
+      "lead_raw": "Rok 2026 přinesl Petru Pavlovi dosud nejvyhrocenější střety s vládou. Prezident si navzdory sporům o Filipa Turka či účast na summitu NATO udržel vysokou důvěru veřejnosti i pozici možného favorita příštích prezidentských voleb.",
+      "fingerprint": "dfb14579d19a81167ffb6bf818d3ba0ba90a7e8722a0f5d52ec3c85617da57be",
+      "id": "dfb14579d19a81167ffb6bf818d3ba0ba90a7e8722a0f5d52ec3c85617da57be",
+      "title_en": "He didn't name Turkey, he went to the NATO summit, and he's still publicly pointing.",
+      "lead_en": "The year 2026 brought Petru Pavlov the hottest clash with the government to date, and despite disputes over Philip Turk or participation in the NATO summit, the president maintained high public confidence and his position as a possible favorite in the upcoming presidential election.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 3,
+        "security": 0,
+        "foreign_affairs": 8
+      },
+      "topics": [
+        "foreign_affairs",
+        "politics"
+      ],
+      "primary_topic": "foreign_affairs",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
     {
       "source": "iROZHLAS (Domestic)",
       "url": "https://www.irozhlas.cz/zpravy-domov/mlada-politika-v-opozici-casto-chybi-naplneni-z-prace-novi-poslanci-hodnoti-rok_2612311349_bva",
@@ -317,31 +343,6 @@
       "translation_status": "translated",
       "topic_scores": {
         "politics": 5,
-        "security": 0,
-        "foreign_affairs": 0
-      },
-      "topics": [
-        "politics"
-      ],
-      "primary_topic": "politics",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "iROZHLAS (Domestic)",
-      "url": "https://www.irozhlas.cz/zpravy-domov/nekteri-volici-se-divili-kdyz-jim-prisel-listek-ucast-v-opakovanem-kole-voleb-na_2612300600_brz",
-      "published_utc": "2026-12-30T05:00:00Z",
-      "title_raw": "Někteří voliči se divili, když jim přišel lístek. Účast v opakovaném kole voleb na Žďársku bude zřejmě nižší",
-      "lead_raw": "Celostátní volby Česko v příštím roce nečekají. Už v pátek osmého a v sobotu devátého ledna se ale k hlasovacím urnám vrátí lidé na Žďársku.",
-      "fingerprint": "7b8063cdb20ab75895505858cb9200a28ad3215296f8b934dfb8152ec13a1f1d",
-      "id": "7b8063cdb20ab75895505858cb9200a28ad3215296f8b934dfb8152ec13a1f1d",
-      "title_en": "Some voters were surprised when they got the ticket.",
-      "lead_en": "The national elections in the Czech Republic are not expected next year, but on Friday the 8th and Saturday the 9th of January people will return to the ballot box in Žďársko.",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 4,
         "security": 0,
         "foreign_affairs": 0
       },
