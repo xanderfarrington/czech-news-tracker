@@ -1,8 +1,33 @@
 {
-  "updated_at_utc": "2027-01-01T23:47:11Z",
+  "updated_at_utc": "2027-01-02T06:35:13Z",
   "topic": "politics",
   "count": 12,
   "articles": [
+    {
+      "source": "Aktualne.cz",
+      "url": "https://zpravy.aktualne.cz/domaci/poslanec-ano-blokuje-kazdeho-kdo-sdili-jeho-omluvu-za-nepravdy-marne-siri-se-jako-ohen/r~aaa29d66ffb6d924886e0c2eeecf3dcd",
+      "published_utc": "2027-01-02T04:30:00Z",
+      "title_raw": "Poslanec ANO blokuje každého, kdo sdílí jeho omluvu za nepravdy. Marně, šíří se jako oheň",
+      "lead_raw": "S trochou nadsázky by se dalo říct, že poslanec hnutí ANO Pavel Růžička má na kontě nejznámější omluvu na českém internetu. Musel ji na 30 dní vyvěsit za nepravdivé tvrzení, že peníze ze sbírky na drony pro Ukrajinu šly na výživné pro bývalou partnerku tváře Skupiny D Jana Veverky.",
+      "fingerprint": "572437882b856e3ba3c64f48d201bf388dc94789b2316fdfb1d94c935332d245",
+      "id": "572437882b856e3ba3c64f48d201bf388dc94789b2316fdfb1d94c935332d245",
+      "title_en": "ANO's envoy blocks anyone who shares his apology for lying.",
+      "lead_en": "With a little exaggeration, one could say that the MP of the ANO movement Pavel Růžička has the most famous apology on the Czech Internet on his account, which he had to hang for 30 days for the false claim that the money from the collection of drones for Ukraine went to the maintenance of former partner of the face of Group D Jan Veverka.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 4,
+        "security": 1,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
     {
       "source": "Aktualne.cz",
       "url": "https://zpravy.aktualne.cz/domaci/havlicek-ocenil-prezidentuv-apel-na-solidaritu-chybelo-mu-slovo-mir/r~aaa29ad7d73b839a8d508a2bf7c4774e",
@@ -267,31 +292,6 @@
       "translation_status": "translated",
       "topic_scores": {
         "politics": 4,
-        "security": 0,
-        "foreign_affairs": 0
-      },
-      "topics": [
-        "politics"
-      ],
-      "primary_topic": "politics",
-      "czech_related": true,
-      "classification_version": "v3",
-      "translation_provider": "nllb200",
-      "translation_version": "nllb200-v1"
-    },
-    {
-      "source": "Seznam Zpravy",
-      "url": "https://www.seznamzpravy.cz/clanek/audio-podcast-5-59-babis-obalamutil-prezidenta-i-verejnost-rika-reporter-ke-kauze-stretu-zajmu-323836",
-      "published_utc": "2026-12-31T04:59:00Z",
-      "title_raw": "Babiš obalamutil prezidenta i veřejnost, říká reportér ke kauze střetu zájmů",
-      "lead_raw": "Kauza střetu zájmů Andreje Babiše navzdory jeho prohlášením a příslibům nepominula ani v roce 2026. Právě naopak - jak upozorňuje reportér SZ Lukáš Valášek, teprve v nadcházejících letech hrozí, že na Česko dopadnou následky.",
-      "fingerprint": "4f49bfac536356f46b217d98264719da26b49afe1957f8a1b0db050db85fc68d",
-      "id": "4f49bfac536356f46b217d98264719da26b49afe1957f8a1b0db050db85fc68d",
-      "title_en": "Grandma deceived the president and the public, says a reporter on a case of conflict of interest",
-      "lead_en": "The cause of the conflict of interests of Andreje Babiš, despite his declarations and promises, has not gone away even in 2026. On the contrary - as SZ reporter Lukáš Valášek points out, only in the coming years is there a risk of consequences for the Czech Republic.",
-      "translation_status": "translated",
-      "topic_scores": {
-        "politics": 3,
         "security": 0,
         "foreign_affairs": 0
       },
