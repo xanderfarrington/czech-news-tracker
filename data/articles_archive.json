@@ -1,7 +1,82 @@
 {
-  "updated_at_utc": "2027-01-02T15:25:29Z",
-  "count": 695,
+  "updated_at_utc": "2027-01-02T20:49:02Z",
+  "count": 698,
   "articles": [
+    {
+      "source": "Aktualne.cz",
+      "url": "https://zpravy.aktualne.cz/domaci/zemrel-exministr-prumyslu-a-obchodu-z-prvni-babisovy-vlady-tomas-huner/r~aaa29690ca7e00c7ca0834327a701716",
+      "published_utc": "2027-01-02T19:53:00Z",
+      "title_raw": "Zemřel exministr průmyslu a obchodu z první Babišovy vlády Tomáš Hüner",
+      "lead_raw": "Ve věku 67 let zemřel v pátek bývalý ministr průmyslu a obchodu Tomáš Hüner (za ANO). Na svých facebookových stránkách o tom dnes informovalo ministerstvo hospodářství.",
+      "fingerprint": "203f964036041f2db073ee95318e4901fcef499739603ffa1203a37633aa7558",
+      "id": "203f964036041f2db073ee95318e4901fcef499739603ffa1203a37633aa7558",
+      "title_en": "The former Minister of Industry and Trade of the first Babiš government, Thomas Hüner, has died.",
+      "lead_en": "Former Minister of Industry and Trade Tomáš Hüner (for ANO) died on Friday at the age of 67.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 5,
+        "security": 0,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "Aktualne.cz",
+      "url": "https://zpravy.aktualne.cz/ekonomika/cesko-se-chysta-kvuli-valce-v-iranu-na-dalsi-cenovy-skok-ozval-se-babisuv-ministr/r~aaa293db6213395f20c1a3c174cc478e",
+      "published_utc": "2027-01-02T16:47:00Z",
+      "title_raw": "Česko se chystá kvůli válce v Íránu na další cenový skok. Ozval se Babišův ministr",
+      "lead_raw": "České peněženky zasáhla v krátké době další nepříjemná zpráva. Po zdražení paliv v důsledku ukončení vládní regulace mohou ceny benzinu a nafty dál růst kvůli dalším útokům na Írán.",
+      "fingerprint": "3e387268e172fd1459dd570f0e98b53a9640bc9ab6e23276f5288895f7aab1af",
+      "id": "3e387268e172fd1459dd570f0e98b53a9640bc9ab6e23276f5288895f7aab1af",
+      "title_en": "Because of the war in Iran, the Czech Republic is preparing for another price leap.",
+      "lead_en": "The Czech wallet was struck shortly after by another unpleasant news: after fuel prices have risen as a result of government regulation, gasoline and diesel prices may continue to rise due to further attacks on Iran.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 4,
+        "security": 0,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "Seznam Zpravy",
+      "url": "https://www.seznamzpravy.cz/clanek/domaci-zemrel-byvaly-ministr-prumyslu-tomas-huner-byl-clenem-prvni-babisovy-vlady-324128",
+      "published_utc": "2027-01-02T16:19:30Z",
+      "title_raw": "Zemřel bývalý ministr průmyslu Tomáš Hüner, byl členem první Babišovy vlády",
+      "lead_raw": "Bývalý ministr průmyslu a obchodu Tomáš Hüner zemřel v pátek ve věku 67 let. Nestraník nominovaný hnutím ANO vedl resort v první vládě Andreje Babiše, od září 2024 pak působil jako člen Rady Energetického regulačního úřadu.",
+      "fingerprint": "8801d714c1bebdfc2ae7e772a9d7f7a3a7f4c98116005ed56cafbbd639c1869c",
+      "id": "8801d714c1bebdfc2ae7e772a9d7f7a3a7f4c98116005ed56cafbbd639c1869c",
+      "title_en": "Former Minister of Industry Thomas Hüner died, was a member of the first Babiš government",
+      "lead_en": "Former Minister of Industry and Trade Tomáš Hüner died on Friday at the age of 67.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 8,
+        "security": 0,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
     {
       "source": "Aktualne.cz",
       "url": "https://zpravy.aktualne.cz/domaci/v-pondeli-se-sejde-krizovy-stab-ministerstva-informoval-macinka-bude-resit-blizky-vychod/r~aaa298b947402df27748921d5b7571a5",
