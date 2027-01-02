@@ -1,6 +1,32 @@
 {
-  "updated_at_utc": "2027-01-02T06:35:13Z",
+  "updated_at_utc": "2027-01-02T15:25:29Z",
   "topic": "security",
-  "count": 0,
-  "articles": []
+  "count": 1,
+  "articles": [
+    {
+      "source": "iROZHLAS (Domestic)",
+      "url": "https://www.irozhlas.cz/zpravy-domov/macinka-cesko-dlouhodobe-kritizuje-iransky-rezim-ale-vojenskou-operaci_2701021332_cen",
+      "published_utc": "2027-01-02T12:32:00Z",
+      "title_raw": "Macinka: Česko dlouhodobě kritizuje íránský režim, ale vojenskou operaci považujeme za nepříznivý vývoj",
+      "lead_raw": "Spojené státy a Izrael v noci na sobotu po měsících relativního klidu obnovily rozsáhlé údery na Írán.„Použití vojenské síly musí být vždy krajním prostředkem. Pokud je zdůvodňováno existencí bezprostřední bezpečnostní hrozby, musí být taková hrozba přesvědčivě doložena,“ uvedl pro Radiožurnál ministr zahraničí Petr Macinka (Motoristé).",
+      "fingerprint": "90664f1f12511621d765dd216a333368ecab37565c54e9d89e7fca08a471cd3b",
+      "id": "90664f1f12511621d765dd216a333368ecab37565c54e9d89e7fca08a471cd3b",
+      "title_en": "Macinka: The Czech Republic has long criticized the Iranian regime, but we consider the military operation an unfavorable development",
+      "lead_en": "On Saturday night, after months of relative calm, the United States and Israel renewed their extensive strikes on Iran.The use of military force must always be the last resort.If justified by the existence of an immediate security threat, such a threat must be convincingly substantiated, Foreign Minister Petr Macinka (Motorists) told Radio Journal.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 1,
+        "security": 6,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "security"
+      ],
+      "primary_topic": "security",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    }
+  ]
 }

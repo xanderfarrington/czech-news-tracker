@@ -1,7 +1,57 @@
 {
-  "updated_at_utc": "2027-01-02T06:35:13Z",
-  "count": 693,
+  "updated_at_utc": "2027-01-02T15:25:29Z",
+  "count": 695,
   "articles": [
+    {
+      "source": "Aktualne.cz",
+      "url": "https://zpravy.aktualne.cz/domaci/v-pondeli-se-sejde-krizovy-stab-ministerstva-informoval-macinka-bude-resit-blizky-vychod/r~aaa298b947402df27748921d5b7571a5",
+      "published_utc": "2027-01-02T13:49:00Z",
+      "title_raw": "V pondělí se sejde krizový štáb ministerstva, informoval Macinka. Bude řešit Blízký východ",
+      "lead_raw": "V souvislostí s obnovením bojů na Blízkém východě se v pondělí sejde krizový štáb ministerstva zahraničí. V sobotu to oznámil ministr zahraničí Petr Macinka (Motoristé) s tím, že bude následně informovat vládu o situaci českých občanů v oblasti.",
+      "fingerprint": "b778f09626532226f8714d7eec8b60b2b55d83611327723dfa7b847b3745392c",
+      "id": "b778f09626532226f8714d7eec8b60b2b55d83611327723dfa7b847b3745392c",
+      "title_en": "On Monday, the Ministry's emergency staff will meet, Macinka said, to address the Middle East.",
+      "lead_en": "In connection with the resumption of the fighting in the Middle East, the emergency staff of the Ministry of Foreign Affairs will meet on Monday, Foreign Minister Petr Macinka (Motorists) announced on Saturday, and will inform the government about the situation of Czech citizens in the region.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 6,
+        "security": 0,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "politics"
+      ],
+      "primary_topic": "politics",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
+    {
+      "source": "iROZHLAS (Domestic)",
+      "url": "https://www.irozhlas.cz/zpravy-domov/macinka-cesko-dlouhodobe-kritizuje-iransky-rezim-ale-vojenskou-operaci_2701021332_cen",
+      "published_utc": "2027-01-02T12:32:00Z",
+      "title_raw": "Macinka: Česko dlouhodobě kritizuje íránský režim, ale vojenskou operaci považujeme za nepříznivý vývoj",
+      "lead_raw": "Spojené státy a Izrael v noci na sobotu po měsících relativního klidu obnovily rozsáhlé údery na Írán.„Použití vojenské síly musí být vždy krajním prostředkem. Pokud je zdůvodňováno existencí bezprostřední bezpečnostní hrozby, musí být taková hrozba přesvědčivě doložena,“ uvedl pro Radiožurnál ministr zahraničí Petr Macinka (Motoristé).",
+      "fingerprint": "90664f1f12511621d765dd216a333368ecab37565c54e9d89e7fca08a471cd3b",
+      "id": "90664f1f12511621d765dd216a333368ecab37565c54e9d89e7fca08a471cd3b",
+      "title_en": "Macinka: The Czech Republic has long criticized the Iranian regime, but we consider the military operation an unfavorable development",
+      "lead_en": "On Saturday night, after months of relative calm, the United States and Israel renewed their extensive strikes on Iran.The use of military force must always be the last resort.If justified by the existence of an immediate security threat, such a threat must be convincingly substantiated, Foreign Minister Petr Macinka (Motorists) told Radio Journal.",
+      "translation_status": "translated",
+      "topic_scores": {
+        "politics": 1,
+        "security": 6,
+        "foreign_affairs": 0
+      },
+      "topics": [
+        "security"
+      ],
+      "primary_topic": "security",
+      "czech_related": true,
+      "classification_version": "v3",
+      "translation_provider": "nllb200",
+      "translation_version": "nllb200-v1"
+    },
     {
       "source": "Aktualne.cz",
       "url": "https://zpravy.aktualne.cz/domaci/poslanec-ano-blokuje-kazdeho-kdo-sdili-jeho-omluvu-za-nepravdy-marne-siri-se-jako-ohen/r~aaa29d66ffb6d924886e0c2eeecf3dcd",
